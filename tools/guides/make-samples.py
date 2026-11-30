@@ -137,4 +137,25 @@ import zipfile
 with zipfile.ZipFile(f'{D}/documents.zip', 'w') as z:
     z.write(f'{D}/photo1.jpg', 'scan-page1.jpg'); z.write(f'{D}/photo2.jpg', 'scan-page2.jpg'); z.write(f'{D}/letter.pdf', 'scan-page10.pdf'); z.writestr('readme.docx', 'not used')
 open(f'{D}/leave-application.rtf', 'w', encoding='ascii').write(r"{\rtf1\ansi\deff0{\fonttbl{\f0 Arial;}}\f0\fs24 {\b Leave Application}\par\par To,\par The Principal,\par Sunrise Public School, Pune\par\par {\b Subject:} Leave for two days\par\par Respected Sir/Madam,\par I request leave on 12 and 13 December because I have to attend a family function. I will complete the missed work after I return.\par\par {\i Thanking you,}\par Asha Patil, Class 7 B\par}")
+# OGG samples (ogg-to-mp3 guide), a sideways photo (rotate-image guide) and an ODT letter (odt-to-pdf guide)
+if shutil.which('ffmpeg'):
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', "aevalsrc='0.4*sin(2*PI*(260+90*floor(mod(t,2)))*t)':s=44100:d=45", '-ac', '2', '-c:a', 'libvorbis', '-q:a', '5', f'{D}/game-music.ogg'], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', "aevalsrc='0.4*sin(2*PI*(200+50*floor(mod(t,2)))*t)':s=48000:d=30", '-ac', '1', '-c:a', 'libopus', '-b:a', '32k', f'{D}/audio_2026-11-28_19-04-11.ogg'], check=True)
+im = Image.new('RGB', (1600, 1200), (250, 246, 238)); d = ImageDraw.Draw(im)
+d.rectangle((0, 900, 1600, 1200), fill=(60, 140, 70)); d.ellipse((1250, 90, 1450, 290), fill=(250, 190, 40))
+d.polygon([(300, 900), (600, 450), (900, 900)], fill=(120, 90, 70)); d.polygon([(700, 900), (1050, 380), (1400, 900)], fill=(90, 70, 60))
+im.rotate(90, expand=True).save(f'{D}/IMG_20261128_103512.jpg', quality=90)
+odt_content = ('<?xml version="1.0" encoding="UTF-8"?><office:document-content xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" office:version="1.3">'
+  '<office:automatic-styles><style:style style:name="B" style:family="text"><style:text-properties fo:font-weight="bold"/></style:style></office:automatic-styles><office:body><office:text>'
+  '<text:h text:outline-level="1">Request for Bank Statement</text:h><text:p>To,</text:p><text:p>The Branch Manager,</text:p><text:p>Pune Main Branch</text:p>'
+  '<text:p><text:span text:style-name="B">Subject:</text:span> Statement for the last six months</text:p>'
+  '<text:p>Respected Sir/Madam, I hold a savings account in your branch. Please issue my account statement for the last six months. The details are below.</text:p>'
+  '<table:table table:name="T1"><table:table-column table:number-columns-repeated="2"/>'
+  + ''.join(f'<table:table-row><table:table-cell><text:p>{a}</text:p></table:table-cell><table:table-cell><text:p>{b}</text:p></table:table-cell></table:table-row>' for a, b in (('Name', 'Rahul Deshmukh'), ('Account type', 'Savings'), ('Period', 'June to November 2026'), ('Purpose', 'Loan application')))
+  + '</table:table><text:list><text:list-item><text:p>Copy of ID attached</text:p></text:list-item><text:list-item><text:p>Signature on the printed copy</text:p></text:list-item></text:list>'
+  '<text:p>Thanking you,</text:p><text:p>Rahul Deshmukh</text:p></office:text></office:body></office:document-content>')
+with zipfile.ZipFile(f'{D}/bank-letter.odt', 'w') as z:
+    z.writestr(zipfile.ZipInfo('mimetype'), 'application/vnd.oasis.opendocument.text')
+    z.writestr('content.xml', odt_content, zipfile.ZIP_DEFLATED)
+    z.writestr('META-INF/manifest.xml', '<?xml version="1.0" encoding="UTF-8"?><manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0" manifest:version="1.3"><manifest:file-entry manifest:full-path="/" manifest:media-type="application/vnd.oasis.opendocument.text"/><manifest:file-entry manifest:full-path="content.xml" manifest:media-type="text/xml"/></manifest:manifest>', zipfile.ZIP_DEFLATED)
 print('samples in', D, sorted(os.listdir(D)))

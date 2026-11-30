@@ -74,8 +74,8 @@ Open:
 - [x] Cut an MP3 song (mp3-cutter), added 2026-11-25, about 201,000/month for "mp3 cutter", done 2026-11-26 (how-to-cut-mp3-song)
 - [x] ZIP to PDF (zip-to-pdf), added 2026-11-25, about 27,100/month, done 2026-11-26 (how-to-convert-zip-to-pdf)
 - [x] RTF to PDF (rtf-to-pdf), added 2026-11-25, about 12,100/month, done 2026-11-26 (how-to-convert-rtf-to-pdf)
-- [ ] OGG to MP3 (ogg-to-mp3), added 2026-11-25, about 12,100/month
-- [ ] Rotate an image (rotate-image), added 2026-11-25, about 9,900/month
-- [ ] ODT to PDF (odt-to-pdf), added 2026-11-25, about 9,900/month
+- [x] OGG to MP3 (ogg-to-mp3), added 2026-11-25, about 12,100/month, done 2026-11-30 (how-to-convert-ogg-to-mp3)
+- [x] Rotate an image (rotate-image), added 2026-11-25, about 9,900/month, done 2026-11-30 (how-to-rotate-image)
+- [x] ODT to PDF (odt-to-pdf), added 2026-11-25, about 9,900/month, done 2026-11-30 (how-to-convert-odt-to-pdf)
 - [ ] Image to Base64 (image-to-base64), added 2026-11-25, about 6,600/month
 - [ ] BMP to JPG (bmp-to-jpg), added 2026-11-25, about 4,400/month
