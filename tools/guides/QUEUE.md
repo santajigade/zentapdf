@@ -77,5 +77,15 @@ Open:
 - [x] OGG to MP3 (ogg-to-mp3), added 2026-11-25, about 12,100/month, done 2026-11-30 (how-to-convert-ogg-to-mp3)
 - [x] Rotate an image (rotate-image), added 2026-11-25, about 9,900/month, done 2026-11-30 (how-to-rotate-image)
 - [x] ODT to PDF (odt-to-pdf), added 2026-11-25, about 9,900/month, done 2026-11-30 (how-to-convert-odt-to-pdf)
-- [ ] Image to Base64 (image-to-base64), added 2026-11-25, about 6,600/month
-- [ ] BMP to JPG (bmp-to-jpg), added 2026-11-25, about 4,400/month
+- [x] Image to Base64 (image-to-base64), added 2026-11-25, about 6,600/month, done 2026-12-01 (how-to-convert-image-to-base64)
+- [x] BMP to JPG (bmp-to-jpg), added 2026-11-25, about 4,400/month, done 2026-12-01 (how-to-convert-bmp-to-jpg)
+- [x] JPG to PNG (jpg-to-png), added 2026-12-01, about 110,000/month (Semrush India), done 2026-12-01 (how-to-convert-jpg-to-png)
+- [ ] PDF to PNG (pdf-to-png), added 2026-12-01, about 74,000/month (Semrush India)
+- [ ] PNG to WebP (png-to-webp), added 2026-12-01, about 74,000/month (Semrush India)
+- [ ] WebP to PNG (webp-to-png), added 2026-12-01, about 60,500/month (Semrush India)
+- [ ] Extract pages from PDF (extract-pages), added 2026-12-01, about 40,500/month (Semrush India)
+- [ ] MP3 to WAV (mp3-to-wav), added 2026-12-01, about 18,100/month (Semrush India)
+- [ ] SVG to JPG (svg-to-jpg), added 2026-12-01, about 9,900/month (Semrush India)
+- [ ] GIF to JPG (gif-to-jpg), added 2026-12-01, about 3,600/month (Semrush India)
+- [ ] Tone generator (tone-generator), added 2026-12-01, about 2,400/month (Semrush India)
+- [ ] ODS to PDF (ods-to-pdf), added 2026-12-01, about 1,300/month (Semrush India)

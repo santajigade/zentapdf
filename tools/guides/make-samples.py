@@ -159,3 +159,5 @@ with zipfile.ZipFile(f'{D}/bank-letter.odt', 'w') as z:
     z.writestr('content.xml', odt_content, zipfile.ZIP_DEFLATED)
     z.writestr('META-INF/manifest.xml', '<?xml version="1.0" encoding="UTF-8"?><manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0" manifest:version="1.3"><manifest:file-entry manifest:full-path="/" manifest:media-type="application/vnd.oasis.opendocument.text"/><manifest:file-entry manifest:full-path="content.xml" manifest:media-type="text/xml"/></manifest:manifest>', zipfile.ZIP_DEFLATED)
 print('samples in', D, sorted(os.listdir(D)))
+# BMP scans (for BMP to JPG)
+for n in ('scan01', 'scan02'): Image.open(f'{D}/photo1.jpg' if n == 'scan01' else f'{D}/photo2.jpg').save(f'{D}/{n}.bmp')
