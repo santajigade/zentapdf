@@ -1,0 +1,244 @@
+{
+  "slug": "joining-letter-format",
+  "category": "letters",
+  "name": "Joining Letter Format",
+  "h1": "Joining Letter Format for Employees (Word and PDF)",
+  "metaTitle": "Joining Letter Format: Free Word & PDF Joining Report",
+  "metaDescription": "Free joining letter format in Word and PDF. A joining report you give HR on your first day, with offer reference, joining details, documents list and HR slip.",
+  "short": "One-page joining report from a new employee to HR, with joining details, a documents checklist and an HR office slip.",
+  "accent": "#4B3F8F",
+  "useCases": [
+    "HR",
+    "Job change"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "Schools",
+    "All industries"
+  ],
+  "date": "2026-12-01",
+  "intro": "A joining letter, also called a joining report, is the letter a new employee gives HR or their manager on the first day to confirm they have joined. This one is written for the employee. It has the letter, a table of joining details, a checklist of the documents you hand over and a slip at the bottom for HR to fill in.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your name, phone and email in the top band, and the date you hand over the letter.",
+    "Address it to the HR manager or your reporting manager by name and designation. Write The HR Manager if you do not know the name.",
+    "Copy the reference number and date of your offer or appointment letter exactly as they appear on it.",
+    "Fill in the joining details: designation, department, reporting manager, date and time of joining and place of work.",
+    "Tick the documents you are handing over and cross out the ones you are not.",
+    "Print it, sign above your name and give it to HR with the documents. Keep a photocopy or a scanned PDF."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "The page starts with a coloured band with the words Joining Report, your name and contact details. Below it are the date, the To address, the subject line and a short letter that refers to your offer letter and confirms that you joined on the given date.",
+        "A table lists your joining details, and under it is a checklist of documents. The letter ends with your signature, and a small office slip lets HR note your employee ID and sign for receipt."
+      ]
+    },
+    {
+      "h": "Joining letter or appointment letter",
+      "p": [
+        "An offer or appointment letter comes from the company and sets out your role, salary and terms. A joining letter comes from you and confirms that you have reported for work.",
+        "Some companies call the letter they send before your first day a joining letter too. If HR has asked you for a joining report, this template is the one they mean."
+      ]
+    },
+    {
+      "h": "Documents HR may ask for",
+      "p": [
+        "The checklist covers the documents most employers in India ask for: ID and address proof, PAN card, education certificates, passport-size photos, bank details for salary and the relieving or experience letter from your last employer.",
+        "Every company has its own list, so check the email or offer letter HR sent you. Hand over photocopies and keep the originals."
+      ]
+    }
+  ],
+  "tips": [
+    "Match your designation and joining date to the offer letter word for word.",
+    "Write the date you hand in the letter at the top, and the date you joined in the table. They can be different.",
+    "If you joined later than the date in the offer letter, give the actual date and a short reason in one line.",
+    "Sign in blue ink if HR keeps physical files, or sign the PDF if they ask for it by email."
+  ],
+  "faqs": [
+    {
+      "q": "When should I submit a joining letter?",
+      "a": "On your first day, or as soon as HR asks for it. Some companies ask for it by email a day or two before you join."
+    },
+    {
+      "q": "Who should I address the joining letter to?",
+      "a": "Usually the HR manager. In a small company or a school, address it to your reporting manager, the principal or the person who signed your offer letter."
+    },
+    {
+      "q": "Can I send the joining letter by email?",
+      "a": "Yes, if HR agrees. Fill in the Word file, save it as a PDF, sign it and attach it to your email with scans of the documents."
+    },
+    {
+      "q": "What if I do not have a relieving letter yet?",
+      "a": "Leave it unticked and tell HR when you expect it from your last employer. Some companies accept it after you join, so check with HR."
+    },
+    {
+      "q": "Is this the same as a joining letter from the company?",
+      "a": "No. This is the letter you write as the new employee. For the letter a company gives to a new hire, see the appointment letter format."
+    }
+  ],
+  "related": [
+    "appointment-letter-format",
+    "offer-acceptance-letter",
+    "employee-information-form"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 16
+    },
+    "size": 10,
+    "font": "Segoe UI",
+    "headFont": "Century Gothic",
+    "titleSize": 18,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "text": "Joining Report",
+        "sub": "[Your Full Name]   |   [Phone]   |   [name@email.com]"
+      },
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "rule": false,
+        "after": 4,
+        "left": [
+          "To",
+          "**[HR Manager's Name]**",
+          "[HR Manager], [Company Name]",
+          "[Office address, City, PIN code]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Joining report for the post of [Designation]**",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Dear [Mr / Ms Surname],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "With reference to your offer letter no. [HR/OFF/2026/118] dated [DD Month YYYY], I have joined [Company Name] as **[Designation]** in the [Department] department on [DD Month YYYY]. I accept the terms and conditions given in the offer letter.",
+        "line": 1.15,
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "My joining details are given below, and I am handing over the documents ticked in the list. Please let me know if anything else is needed for my records.",
+        "line": 1.15,
+        "after": 4
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 6,
+        "after": 4,
+        "columns": [
+          {
+            "h": "Joining detail",
+            "w": 1
+          },
+          {
+            "h": "Information",
+            "w": 2
+          }
+        ],
+        "rows": [
+          [
+            "Designation and department",
+            "[Accounts Executive], [Finance]"
+          ],
+          [
+            "Reporting manager",
+            "[Name, Designation]"
+          ],
+          [
+            "Date and time of joining",
+            "[DD Month YYYY], [9:30 am]"
+          ],
+          [
+            "Place of work",
+            "[Office or branch address, City]"
+          ],
+          [
+            "Offer letter reference",
+            "[Ref. no.], dated [DD Month YYYY]"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Documents handed over",
+        "size": 10,
+        "before": 2
+      },
+      {
+        "type": "columns",
+        "after": 4,
+        "cols": [
+          {
+            "lines": [
+              "☐  Signed copy of the offer letter",
+              "☐  ID proof (Aadhaar or passport)",
+              "☐  PAN card copy",
+              "☐  Address proof"
+            ]
+          },
+          {
+            "lines": [
+              "☐  Education certificates and mark sheets",
+              "☐  [2] passport-size photos",
+              "☐  Cancelled cheque or bank details",
+              "☐  Relieving or experience letter"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Thank you for the opportunity. I look forward to working with the team.",
+        "line": 1.15,
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "Yours sincerely,",
+        "after": 22
+      },
+      {
+        "type": "p",
+        "text": "**[Your Full Name]**\n[Designation], [Department]",
+        "after": 10
+      },
+      {
+        "type": "box",
+        "title": "For HR office use",
+        "lines": [
+          "Joining report received on: .......................     Employee ID allotted: .......................",
+          "Documents checked:   ☐ Complete     ☐ Pending: .....................................................",
+          "Received by (name and signature): ......................................................................."
+        ],
+        "after": 0
+      }
+    ]
+  }
+}

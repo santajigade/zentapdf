@@ -1,0 +1,309 @@
+{
+  "slug": "biodata-format",
+  "category": "resume",
+  "name": "Biodata Format",
+  "h1": "Biodata Format for Marriage and Job (Word and PDF)",
+  "metaTitle": "Biodata Format: Free Word & PDF with Photo Box",
+  "metaDescription": "Free biodata format in Word and PDF. One page with a photo box, personal, education, work, family and horoscope details. Use it for marriage or a job.",
+  "short": "One-page biodata with a photo box, personal and family details, education, work, optional horoscope lines and contact.",
+  "accent": "#7A2E5A",
+  "useCases": [
+    "Personal",
+    "Job search"
+  ],
+  "industries": [
+    "Personal",
+    "Families",
+    "Professionals"
+  ],
+  "date": "2026-12-01",
+  "intro": "A biodata is a one-page summary of you and your family. In India it is used mostly for marriage proposals, and sometimes for jobs. This one has a photo box at the top right, then your personal details, education and work, family, optional horoscope lines, a short note about you and your contact details. The sample is filled in for a software engineer.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Click the photo box and insert a recent passport-size photo, or leave it empty and paste the photo after printing.",
+    "Replace the grey sample values in personal details with your own: name, date of birth, height and the other lines.",
+    "Fill in education and work with your highest degree, your job, employer and city.",
+    "Add your family details: parents, brothers and sisters, family type and native place.",
+    "Fill the horoscope lines only if your family uses them, or delete that section.",
+    "Write two or three lines about yourself and what you are looking for, add the contact person, then save as PDF to share."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "The page opens with the word Biodata and your name, then a personal details box next to a shaded photo box. Personal details cover date, time and place of birth, height, religion or community, marital status, blood group, languages and diet.",
+        "Next come education and work, family details in two columns, an optional horoscope section with rashi, nakshatra, gotra and manglik lines, a short about me and partner preferences paragraph, and contact details. Everything fits on one A4 page."
+      ]
+    },
+    {
+      "h": "Biodata for marriage",
+      "p": [
+        "Families usually swap biodatas before the first meeting and read them in a minute or two. Give correct details for your education, job and family, and don't exaggerate.",
+        "Use a recent, clear photo. Many families prefer one in traditional clothes, but a neat formal photo is fine too. Income is optional; some people write a range, some leave it out and discuss it later."
+      ]
+    },
+    {
+      "h": "Biodata for a job",
+      "p": [
+        "Some employers, especially for government, factory and local jobs, still ask for a biodata instead of a resume. For a job, delete the family, horoscope and partner preference sections and keep personal details, education, work and contact.",
+        "Leave out height, religion and marital status unless the employer asks for them."
+      ]
+    }
+  ],
+  "tips": [
+    "Keep it to one page, with the most important facts in the top half.",
+    "Write dates in one style throughout, such as 12 March 1997.",
+    "Share only a phone number and email in a biodata you send widely. Keep your full address for families you are in touch with.",
+    "Save it as a PDF before sending so the layout does not change on the other person's phone."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a biodata and a resume?",
+      "a": "A resume is about your work and skills. A biodata has those too but adds personal details such as date of birth, height and family. Biodata is common in India and nearby countries, mostly for marriage."
+    },
+    {
+      "q": "Is the horoscope section required?",
+      "a": "No. It is there for families who match horoscopes. If yours doesn't, delete the section in Word."
+    },
+    {
+      "q": "How do I add my photo in the Word file?",
+      "a": "Click inside the shaded photo box, delete the placeholder text and use Insert, Picture. Resize the photo so it stays inside the box, then check the page is still one page."
+    },
+    {
+      "q": "Can I make a biodata in Hindi or another language?",
+      "a": "Yes. Type your own headings and details in any language in Word. Use a font that supports your script, such as Nirmala UI or Mangal for Hindi, and save it as a PDF so the text shows correctly."
+    },
+    {
+      "q": "Should I mention salary in a marriage biodata?",
+      "a": "It is your choice. The template has an annual income line marked optional. You can give a range, write it on request, or delete the line."
+    }
+  ],
+  "related": [
+    "simple-resume-format",
+    "fresher-resume-template",
+    "employee-information-form"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "jpg-to-pdf",
+    "compress-pdf",
+    "edit-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 13,
+      "border": {
+        "size": 6,
+        "space": 18
+      }
+    },
+    "size": 10.5,
+    "font": "Trebuchet MS",
+    "headFont": "Garamond",
+    "titleSize": 28,
+    "blocks": [
+      {
+        "type": "title",
+        "text": "Biodata",
+        "caps": true,
+        "align": "center",
+        "sub": "[Rahul Deshmukh]",
+        "subSize": 12
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Personal details",
+            "w": 2.4,
+            "lines": [
+              "**Date of birth:** [14 August 1995]",
+              "**Time and place of birth:** [6:40 am, Nashik, Maharashtra]",
+              "**Height:** [5 ft 9 in (175 cm)]",
+              "**Religion / community:** [Hindu, Maratha] (optional)",
+              "**Marital status:** [Never married]",
+              "**Blood group:** [B+]",
+              "**Languages:** [Marathi, Hindi, English]",
+              "**Diet:** [Vegetarian]"
+            ]
+          },
+          {
+            "title": "Photo",
+            "fill": true,
+            "w": 1,
+            "align": "center",
+            "lines": [
+              " ",
+              " ",
+              " ",
+              " ",
+              "~ [Insert a recent",
+              "~ passport-size photo]",
+              " ",
+              " ",
+              " ",
+              " "
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Education and work",
+        "size": 11.5,
+        "before": 5
+      },
+      {
+        "type": "fields",
+        "labelWidth": 0.24,
+        "rowHeight": 7.2,
+        "lines": false,
+        "after": 5,
+        "items": [
+          [
+            "Highest education",
+            "[B.E. Computer Engineering, Pune University, 2017]"
+          ],
+          [
+            "Occupation",
+            "[Senior Software Engineer]"
+          ],
+          [
+            "Employer and city",
+            "[Company name], [Pune]"
+          ],
+          [
+            "Annual income",
+            "[Optional: a range, or leave blank]"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Family details",
+        "size": 11.5,
+        "before": 5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.36,
+        "rowHeight": 7.2,
+        "lines": false,
+        "after": 5,
+        "items": [
+          [
+            "Father",
+            "[Suresh Deshmukh]"
+          ],
+          [
+            "Occupation",
+            "[Retired bank officer]"
+          ],
+          [
+            "Mother",
+            "[Asha Deshmukh]"
+          ],
+          [
+            "Occupation",
+            "[Homemaker]"
+          ],
+          [
+            "Brothers",
+            "[None]"
+          ],
+          [
+            "Sisters",
+            "[1, married, lives in Mumbai]"
+          ],
+          [
+            "Family type",
+            "[Nuclear family]"
+          ],
+          [
+            "Native place",
+            "[Nashik, Maharashtra]"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Horoscope details (optional)",
+        "size": 11.5,
+        "before": 5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.36,
+        "rowHeight": 7.2,
+        "lines": false,
+        "after": 5,
+        "items": [
+          [
+            "Rashi",
+            "[Vrishabh]"
+          ],
+          [
+            "Nakshatra",
+            "[Rohini]"
+          ],
+          [
+            "Gotra",
+            "[Kashyap]"
+          ],
+          [
+            "Manglik",
+            "[No]"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "About me and what I am looking for",
+        "size": 11.5,
+        "before": 5
+      },
+      {
+        "type": "p",
+        "text": "[I work in a product team in Pune and live with my parents. I enjoy trekking, cooking on weekends and reading Marathi novels. I am looking for a partner who is educated, independent and family-minded, and who would be happy to settle in Pune.]",
+        "line": 1.15,
+        "after": 6
+      },
+      {
+        "type": "heading",
+        "text": "Contact",
+        "size": 11.5,
+        "before": 5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.36,
+        "rowHeight": 7.2,
+        "lines": false,
+        "after": 5,
+        "items": [
+          [
+            "Contact person",
+            "[Suresh Deshmukh (father)]"
+          ],
+          [
+            "Phone",
+            "[+91 98XXX XXXXX]"
+          ],
+          [
+            "Email",
+            "[name@email.com]"
+          ],
+          [
+            "City",
+            "[Pune, Maharashtra]"
+          ]
+        ]
+      }
+    ]
+  }
+}

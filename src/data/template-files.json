@@ -26,6 +26,15 @@
   "previews": 1,
   "built": "2026-11-21"
  },
+ "biodata-format": {
+  "files": {
+   "docx": 11865,
+   "pdf": 52397
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-01"
+ },
  "bonafide-certificate-format": {
   "files": {
    "docx": 11859,
@@ -261,6 +270,15 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-11-07"
+ },
+ "joining-letter-format": {
+  "files": {
+   "docx": 11698,
+   "pdf": 51464
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-01"
  },
  "leave-application-form": {
   "files": {
@@ -540,6 +558,16 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-21"
+ },
+ "wedding-planning-checklist": {
+  "files": {
+   "docx": 13660,
+   "xlsx": 14772,
+   "pdf": 107710
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-01"
  },
  "weekly-meal-planner": {
   "files": {

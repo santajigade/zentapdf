@@ -1,0 +1,1148 @@
+{
+  "slug": "wedding-planning-checklist",
+  "category": "planners",
+  "name": "Wedding Planning Checklist",
+  "h1": "Wedding Planning Checklist (Excel, Word and PDF)",
+  "metaTitle": "Wedding Planning Checklist: Free Excel, Word & PDF",
+  "metaDescription": "Free wedding planning checklist in Excel, Word and PDF. Month-by-month tasks from a year before to after the day, plus a budget sheet and vendor contacts.",
+  "short": "Month-by-month wedding to-do list with a budget and vendor page, plus an Excel tracker with due dates and totals.",
+  "accent": "#2E6B5E",
+  "maxPages": 2,
+  "useCases": [
+    "Planning",
+    "Events"
+  ],
+  "industries": [
+    "Personal",
+    "Families",
+    "Events"
+  ],
+  "date": "2026-12-01",
+  "intro": "This wedding planning checklist splits the work into eight stages, from a year or more before the wedding to the weeks after it. The printable version has the checklist on page one and a budget table with vendor contacts on page two. The Excel version works out a due date for every task from your wedding date and adds up your budget for you.",
+  "howTo": [
+    "Download the Excel file for a working tracker, or the PDF or Word file to print.",
+    "In Excel, type your wedding date on the Checklist sheet. The Due by column fills in for every task.",
+    "Change any tasks that don't fit your wedding, and add your own in the empty rows below the list.",
+    "Pick Yes in the Done column when a task is finished. It turns grey and the percentage at the top goes up.",
+    "On the Budget sheet, type your total budget and an estimate for each item. Add the actual cost and what you have paid as you book.",
+    "On the printed copy, tick the boxes and write vendor names, phone numbers and advances on page two."
+  ],
+  "guide": [
+    {
+      "h": "What is in the files",
+      "p": [
+        "The PDF and Word file have two A4 pages. Page one has spaces for the wedding date, venue and budget, 38 tasks in eight stages from 12 or more months before to after the wedding, and a key dates table for each function. Page two has a budget table for 12 items with estimate, actual, paid and balance columns, and a vendor contact table.",
+        "The Excel file has two sheets. Checklist has the same tasks with weeks before the wedding, a due date, a Done drop-down and a progress percentage. Budget has the 12 items with sample amounts in rupees, a balance for each and totals for planned spend, paid so far and what is left."
+      ]
+    },
+    {
+      "h": "How the timeline works",
+      "p": [
+        "The first stages are for bookings that fill up early, such as the venue, photographer and caterer. The middle stages cover outfits, invitations and the guest list. The last month is for confirming everything: guest replies, the seating plan, vendor timings and the final headcount.",
+        "If the wedding is less than a year away, start with the stage you are in and catch up on the earlier tasks. In Excel you can change the weeks before number for any task to move its due date."
+      ]
+    },
+    {
+      "h": "Marriage registration",
+      "p": [
+        "The checklist has a task to check registration rules two to three months before and one to register after the wedding, if not done already. Rules, documents and waiting periods differ by country and, in India, by state and by the law the marriage is registered under. Check with your local registrar or the official government website well in advance."
+      ]
+    }
+  ],
+  "tips": [
+    "Book the venue first. Most other bookings depend on the date and place.",
+    "Keep about 10 percent of the budget aside for costs you did not plan for.",
+    "Ask every vendor for a written booking with the date, time, amount and advance paid.",
+    "Share the Excel file on Google Drive so both families can tick off tasks."
+  ],
+  "faqs": [
+    {
+      "q": "How early should I start planning a wedding?",
+      "a": "Most couples start about a year before, because popular venues and photographers get booked early. A smaller wedding can be planned in a few months."
+    },
+    {
+      "q": "Can I change the tasks?",
+      "a": "Yes. Every task is plain text in Word and Excel. Delete what you do not need, rename tasks to match your ceremonies and add your own in the empty rows."
+    },
+    {
+      "q": "How does the budget sheet work?",
+      "a": "Type an estimate for each item. When you book, add the actual cost and what you have paid. The balance uses the actual cost if you have one, otherwise the estimate, and the totals at the top show what is left in your budget."
+    },
+    {
+      "q": "Does the Excel file work in Google Sheets?",
+      "a": "Yes. Upload it to Google Drive and open it with Google Sheets. The due dates, drop-downs and totals work there and in LibreOffice too. There are no macros."
+    },
+    {
+      "q": "Is the currency fixed to rupees?",
+      "a": "No. The sample amounts are in rupees, but the cells use a plain number format, so any currency works."
+    }
+  ],
+  "related": [
+    "to-do-list-template",
+    "monthly-budget-template",
+    "travel-itinerary-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "word-to-pdf",
+    "edit-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 11
+    },
+    "size": 9.5,
+    "font": "Candara",
+    "headFont": "Book Antiqua",
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "after": 5,
+        "left": [
+          "# Wedding Planning Checklist",
+          "~ Month-by-month tasks. Tick each one as you finish it."
+        ],
+        "right": [
+          "**Wedding date:** ____________________",
+          "**Venue:** __________________________",
+          "**Budget:** _________________________"
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "12 or more months before",
+            "fill": true,
+            "lines": [
+              "☐  Set the total budget and agree who pays for what",
+              "☐  Make a rough guest count",
+              "☐  Pick two or three possible dates",
+              "☐  Visit venues and book one",
+              "☐  Decide whether you need a wedding planner"
+            ]
+          },
+          {
+            "title": "9 to 11 months before",
+            "fill": false,
+            "lines": [
+              "☐  Book the photographer and videographer",
+              "☐  Book the caterer, if the venue has none",
+              "☐  Book the decorator and the music or DJ",
+              "☐  Start shopping for wedding outfits",
+              "☐  Make the first guest list with addresses"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "6 to 8 months before",
+            "fill": false,
+            "lines": [
+              "☐  Send save-the-dates (earlier for a destination wedding)",
+              "☐  Book hotel rooms for guests from out of town",
+              "☐  Book makeup and mehndi artists",
+              "☐  Plan the honeymoon and check passports",
+              "☐  Order the invitation cards"
+            ]
+          },
+          {
+            "title": "4 to 5 months before",
+            "fill": true,
+            "lines": [
+              "☐  Finalise the guest list",
+              "☐  Choose the menu and book a food tasting",
+              "☐  Order rings and jewellery",
+              "☐  Book cars or buses for the couple and guests",
+              "☐  Plan the order of ceremonies with family"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "2 to 3 months before",
+            "fill": true,
+            "lines": [
+              "☐  Send the invitations",
+              "☐  Final outfit fittings and alterations",
+              "☐  Buy gifts and return favours",
+              "☐  Check the rules for marriage registration",
+              "☐  Make a music list and a photo shot list"
+            ]
+          },
+          {
+            "title": "1 month before",
+            "fill": false,
+            "lines": [
+              "☐  Follow up on guests who have not replied",
+              "☐  Make the seating plan",
+              "☐  Confirm the date and time with every vendor",
+              "☐  Collect outfits and jewellery",
+              "☐  Keep vendor payments ready in labelled envelopes"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "Final week",
+            "fill": false,
+            "lines": [
+              "☐  Give the final headcount to the venue and caterer",
+              "☐  Share the day's schedule with family and vendors",
+              "☐  Pack an emergency kit (pins, medicines, chargers)",
+              "☐  Rest, eat well and sleep early"
+            ]
+          },
+          {
+            "title": "After the wedding",
+            "fill": true,
+            "lines": [
+              "☐  Register the marriage, if not done yet",
+              "☐  Return rented items",
+              "☐  Pay the remaining vendor balances",
+              "☐  Send thank-you messages to guests"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Key dates",
+        "size": 11,
+        "before": 4
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 6.6,
+        "after": 0,
+        "columns": [
+          {
+            "h": "Function",
+            "w": 1.2
+          },
+          {
+            "h": "Date",
+            "w": 0.9
+          },
+          {
+            "h": "Time",
+            "w": 0.7
+          },
+          {
+            "h": "Place",
+            "w": 2.2
+          }
+        ],
+        "rows": [
+          [
+            "**Engagement**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Mehndi**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Haldi**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Sangeet**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Wedding**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Reception**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "[Other function]",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "after": 5,
+        "left": [
+          "# Wedding Budget and Vendors",
+          "~ Write the estimate first. Fill in the actual cost once you book."
+        ],
+        "right": [
+          "**Total budget:** ____________________",
+          "**Guests:** ________________________"
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 7,
+        "after": 2,
+        "columns": [
+          {
+            "h": "Item",
+            "w": 1.8
+          },
+          {
+            "h": "Estimate",
+            "w": 0.9,
+            "align": "right"
+          },
+          {
+            "h": "Actual cost",
+            "w": 0.9,
+            "align": "right"
+          },
+          {
+            "h": "Paid",
+            "w": 0.9,
+            "align": "right"
+          },
+          {
+            "h": "Balance",
+            "w": 0.9,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "Venue",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Catering",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Decoration and flowers",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Photography and video",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Outfits and jewellery",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Makeup and mehndi",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Invitations and stationery",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Music or DJ",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Transport",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Gifts and return favours",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Guest stay",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Other",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "totals": [
+          [
+            "Total actual",
+            ""
+          ],
+          [
+            "Total paid",
+            ""
+          ],
+          [
+            "Balance to pay",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vendor contacts",
+        "size": 11,
+        "before": 4
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 7.6,
+        "after": 0,
+        "columns": [
+          {
+            "h": "Vendor",
+            "w": 1.1
+          },
+          {
+            "h": "Name and company",
+            "w": 1.7
+          },
+          {
+            "h": "Phone",
+            "w": 1.1
+          },
+          {
+            "h": "Booked for (date and time)",
+            "w": 1.4
+          },
+          {
+            "h": "Advance",
+            "w": 0.7,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "**Venue**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Caterer**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Decorator**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Photographer**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Makeup artist**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Music or DJ**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Transport**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "[Other]",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  "sheet": {
+    "font": "Candara",
+    "sheets": [
+      {
+        "name": "Checklist",
+        "cols": [
+          10,
+          24,
+          52,
+          14,
+          9
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:E60",
+          "titles": "6:6",
+          "fitHeight": 1,
+          "pageNumbers": true
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:E1",
+            "v": "Wedding Planning Checklist",
+            "s": "title"
+          },
+          {
+            "c": "A3",
+            "m": "A3:B3",
+            "v": "Wedding date",
+            "s": "label"
+          },
+          {
+            "c": "C3",
+            "v": "2027-11-20",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "D3",
+            "v": "Tasks done",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E3",
+            "v": "=IF(COUNTA(C7:C60)=0,\"\",COUNTIF(E7:E60,\"Yes\")/COUNTA(C7:C60))",
+            "s": "big",
+            "fmt": "pct"
+          },
+          {
+            "c": "A4",
+            "m": "A4:E4",
+            "v": "Type your wedding date in C3. Due dates work out from it. Pick Yes in the Done column when a task is finished.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              6,
+              30
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "Weeks before",
+              "Stage",
+              "Task",
+              "Due by",
+              "Done?"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              7,
+              60
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "fmt": "0",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input",
+                "wrap": true
+              },
+              "D": {
+                "v": "=IF(OR($C$3=\"\",A{r}=\"\"),\"\",$C$3-A{r}*7)",
+                "s": "calc",
+                "fmt": "date",
+                "align": "center"
+              },
+              "E": {
+                "s": "check"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                52,
+                "12 or more months before",
+                "Set the total budget and agree who pays for what"
+              ],
+              [
+                52,
+                "12 or more months before",
+                "Make a rough guest count"
+              ],
+              [
+                52,
+                "12 or more months before",
+                "Pick two or three possible dates"
+              ],
+              [
+                52,
+                "12 or more months before",
+                "Visit venues and book one"
+              ],
+              [
+                52,
+                "12 or more months before",
+                "Decide whether you need a wedding planner"
+              ],
+              [
+                40,
+                "9 to 11 months before",
+                "Book the photographer and videographer"
+              ],
+              [
+                40,
+                "9 to 11 months before",
+                "Book the caterer, if the venue has none"
+              ],
+              [
+                40,
+                "9 to 11 months before",
+                "Book the decorator and the music or DJ"
+              ],
+              [
+                40,
+                "9 to 11 months before",
+                "Start shopping for wedding outfits"
+              ],
+              [
+                40,
+                "9 to 11 months before",
+                "Make the first guest list with addresses"
+              ],
+              [
+                30,
+                "6 to 8 months before",
+                "Send save-the-dates (earlier for a destination wedding)"
+              ],
+              [
+                30,
+                "6 to 8 months before",
+                "Book hotel rooms for guests from out of town"
+              ],
+              [
+                30,
+                "6 to 8 months before",
+                "Book makeup and mehndi artists"
+              ],
+              [
+                30,
+                "6 to 8 months before",
+                "Plan the honeymoon and check passports"
+              ],
+              [
+                30,
+                "6 to 8 months before",
+                "Order the invitation cards"
+              ],
+              [
+                19,
+                "4 to 5 months before",
+                "Finalise the guest list"
+              ],
+              [
+                19,
+                "4 to 5 months before",
+                "Choose the menu and book a food tasting"
+              ],
+              [
+                19,
+                "4 to 5 months before",
+                "Order rings and jewellery"
+              ],
+              [
+                19,
+                "4 to 5 months before",
+                "Book cars or buses for the couple and guests"
+              ],
+              [
+                19,
+                "4 to 5 months before",
+                "Plan the order of ceremonies with family"
+              ],
+              [
+                10,
+                "2 to 3 months before",
+                "Send the invitations"
+              ],
+              [
+                10,
+                "2 to 3 months before",
+                "Final outfit fittings and alterations"
+              ],
+              [
+                10,
+                "2 to 3 months before",
+                "Buy gifts and return favours"
+              ],
+              [
+                10,
+                "2 to 3 months before",
+                "Check the rules for marriage registration"
+              ],
+              [
+                10,
+                "2 to 3 months before",
+                "Make a music list and a photo shot list"
+              ],
+              [
+                4,
+                "1 month before",
+                "Follow up on guests who have not replied"
+              ],
+              [
+                4,
+                "1 month before",
+                "Make the seating plan"
+              ],
+              [
+                4,
+                "1 month before",
+                "Confirm the date and time with every vendor"
+              ],
+              [
+                4,
+                "1 month before",
+                "Collect outfits and jewellery"
+              ],
+              [
+                4,
+                "1 month before",
+                "Keep vendor payments ready in labelled envelopes"
+              ],
+              [
+                1,
+                "Final week",
+                "Give the final headcount to the venue and caterer"
+              ],
+              [
+                1,
+                "Final week",
+                "Share the day's schedule with family and vendors"
+              ],
+              [
+                1,
+                "Final week",
+                "Pack an emergency kit (pins, medicines, chargers)"
+              ],
+              [
+                1,
+                "Final week",
+                "Rest, eat well and sleep early"
+              ],
+              [
+                -2,
+                "After the wedding",
+                "Register the marriage, if not done yet"
+              ],
+              [
+                -2,
+                "After the wedding",
+                "Return rented items"
+              ],
+              [
+                -2,
+                "After the wedding",
+                "Pay the remaining vendor balances"
+              ],
+              [
+                -2,
+                "After the wedding",
+                "Send thank-you messages to guests"
+              ]
+            ],
+            "at": "A7"
+          },
+          {
+            "list": "E7:E60",
+            "items": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "cf": "B7:D60",
+            "rule": "done",
+            "ref": "$E7=\"Yes\""
+          },
+          {
+            "cf": "E3",
+            "rule": "bar"
+          },
+          {
+            "note": "A7",
+            "text": "Weeks before the wedding date. Use a minus number for tasks after the wedding, such as -2 for two weeks after."
+          }
+        ]
+      },
+      {
+        "name": "Budget",
+        "cols": [
+          30,
+          15,
+          15,
+          15,
+          13,
+          15
+        ],
+        "freeze": 8,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:F30",
+          "titles": "8:8",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Wedding Budget",
+            "s": "title"
+          },
+          {
+            "c": "A3",
+            "v": "Total budget",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "v": 1700000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "A4",
+            "v": "Planned spend",
+            "s": "label"
+          },
+          {
+            "c": "B4",
+            "v": "=SUM(D9:D28)+SUM(F9:F28)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A5",
+            "v": "Left in budget",
+            "s": "label"
+          },
+          {
+            "c": "B5",
+            "v": "=B3-B4",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D3",
+            "v": "Paid so far",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E3",
+            "v": "=SUM(D9:D28)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D4",
+            "v": "Still to pay",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E4",
+            "v": "=SUM(F9:F28)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A6",
+            "m": "A6:F6",
+            "v": "Planned spend uses the actual cost where you have it and the estimate where you do not.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              8,
+              24
+            ]
+          },
+          {
+            "row": 8,
+            "from": "A",
+            "v": [
+              "Item",
+              "Estimate",
+              "Actual cost",
+              "Paid",
+              "Paid in full?",
+              "Balance"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              9,
+              28
+            ],
+            "cols": {
+              "A": {
+                "s": "input"
+              },
+              "B": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "C": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "E": {
+                "v": "=IF(A{r}=\"\",\"\",IF(N(D{r})>=IF(C{r}=\"\",N(B{r}),C{r}),\"Yes\",\"No\"))",
+                "s": "calc",
+                "align": "center"
+              },
+              "F": {
+                "v": "=IF(A{r}=\"\",\"\",IF(C{r}=\"\",N(B{r}),C{r})-N(D{r}))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Venue",
+                300000,
+                280000,
+                150000
+              ],
+              [
+                "Catering",
+                450000,
+                470000,
+                200000
+              ],
+              [
+                "Decoration and flowers",
+                150000,
+                140000,
+                50000
+              ],
+              [
+                "Photography and video",
+                120000,
+                120000,
+                60000
+              ],
+              [
+                "Outfits and jewellery",
+                250000,
+                null,
+                80000
+              ],
+              [
+                "Makeup and mehndi",
+                60000,
+                null,
+                15000
+              ],
+              [
+                "Invitations and stationery",
+                30000,
+                26000,
+                26000
+              ],
+              [
+                "Music or DJ",
+                50000,
+                45000,
+                20000
+              ],
+              [
+                "Transport",
+                40000,
+                null,
+                null
+              ],
+              [
+                "Gifts and return favours",
+                60000,
+                null,
+                null
+              ],
+              [
+                "Guest stay",
+                90000,
+                null,
+                30000
+              ],
+              [
+                "Other",
+                50000,
+                null,
+                null
+              ]
+            ],
+            "at": "A9"
+          },
+          {
+            "c": "A30",
+            "v": "Total",
+            "s": "total"
+          },
+          {
+            "c": "B30",
+            "v": "=SUM(B9:B28)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "C30",
+            "v": "=SUM(C9:C28)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D30",
+            "v": "=SUM(D9:D28)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "E30",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "F30",
+            "v": "=SUM(F9:F28)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "cf": "B5",
+            "rule": "neg"
+          },
+          {
+            "cf": "F9:F28",
+            "rule": "neg"
+          }
+        ]
+      }
+    ]
+  }
+}

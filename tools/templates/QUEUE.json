@@ -646,8 +646,8 @@
    "slug": "biodata-format",
    "category": "resume",
    "priority": 3,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-01",
    "note": "Marriage and job biodata, one page with photo box. IN 40.5k/mo."
   },
   {
@@ -655,8 +655,8 @@
    "slug": "joining-letter-format",
    "category": "letters",
    "priority": 3,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-01",
    "note": "Employee joining report letter to HR on first day. IN 27.1k/mo."
   },
   {
@@ -664,8 +664,8 @@
    "slug": "wedding-planning-checklist",
    "category": "planners",
    "priority": 3,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-01",
    "note": "Month-by-month wedding to-do checklist with budget lines. US 18.1k/mo, IN 880/mo."
   },
   {
