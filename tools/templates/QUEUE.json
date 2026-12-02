@@ -556,8 +556,8 @@
    "slug": "debit-note-format",
    "category": "invoice",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-02",
    "note": "Debit note against an invoice; mention GST rules vary. IN 2.4k/mo."
   },
   {
@@ -565,8 +565,8 @@
    "slug": "packing-list-template",
    "category": "planners",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-02",
    "note": "Travel packing checklist by category. US 2.4k/mo."
   },
   {
@@ -673,8 +673,8 @@
    "slug": "salary-certificate-format",
    "category": "certificates",
    "priority": 3,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-02",
    "note": "Employer salary certificate for loans and visas with pay breakup. IN 8.1k/mo."
   },
   {

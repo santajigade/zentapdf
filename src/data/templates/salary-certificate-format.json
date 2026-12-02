@@ -1,0 +1,288 @@
+{
+  "slug": "salary-certificate-format",
+  "category": "certificates",
+  "name": "Salary Certificate Format",
+  "h1": "Salary Certificate Format (Word and PDF)",
+  "metaTitle": "Salary Certificate Format: Free Word & PDF Sample",
+  "metaDescription": "Free salary certificate format in Word and PDF with a monthly and annual pay breakup, deductions and net salary. Use it for bank loans, visas and rent.",
+  "short": "Letterhead salary certificate with employee details, a monthly and annual pay breakup, deductions and net salary.",
+  "accent": "#5B2A86",
+  "useCases": [
+    "HR",
+    "Payroll"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "All industries"
+  ],
+  "date": "2026-12-02",
+  "intro": "Banks, embassies and landlords often ask employees for a salary certificate: a signed letter from the employer that confirms the job and what it pays. This Word template has a letterhead band, employee details, a table of earnings and deductions with monthly and annual columns, the net salary in figures and words, and a signature block for HR.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Type your company name, address and contact details in the coloured band at the top, or delete the band if you print on letterhead.",
+    "Add a reference number, the date of issue and the name of the person or bank the certificate is for, if they asked for one.",
+    "Fill in the employee details: name, employee ID, designation, department, date of joining and the bank account the salary is paid into.",
+    "Replace the sample figures in the pay table with the employee's real salary components from payroll. Check that each annual figure is 12 times the monthly one, unless a component is paid differently.",
+    "Write the net monthly salary in words, sign as the authorised person, add the company seal and save as PDF."
+  ],
+  "guide": [
+    {
+      "h": "What the template contains",
+      "p": [
+        "The top has a letterhead band, a reference number, a date and an optional addressee line. Under the title is a short certifying paragraph and an employee details block with six fields.",
+        "The pay table lists earnings (basic salary, house rent allowance, special allowance, other allowances) and deductions (employee provident fund, professional tax, income tax deducted at source). Each has a monthly and an annual column, followed by gross salary, total deductions and net salary. A purpose line, a declaration and a signature block with space for the seal finish the page."
+      ]
+    },
+    {
+      "h": "Salary certificate, salary slip or Form 16?",
+      "p": [
+        "A salary slip covers one month and shows what was paid for that month. A salary certificate is a letter, usually issued on request, that confirms the employee's current pay structure and employment. Form 16 is the TDS certificate an employer in India issues for a financial year, and its figures come from the tax working, so do not copy one into the other.",
+        "Indian labour law does not require employers to issue salary certificates, so the format is up to the company. Some banks and embassies have their own format, so ask the employee whether one was given to them."
+      ]
+    },
+    {
+      "h": "Getting the figures right",
+      "p": [
+        "Take every figure from payroll, not from the offer letter, because the two can differ after increments. Professional tax is charged by some states and not others, and the amount differs by state. Provident fund and TDS depend on the employee's pay and choices. The sample figures are only an example, so replace all of them."
+      ]
+    }
+  ],
+  "tips": [
+    "Use the employee's name exactly as it appears on their PAN card and bank records.",
+    "Leave out components the employee does not get rather than showing zero.",
+    "Give each certificate a reference number and keep a signed copy in the employee file.",
+    "If the bank wants the last three salary slips as well, issue them with matching figures."
+  ],
+  "faqs": [
+    {
+      "q": "Who signs a salary certificate?",
+      "a": "Usually the HR manager, the payroll or accounts head, or the business owner. Add the company seal next to the signature if your company uses one."
+    },
+    {
+      "q": "Should it show CTC or take-home salary?",
+      "a": "This format shows gross salary, deductions and net salary. If the bank or embassy also asks for annual CTC, add a row for employer contributions such as the employer share of provident fund, and label it clearly."
+    },
+    {
+      "q": "Can an employee write their own salary certificate?",
+      "a": "No. It has to come from the employer and be signed by an authorised person, because it confirms the employer's own records."
+    },
+    {
+      "q": "How long is a salary certificate valid?",
+      "a": "There is no fixed rule. Many banks want one issued within the last month or so. Check with the bank or office that asked for it."
+    },
+    {
+      "q": "Can I add more allowances?",
+      "a": "Yes. Click in the pay table in Word and insert a row for each extra component, such as conveyance or medical allowance, then update the totals."
+    }
+  ],
+  "related": [
+    "salary-slip-format",
+    "experience-certificate-format",
+    "bonafide-certificate-format",
+    "salary-increment-letter"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "compress-pdf",
+    "edit-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 15
+    },
+    "font": "Verdana",
+    "headFont": "Constantia",
+    "size": 9.5,
+    "titleSize": 18,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "align": "left",
+        "size": 18,
+        "text": "[COMPANY NAME PVT LTD]",
+        "sub": "[Office address, City, State, PIN]   |   [Phone]   |   [hr@company.com]"
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 2,
+        "left": [
+          "**Ref. no.:** [HR/SAL/2026/118]",
+          "**To:** [Branch Manager, Bank name, Branch]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "title",
+        "text": "Salary Certificate",
+        "align": "center",
+        "size": 17,
+        "caps": true,
+        "sub": "TO WHOM IT MAY CONCERN",
+        "subSize": 8.5
+      },
+      {
+        "type": "p",
+        "text": "This is to certify that **[Mr / Ms Full Name]** is employed with **[Company Name Pvt Ltd]** as a permanent, full-time employee. The employment and salary details as per our payroll records are given below.",
+        "line": 1.15,
+        "after": 4
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.4,
+        "after": 6,
+        "items": [
+          [
+            "Employee name",
+            "[Full Name]"
+          ],
+          [
+            "Employee ID",
+            "[EMP-1042]"
+          ],
+          [
+            "Designation",
+            "[Senior Software Engineer]"
+          ],
+          [
+            "Department",
+            "[Engineering]"
+          ],
+          [
+            "Date of joining",
+            "[DD Month YYYY]"
+          ],
+          [
+            "Salary account",
+            "[Bank name, A/c ending 4821]"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "grid": false,
+        "zebra": true,
+        "rowHeight": 5.2,
+        "after": 2,
+        "columns": [
+          {
+            "h": "Salary component",
+            "w": 2.2
+          },
+          {
+            "h": "Monthly (Rs)",
+            "w": 1,
+            "align": "right"
+          },
+          {
+            "h": "Annual (Rs)",
+            "w": 1,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "**Earnings**",
+            "",
+            ""
+          ],
+          [
+            "Basic salary",
+            "[40,000]",
+            "[4,80,000]"
+          ],
+          [
+            "House rent allowance (HRA)",
+            "[16,000]",
+            "[1,92,000]"
+          ],
+          [
+            "Special allowance",
+            "[18,500]",
+            "[2,22,000]"
+          ],
+          [
+            "Other allowances",
+            "[5,500]",
+            "[66,000]"
+          ],
+          [
+            "**Gross salary (A)**",
+            "**[80,000]**",
+            "**[9,60,000]**"
+          ],
+          [
+            "**Deductions**",
+            "",
+            ""
+          ],
+          [
+            "Employee provident fund",
+            "[4,800]",
+            "[57,600]"
+          ],
+          [
+            "Professional tax (as per state rules)",
+            "[200]",
+            "[2,400]"
+          ],
+          [
+            "Income tax deducted at source (TDS)",
+            "[3,500]",
+            "[42,000]"
+          ],
+          [
+            "**Total deductions (B)**",
+            "**[8,500]**",
+            "**[1,02,000]**"
+          ]
+        ],
+        "totals": [
+          [
+            "Net monthly salary",
+            "[71,500]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Net monthly salary in words:** [Rupees Seventy-One Thousand Five Hundred only]",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "This certificate is issued at the request of the employee for [submission to the bank for a home loan application]. The above details are true and correct as per our records. The company takes no financial responsibility on behalf of the employee.",
+        "line": 1.15,
+        "muted": true,
+        "size": 8.5,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "For **[Company Name Pvt Ltd]**",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 20,
+        "items": [
+          "**[Authorised Signatory Name]**\n[HR Manager]",
+          "Company seal"
+        ],
+        "after": 0
+      }
+    ]
+  }
+}

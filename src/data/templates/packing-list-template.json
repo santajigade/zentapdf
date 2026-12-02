@@ -1,0 +1,324 @@
+{
+  "slug": "packing-list-template",
+  "category": "planners",
+  "name": "Packing List Template",
+  "h1": "Packing List Template (Word and PDF)",
+  "metaTitle": "Packing List Template: Free Travel Checklist (Word & PDF)",
+  "metaDescription": "Free travel packing list template in Word and PDF. Tick-box checklist by category, from documents to chargers, with a before-you-leave list and bag check.",
+  "short": "One-page travel packing checklist in nine groups, with trip details, blank lines for your own items and a bag check.",
+  "accent": "#BE185D",
+  "useCases": [
+    "Planning",
+    "Personal"
+  ],
+  "industries": [
+    "Personal",
+    "Families"
+  ],
+  "date": "2026-12-02",
+  "intro": "This packing list fits on one page and works for most trips, whether you fly, take the train or drive. Items are grouped into nine tick-box lists, from documents and money to what to do before you lock the door, with blank lines for anything that is specific to your trip.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Fill in the trip details at the top: destination, dates, number of nights, expected weather, how you are travelling and how many bags.",
+    "Go through each list and delete what you do not need. Write how many tops, trousers and sets of underwear you need next to the x.",
+    "Add your own items on the blank lines, such as work papers, a laptop or sports kit.",
+    "Print it or save it as a PDF on your phone, and tick each item as it goes into the bag.",
+    "Before you leave, fill in the bag table at the bottom with what is in each bag and its weight."
+  ],
+  "guide": [
+    {
+      "h": "What the template contains",
+      "p": [
+        "The top has a coloured title band and six trip detail fields. Below are nine lists in three rows: documents and money, clothes, toiletries, health, electronics, carry-on bag, for kids, extras, and before you leave home. Several lists end with a blank line for your own items.",
+        "At the bottom is a short table for a last check at the door, with rows for the cabin bag, check-in bag, day bag and one more bag, and columns for what is in it, its weight and whether it is locked."
+      ]
+    },
+    {
+      "h": "Planning what to pack",
+      "p": [
+        "Start from the weather and the number of nights, and write the counts next to each clothing line before you start packing, so you are not deciding at the last minute.",
+        "Keep anything you cannot do without in your cabin bag: documents, money, medicines, valuables and a change of clothes. If the check-in bag is delayed, you still have the basics."
+      ]
+    },
+    {
+      "h": "Airline and airport rules",
+      "p": [
+        "Rules on liquids in hand luggage, power banks and spare batteries, and bag size and weight are set by airlines and airport security, and they differ by country and change from time to time. Check your airline's website and the security rules for each airport on your route before you pack. Visa and passport rules also differ, so check the official website of the country you are visiting."
+      ]
+    }
+  ],
+  "tips": [
+    "Keep a copy of this list as a PDF on your phone, so you can check it again when you pack to come home.",
+    "Take a photo of your passport and tickets and keep it somewhere you can reach without the internet.",
+    "Weigh your check-in bag at home if your airline has a weight limit.",
+    "Pack medicines in your cabin bag in their original packs."
+  ],
+  "faqs": [
+    {
+      "q": "Can I use this for a business trip?",
+      "a": "Yes. Delete the For kids list and add work items such as a laptop, charger, ID card and printed papers on the blank lines."
+    },
+    {
+      "q": "Can I edit the categories?",
+      "a": "Yes. Open the Word file and type over any heading or item. You can also delete whole lists you do not need."
+    },
+    {
+      "q": "Does it fit on one page?",
+      "a": "Yes. The whole list, the trip details and the bag check are on one A4 page, so it is easy to print and stick on the wall or keep in your bag."
+    },
+    {
+      "q": "How much liquid can I carry in hand luggage?",
+      "a": "It depends on the airport and airline, and some airports have changed their rules. Check the security rules for every airport on your route before you travel."
+    },
+    {
+      "q": "Can I use it in Google Docs?",
+      "a": "Yes. Upload the Word file to Google Drive and open it with Google Docs. The tick boxes and layout stay the same."
+    }
+  ],
+  "related": [
+    "travel-itinerary-template",
+    "to-do-list-template",
+    "wedding-planning-checklist",
+    "monthly-budget-template"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "edit-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 12
+    },
+    "font": "Trebuchet MS",
+    "headFont": "Rockwell",
+    "size": 10,
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "align": "left",
+        "size": 22,
+        "text": "Travel Packing List",
+        "sub": "Tick each item as it goes in the bag. Add your own on the blank lines."
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.36,
+        "rowHeight": 6.6,
+        "after": 4,
+        "items": [
+          [
+            "Destination",
+            "[Goa]"
+          ],
+          [
+            "Dates",
+            "[12 to 16 Jan]"
+          ],
+          [
+            "Nights",
+            "[4]"
+          ],
+          [
+            "Weather",
+            "[Warm, 30 C]"
+          ],
+          [
+            "Travel by",
+            "[Flight]"
+          ],
+          [
+            "Bags",
+            "[1 cabin, 1 check-in]"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Documents and money",
+            "fill": true,
+            "lines": [
+              "☐  Passport or ID card",
+              "☐  Visa and travel insurance papers, if needed",
+              "☐  Tickets and hotel bookings",
+              "☐  Cash and cards, plus a spare card kept apart",
+              "☐  Copies of documents, packed apart from originals",
+              "☐  List of emergency contacts"
+            ]
+          },
+          {
+            "title": "Clothes",
+            "fill": false,
+            "lines": [
+              "☐  Tops  x ____",
+              "☐  Trousers, jeans or skirts  x ____",
+              "☐  Underwear and socks  x ____",
+              "☐  Sleepwear",
+              "☐  A warm layer or jacket",
+              "☐  Comfortable walking shoes",
+              "☐  Swimwear, if needed"
+            ]
+          },
+          {
+            "title": "Toiletries",
+            "fill": true,
+            "lines": [
+              "☐  Toothbrush and toothpaste",
+              "☐  Soap, shampoo and deodorant",
+              "☐  Sunscreen and lip balm",
+              "☐  Comb or brush, hair ties",
+              "☐  Razor or shaving kit",
+              "☐  Small towel",
+              "☐  ______________________"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Health",
+            "fill": false,
+            "lines": [
+              "☐  Medicines you take, in their packs",
+              "☐  Copy of prescriptions",
+              "☐  Plasters and pain relief",
+              "☐  Hand sanitiser",
+              "☐  Glasses or contact lenses",
+              "☐  ______________________"
+            ]
+          },
+          {
+            "title": "Electronics",
+            "fill": true,
+            "lines": [
+              "☐  Phone and charger",
+              "☐  Power bank (check airline rules)",
+              "☐  Plug adapter for your destination",
+              "☐  Headphones",
+              "☐  Camera and memory cards",
+              "☐  ______________________"
+            ]
+          },
+          {
+            "title": "Carry-on bag",
+            "fill": false,
+            "lines": [
+              "☐  Liquids in small bottles in a clear bag (check airport rules)",
+              "☐  Snacks and an empty water bottle",
+              "☐  Pen for forms",
+              "☐  A change of clothes",
+              "☐  Valuables and daily medicines"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "For kids",
+            "fill": true,
+            "lines": [
+              "☐  Snacks and a refillable bottle",
+              "☐  Books, toys or games",
+              "☐  Spare clothes in the cabin bag",
+              "☐  Wipes and tissues",
+              "☐  ______________________"
+            ]
+          },
+          {
+            "title": "Extras",
+            "fill": false,
+            "lines": [
+              "☐  Sunglasses and hat",
+              "☐  Umbrella or rain jacket",
+              "☐  Day bag or tote",
+              "☐  Laundry bag",
+              "☐  Travel pillow"
+            ]
+          },
+          {
+            "title": "Before you leave home",
+            "fill": true,
+            "lines": [
+              "☐  Check in online",
+              "☐  Switch off and unplug appliances",
+              "☐  Lock doors and windows",
+              "☐  Arrange care for plants and pets",
+              "☐  Clear out food that will spoil"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Last check at the door",
+        "size": 10.5,
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 8,
+        "after": 0,
+        "columns": [
+          {
+            "h": "Bag",
+            "w": 1
+          },
+          {
+            "h": "What is in it",
+            "w": 2.6
+          },
+          {
+            "h": "Weight",
+            "w": 0.7
+          },
+          {
+            "h": "Locked",
+            "w": 0.6
+          }
+        ],
+        "rows": [
+          [
+            "**Cabin bag**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Check-in bag**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Day bag**",
+            "",
+            "",
+            ""
+          ],
+          [
+            "[Other bag]",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+}
