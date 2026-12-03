@@ -574,8 +574,8 @@
    "slug": "event-planning-checklist",
    "category": "planners",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-03",
    "note": "Event timeline checklist with tasks, owners and dates. US 1.9k/mo."
   },
   {
@@ -583,8 +583,8 @@
    "slug": "one-page-resume-template",
    "category": "resume",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-03",
    "note": "Compact one-page resume layout. US 1.6k, IN 880/mo."
   },
   {
@@ -592,8 +592,8 @@
    "slug": "freelance-invoice-template",
    "category": "invoice",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-03",
    "note": "Freelancer invoice with project milestones. US 1.6k/mo."
   },
   {

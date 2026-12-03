@@ -180,6 +180,16 @@
   "previews": 1,
   "built": "2026-11-22"
  },
+ "event-planning-checklist": {
+  "files": {
+   "docx": 13928,
+   "xlsx": 17749,
+   "pdf": 110956
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-03"
+ },
  "expense-tracker-excel": {
   "files": {
    "xlsx": 12438,
@@ -206,6 +216,15 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-11-10"
+ },
+ "freelance-invoice-template": {
+  "files": {
+   "xlsx": 12195,
+   "pdf": 35898
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-03"
  },
  "fresher-resume-template": {
   "files": {
@@ -370,6 +389,15 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-11-13"
+ },
+ "one-page-resume-template": {
+  "files": {
+   "docx": 11838,
+   "pdf": 43486
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-03"
  },
  "packing-list-template": {
   "files": {

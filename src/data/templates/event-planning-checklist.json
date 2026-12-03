@@ -1,0 +1,1413 @@
+{
+  "slug": "event-planning-checklist",
+  "category": "planners",
+  "name": "Event Planning Checklist",
+  "h1": "Event Planning Checklist (Excel, Word and PDF)",
+  "metaTitle": "Event Planning Checklist: Free Excel, Word & PDF",
+  "metaDescription": "Free event planning checklist in Excel, Word and PDF. 31 tasks from 8 weeks out to after the event, with owners, due dates, a run sheet and a budget.",
+  "short": "31 event tasks from eight weeks out to the follow-up, with owners, due dates, a run sheet for the day and a budget.",
+  "accent": "#3A5A99",
+  "maxPages": 2,
+  "useCases": [
+    "Planning",
+    "Events"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "Schools",
+    "Events"
+  ],
+  "date": "2026-12-03",
+  "intro": "This checklist covers a meeting, workshop, launch, school function or office party from about eight weeks before the day to the week after. The Word and PDF version gives you 31 tasks in seven stages with space for an owner and due date, plus a run sheet and budget on page two. The Excel version works out every due date from your event date, counts the days left and turns late tasks red.",
+  "howTo": [
+    "Download the Excel file for a working tracker, or the Word or PDF file to print.",
+    "On the Checklist sheet, type your event date in cell C3. The Due date column fills in for every task.",
+    "Write a name in the Owner column for each task, and delete or add tasks to suit your event.",
+    "Change the Status as you go. Done tasks turn grey, and the percentage at the top goes up.",
+    "On the Run sheet tab, type the first start time and the minutes for each item. The end and next start times fill in.",
+    "On the Budget tab, enter your total budget and an estimate per item, then add actual costs and payments as bills come in."
+  ],
+  "guide": [
+    {
+      "h": "What is in the files",
+      "p": [
+        "The Word file and PDF have two A4 pages. Page one has the event details (name, date, venue, timings, lead and guest count) and the first four stages, from 8 or more weeks before to the final week. Page two has the last three stages, a run sheet with times for the day and a budget table with estimate and actual columns.",
+        "The Excel file has three sheets. Checklist holds the same 31 tasks with days before, stage, owner, due date, a status drop-down and days left. Run sheet adds up start and end times for the day. Budget shows planned spend, paid so far, what is still to pay and which lines went over."
+      ]
+    },
+    {
+      "h": "How the timeline works",
+      "p": [
+        "Bookings that fill up fast come first: the venue, speakers and the budget approval. Catering, equipment, invitations and permits follow at four to six weeks. The last two weeks are for reminders, roles, the final headcount and confirming each vendor. The follow-up stage covers thank-you messages, paying bills and asking for feedback.",
+        "For a small event you can squeeze the stages together. In Excel, change the number in the Days before column and the due date moves with it."
+      ]
+    },
+    {
+      "h": "Permits and venue rules",
+      "p": [
+        "Some events need permission for loud music, serving food or alcohol, using a public space or parking. The rules depend on your city and country and on the venue's own terms. The checklist has a task to check this four to six weeks ahead. Ask the venue first, then check with your local authority's official website."
+      ]
+    }
+  ],
+  "tips": [
+    "Give every task one owner. Shared tasks tend to be forgotten.",
+    "Keep about 5 to 10 percent of the budget for last-minute costs.",
+    "Share the run sheet with vendors and volunteers a few days before so everyone knows the timings."
+  ],
+  "faqs": [
+    {
+      "q": "How far ahead should I start planning an event?",
+      "a": "For a meeting, workshop or party of up to a few hundred people, about eight weeks is usually enough. Large conferences need more time, because venues book up early."
+    },
+    {
+      "q": "Why do some due dates show in red?",
+      "a": "In Excel, a task turns red when its due date has passed and its status is not Done. Mark it Done or change the days before number to clear it."
+    },
+    {
+      "q": "Can I use it for a wedding or a birthday party?",
+      "a": "Yes, the tasks are general and easy to edit. For a wedding, our wedding planning checklist has tasks and a budget made for that."
+    },
+    {
+      "q": "Does the Excel file work in Google Sheets?",
+      "a": "Yes. Upload it to Google Drive and open it with Google Sheets. The due dates, drop-downs, time sums and totals work there and in LibreOffice. There are no macros."
+    },
+    {
+      "q": "What currency does the budget use?",
+      "a": "The sample amounts are in rupees, but the cells use a plain number format, so you can type amounts in any currency."
+    }
+  ],
+  "related": [
+    "wedding-planning-checklist",
+    "to-do-list-template",
+    "meeting-minutes-template",
+    "gantt-chart-excel"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "word-to-pdf",
+    "edit-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 10
+    },
+    "size": 9.5,
+    "font": "Corbel",
+    "headFont": "Cambria",
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "text": "Event Planning Checklist",
+        "size": 22,
+        "sub": "Plan it stage by stage. Write an owner and a due date next to each task, then tick it off."
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.3,
+        "rowHeight": 6.6,
+        "after": 2,
+        "items": [
+          [
+            "Event name",
+            "[Annual customer meet]"
+          ],
+          [
+            "Event date",
+            "[Friday, 29 January 2027]"
+          ],
+          [
+            "Venue",
+            "[Venue name and city]"
+          ],
+          [
+            "Start and end",
+            "[9:00 am to 5:00 pm]"
+          ],
+          [
+            "Event lead",
+            "[Name, phone]"
+          ],
+          [
+            "Expected guests",
+            "[120]"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 5.6,
+        "small": true,
+        "after": 0,
+        "columns": [
+          {
+            "h": "Done",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Task",
+            "w": 3.6
+          },
+          {
+            "h": "Owner",
+            "w": 1
+          },
+          {
+            "h": "Due date",
+            "w": 0.85
+          }
+        ],
+        "rows": [
+          [
+            "",
+            "**8 OR MORE WEEKS BEFORE**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Write down the purpose of the event and who it is for",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Set the total budget and get it approved",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Pick the date and check for clashes with holidays or other events",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Book the venue and get the booking in writing",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Make the first guest or attendee list",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Confirm speakers, performers or hosts",
+            "",
+            ""
+          ],
+          [
+            "",
+            "**4 TO 6 WEEKS BEFORE**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Book catering and agree the menu, including dietary needs",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Book sound, projector, lighting or other equipment",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Send invitations or open registration",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Check permits, insurance and venue rules (music, food, parking)",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Plan decoration, signs and printed material",
+            "",
+            ""
+          ],
+          [
+            "",
+            "**2 TO 3 WEEKS BEFORE**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Send a reminder and follow up on replies",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Write the run sheet with times for every part of the day",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Give every staff member and volunteer a role",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Arrange transport and parking for guests and speakers",
+            "",
+            ""
+          ],
+          [
+            "",
+            "**FINAL WEEK**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Give the final headcount to the caterer and venue",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Confirm the time and delivery with every vendor",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Print name tags, signs, programmes and the guest list",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Keep vendor payments due on the day ready",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Send speakers and staff the final schedule",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 5.6,
+        "small": true,
+        "after": 2,
+        "columns": [
+          {
+            "h": "Done",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Task",
+            "w": 3.6
+          },
+          {
+            "h": "Owner",
+            "w": 1
+          },
+          {
+            "h": "Due date",
+            "w": 0.85
+          }
+        ],
+        "rows": [
+          [
+            "",
+            "**1 TO 2 DAYS BEFORE**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Send a last reminder to guests",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Test the sound, projector, microphones and internet",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Pack the event kit (tape, scissors, chargers, extension cords, first aid)",
+            "",
+            ""
+          ],
+          [
+            "",
+            "**EVENT DAY**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Arrive early and walk through the venue",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Put up signs and set up the welcome desk",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Meet the caterer and vendors as they arrive",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Keep the run sheet and key phone numbers with you",
+            "",
+            ""
+          ],
+          [
+            "",
+            "**AFTER THE EVENT**",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Send thank-you messages to speakers, vendors and guests",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Pay the remaining vendor bills and collect receipts",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Compare the actual spend with the budget",
+            "",
+            ""
+          ],
+          [
+            "☐",
+            "Ask for feedback and note what to change next time",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Run sheet for the day",
+        "size": 10,
+        "before": 2,
+        "rule": false
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 5.6,
+        "after": 3,
+        "columns": [
+          {
+            "h": "Time",
+            "w": 0.7
+          },
+          {
+            "h": "What happens",
+            "w": 2.6
+          },
+          {
+            "h": "Person in charge",
+            "w": 1.3
+          },
+          {
+            "h": "Notes",
+            "w": 1.4
+          }
+        ],
+        "rows": [
+          [
+            "[9:00 am]",
+            "Registration and tea",
+            "",
+            ""
+          ],
+          [
+            "[9:30 am]",
+            "Welcome talk",
+            "",
+            ""
+          ],
+          [
+            "[9:45 am]",
+            "[Keynote or main session]",
+            "",
+            ""
+          ],
+          [
+            "[1:00 pm]",
+            "Lunch",
+            "",
+            ""
+          ]
+        ],
+        "small": true
+      },
+      {
+        "type": "heading",
+        "text": "Budget",
+        "size": 10,
+        "before": 2,
+        "rule": false
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 5.6,
+        "after": 2,
+        "columns": [
+          {
+            "h": "Item",
+            "w": 2.2
+          },
+          {
+            "h": "Estimate",
+            "w": 1,
+            "align": "right"
+          },
+          {
+            "h": "Actual",
+            "w": 1,
+            "align": "right"
+          },
+          {
+            "h": "Paid to / notes",
+            "w": 1.8
+          }
+        ],
+        "rows": [
+          [
+            "Venue",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Catering",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Sound, projector and lighting",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Decoration, signs and printing",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Travel, stay and photography",
+            "",
+            "",
+            ""
+          ],
+          [
+            "[Other]",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "totals": [
+          [
+            "Total",
+            ""
+          ]
+        ],
+        "small": true
+      }
+    ]
+  },
+  "sheet": {
+    "font": "Corbel",
+    "sheets": [
+      {
+        "name": "Checklist",
+        "cols": [
+          9,
+          20,
+          50,
+          13,
+          13,
+          13,
+          9
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:G50",
+          "titles": "6:6",
+          "fitHeight": 1,
+          "pageNumbers": true
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:G1",
+            "v": "Event Planning Checklist",
+            "s": "title"
+          },
+          {
+            "c": "A3",
+            "m": "A3:B3",
+            "v": "Event date",
+            "s": "label"
+          },
+          {
+            "c": "C3",
+            "v": "2027-01-29",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "E3",
+            "v": "Tasks done",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F3",
+            "v": "=IF(COUNTA(C7:C50)=0,\"\",COUNTIF(F7:F50,\"Done\")/COUNTA(C7:C50))",
+            "s": "big",
+            "fmt": "pct"
+          },
+          {
+            "c": "A4",
+            "m": "A4:G4",
+            "v": "Type the event date in C3. Due dates work out from it. Late tasks that are not done turn red.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              6,
+              30
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "Days before",
+              "Stage",
+              "Task",
+              "Owner",
+              "Due date",
+              "Status",
+              "Days left"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              7,
+              50
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "fmt": "0",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input",
+                "wrap": true
+              },
+              "D": {
+                "s": "input"
+              },
+              "E": {
+                "v": "=IF(OR($C$3=\"\",A{r}=\"\"),\"\",$C$3-A{r})",
+                "s": "calc",
+                "fmt": "date",
+                "align": "center"
+              },
+              "F": {
+                "s": "check"
+              },
+              "G": {
+                "v": "=IF(OR(E{r}=\"\",F{r}=\"Done\"),\"\",E{r}-TODAY())",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                56,
+                "8 or more weeks before",
+                "Write down the purpose of the event and who it is for",
+                "Event lead",
+                null,
+                "Done"
+              ],
+              [
+                56,
+                "8 or more weeks before",
+                "Set the total budget and get it approved",
+                "Event lead",
+                null,
+                "Done"
+              ],
+              [
+                56,
+                "8 or more weeks before",
+                "Pick the date and check for clashes with holidays or other events",
+                "Event lead",
+                null,
+                "Done"
+              ],
+              [
+                56,
+                "8 or more weeks before",
+                "Book the venue and get the booking in writing",
+                "Event lead",
+                null,
+                "In progress"
+              ],
+              [
+                56,
+                "8 or more weeks before",
+                "Make the first guest or attendee list",
+                "Event lead",
+                null,
+                "In progress"
+              ],
+              [
+                56,
+                "8 or more weeks before",
+                "Confirm speakers, performers or hosts",
+                "Event lead",
+                null,
+                "In progress"
+              ],
+              [
+                35,
+                "4 to 6 weeks before",
+                "Book catering and agree the menu, including dietary needs",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                35,
+                "4 to 6 weeks before",
+                "Book sound, projector, lighting or other equipment",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                35,
+                "4 to 6 weeks before",
+                "Send invitations or open registration",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                35,
+                "4 to 6 weeks before",
+                "Check permits, insurance and venue rules (music, food, parking)",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                35,
+                "4 to 6 weeks before",
+                "Plan decoration, signs and printed material",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                17,
+                "2 to 3 weeks before",
+                "Send a reminder and follow up on replies",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                17,
+                "2 to 3 weeks before",
+                "Write the run sheet with times for every part of the day",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                17,
+                "2 to 3 weeks before",
+                "Give every staff member and volunteer a role",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                17,
+                "2 to 3 weeks before",
+                "Arrange transport and parking for guests and speakers",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                5,
+                "Final week",
+                "Give the final headcount to the caterer and venue",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                5,
+                "Final week",
+                "Confirm the time and delivery with every vendor",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                5,
+                "Final week",
+                "Print name tags, signs, programmes and the guest list",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                5,
+                "Final week",
+                "Keep vendor payments due on the day ready",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                5,
+                "Final week",
+                "Send speakers and staff the final schedule",
+                "Logistics",
+                null,
+                "Not started"
+              ],
+              [
+                1,
+                "1 to 2 days before",
+                "Send a last reminder to guests",
+                "Volunteers",
+                null,
+                "Not started"
+              ],
+              [
+                1,
+                "1 to 2 days before",
+                "Test the sound, projector, microphones and internet",
+                "Volunteers",
+                null,
+                "Not started"
+              ],
+              [
+                1,
+                "1 to 2 days before",
+                "Pack the event kit (tape, scissors, chargers, extension cords, first aid)",
+                "Volunteers",
+                null,
+                "Not started"
+              ],
+              [
+                0,
+                "Event day",
+                "Arrive early and walk through the venue",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                0,
+                "Event day",
+                "Put up signs and set up the welcome desk",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                0,
+                "Event day",
+                "Meet the caterer and vendors as they arrive",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                0,
+                "Event day",
+                "Keep the run sheet and key phone numbers with you",
+                "Event lead",
+                null,
+                "Not started"
+              ],
+              [
+                -7,
+                "After the event",
+                "Send thank-you messages to speakers, vendors and guests",
+                "Finance",
+                null,
+                "Not started"
+              ],
+              [
+                -7,
+                "After the event",
+                "Pay the remaining vendor bills and collect receipts",
+                "Finance",
+                null,
+                "Not started"
+              ],
+              [
+                -7,
+                "After the event",
+                "Compare the actual spend with the budget",
+                "Finance",
+                null,
+                "Not started"
+              ],
+              [
+                -7,
+                "After the event",
+                "Ask for feedback and note what to change next time",
+                "Finance",
+                null,
+                "Not started"
+              ]
+            ],
+            "at": "A7"
+          },
+          {
+            "list": "F7:F50",
+            "items": [
+              "Not started",
+              "In progress",
+              "Done"
+            ]
+          },
+          {
+            "cf": "B7:G50",
+            "rule": "done",
+            "ref": "$F7=\"Done\""
+          },
+          {
+            "cf": "B7:G50",
+            "rule": "over",
+            "ref": "AND($E7<>\"\",$F7<>\"Done\",$E7<TODAY())"
+          },
+          {
+            "cf": "F3",
+            "rule": "bar"
+          },
+          {
+            "note": "A7",
+            "text": "Days before the event date. Use 0 for the event day and a minus number for tasks after it, such as -7 for one week after."
+          }
+        ]
+      },
+      {
+        "name": "Budget",
+        "cols": [
+          32,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "freeze": 7,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:F29",
+          "titles": "7:7",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Event Budget",
+            "s": "title"
+          },
+          {
+            "c": "A3",
+            "v": "Total budget",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "v": 260000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "A4",
+            "v": "Planned spend",
+            "s": "label"
+          },
+          {
+            "c": "B4",
+            "v": "=SUM(E8:E27)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A5",
+            "v": "Left in budget",
+            "s": "label"
+          },
+          {
+            "c": "B5",
+            "v": "=B3-B4",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D3",
+            "v": "Paid so far",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E3",
+            "v": "=SUM(D8:D27)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D4",
+            "v": "Still to pay",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E4",
+            "v": "=B4-E3",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A6",
+            "m": "A6:F6",
+            "v": "Planned uses the actual cost once you have it and the estimate until then. Over budget lines turn red.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              7,
+              24
+            ]
+          },
+          {
+            "row": 7,
+            "from": "A",
+            "v": [
+              "Item",
+              "Estimate",
+              "Actual cost",
+              "Paid",
+              "Planned",
+              "Over or under"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              8,
+              27
+            ],
+            "cols": {
+              "A": {
+                "s": "input"
+              },
+              "B": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "C": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "E": {
+                "v": "=IF(A{r}=\"\",\"\",IF(C{r}=\"\",N(B{r}),C{r}))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "F": {
+                "v": "=IF(OR(A{r}=\"\",C{r}=\"\"),\"\",C{r}-N(B{r}))",
+                "s": "calc",
+                "fmt": "#,##0.00;-#,##0.00"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Venue hire",
+                60000,
+                60000,
+                30000
+              ],
+              [
+                "Catering (120 guests)",
+                84000,
+                90000,
+                20000
+              ],
+              [
+                "Sound, projector and lighting",
+                18000,
+                16500,
+                16500
+              ],
+              [
+                "Decoration and signs",
+                12000,
+                null,
+                null
+              ],
+              [
+                "Printing (badges, programmes)",
+                6000,
+                5200,
+                5200
+              ],
+              [
+                "Speaker travel and stay",
+                25000,
+                null,
+                10000
+              ],
+              [
+                "Photography",
+                15000,
+                15000,
+                5000
+              ],
+              [
+                "Gifts for guests",
+                18000,
+                null,
+                null
+              ],
+              [
+                "Contingency",
+                15000,
+                null,
+                null
+              ]
+            ],
+            "at": "A8"
+          },
+          {
+            "c": "A29",
+            "v": "Total",
+            "s": "total"
+          },
+          {
+            "c": "B29",
+            "v": "=SUM(B8:B27)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "C29",
+            "v": "=SUM(C8:C27)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D29",
+            "v": "=SUM(D8:D27)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "E29",
+            "v": "=SUM(E8:E27)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F29",
+            "v": "=SUM(F8:F27)",
+            "s": "total",
+            "fmt": "#,##0.00;-#,##0.00"
+          },
+          {
+            "cf": "B5",
+            "rule": "neg"
+          },
+          {
+            "cf": "F8:F27",
+            "rule": "over",
+            "ref": "AND(ISNUMBER($F8),$F8>0)"
+          }
+        ]
+      },
+      {
+        "name": "Run sheet",
+        "cols": [
+          12,
+          10,
+          12,
+          34,
+          20,
+          30
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:F30",
+          "titles": "6:6",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Run Sheet for the Day",
+            "s": "title"
+          },
+          {
+            "c": "A3",
+            "m": "A3:F3",
+            "v": "Type the first start time in A7 and the minutes for each item. Every next start time follows on.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              6,
+              24
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "Start",
+              "Minutes",
+              "Ends",
+              "What happens",
+              "Person in charge",
+              "Notes"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A7",
+            "s": "input",
+            "fmt": "h:mm AM/PM",
+            "align": "center"
+          },
+          {
+            "rows": [
+              8,
+              30
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(OR(C{p}=\"\",D{r}=\"\"),\"\",C{p})",
+                "s": "calc",
+                "fmt": "h:mm AM/PM",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "rows": [
+              7,
+              30
+            ],
+            "cols": {
+              "B": {
+                "s": "input",
+                "fmt": "0",
+                "align": "center"
+              },
+              "C": {
+                "v": "=IF(OR(A{r}=\"\",B{r}=\"\"),\"\",A{r}+B{r}/1440)",
+                "s": "calc",
+                "fmt": "h:mm AM/PM",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "wrap": true
+              },
+              "E": {
+                "s": "input"
+              },
+              "F": {
+                "s": "input",
+                "wrap": true
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                0.375,
+                30,
+                null,
+                "Registration and tea",
+                "Volunteers",
+                "Name tags in A to Z order"
+              ],
+              [
+                null,
+                15,
+                null,
+                "Welcome talk",
+                "Event lead",
+                ""
+              ],
+              [
+                null,
+                45,
+                null,
+                "Keynote session",
+                "[Speaker name]",
+                "Check microphone first"
+              ],
+              [
+                null,
+                15,
+                null,
+                "Short break",
+                "Catering",
+                ""
+              ],
+              [
+                null,
+                60,
+                null,
+                "Panel discussion",
+                "[Host name]",
+                ""
+              ],
+              [
+                null,
+                60,
+                null,
+                "Lunch",
+                "Catering",
+                "Veg and non-veg counters"
+              ],
+              [
+                null,
+                45,
+                null,
+                "Workshop",
+                "[Trainer name]",
+                ""
+              ],
+              [
+                null,
+                15,
+                null,
+                "Thank you and closing",
+                "Event lead",
+                ""
+              ],
+              [
+                null,
+                30,
+                null,
+                "Networking and tea",
+                "Volunteers",
+                ""
+              ]
+            ],
+            "at": "A7"
+          }
+        ]
+      }
+    ]
+  }
+}

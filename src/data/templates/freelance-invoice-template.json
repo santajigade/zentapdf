@@ -1,0 +1,767 @@
+{
+  "slug": "freelance-invoice-template",
+  "category": "invoice",
+  "name": "Freelance Invoice Template",
+  "h1": "Freelance Invoice Template (Excel and PDF)",
+  "metaTitle": "Freelance Invoice Template: Free Excel & PDF Download",
+  "metaDescription": "Free freelance invoice template in Excel and PDF. Bill project milestones and extra hours, add tax, deduct TDS if needed and track what is left to bill.",
+  "short": "Bill project milestones plus extra work. Excel tracks what was paid, what you bill now and what is left on the project.",
+  "accent": "#2F4858",
+  "useCases": [
+    "Billing",
+    "Freelance"
+  ],
+  "industries": [
+    "Freelancers",
+    "Services",
+    "Startups"
+  ],
+  "date": "2026-12-03",
+  "intro": "This freelance invoice is built for project work that is paid in stages. You list the milestones from your agreement once, mark which ones this invoice covers, and add any extra hours or expenses outside the scope. Excel works out each milestone amount from the total fee, adds tax, takes off TDS if your client deducts it and shows how much of the project is still left to bill.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Type your name or studio name, what you do, your contact details and your PAN or tax ID at the top.",
+    "Fill in the client's details, the invoice number, the invoice date and the number of days to pay. The due date fills in.",
+    "Enter the project name, contract reference and the total project fee.",
+    "List your milestones with the percentage of the fee for each. Set the Status to Paid, This invoice or Upcoming.",
+    "Add any extra work or expenses with quantity, unit and rate.",
+    "Set your tax rate and a TDS rate if the client deducts it, add your bank or UPI details, then save as PDF and send."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The Excel file has one A4 invoice sheet. It has your details, a Bill to box, invoice details with an automatic due date, and a project box showing the total fee, what was paid before and what is left to bill. The milestone table holds up to six stages with a date, percentage, amount and status. A second table takes up to four lines of extra work or expenses.",
+        "The summary adds the milestones billed now and the extras, applies one tax rate, subtracts TDS if you enter a rate and shows the amount due. The sample is a design project of INR 2,40,000 with a 30 percent deposit already paid."
+      ]
+    },
+    {
+      "h": "Billing by milestones",
+      "p": [
+        "Milestone billing means the client pays part of the fee at agreed points, such as a deposit on signing, then payments when drafts are approved and on final delivery. Splits like 30, 40 and 30 percent are common. Agree the milestones and payment terms in writing before you start.",
+        "The milestone percentages should add up to 100 percent. If they do not, the total cell turns red. Work the client asks for outside the agreed scope goes in the extra work table, so it is billed separately."
+      ]
+    },
+    {
+      "h": "GST and TDS for freelancers in India",
+      "p": [
+        "Whether you must register for GST depends on your yearly turnover, your state and the type of work. If you are registered, your invoice needs your GSTIN, the SAC code and the tax split. Business clients may also deduct TDS on professional fees and pay you the rest. The thresholds and rates change, so check the GST portal and the Income Tax Department website, or ask a tax adviser. If you are not registered, set the tax rate to 0 percent."
+      ]
+    }
+  ],
+  "tips": [
+    "Number your invoices in one series, such as FL-2026-014, FL-2026-015.",
+    "Send each invoice the day a milestone is approved.",
+    "Write any late fee into your contract first, then mention it on the invoice."
+  ],
+  "faqs": [
+    {
+      "q": "What should a freelance invoice include?",
+      "a": "Your name and contact details, the client's details, a unique invoice number, the invoice date and due date, what you are billing for, the amount, any tax, the total and how to pay you. This template has spaces for all of these."
+    },
+    {
+      "q": "How does the TDS line work?",
+      "a": "If your client deducts tax at source, type the rate they use. The template works it out on the subtotal before tax and takes it off the amount due. Leave it at 0 percent if no TDS is deducted."
+    },
+    {
+      "q": "Can I invoice a client outside India?",
+      "a": "Yes. Change the currency in your text and set the tax rate to suit. For export of services, Indian GST rules have separate conditions, so check them with a tax adviser."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload the Excel file to Google Drive and open it with Google Sheets. The formulas and drop-down lists work there too."
+    }
+  ],
+  "related": [
+    "service-invoice-template",
+    "simple-invoice-template",
+    "payment-receipt-template",
+    "quotation-format"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "compress-pdf",
+    "pdf-to-excel"
+  ],
+  "sheet": {
+    "font": "Trebuchet MS",
+    "sheets": [
+      {
+        "name": "Invoice",
+        "cols": [
+          14,
+          27,
+          13,
+          10,
+          13,
+          14,
+          16
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:G43",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:E1",
+            "v": "[Your Name or Studio Name]",
+            "s": "title"
+          },
+          {
+            "c": "F1",
+            "m": "F1:G1",
+            "v": "INVOICE",
+            "s": "big"
+          },
+          {
+            "c": "A2",
+            "m": "A2:G2",
+            "v": "Freelance [brand and web designer]  |  [email]  |  [phone]  |  [portfolio website]",
+            "s": "sub"
+          },
+          {
+            "c": "A3",
+            "m": "A3:G3",
+            "v": "PAN / Tax ID: [ABCDE1234F]   |   GSTIN: [only if registered]",
+            "s": "plain"
+          },
+          {
+            "height": [
+              4,
+              8
+            ]
+          },
+          {
+            "c": "A5",
+            "m": "A5:C5",
+            "v": "BILL TO",
+            "s": "band"
+          },
+          {
+            "c": "E5",
+            "m": "E5:G5",
+            "v": "INVOICE DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "A6",
+            "m": "A6:C6",
+            "v": "Lotus Wellness Pvt Ltd",
+            "s": "input"
+          },
+          {
+            "c": "A7",
+            "m": "A7:C7",
+            "v": "Attn: Ananya Rao, Marketing Head",
+            "s": "input"
+          },
+          {
+            "c": "A8",
+            "m": "A8:C8",
+            "v": "14 MG Road, Pune 411001",
+            "s": "input"
+          },
+          {
+            "c": "A9",
+            "m": "A9:C9",
+            "v": "GSTIN: [client GSTIN, if any]",
+            "s": "input"
+          },
+          {
+            "c": "E6",
+            "m": "E6:F6",
+            "v": "Invoice no.",
+            "s": "label"
+          },
+          {
+            "c": "G6",
+            "v": "FL-2026-014",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "c": "E7",
+            "m": "E7:F7",
+            "v": "Invoice date",
+            "s": "label"
+          },
+          {
+            "c": "G7",
+            "v": "2026-12-03",
+            "s": "input",
+            "align": "right",
+            "fmt": "date"
+          },
+          {
+            "c": "E8",
+            "m": "E8:F8",
+            "v": "Pay within (days)",
+            "s": "label"
+          },
+          {
+            "c": "G8",
+            "v": 14,
+            "s": "input",
+            "align": "right",
+            "fmt": "int"
+          },
+          {
+            "c": "E9",
+            "m": "E9:F9",
+            "v": "Due date",
+            "s": "label"
+          },
+          {
+            "c": "G9",
+            "v": "=IF(G7=\"\",\"\",G7+N(G8))",
+            "s": "calc",
+            "align": "right",
+            "fmt": "date"
+          },
+          {
+            "height": [
+              10,
+              8
+            ]
+          },
+          {
+            "c": "A11",
+            "m": "A11:G11",
+            "v": "PROJECT",
+            "s": "band"
+          },
+          {
+            "c": "A12",
+            "v": "Project",
+            "s": "label"
+          },
+          {
+            "c": "B12",
+            "m": "B12:D12",
+            "v": "Brand identity and 6-page website",
+            "s": "input"
+          },
+          {
+            "c": "A13",
+            "v": "Contract / PO",
+            "s": "label"
+          },
+          {
+            "c": "B13",
+            "m": "B13:D13",
+            "v": "Agreement dated 2 Oct 2026",
+            "s": "input"
+          },
+          {
+            "c": "A14",
+            "v": "Period",
+            "s": "label"
+          },
+          {
+            "c": "B14",
+            "m": "B14:D14",
+            "v": "Nov 2026",
+            "s": "input"
+          },
+          {
+            "c": "E12",
+            "m": "E12:F12",
+            "v": "Total project fee",
+            "s": "label"
+          },
+          {
+            "c": "G12",
+            "v": 240000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "E13",
+            "m": "E13:F13",
+            "v": "Paid before this invoice",
+            "s": "label"
+          },
+          {
+            "c": "G13",
+            "v": "=SUMIF(F18:F23,\"Paid\",E18:E23)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E14",
+            "m": "E14:F14",
+            "v": "Left to bill after this",
+            "s": "label"
+          },
+          {
+            "c": "G14",
+            "v": "=G12-G13-G24",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              15,
+              8
+            ]
+          },
+          {
+            "c": "A16",
+            "m": "A16:G16",
+            "v": "MILESTONES  (pick This invoice for the stages you are billing now)",
+            "s": "band"
+          },
+          {
+            "height": [
+              17,
+              22
+            ]
+          },
+          {
+            "row": 17,
+            "from": "A",
+            "v": [
+              "#",
+              "Milestone",
+              "Date",
+              "% of fee",
+              "Amount",
+              "Status",
+              "Billed now"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              18,
+              23
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-17)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input",
+                "fmt": "date",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "pct",
+                "align": "center"
+              },
+              "E": {
+                "v": "=IF(D{r}=\"\",\"\",ROUND($G$12*D{r},2))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "F": {
+                "s": "check"
+              },
+              "G": {
+                "v": "=IF(F{r}=\"This invoice\",E{r},\"\")",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                null,
+                "Deposit on signing",
+                "2026-10-02",
+                0.3,
+                null,
+                "Paid"
+              ],
+              [
+                null,
+                "Logo and brand guide approved",
+                "2026-11-14",
+                0.3,
+                null,
+                "This invoice"
+              ],
+              [
+                null,
+                "Website design approved",
+                "2026-11-28",
+                0.2,
+                null,
+                "This invoice"
+              ],
+              [
+                null,
+                "Website live and files sent",
+                "2026-12-20",
+                0.2,
+                null,
+                "Upcoming"
+              ]
+            ],
+            "at": "A18"
+          },
+          {
+            "list": "F18:F23",
+            "items": [
+              "Paid",
+              "This invoice",
+              "Upcoming"
+            ]
+          },
+          {
+            "c": "A24",
+            "m": "A24:C24",
+            "v": "Milestone total",
+            "s": "total"
+          },
+          {
+            "c": "D24",
+            "v": "=SUM(D18:D23)",
+            "s": "total",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E24",
+            "v": "=SUM(E18:E23)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F24",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "G24",
+            "v": "=SUM(G18:G23)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "cf": "D24",
+            "rule": "over",
+            "ref": "ROUND($D$24,4)<>1"
+          },
+          {
+            "note": "D24",
+            "text": "Milestone percentages should add up to 100%. This cell turns red if they do not."
+          },
+          {
+            "height": [
+              25,
+              8
+            ]
+          },
+          {
+            "c": "A26",
+            "m": "A26:G26",
+            "v": "EXTRA WORK AND EXPENSES  (outside the agreed scope)",
+            "s": "band"
+          },
+          {
+            "height": [
+              27,
+              22
+            ]
+          },
+          {
+            "row": 27,
+            "from": "A",
+            "v": [
+              "#",
+              "Description",
+              "Date",
+              "Qty",
+              "Unit",
+              "Rate",
+              "Amount"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              28,
+              31
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-27)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input",
+                "fmt": "date",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "0.00",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "G": {
+                "v": "=IF(OR(D{r}=\"\",F{r}=\"\"),\"\",ROUND(D{r}*F{r},2))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                null,
+                "Extra social media banner set (client request)",
+                "2026-11-21",
+                6,
+                "Hours",
+                1500
+              ],
+              [
+                null,
+                "Stock photo licences",
+                "2026-11-25",
+                1,
+                "Expense",
+                3200
+              ]
+            ],
+            "at": "A28"
+          },
+          {
+            "list": "E28:E31",
+            "items": [
+              "Hours",
+              "Days",
+              "Fixed",
+              "Expense"
+            ]
+          },
+          {
+            "c": "E33",
+            "m": "E33:F33",
+            "v": "Milestones billed now",
+            "s": "label"
+          },
+          {
+            "c": "G33",
+            "v": "=G24",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E34",
+            "m": "E34:F34",
+            "v": "Extra work and expenses",
+            "s": "label"
+          },
+          {
+            "c": "G34",
+            "v": "=SUM(G28:G31)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E35",
+            "m": "E35:F35",
+            "v": "Subtotal",
+            "s": "label"
+          },
+          {
+            "c": "G35",
+            "v": "=G33+G34",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E36",
+            "m": "E36:F36",
+            "v": "GST / tax rate",
+            "s": "label"
+          },
+          {
+            "c": "G36",
+            "v": 0.18,
+            "s": "input",
+            "fmt": "pct",
+            "align": "right"
+          },
+          {
+            "c": "E37",
+            "m": "E37:F37",
+            "v": "Tax amount",
+            "s": "label"
+          },
+          {
+            "c": "G37",
+            "v": "=ROUND(G35*N(G36),2)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E38",
+            "m": "E38:F38",
+            "v": "Invoice total",
+            "s": "total"
+          },
+          {
+            "c": "G38",
+            "v": "=G35+G37",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "E39",
+            "m": "E39:F39",
+            "v": "Less TDS, if deducted (rate)",
+            "s": "label"
+          },
+          {
+            "c": "G39",
+            "v": 0,
+            "s": "input",
+            "fmt": "pct",
+            "align": "right"
+          },
+          {
+            "c": "E40",
+            "m": "E40:F40",
+            "v": "TDS amount",
+            "s": "label"
+          },
+          {
+            "c": "G40",
+            "v": "=ROUND(G35*N(G39),2)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E41",
+            "m": "E41:F41",
+            "v": "AMOUNT DUE",
+            "s": "total"
+          },
+          {
+            "c": "G41",
+            "v": "=G38-G40",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "A33",
+            "m": "A33:C33",
+            "v": "PAYMENT DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "A34",
+            "v": "Account name",
+            "s": "label"
+          },
+          {
+            "c": "B34",
+            "m": "B34:C34",
+            "v": "[Name as per bank]",
+            "s": "input"
+          },
+          {
+            "c": "A35",
+            "v": "Bank",
+            "s": "label"
+          },
+          {
+            "c": "B35",
+            "m": "B35:C35",
+            "v": "[Bank name and branch]",
+            "s": "input"
+          },
+          {
+            "c": "A36",
+            "v": "Account no.",
+            "s": "label"
+          },
+          {
+            "c": "B36",
+            "m": "B36:C36",
+            "v": "[Account number]",
+            "s": "input"
+          },
+          {
+            "c": "A37",
+            "v": "IFSC / SWIFT",
+            "s": "label"
+          },
+          {
+            "c": "B37",
+            "m": "B37:C37",
+            "v": "[IFSC or SWIFT code]",
+            "s": "input"
+          },
+          {
+            "c": "A38",
+            "v": "UPI / PayPal",
+            "s": "label"
+          },
+          {
+            "c": "B38",
+            "m": "B38:C38",
+            "v": "[UPI ID or payment link]",
+            "s": "input"
+          },
+          {
+            "c": "A39",
+            "m": "A39:C41",
+            "v": "Tax: set the rate to 0% if you are not registered for GST or VAT. TDS: fill the rate only if the client deducts tax at source. Check current rules on official sources.",
+            "s": "note"
+          },
+          {
+            "height": [
+              42,
+              8
+            ]
+          },
+          {
+            "c": "A43",
+            "m": "A43:G43",
+            "v": "Terms: [Late payments may attract a fee as agreed in our contract.]  Thank you for your business.",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "cf": "G14",
+            "rule": "neg"
+          }
+        ]
+      }
+    ]
+  }
+}
