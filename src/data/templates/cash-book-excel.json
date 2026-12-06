@@ -1,0 +1,734 @@
+{
+  "slug": "cash-book-excel",
+  "category": "excel",
+  "name": "Cash Book Format in Excel",
+  "h1": "Cash Book Format in Excel (Double Column, Cash and Bank)",
+  "metaTitle": "Cash Book Format in Excel: Free Double Column Template",
+  "metaDescription": "Free cash book format in Excel with cash and bank columns. Running balances, contra entries marked automatically and a monthly summary of receipts and payments.",
+  "short": "Double column cash book with cash and bank in one list, running balances, auto contra marks and a 12 month summary.",
+  "accent": "#355E3B",
+  "maxPages": 2,
+  "useCases": [
+    "Tracking",
+    "Billing"
+  ],
+  "industries": [
+    "Small business",
+    "Retail",
+    "Services"
+  ],
+  "date": "2026-12-06",
+  "intro": "A cash book records every receipt and payment of cash, and in the double column format, every bank receipt and payment as well. This Excel template keeps both in one dated list with separate cash and bank columns, works out the running balance of each after every entry and marks contra entries with a C. A second sheet totals receipts, payments and closing balances month by month for a year.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "On the Cash Book sheet, type your business name, the start month, your opening cash in hand and your opening bank balance.",
+    "Delete the sample rows and enter each transaction on its own row in date order: date, voucher number and particulars.",
+    "Put money received in Cash in or Bank in, and money paid in Cash out or Bank out.",
+    "For cash deposited in the bank, enter the amount in both Cash out and Bank in on one row. For cash withdrawn, use Bank out and Cash in. The Contra column shows C.",
+    "Check the Cash in hand and Bank balance at the top against your cash count and bank statement.",
+    "Open the Monthly Summary sheet to see opening, receipts, payments and closing for each month."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The Cash Book sheet has room for 33 entries with date, voucher number, particulars, a contra mark, cash in, cash out, bank in and bank out, and running cash and bank balances. The sample shows a month of entries for a small trading shop in rupees, including three contra entries.",
+        "The Monthly Summary sheet lists 12 months from your start month. For cash and for the bank it shows the opening balance, receipts, payments and closing balance, and each closing balance carries into the next month. Both sheets print on landscape A4."
+      ]
+    },
+    {
+      "h": "How the double column cash book works",
+      "p": [
+        "In the traditional book form, receipts go on the debit side and payments on the credit side, each with a cash column and a bank column. This template keeps the same columns in a single list, so the In columns are the debit side and the Out columns are the credit side.",
+        "A contra entry involves only cash and bank, such as depositing cash or withdrawing cash for the business. It is recorded on both sides at once and is not posted to any ledger account. Cash taken out of the bank for personal use is not a contra entry: enter it in Bank out only."
+      ]
+    },
+    {
+      "h": "Reading the balances",
+      "p": [
+        "Cash in hand cannot go below zero, so a cash balance that turns red means an entry is missing or in the wrong column. A negative bank balance is shown in red too. It can mean an overdraft or an entry made in the wrong place, so compare it with your bank statement."
+      ]
+    }
+  ],
+  "tips": [
+    "Write entries on the day they happen, with the voucher or bill number.",
+    "Count the cash at the end of each day and compare it with Cash in hand.",
+    "Match the Bank balance with your bank statement every month."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a cash book and a petty cash book?",
+      "a": "A cash book records all cash and bank receipts and payments of the business. A petty cash book records only small day to day expenses paid from a fixed float. Our petty cash book template covers that."
+    },
+    {
+      "q": "Why does the Contra column show C?",
+      "a": "It shows C when the same amount goes out of cash and into the bank, or out of the bank and into cash, on one row. That is how a contra entry is recorded."
+    },
+    {
+      "q": "Can I add more rows?",
+      "a": "Yes. Insert new rows between two existing entry rows, above row 40, and copy the formulas from the row above. The totals and the monthly summary then include them."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload it to Google Drive and open it with Google Sheets. The balances, contra marks and monthly totals work there and in LibreOffice, with no macros."
+    }
+  ],
+  "related": [
+    "petty-cash-book-excel",
+    "expense-tracker-excel",
+    "cash-memo-format",
+    "monthly-budget-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "pdf-to-excel",
+    "compress-pdf",
+    "merge-pdf"
+  ],
+  "sheet": {
+    "font": "Segoe UI",
+    "sheets": [
+      {
+        "name": "Cash Book",
+        "cols": [
+          11,
+          11,
+          34,
+          8,
+          13,
+          13,
+          13,
+          13,
+          14,
+          14
+        ],
+        "freeze": 7,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:J42",
+          "titles": "7:7",
+          "fitHeight": 1,
+          "pageNumbers": true
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Cash Book",
+            "s": "title"
+          },
+          {
+            "c": "G1",
+            "m": "G1:J1",
+            "v": "Double column: cash and bank",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A3",
+            "v": "Business",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "m": "B3:C3",
+            "v": "[Shree Ganesh Traders, Nashik]",
+            "s": "input"
+          },
+          {
+            "c": "A4",
+            "v": "Start month",
+            "s": "label"
+          },
+          {
+            "c": "B4",
+            "m": "B4:C4",
+            "v": "2026-04-01",
+            "s": "input",
+            "fmt": "mmmm yyyy",
+            "align": "left"
+          },
+          {
+            "c": "E3",
+            "m": "E3:F3",
+            "v": "Opening cash in hand",
+            "s": "label"
+          },
+          {
+            "c": "G3",
+            "v": 15000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "E4",
+            "m": "E4:F4",
+            "v": "Opening bank balance",
+            "s": "label"
+          },
+          {
+            "c": "G4",
+            "v": 120000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "H3",
+            "v": "Cash in hand",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I3",
+            "m": "I3:J3",
+            "v": "=G3+SUM(E8:E40)-SUM(F8:F40)",
+            "s": "big",
+            "fmt": "#,##0.00"
+          },
+          {
+            "c": "H4",
+            "v": "Bank balance",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I4",
+            "m": "I4:J4",
+            "v": "=G4+SUM(G8:G40)-SUM(H8:H40)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              3,
+              24
+            ]
+          },
+          {
+            "height": [
+              4,
+              20
+            ]
+          },
+          {
+            "c": "A5",
+            "m": "A5:J5",
+            "v": "Contra entries (cash put in the bank or taken out of it) go on one row in both columns and are marked C automatically. Balances run down the page.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              7,
+              32
+            ]
+          },
+          {
+            "row": 7,
+            "from": "A",
+            "v": [
+              "Date",
+              "Voucher no.",
+              "Particulars",
+              "Contra",
+              "Cash in (Dr)",
+              "Cash out (Cr)",
+              "Bank in (Dr)",
+              "Bank out (Cr)",
+              "Cash balance",
+              "Bank balance"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              8,
+              40
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "fmt": "dd mmm yy",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "align": "center"
+              },
+              "C": {
+                "s": "input",
+                "wrap": true
+              },
+              "D": {
+                "v": "=IF(OR(AND(N(F{r})>0,F{r}=N(G{r})),AND(N(H{r})>0,H{r}=N(E{r}))),\"C\",\"\")",
+                "s": "calc",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "F": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "H": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "I": {
+                "v": "=IF(COUNT(E{r}:H{r})=0,\"\",$G$3+SUM(E$8:E{r})-SUM(F$8:F{r}))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "J": {
+                "v": "=IF(COUNT(E{r}:H{r})=0,\"\",$G$4+SUM(G$8:G{r})-SUM(H$8:H{r}))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "2026-04-02",
+                "R-001",
+                "Cash sales",
+                null,
+                8400
+              ],
+              [
+                "2026-04-02",
+                "C-001",
+                "Cash deposited into bank",
+                null,
+                null,
+                10000,
+                10000
+              ],
+              [
+                "2026-04-03",
+                "P-001",
+                "Shop rent paid by cheque no. 245117",
+                null,
+                null,
+                null,
+                null,
+                18000
+              ],
+              [
+                "2026-04-05",
+                "R-002",
+                "Received from Patil Stores by UPI",
+                null,
+                null,
+                null,
+                12500
+              ],
+              [
+                "2026-04-06",
+                "P-002",
+                "Packing material bought in cash",
+                null,
+                null,
+                1250
+              ],
+              [
+                "2026-04-08",
+                "R-003",
+                "Cash sales",
+                null,
+                6900
+              ],
+              [
+                "2026-04-10",
+                "C-002",
+                "Cash withdrawn from bank for office use",
+                null,
+                5000,
+                null,
+                null,
+                5000
+              ],
+              [
+                "2026-04-12",
+                "P-003",
+                "Electricity bill paid online",
+                null,
+                null,
+                null,
+                null,
+                3460
+              ],
+              [
+                "2026-04-15",
+                "P-004",
+                "Helper's salary paid in cash",
+                null,
+                null,
+                9000
+              ],
+              [
+                "2026-04-18",
+                "R-004",
+                "Cheque from Joshi Agencies, deposited",
+                null,
+                null,
+                null,
+                22000
+              ],
+              [
+                "2026-04-20",
+                "P-005",
+                "Bank charges",
+                null,
+                null,
+                null,
+                null,
+                118
+              ],
+              [
+                "2026-04-22",
+                "P-006",
+                "NEFT to Kulkarni Wholesale for goods",
+                null,
+                null,
+                null,
+                null,
+                35000
+              ],
+              [
+                "2026-04-25",
+                "R-005",
+                "Cash sales",
+                null,
+                7350
+              ],
+              [
+                "2026-04-28",
+                "P-007",
+                "Tea and refreshments",
+                null,
+                null,
+                640
+              ],
+              [
+                "2026-04-30",
+                "C-003",
+                "Cash deposited into bank",
+                null,
+                null,
+                12000,
+                12000
+              ],
+              [
+                "2026-05-02",
+                "R-006",
+                "Cash sales",
+                null,
+                5200
+              ]
+            ],
+            "at": "A8"
+          },
+          {
+            "c": "A42",
+            "m": "A42:D42",
+            "v": "Totals",
+            "s": "total"
+          },
+          {
+            "c": "E42",
+            "v": "=SUM(E8:E40)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F42",
+            "v": "=SUM(F8:F40)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "G42",
+            "v": "=SUM(G8:G40)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "H42",
+            "v": "=SUM(H8:H40)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "I42",
+            "v": "=I3",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "J42",
+            "v": "=I4",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "cf": "I8:I40",
+            "rule": "over",
+            "ref": "AND(ISNUMBER($I8),$I8<0)"
+          },
+          {
+            "cf": "J8:J40",
+            "rule": "neg"
+          },
+          {
+            "cf": "I4",
+            "rule": "neg"
+          },
+          {
+            "note": "D8",
+            "text": "Shows C when the same amount goes out of cash and into the bank, or out of the bank and into cash, on one row."
+          },
+          {
+            "note": "I7",
+            "text": "Cash in hand can never be below zero. A red cell means an entry is missing or wrong."
+          }
+        ]
+      },
+      {
+        "name": "Monthly Summary",
+        "cols": [
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:I20",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:I1",
+            "v": "Monthly Summary",
+            "s": "title"
+          },
+          {
+            "c": "A3",
+            "m": "A3:I3",
+            "v": "Works from the start month and opening balances on the Cash Book sheet. Contra entries count in both the cash and bank columns.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              5,
+              22
+            ]
+          },
+          {
+            "c": "B5",
+            "m": "B5:E5",
+            "v": "CASH",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "F5",
+            "m": "F5:I5",
+            "v": "BANK",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "height": [
+              6,
+              30
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "Month",
+              "Opening",
+              "Receipts",
+              "Payments",
+              "Closing",
+              "Opening",
+              "Receipts",
+              "Payments",
+              "Closing"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A7",
+            "v": "='Cash Book'!B4",
+            "s": "calc",
+            "fmt": "mmm yyyy",
+            "align": "center"
+          },
+          {
+            "rows": [
+              8,
+              18
+            ],
+            "cols": {
+              "A": {
+                "v": "=EDATE(A{p},1)",
+                "s": "calc",
+                "fmt": "mmm yyyy",
+                "align": "center"
+              },
+              "B": {
+                "v": "=E{p}",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "F": {
+                "v": "=I{p}",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "c": "B7",
+            "v": "='Cash Book'!G3",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F7",
+            "v": "='Cash Book'!G4",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "rows": [
+              7,
+              18
+            ],
+            "cols": {
+              "C": {
+                "v": "=SUMIFS('Cash Book'!$E$8:$E$40,'Cash Book'!$A$8:$A$40,\">=\"&A{r},'Cash Book'!$A$8:$A$40,\"<\"&EDATE(A{r},1))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "D": {
+                "v": "=SUMIFS('Cash Book'!$F$8:$F$40,'Cash Book'!$A$8:$A$40,\">=\"&A{r},'Cash Book'!$A$8:$A$40,\"<\"&EDATE(A{r},1))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "E": {
+                "v": "=B{r}+C{r}-D{r}",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "G": {
+                "v": "=SUMIFS('Cash Book'!$G$8:$G$40,'Cash Book'!$A$8:$A$40,\">=\"&A{r},'Cash Book'!$A$8:$A$40,\"<\"&EDATE(A{r},1))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "H": {
+                "v": "=SUMIFS('Cash Book'!$H$8:$H$40,'Cash Book'!$A$8:$A$40,\">=\"&A{r},'Cash Book'!$A$8:$A$40,\"<\"&EDATE(A{r},1))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "I": {
+                "v": "=F{r}+G{r}-H{r}",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "c": "A20",
+            "v": "Year",
+            "s": "total"
+          },
+          {
+            "c": "B20",
+            "v": "=B7",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "C20",
+            "v": "=SUM(C7:C18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D20",
+            "v": "=SUM(D7:D18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "E20",
+            "v": "=E18",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F20",
+            "v": "=F7",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "G20",
+            "v": "=SUM(G7:G18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "H20",
+            "v": "=SUM(H7:H18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "I20",
+            "v": "=I18",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "cf": "E7:E18",
+            "rule": "neg"
+          },
+          {
+            "cf": "I7:I18",
+            "rule": "neg"
+          }
+        ]
+      }
+    ]
+  }
+}

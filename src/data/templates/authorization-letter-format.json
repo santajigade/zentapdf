@@ -1,0 +1,237 @@
+{
+  "slug": "authorization-letter-format",
+  "category": "letters",
+  "name": "Authorization Letter Format",
+  "h1": "Authorization Letter Format (Word and PDF)",
+  "metaTitle": "Authorization Letter Format: Free Word & PDF Sample",
+  "metaDescription": "Free authorization letter format in Word and PDF. Let someone collect documents or act for you, with ID details, validity dates and a specimen signature box.",
+  "short": "A letter that lets someone collect documents or act for you, with their ID details, validity dates and a signature box.",
+  "accent": "#8A4B08",
+  "useCases": [
+    "Personal",
+    "Study"
+  ],
+  "industries": [
+    "Personal",
+    "Students",
+    "All industries"
+  ],
+  "date": "2026-12-06",
+  "intro": "An authorization letter gives another person permission to do a specific task for you, such as collecting a debit card from your bank, a certificate from your college or a parcel from an office. This format is a one page letter written by you, with the authorised person's details, how long the permission lasts, a box for their specimen signature and a list of the ID copies to attach. The sample is filled in for collecting a debit card and cheque book from a bank.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the grey text in square brackets with your name, address, phone, email and the date.",
+    "Write the name and address of the office or person who will receive the letter.",
+    "Change the subject and the first paragraph so they name the exact task, your account or reference number and why you cannot go yourself.",
+    "Fill in the authorised person's name, relationship, ID proof and the last four digits of the ID number, and set the validity dates.",
+    "Print the letter. Ask the authorised person to sign in the specimen signature box, then sign it yourself.",
+    "Attach self-attested copies of both ID proofs and anything else the office asks for."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "The letter has your name and contact details at the top with the date, a To address, a subject line and a short body that names the task and the reason. A table holds the authorised person's full name, relationship to you, ID proof type, the last four digits of the ID number, phone and address. Two shaded boxes hold their specimen signature and the dates the authorisation is valid. At the bottom are signature lines for both of you and a list of enclosures.",
+        "It fits on one A4 page in Word and PDF."
+      ]
+    },
+    {
+      "h": "What a good authorization letter includes",
+      "p": [
+        "Name one task, not a general permission. Write the full names of both people, how you know the authorised person, which ID they will show and the dates the letter is valid. A one time task can end once it is done, and a longer authorisation should have an end date. Sign the letter by hand. Keep a copy for yourself."
+      ]
+    },
+    {
+      "h": "Check what the office accepts",
+      "p": [
+        "Banks, passport offices, universities, courier companies and embassies each have their own rules. Some accept a plain letter with ID copies, some ask for their own form, and some need a notarised letter or will not release certain documents to anyone else. For legal or property matters a power of attorney may be needed instead. Call or check the office's website before you send someone."
+      ]
+    }
+  ],
+  "tips": [
+    "Write only the last four digits of ID and account numbers. The office can see the full number on the ID copy.",
+    "Give the authorised person the original ID to carry, not just a photocopy.",
+    "Keep the validity short. A few days is enough for a one time collection.",
+    "Self-attest each ID copy by signing it and writing the date."
+  ],
+  "faqs": [
+    {
+      "q": "Who can I authorise?",
+      "a": "Anyone you trust, such as a family member, friend or colleague, as long as the office allows it. Write how you know them in the relationship field."
+    },
+    {
+      "q": "Does the letter need a stamp paper or notary?",
+      "a": "Not usually for simple tasks like collecting a card or certificate. Some offices ask for one for important documents, so check with them first."
+    },
+    {
+      "q": "Can a company use this format?",
+      "a": "Yes. Put the company letterhead at the top, sign as the authorised signatory and add the company seal near the signature."
+    },
+    {
+      "q": "What ID proof should I attach?",
+      "a": "Attach a self-attested copy of a government photo ID for both people, such as a passport, driving licence or voter ID, or whatever ID the office lists."
+    },
+    {
+      "q": "Can I edit it in Google Docs?",
+      "a": "Yes. Upload the Word file to Google Drive and open it with Google Docs. The layout stays the same, though fonts may change slightly."
+    }
+  ],
+  "related": [
+    "noc-letter-format",
+    "business-letter-format",
+    "leave-application-letter"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 18
+    },
+    "size": 10.5,
+    "font": "Book Antiqua",
+    "headFont": "Tahoma",
+    "titleSize": 20,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 7,
+        "left": [
+          "# [Your Full Name]",
+          "[House no., Street, Area]",
+          "[City, State, PIN code]",
+          "[Phone]  |  [name@email.com]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To,\n[The Branch Manager]\n[Bank name], [Branch name]\n[Branch address, City]",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Authorization to collect my [debit card and cheque book] on my behalf**",
+        "color": "#8A4B08",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "Dear Sir or Madam,",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I, **[Your Full Name]**, holder of [savings account no. ending 4821], authorise **[Authorised Person's Name]** to collect my [new debit card and cheque book] on my behalf. I am unable to visit the branch in person because [I am travelling for work from DD Month to DD Month YYYY].",
+        "line": 1.2,
+        "after": 7
+      },
+      {
+        "type": "heading",
+        "text": "Details of the authorised person",
+        "size": 10.5,
+        "before": 2
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 7.6,
+        "after": 5,
+        "items": [
+          [
+            "Full name",
+            "[Authorised Person's Name]"
+          ],
+          [
+            "Relationship",
+            "[Brother / colleague / friend]"
+          ],
+          [
+            "ID proof",
+            "[Aadhaar / passport / driving licence]"
+          ],
+          [
+            "ID no. (last 4)",
+            "[XXXX XXXX 4417]"
+          ],
+          [
+            "Phone",
+            "[+91 98XXX XXXXX]"
+          ],
+          [
+            "Address",
+            "[City, State]"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Specimen signature of authorised person",
+            "fill": true,
+            "lines": [
+              " ",
+              " ",
+              " ",
+              "~ Signed in front of me by the person named above"
+            ]
+          },
+          {
+            "title": "This authorization is valid",
+            "fill": true,
+            "w": 0.9,
+            "lines": [
+              "**From:** [DD Month YYYY]",
+              "**To:** [DD Month YYYY]",
+              "~ For the task above only. It ends once the items are collected."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Please hand over the items to [him / her] after checking the original ID proof. I take responsibility for [his / her] actions related to this task.",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Thank you,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 24,
+        "items": [
+          "**[Your Full Name]**\nSignature of authoriser",
+          "**[Authorised Person's Name]**\nSignature of authorised person"
+        ],
+        "after": 6
+      },
+      {
+        "type": "box",
+        "title": "Enclosures",
+        "small": true,
+        "lines": [
+          "1. Self-attested copy of my ID proof ([type of ID])",
+          "2. Self-attested copy of the authorised person's ID proof",
+          "3. [Any form, slip or acknowledgement the office asks for]"
+        ],
+        "after": 0
+      }
+    ]
+  }
+}

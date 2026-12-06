@@ -601,8 +601,8 @@
    "slug": "authorization-letter-format",
    "category": "letters",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-06",
    "note": "Letter authorising someone to act or collect documents. US 1k, IN 720/mo."
   },
   {
@@ -610,8 +610,8 @@
    "slug": "warning-letter-format",
    "category": "letters",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-06",
    "note": "Employee warning letter; facts only, check local labour rules. IN 1k/mo."
   },
   {
@@ -619,8 +619,8 @@
    "slug": "cash-book-excel",
    "category": "excel",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-06",
    "note": "Single/double column cash book with running balance. IN 880/mo."
   },
   {
@@ -775,6 +775,141 @@
    "status": "queued",
    "date": "",
    "note": "Exit interview questionnaire for leaving employees with ratings. US 390/mo, IN 390/mo."
+  },
+  {
+   "keyword": "apology letter format",
+   "slug": "apology-letter-format",
+   "category": "letters",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Formal apology letter to a customer, employer or school. IN 8.1k/mo."
+  },
+  {
+   "keyword": "request letter format",
+   "slug": "request-letter-format",
+   "category": "letters",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Formal request letter with purpose, details and requested action. IN 8.1k/mo."
+  },
+  {
+   "keyword": "promotion letter format",
+   "slug": "promotion-letter-format",
+   "category": "letters",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Letter confirming an employee promotion, new role and effective date. IN 720/mo."
+  },
+  {
+   "keyword": "hotel bill format",
+   "slug": "hotel-bill-format",
+   "category": "invoice",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Hotel room bill with stay dates, room charges, extras and tax; check GST rules. IN 9.9k/mo."
+  },
+  {
+   "keyword": "restaurant bill format",
+   "slug": "restaurant-bill-format",
+   "category": "invoice",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Restaurant bill with items, quantity, tax and service charge note. IN 2.4k/mo."
+  },
+  {
+   "keyword": "donation receipt format",
+   "slug": "donation-receipt-format",
+   "category": "invoice",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Receipt for donations to a trust or NGO; 80G details only if registered, check official rules. IN 720/mo."
+  },
+  {
+   "keyword": "bank reconciliation statement format",
+   "slug": "bank-reconciliation-statement-excel",
+   "category": "excel",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "BRS in Excel matching cash book and bank statement balances. IN 2.9k/mo."
+  },
+  {
+   "keyword": "stock statement format",
+   "slug": "stock-statement-format",
+   "category": "excel",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Monthly stock statement for bank drawing power: opening, purchases, sales, closing. IN 1.9k/mo."
+  },
+  {
+   "keyword": "marksheet format in excel",
+   "slug": "marksheet-format-excel",
+   "category": "excel",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Student marksheet with totals, percentage, grade and result. IN 880/mo."
+  },
+  {
+   "keyword": "work order format",
+   "slug": "work-order-format",
+   "category": "forms",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Work order with job details, materials, labour and sign-off. IN 4.4k/mo."
+  },
+  {
+   "keyword": "incident report format",
+   "slug": "incident-report-format",
+   "category": "forms",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Workplace incident report: what happened, people involved, actions taken. IN 1.9k/mo."
+  },
+  {
+   "keyword": "self declaration form",
+   "slug": "self-declaration-form",
+   "category": "forms",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "General self declaration format with declarant details and signature; check what the office accepts. IN 18.1k/mo."
+  },
+  {
+   "keyword": "training certificate format",
+   "slug": "training-certificate-format",
+   "category": "certificates",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Certificate for completing a training programme with dates and hours. IN 720/mo."
+  },
+  {
+   "keyword": "goal setting template",
+   "slug": "goal-setting-template",
+   "category": "planners",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Goal planner with goals, steps, deadlines and progress review. US 1.9k/mo."
+  },
+  {
+   "keyword": "nurse resume template",
+   "slug": "nurse-resume-template",
+   "category": "resume",
+   "priority": 5,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for nurses with licence, clinical skills and ward experience. US 1.6k/mo."
   }
  ]
 }

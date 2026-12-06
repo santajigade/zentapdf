@@ -17,6 +17,15 @@
   "previews": 1,
   "built": "2026-11-10"
  },
+ "authorization-letter-format": {
+  "files": {
+   "docx": 11789,
+   "pdf": 48503
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-06"
+ },
  "bill-of-materials-template": {
   "files": {
    "xlsx": 12529,
@@ -52,6 +61,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-20"
+ },
+ "cash-book-excel": {
+  "files": {
+   "xlsx": 15274,
+   "pdf": 44784
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-06"
  },
  "cash-memo-format": {
   "files": {
@@ -613,6 +631,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-21"
+ },
+ "warning-letter-format": {
+  "files": {
+   "docx": 12313,
+   "pdf": 55609
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-06"
  },
  "wedding-planning-checklist": {
   "files": {

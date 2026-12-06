@@ -1,0 +1,282 @@
+{
+  "slug": "warning-letter-format",
+  "category": "letters",
+  "name": "Warning Letter Format",
+  "h1": "Warning Letter Format to Employee (Word and PDF)",
+  "metaTitle": "Warning Letter Format to Employee: Free Word & PDF",
+  "metaDescription": "Free warning letter format for employees in Word and PDF. Record incidents and the policy broken, set expectations and a review period, with a reply section.",
+  "short": "A factual employee warning letter with an incident table, expected changes, a review period and a receipt slip.",
+  "accent": "#B23B1E",
+  "useCases": [
+    "HR"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "All industries"
+  ],
+  "date": "2026-12-06",
+  "intro": "A warning letter tells an employee in writing that a specific behaviour or performance problem has to change, and what may happen if it does not. This format keeps it factual: a table of incidents with dates and the policy each one breaks, what the company expects from now on, a review period, the employee's right to reply and an acknowledgement slip. The sample is a first written warning for late arrival and one day of absence without approval.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Add your company name, address and logo at the top, then the reference number and date.",
+    "Fill in the employee's name, ID, designation and department, and pick the warning level.",
+    "In the incident table, write each incident with its date, what happened in plain facts and the policy or rule it breaks.",
+    "Write the expected change, the review period and who to contact, and keep or change the reply deadline.",
+    "Print two copies, sign both, give one to the employee in a private meeting and keep the signed acknowledgement in their file."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "Page one has a company header, reference number and date, a strictly confidential mark, the employee's details, the warning level and a subject line. The body explains the reason for the letter, then a table lists three sample incidents with the date, what happened and the policy clause. Below it are the earlier discussion, a bulleted list of what is expected, the review period and the next step if things do not improve.",
+        "The last part covers the employee's right to reply in writing, the signature of the issuing manager and an acknowledgement slip for the employee to sign. The sample fits on one A4 page. A longer letter will run onto a second page."
+      ]
+    },
+    {
+      "h": "Warning letter or show cause notice",
+      "p": [
+        "A show cause notice asks the employee to explain an incident by a set date before any decision is made. A warning letter usually comes after that explanation, or for a minor lapse, and formally cautions the employee. Many companies move from a spoken warning to a written warning and then a final written warning before more serious action, but the steps vary by company and by how serious the problem is."
+      ]
+    },
+    {
+      "h": "Follow your own rules and local law",
+      "p": [
+        "Base the letter on your company's policy, the employment contract and, where they apply, your standing orders. Give the employee a fair chance to explain. Labour laws, notice requirements and disciplinary procedures differ by country and, in India, by state and type of establishment, so check them and take legal advice for serious misconduct. Harassment complaints follow their own process, such as the POSH Act and the Internal Committee in India."
+      ]
+    }
+  ],
+  "tips": [
+    "Write facts, dates and times, not opinions about the person.",
+    "Name the exact policy or clause each incident breaks.",
+    "Hand the letter over privately and keep proof that it was received.",
+    "Note the review end date in your calendar and meet the employee again then."
+  ],
+  "faqs": [
+    {
+      "q": "Does the employee have to sign the letter?",
+      "a": "The slip asks the employee to confirm they received it. Signing it does not mean they agree. If they refuse to sign, note the date and a witness, or send it by email and keep the delivery record."
+    },
+    {
+      "q": "How many warnings come before termination?",
+      "a": "There is no single rule. It depends on your policy, the contract, the law where you are and how serious the problem is. Check these before deciding."
+    },
+    {
+      "q": "Can the employee reply?",
+      "a": "Yes. The letter gives a set number of days to reply in writing. Keep any reply in the employee's file with the letter."
+    },
+    {
+      "q": "Can I use it for poor performance?",
+      "a": "Yes. Replace the incidents with the targets that were missed, the dates and the agreed standard, and list the support you will give during the review period."
+    },
+    {
+      "q": "Can I edit it in Google Docs?",
+      "a": "Yes. Upload the Word file to Google Drive and open it with Google Docs. The tables and layout stay the same."
+    }
+  ],
+  "related": [
+    "appointment-letter-format",
+    "relieving-letter-format",
+    "leave-application-form"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "compress-pdf",
+    "edit-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 12
+    },
+    "size": 9.5,
+    "font": "Tahoma",
+    "headFont": "Constantia",
+    "titleSize": 18,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.4,
+          1
+        ],
+        "after": 6,
+        "left": [
+          "# [Company Name Pvt Ltd]",
+          "~ [Office address, City, PIN code]"
+        ],
+        "right": [
+          "[Phone]",
+          "[hr@company.com]"
+        ]
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 4,
+        "left": [
+          "**Ref. no.:** [HR/WL/2026/007]   |   **Strictly confidential**"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.36,
+        "rowHeight": 6.2,
+        "after": 5,
+        "items": [
+          [
+            "To",
+            "[Employee Full Name]"
+          ],
+          [
+            "Employee ID",
+            "[EMP-2231]"
+          ],
+          [
+            "Designation",
+            "[Customer Support Executive]"
+          ],
+          [
+            "Department",
+            "[Operations]"
+          ],
+          [
+            "Warning level",
+            "[First written warning]"
+          ],
+          [
+            "Reporting manager",
+            "[Manager Name]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Written warning for late arrival and absence without approval**",
+        "color": "#B23B1E",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Dear [Employee First Name],",
+        "after": 4
+      },
+      {
+        "type": "p",
+        "text": "This letter is a formal warning about your attendance. The incidents below are taken from the attendance records and were discussed with you before this letter.",
+        "line": 1.15,
+        "after": 5
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 6,
+        "after": 5,
+        "columns": [
+          {
+            "h": "Date",
+            "w": 0.8
+          },
+          {
+            "h": "What happened",
+            "w": 2.6
+          },
+          {
+            "h": "Policy or rule",
+            "w": 1.5
+          }
+        ],
+        "rows": [
+          [
+            "[04 Nov 2026]",
+            "Arrived at [10:25 am] for a [9:30 am] shift, without informing the manager",
+            "[HR Policy 3.2: Working hours]"
+          ],
+          [
+            "[18 Nov 2026]",
+            "Arrived at [10:40 am] for a [9:30 am] shift",
+            "[HR Policy 3.2: Working hours]"
+          ],
+          [
+            "[27 Nov 2026]",
+            "Absent for the full day without approved leave",
+            "[HR Policy 4.1: Leave approval]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Earlier discussion:** [Your manager spoke to you about late arrival on 05 Nov 2026 and reminded you of the shift timings.]",
+        "line": 1.15,
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "**What we expect from now on:**",
+        "after": 2
+      },
+      {
+        "type": "bullets",
+        "gap": 2,
+        "items": [
+          "Be at your desk by the start of your shift every working day.",
+          "Inform your manager before the shift starts if you will be late for any reason.",
+          "Apply for leave in advance through [the HR portal], except in an emergency."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Review period:** Your attendance will be reviewed from [DD Month YYYY] to [DD Month YYYY]. If the problem continues, the company may take further action under its policy, which can include a final written warning or other disciplinary action.",
+        "line": 1.15,
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "**Your right to reply:** If you disagree with any part of this letter, you may reply in writing to [HR Name] within [7] days of receiving it. Your reply will be kept with this letter in your file.",
+        "line": 1.15,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "For **[Company Name Pvt Ltd]**",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 16,
+        "items": [
+          "**[Manager or HR Name]**\n[Designation]",
+          "Company seal"
+        ],
+        "after": 4
+      },
+      {
+        "type": "box",
+        "title": "Acknowledgement of receipt",
+        "lines": [
+          "I have received a copy of this letter. Signing it confirms receipt only and does not mean I agree with its contents."
+        ],
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 12,
+        "items": [
+          "Employee signature",
+          "Date"
+        ],
+        "after": 0
+      }
+    ]
+  }
+}
