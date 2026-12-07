@@ -1,0 +1,356 @@
+{
+  "slug": "complaint-letter-format",
+  "category": "letters",
+  "name": "Complaint Letter Format",
+  "h1": "Complaint Letter Format to a Company (Word and PDF)",
+  "metaTitle": "Complaint Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free complaint letter format in Word and PDF. State the problem, the remedy you want and a reply date, with an enclosures list and a follow-up log page.",
+  "short": "Formal complaint letter with a summary box, clear request and reply deadline, plus a page to log every follow-up.",
+  "accent": "#8C2F6B",
+  "useCases": [
+    "Personal"
+  ],
+  "industries": [
+    "Personal",
+    "All industries"
+  ],
+  "date": "2026-12-07",
+  "intro": "This complaint letter format helps you put a problem with a product or service in writing, in a calm and clear way. Page one is the letter, with a summary box for your order details, the steps you already took, what you want the company to do and a date to reply by. Page two is a log where you note every call, email and visit while you wait.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the grey placeholders at the top with your name, address, phone, email and the date.",
+    "Address the letter to the customer care head or the grievance officer of the company, if you know the name.",
+    "Fill in the summary box with the product or service, order or invoice number, purchase date, amount paid and any earlier complaint number.",
+    "Describe what went wrong and what you already did to fix it, using dates and facts only.",
+    "Say exactly what you want, such as a replacement or a refund, and give a date to reply by.",
+    "Tick the documents you are enclosing, sign the letter, keep a copy and send it by email or registered post."
+  ],
+  "guide": [
+    {
+      "h": "What the file contains",
+      "p": [
+        "Page one is a one-page letter with your details at the top, the company's address, a subject line, a summary box with six details of your purchase, three short paragraphs for the problem, what you tried and your request, a reply deadline, an enclosures checklist and a signature space. The sample is a complaint about a washing machine that still fails after a technician visit.",
+        "Page two is a follow-up log with columns for date, how you contacted the company, the person or ticket number, what they said and the next follow-up date. It also has a short box on where to escalate if the company does not reply."
+      ]
+    },
+    {
+      "h": "What makes a complaint letter work",
+      "p": [
+        "Keep it short and factual. Give the details the company needs to find your order, explain the problem with dates, and say what you have already tried. Then state one clear remedy, such as a repair, replacement or refund, and a reasonable date to reply by.",
+        "Stay polite even if you are angry. Send copies of your bill, warranty card, photos and earlier emails, and keep the originals. Keep a copy of the letter and proof that you sent it, such as the email or the postal receipt."
+      ]
+    },
+    {
+      "h": "If the company does not reply in India",
+      "p": [
+        "You can register a complaint with the National Consumer Helpline by calling 1915 or 1800-11-4000, by WhatsApp or SMS to 8800001915, or on consumerhelpline.gov.in. It is a step before going to court, and the company is asked to respond. If the matter is still not resolved, you can approach the consumer commission. Banks, insurers and telecom companies may have their own grievance or ombudsman process, so check their official websites.",
+        "Outside India, contact your local consumer protection agency. Rules and time limits differ, so check the official sources for your country."
+      ]
+    }
+  ],
+  "tips": [
+    "Send the letter to the company's grievance officer or customer care email listed on its website or bill.",
+    "Quote your ticket or complaint number in the subject line of every email.",
+    "Give a clear reply date, such as 14 days from the date of the letter.",
+    "Write down every call in the follow-up log on the same day, while you still remember the details."
+  ],
+  "faqs": [
+    {
+      "q": "What should a complaint letter include?",
+      "a": "Your name and contact details, the date, the company's address, a clear subject line, your order or invoice details, what went wrong, what you already tried, what you want the company to do, a date to reply by and a list of the documents you are enclosing."
+    },
+    {
+      "q": "Should I send it by email or post?",
+      "a": "Either works. Email is quick and gives you a dated record. Registered post or courier with proof of delivery is useful when the company does not answer emails. Keep proof of whichever you use."
+    },
+    {
+      "q": "How long should I wait for a reply?",
+      "a": "Give a fixed date in the letter. Many people allow about two weeks. If the company does not reply by then, follow up once and then consider the National Consumer Helpline or your local consumer agency."
+    },
+    {
+      "q": "Can I use this format for a complaint to a government office or society?",
+      "a": "Yes. Change the summary box to the details that fit, such as your application number or flat number, and address it to the officer in charge. Keep the same order: facts, what you tried, what you want and by when."
+    },
+    {
+      "q": "Can I fill it in on my phone?",
+      "a": "Yes. Open the Word file in the Google Docs or Microsoft Word app, replace the placeholders and share it as a PDF."
+    }
+  ],
+  "related": [
+    "business-letter-format",
+    "authorization-letter-format",
+    "noc-letter-format"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 16
+    },
+    "size": 9.5,
+    "font": "Verdana",
+    "headFont": "Georgia",
+    "titleSize": 17,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.3,
+          1
+        ],
+        "after": 8,
+        "left": [
+          "# [Your Full Name]",
+          "~ [House no., Street, Area, City, State, PIN code]"
+        ],
+        "right": [
+          "[Mobile number]",
+          "[your.email@example.com]",
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To,",
+        "after": 1
+      },
+      {
+        "type": "p",
+        "text": "**[The Customer Care Head / Grievance Officer]**",
+        "after": 1
+      },
+      {
+        "type": "p",
+        "text": "[Company Name]",
+        "after": 1
+      },
+      {
+        "type": "p",
+        "text": "[Company address, City, PIN code]",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Complaint about faulty washing machine, order no. [OD123456789]**",
+        "color": "#8C2F6B",
+        "after": 6
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.4,
+        "after": 7,
+        "items": [
+          [
+            "Product or service",
+            "[Front-load washing machine, 7 kg]"
+          ],
+          [
+            "Model / serial no.",
+            "[Model XY-70 / SN 00000000]"
+          ],
+          [
+            "Order or invoice no.",
+            "[OD123456789]"
+          ],
+          [
+            "Date of purchase",
+            "[12 Oct 2026]"
+          ],
+          [
+            "Amount paid",
+            "[Rs 32,490]"
+          ],
+          [
+            "Earlier complaint no.",
+            "[Ticket 4587123]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dear Sir or Madam,",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I bought the product above from [your store / website] on [12 Oct 2026]. Since [02 Nov 2026], the machine stops in the middle of every wash and shows error code [E21]. [Describe the problem in one or two plain sentences.]",
+        "line": 1.2,
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I reported this to your customer care on [04 Nov 2026] and was given ticket no. [4587123]. A technician visited on [09 Nov 2026] but the fault came back the next day. I followed up by phone on [16 Nov 2026] and by email on [23 Nov 2026], and I have not received a solution.",
+        "line": 1.2,
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "**To resolve this, I request you to:**",
+        "after": 2
+      },
+      {
+        "type": "bullets",
+        "numbered": true,
+        "gap": 2,
+        "items": [
+          "Replace the machine with a new unit of the same model, or",
+          "Refund the full amount of [Rs 32,490] to my original payment method."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Please reply within **[14] days** of this letter, that is by **[DD Month YYYY]**. If I do not hear from you by then, I will register a complaint with the National Consumer Helpline and may take the matter further.",
+        "line": 1.2,
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I have enclosed copies of the documents ticked below and have kept the originals.",
+        "after": 3
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Enclosures",
+            "fill": true,
+            "lines": [
+              "☐ Invoice or bill",
+              "☐ Warranty card",
+              "☐ Photos of the error"
+            ]
+          },
+          {
+            "title": " ",
+            "fill": true,
+            "lines": [
+              "☐ Service visit report",
+              "☐ Payment proof",
+              "☐ Earlier emails"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Yours faithfully,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 14,
+        "align": "left",
+        "items": [
+          "**[Your Full Name]**\nSignature"
+        ],
+        "after": 0
+      },
+      {
+        "type": "heading",
+        "text": "Complaint follow-up log",
+        "pagebreak": true
+      },
+      {
+        "type": "p",
+        "text": "Keep this page for yourself. Note every call, email and visit on the day it happens, so you have a clear record if you need to take the complaint further.",
+        "muted": true,
+        "line": 1.15,
+        "after": 6
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.4,
+        "after": 6,
+        "items": [
+          [
+            "Company",
+            "[Company Name]"
+          ],
+          [
+            "Ticket no.",
+            "[4587123]"
+          ],
+          [
+            "Letter sent on",
+            "[DD Month YYYY]"
+          ],
+          [
+            "Sent by",
+            "[Email / registered post no.]"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 9,
+        "after": 7,
+        "columns": [
+          {
+            "h": "Date",
+            "w": 0.8
+          },
+          {
+            "h": "How",
+            "w": 0.8
+          },
+          {
+            "h": "Person or ticket no.",
+            "w": 1.2
+          },
+          {
+            "h": "What they said or promised",
+            "w": 2.4
+          },
+          {
+            "h": "Next follow-up",
+            "w": 0.9
+          }
+        ],
+        "rows": [
+          [
+            "[04 Nov]",
+            "Phone",
+            "Ticket 4587123",
+            "Technician visit booked",
+            "[09 Nov]"
+          ],
+          [
+            "[09 Nov]",
+            "Visit",
+            "[Technician name]",
+            "Reset the machine, said it is fixed",
+            "[16 Nov]"
+          ],
+          [
+            "[16 Nov]",
+            "Phone",
+            "[Agent name]",
+            "Escalated to service centre",
+            "[23 Nov]"
+          ]
+        ],
+        "blank": 11
+      },
+      {
+        "type": "box",
+        "title": "If there is no reply by your deadline (India)",
+        "lines": [
+          "National Consumer Helpline: call 1915 or 1800-11-4000, WhatsApp or SMS 8800001915, or file online at consumerhelpline.gov.in. Note the docket number you get.",
+          "If the matter is still not resolved, you can approach the consumer commission. Banks, insurers and telecom companies may have their own grievance or ombudsman process. Check the official websites for current rules."
+        ]
+      }
+    ]
+  }
+}

@@ -125,6 +125,15 @@
   "previews": 1,
   "built": "2026-11-24"
  },
+ "complaint-letter-format": {
+  "files": {
+   "docx": 13482,
+   "pdf": 116239
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-07"
+ },
  "cover-letter-template": {
   "files": {
    "docx": 11294,
@@ -234,6 +243,15 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-11-10"
+ },
+ "fee-receipt-format": {
+  "files": {
+   "xlsx": 14285,
+   "pdf": 49217
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-07"
  },
  "freelance-invoice-template": {
   "files": {
@@ -454,6 +472,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-15"
+ },
+ "project-tracker-excel": {
+  "files": {
+   "xlsx": 16773,
+   "pdf": 98105
+  },
+  "pages": 3,
+  "previews": 3,
+  "built": "2026-12-07"
  },
  "purchase-order-template": {
   "files": {

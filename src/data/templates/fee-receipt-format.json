@@ -1,0 +1,1341 @@
+{
+  "slug": "fee-receipt-format",
+  "category": "invoice",
+  "name": "Fee Receipt Format",
+  "h1": "Fee Receipt Format for School and Coaching (Excel and PDF)",
+  "metaTitle": "Fee Receipt Format: Free School Fee Receipt in Excel",
+  "metaDescription": "Free fee receipt format in Excel and PDF for schools, tuition and coaching classes. Fee heads, concession and balance, an office copy and a fee register.",
+  "short": "School or coaching fee receipt with fee heads and balance, a parent and office copy on one page, plus a fee register.",
+  "accent": "#0E7490",
+  "useCases": [
+    "Billing"
+  ],
+  "industries": [
+    "Schools",
+    "Small business",
+    "Services"
+  ],
+  "date": "2026-12-07",
+  "intro": "This fee receipt format is for schools, tuition classes and coaching institutes that collect fees by term, month or quarter. You fill in the parent copy once, with each fee head on its own line, and the office copy below it fills in by itself. A second sheet keeps a fee collection register with totals by payment mode.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Type your school or institute name, address, phone and email at the top of the Receipt sheet.",
+    "Enter the receipt number, date, student name, admission number, class, parent name, fee period and academic year.",
+    "List each fee head with the amount due, any concession and the amount paid now. The balance for each line works out by itself.",
+    "Pick the payment mode, add the UPI or cheque reference and write the amount in words.",
+    "Print the page, sign and stamp both copies, cut along the line and give the top half to the parent.",
+    "Add one row to the Fee Register sheet for every receipt, so the totals stay up to date."
+  ],
+  "guide": [
+    {
+      "h": "What the file contains",
+      "p": [
+        "The Receipt sheet prints on one A4 page. The top half is the parent copy, with white cells for you to fill. The bottom half is the office copy, made only of formulas, so both copies always match. Each copy has eight fee head lines with fee due, concession, paid now and balance, a totals row, payment mode, amount in words and a signature line.",
+        "The Fee Register sheet has room for 40 receipts. You enter the tuition part and other fees for each receipt, and it adds the total paid, counts the receipts and shows how much came in by UPI, cash, cheque, bank transfer, card and demand draft. The sample is a Class 6 term fee with a sibling concession and part of the transport fee still due."
+      ]
+    },
+    {
+      "h": "Why fee heads are listed separately",
+      "p": [
+        "Parents often ask what each part of a payment was for, and a split receipt answers that without a phone call. It also makes part payments clear, because the balance shows line by line.",
+        "Many parents in India also ask for the tuition fee to be shown on its own, because some income tax claims allow only the tuition part of school fees. The template shows the tuition fee in each receipt as a separate figure. Tax rules change, so parents should check the current rules or ask a tax adviser."
+      ]
+    },
+    {
+      "h": "GST and fee receipts",
+      "p": [
+        "School education up to Class 12 at a recognised school is generally exempt from GST, while private coaching classes are usually taxable. This template has no GST columns. If your institute charges GST, you need a proper tax invoice with your GSTIN and the tax split, so check the rules with your tax adviser before you use a plain fee receipt."
+      ]
+    }
+  ],
+  "tips": [
+    "Use one receipt number series for the whole year, such as FR-2026-0001, and never reuse a number.",
+    "Write the fee period on every receipt so a parent can see which term or month is paid.",
+    "For cheque payments, note the cheque number and bank, and mark the receipt as subject to clearance.",
+    "Keep the signed office copies in date order with the Fee Register printout."
+  ],
+  "faqs": [
+    {
+      "q": "What should a fee receipt include?",
+      "a": "The school or institute name and address, a receipt number, the date, the student name, class and admission number, the fee period, each fee head with its amount, the total paid, the payment mode and reference, the balance if any, and a signature or stamp. This template has spaces for all of these."
+    },
+    {
+      "q": "Can I use it for a coaching or tuition class?",
+      "a": "Yes. Change the fee heads to suit, such as course fee, study material and test series, and use the batch name in place of class. Coaching fees are often taxable under GST, so check whether you need a tax invoice instead."
+    },
+    {
+      "q": "How does the office copy fill in?",
+      "a": "Every cell in the bottom half is a formula that reads the matching cell in the top half. Fill in the parent copy only, and the office copy matches it when you print."
+    },
+    {
+      "q": "How do I record a part payment?",
+      "a": "Enter the full amount due on the fee line and only what the parent paid now in the Paid now column. The balance column shows what is left, and the receipt says whether a balance is still due for the period."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload the Excel file to Google Drive and open it with Google Sheets. The formulas and the payment mode drop-down work there too."
+    }
+  ],
+  "related": [
+    "payment-receipt-template",
+    "rent-receipt-template",
+    "cash-book-excel"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Constantia",
+    "sheets": [
+      {
+        "name": "Receipt",
+        "cols": [
+          5,
+          30,
+          15,
+          15,
+          15,
+          17
+        ],
+        "tab": "#0E7490",
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:F57",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              30
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "[School or Institute Name]",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:F2",
+            "v": "[Address, City, PIN]   |   [Phone]   |   [Email]   |   Affiliation no. [if any]",
+            "s": "sub"
+          },
+          {
+            "height": [
+              3,
+              22
+            ]
+          },
+          {
+            "c": "A3",
+            "m": "A3:C3",
+            "v": "FEE RECEIPT",
+            "s": "band"
+          },
+          {
+            "c": "D3",
+            "m": "D3:F3",
+            "v": "Parent copy",
+            "s": "band",
+            "align": "right"
+          },
+          {
+            "c": "B5",
+            "v": "Receipt no.",
+            "s": "label"
+          },
+          {
+            "c": "C5",
+            "v": "FR-2026-0318",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "D5",
+            "v": "Receipt date",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E5",
+            "v": "2026-12-07",
+            "s": "input",
+            "fmt": "date",
+            "align": "center",
+            "m": "E5:F5"
+          },
+          {
+            "c": "B6",
+            "v": "Student name",
+            "s": "label"
+          },
+          {
+            "c": "C6",
+            "v": "Aarav Kulkarni",
+            "s": "input",
+            "m": "C6:D6"
+          },
+          {
+            "c": "E6",
+            "v": "Admission no.",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F6",
+            "v": "ADM-4512",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B7",
+            "v": "Parent or guardian",
+            "s": "label"
+          },
+          {
+            "c": "C7",
+            "v": "Sneha Kulkarni",
+            "s": "input",
+            "m": "C7:D7"
+          },
+          {
+            "c": "E7",
+            "v": "Class / section",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F7",
+            "v": "6 B",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B8",
+            "v": "Fee period",
+            "s": "label"
+          },
+          {
+            "c": "C8",
+            "v": "Oct to Dec 2026 (Term 2)",
+            "s": "input",
+            "m": "C8:D8"
+          },
+          {
+            "c": "E8",
+            "v": "Academic year",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F8",
+            "v": "2026-27",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "height": [
+              10,
+              22
+            ]
+          },
+          {
+            "row": 10,
+            "from": "A",
+            "v": [
+              "#",
+              "Fee head",
+              "Fee due",
+              "Concession",
+              "Paid now",
+              "Balance"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              11,
+              18
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-10)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "F": {
+                "v": "=IF(AND(C{r}=\"\",D{r}=\"\",E{r}=\"\"),\"\",N(C{r})-N(D{r})-N(E{r}))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Tuition fee",
+                18000,
+                1800,
+                16200
+              ],
+              [
+                "Term charges",
+                3500,
+                0,
+                3500
+              ],
+              [
+                "Examination fee",
+                1200,
+                0,
+                1200
+              ],
+              [
+                "Computer and lab fee",
+                1500,
+                0,
+                1500
+              ],
+              [
+                "Transport fee",
+                6000,
+                0,
+                3000
+              ],
+              [
+                "Late fee",
+                null,
+                null,
+                null
+              ]
+            ],
+            "at": "B11"
+          },
+          {
+            "cf": "F11:F18",
+            "rule": "neg"
+          },
+          {
+            "height": [
+              19,
+              22
+            ]
+          },
+          {
+            "c": "A19",
+            "m": "A19:B19",
+            "v": "Total",
+            "s": "total",
+            "align": "right"
+          },
+          {
+            "c": "C19",
+            "v": "=SUM(C11:C18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D19",
+            "v": "=SUM(D11:D18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "E19",
+            "v": "=SUM(E11:E18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F19",
+            "v": "=SUM(F11:F18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "B21",
+            "v": "Payment mode",
+            "s": "label"
+          },
+          {
+            "c": "C21",
+            "v": "UPI",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "D21",
+            "v": "Reference",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E21",
+            "v": "[Transaction ID]",
+            "s": "input",
+            "m": "E21:F21"
+          },
+          {
+            "c": "B22",
+            "v": "Amount in words",
+            "s": "label"
+          },
+          {
+            "c": "C22",
+            "v": "Twenty five thousand four hundred rupees only",
+            "s": "input",
+            "m": "C22:F22"
+          },
+          {
+            "c": "B23",
+            "v": "Tuition fee in this receipt",
+            "s": "label"
+          },
+          {
+            "c": "C23",
+            "v": "=SUMIF(B11:B18,\"Tuition*\",E11:E18)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D23",
+            "m": "D23:F23",
+            "v": "=IF(N(F19)>0,\"Balance still due for this period\",\"No balance due for this period\")",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "list": "C21",
+            "items": [
+              "UPI",
+              "Cash",
+              "Cheque",
+              "Bank transfer",
+              "Card",
+              "Demand draft"
+            ]
+          },
+          {
+            "height": [
+              25,
+              26
+            ]
+          },
+          {
+            "c": "B25",
+            "m": "B25:D27",
+            "v": "Valid only with signature and stamp. [Add your refund or late fee rule here.]",
+            "s": "note"
+          },
+          {
+            "c": "E26",
+            "m": "E26:F26",
+            "v": "______________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "E27",
+            "m": "E27:F27",
+            "v": "Cashier: sign and stamp",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "A29",
+            "m": "A29:F29",
+            "v": "- - - - - - - - - - - - - - - - - - - -   cut here   - - - - - - - - - - - - - - - - - - - -",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "height": [
+              31,
+              30
+            ]
+          },
+          {
+            "c": "A31",
+            "m": "A31:F31",
+            "v": "=A1",
+            "s": "title"
+          },
+          {
+            "c": "A32",
+            "m": "A32:F32",
+            "v": "=A2",
+            "s": "sub"
+          },
+          {
+            "height": [
+              33,
+              22
+            ]
+          },
+          {
+            "c": "A33",
+            "m": "A33:C33",
+            "v": "FEE RECEIPT",
+            "s": "band"
+          },
+          {
+            "c": "D33",
+            "m": "D33:F33",
+            "v": "Office copy",
+            "s": "band",
+            "align": "right"
+          },
+          {
+            "c": "B35",
+            "v": "Receipt no.",
+            "s": "label"
+          },
+          {
+            "c": "C35",
+            "v": "=IF(C5=\"\",\"\",C5)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "D35",
+            "v": "Receipt date",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E35",
+            "v": "=IF(E5=\"\",\"\",E5)",
+            "s": "calc",
+            "fmt": "date",
+            "align": "center",
+            "m": "E35:F35"
+          },
+          {
+            "c": "B36",
+            "v": "Student name",
+            "s": "label"
+          },
+          {
+            "c": "C36",
+            "v": "=IF(C6=\"\",\"\",C6)",
+            "s": "calc",
+            "m": "C36:D36"
+          },
+          {
+            "c": "E36",
+            "v": "Admission no.",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F36",
+            "v": "=IF(F6=\"\",\"\",F6)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B37",
+            "v": "Parent or guardian",
+            "s": "label"
+          },
+          {
+            "c": "C37",
+            "v": "=IF(C7=\"\",\"\",C7)",
+            "s": "calc",
+            "m": "C37:D37"
+          },
+          {
+            "c": "E37",
+            "v": "Class / section",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F37",
+            "v": "=IF(F7=\"\",\"\",F7)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B38",
+            "v": "Fee period",
+            "s": "label"
+          },
+          {
+            "c": "C38",
+            "v": "=IF(C8=\"\",\"\",C8)",
+            "s": "calc",
+            "m": "C38:D38"
+          },
+          {
+            "c": "E38",
+            "v": "Academic year",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F38",
+            "v": "=IF(F8=\"\",\"\",F8)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "height": [
+              40,
+              22
+            ]
+          },
+          {
+            "row": 40,
+            "from": "A",
+            "v": [
+              "#",
+              "Fee head",
+              "Fee due",
+              "Concession",
+              "Paid now",
+              "Balance"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A41",
+            "v": "=IF(B41=\"\",\"\",1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B41",
+            "v": "=IF(B11=\"\",\"\",B11)",
+            "s": "calc"
+          },
+          {
+            "c": "C41",
+            "v": "=IF(C11=\"\",\"\",C11)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D41",
+            "v": "=IF(D11=\"\",\"\",D11)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E41",
+            "v": "=IF(E11=\"\",\"\",E11)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F41",
+            "v": "=IF(F11=\"\",\"\",F11)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A42",
+            "v": "=IF(B42=\"\",\"\",2)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B42",
+            "v": "=IF(B12=\"\",\"\",B12)",
+            "s": "calc"
+          },
+          {
+            "c": "C42",
+            "v": "=IF(C12=\"\",\"\",C12)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D42",
+            "v": "=IF(D12=\"\",\"\",D12)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E42",
+            "v": "=IF(E12=\"\",\"\",E12)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F42",
+            "v": "=IF(F12=\"\",\"\",F12)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A43",
+            "v": "=IF(B43=\"\",\"\",3)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B43",
+            "v": "=IF(B13=\"\",\"\",B13)",
+            "s": "calc"
+          },
+          {
+            "c": "C43",
+            "v": "=IF(C13=\"\",\"\",C13)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D43",
+            "v": "=IF(D13=\"\",\"\",D13)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E43",
+            "v": "=IF(E13=\"\",\"\",E13)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F43",
+            "v": "=IF(F13=\"\",\"\",F13)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A44",
+            "v": "=IF(B44=\"\",\"\",4)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B44",
+            "v": "=IF(B14=\"\",\"\",B14)",
+            "s": "calc"
+          },
+          {
+            "c": "C44",
+            "v": "=IF(C14=\"\",\"\",C14)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D44",
+            "v": "=IF(D14=\"\",\"\",D14)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E44",
+            "v": "=IF(E14=\"\",\"\",E14)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F44",
+            "v": "=IF(F14=\"\",\"\",F14)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A45",
+            "v": "=IF(B45=\"\",\"\",5)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B45",
+            "v": "=IF(B15=\"\",\"\",B15)",
+            "s": "calc"
+          },
+          {
+            "c": "C45",
+            "v": "=IF(C15=\"\",\"\",C15)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D45",
+            "v": "=IF(D15=\"\",\"\",D15)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E45",
+            "v": "=IF(E15=\"\",\"\",E15)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F45",
+            "v": "=IF(F15=\"\",\"\",F15)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A46",
+            "v": "=IF(B46=\"\",\"\",6)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B46",
+            "v": "=IF(B16=\"\",\"\",B16)",
+            "s": "calc"
+          },
+          {
+            "c": "C46",
+            "v": "=IF(C16=\"\",\"\",C16)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D46",
+            "v": "=IF(D16=\"\",\"\",D16)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E46",
+            "v": "=IF(E16=\"\",\"\",E16)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F46",
+            "v": "=IF(F16=\"\",\"\",F16)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A47",
+            "v": "=IF(B47=\"\",\"\",7)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B47",
+            "v": "=IF(B17=\"\",\"\",B17)",
+            "s": "calc"
+          },
+          {
+            "c": "C47",
+            "v": "=IF(C17=\"\",\"\",C17)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D47",
+            "v": "=IF(D17=\"\",\"\",D17)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E47",
+            "v": "=IF(E17=\"\",\"\",E17)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F47",
+            "v": "=IF(F17=\"\",\"\",F17)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A48",
+            "v": "=IF(B48=\"\",\"\",8)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B48",
+            "v": "=IF(B18=\"\",\"\",B18)",
+            "s": "calc"
+          },
+          {
+            "c": "C48",
+            "v": "=IF(C18=\"\",\"\",C18)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D48",
+            "v": "=IF(D18=\"\",\"\",D18)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "E48",
+            "v": "=IF(E18=\"\",\"\",E18)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F48",
+            "v": "=IF(F18=\"\",\"\",F18)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              49,
+              22
+            ]
+          },
+          {
+            "c": "A49",
+            "m": "A49:B49",
+            "v": "Total",
+            "s": "total",
+            "align": "right"
+          },
+          {
+            "c": "C49",
+            "v": "=SUM(C41:C48)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D49",
+            "v": "=SUM(D41:D48)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "E49",
+            "v": "=SUM(E41:E48)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F49",
+            "v": "=SUM(F41:F48)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "B51",
+            "v": "Payment mode",
+            "s": "label"
+          },
+          {
+            "c": "C51",
+            "v": "=IF(C21=\"\",\"\",C21)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "D51",
+            "v": "Reference",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E51",
+            "v": "=IF(E21=\"\",\"\",E21)",
+            "s": "calc",
+            "m": "E51:F51"
+          },
+          {
+            "c": "B52",
+            "v": "Amount in words",
+            "s": "label"
+          },
+          {
+            "c": "C52",
+            "v": "=IF(C22=\"\",\"\",C22)",
+            "s": "calc",
+            "m": "C52:F52"
+          },
+          {
+            "c": "B53",
+            "v": "Tuition fee in this receipt",
+            "s": "label"
+          },
+          {
+            "c": "C53",
+            "v": "=SUMIF(B41:B48,\"Tuition*\",E41:E48)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D53",
+            "m": "D53:F53",
+            "v": "=IF(N(F49)>0,\"Balance still due for this period\",\"No balance due for this period\")",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "height": [
+              55,
+              26
+            ]
+          },
+          {
+            "c": "B55",
+            "m": "B55:D57",
+            "v": "Office copy: fills in by itself from the parent copy above. Keep it in the fee file.",
+            "s": "note"
+          },
+          {
+            "c": "E56",
+            "m": "E56:F56",
+            "v": "______________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "E57",
+            "m": "E57:F57",
+            "v": "Received by (sign)",
+            "s": "label",
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "name": "Fee Register",
+        "cols": [
+          5,
+          12,
+          14,
+          20,
+          11,
+          8,
+          14,
+          14,
+          13,
+          14,
+          15
+        ],
+        "tab": "#155E75",
+        "freeze": 5,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:K47",
+          "titles": "5:5",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:G1",
+            "v": "Fee Collection Register",
+            "s": "title"
+          },
+          {
+            "c": "H1",
+            "m": "H1:K1",
+            "v": "One row per receipt. Totals update by themselves.",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A3",
+            "m": "A3:B3",
+            "v": "Total collected",
+            "s": "label"
+          },
+          {
+            "c": "C3",
+            "m": "C3:D3",
+            "v": "=SUM(J6:J45)",
+            "s": "big",
+            "fmt": "money"
+          },
+          {
+            "c": "E3",
+            "m": "E3:F3",
+            "v": "Tuition part",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "G3",
+            "m": "G3:H3",
+            "v": "=SUM(H6:H45)",
+            "s": "big",
+            "fmt": "money"
+          },
+          {
+            "c": "I3",
+            "v": "Receipts",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "J3",
+            "v": "=COUNT(J6:J45)",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "height": [
+              3,
+              28
+            ]
+          },
+          {
+            "height": [
+              5,
+              24
+            ]
+          },
+          {
+            "row": 5,
+            "from": "A",
+            "v": [
+              "#",
+              "Date",
+              "Receipt no.",
+              "Student name",
+              "Adm. no.",
+              "Class",
+              "Fee period",
+              "Tuition",
+              "Other fees",
+              "Total paid",
+              "Mode"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              6,
+              45
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(D{r}=\"\",\"\",ROW()-5)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "fmt": "date",
+                "align": "center"
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "input"
+              },
+              "E": {
+                "s": "input",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "align": "center"
+              },
+              "G": {
+                "s": "input"
+              },
+              "H": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "I": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "J": {
+                "v": "=IF(AND(H{r}=\"\",I{r}=\"\"),\"\",N(H{r})+N(I{r}))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "K": {
+                "s": "input",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "list": "K6:K45",
+            "items": [
+              "UPI",
+              "Cash",
+              "Cheque",
+              "Bank transfer",
+              "Card",
+              "Demand draft"
+            ]
+          },
+          {
+            "data": [
+              [
+                "2026-12-01",
+                "FR-2026-0311",
+                "Ishita Rao",
+                "ADM-4380",
+                "4 A",
+                "Term 2",
+                14500,
+                5200,
+                null,
+                "UPI"
+              ],
+              [
+                "2026-12-01",
+                "FR-2026-0312",
+                "Kabir Shaikh",
+                "ADM-4417",
+                "7 C",
+                "Term 2",
+                19000,
+                4800,
+                null,
+                "Bank transfer"
+              ],
+              [
+                "2026-12-02",
+                "FR-2026-0313",
+                "Diya Menon",
+                "ADM-4466",
+                "2 B",
+                "Term 2",
+                12000,
+                3600,
+                null,
+                "Cash"
+              ],
+              [
+                "2026-12-03",
+                "FR-2026-0314",
+                "Rehan Patel",
+                "ADM-4209",
+                "9 A",
+                "Term 2",
+                21000,
+                7700,
+                null,
+                "Cheque"
+              ],
+              [
+                "2026-12-04",
+                "FR-2026-0315",
+                "Ananya Iyer",
+                "ADM-4521",
+                "6 B",
+                "Transport Q3",
+                null,
+                6000,
+                null,
+                "UPI"
+              ],
+              [
+                "2026-12-05",
+                "FR-2026-0316",
+                "Vihaan Joshi",
+                "ADM-4302",
+                "8 B",
+                "Term 2",
+                20000,
+                4700,
+                null,
+                "UPI"
+              ],
+              [
+                "2026-12-05",
+                "FR-2026-0317",
+                "Meher Gill",
+                "ADM-4488",
+                "5 A",
+                "Exam fee",
+                null,
+                1200,
+                null,
+                "Cash"
+              ],
+              [
+                "2026-12-07",
+                "FR-2026-0318",
+                "Aarav Kulkarni",
+                "ADM-4512",
+                "6 B",
+                "Term 2",
+                16200,
+                9200,
+                null,
+                "UPI"
+              ]
+            ],
+            "at": "B6"
+          },
+          {
+            "height": [
+              46,
+              22
+            ]
+          },
+          {
+            "c": "A46",
+            "m": "A46:G46",
+            "v": "Total",
+            "s": "total",
+            "align": "right"
+          },
+          {
+            "c": "H46",
+            "v": "=SUM(H6:H45)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "I46",
+            "v": "=SUM(I6:I45)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "J46",
+            "v": "=SUM(J6:J45)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "K46",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "A47",
+            "m": "A47:K47",
+            "v": "=\"By mode: UPI \"&TEXT(SUMIF(K6:K45,\"UPI\",J6:J45),\"#,##0\")&\"  |  Cash \"&TEXT(SUMIF(K6:K45,\"Cash\",J6:J45),\"#,##0\")&\"  |  Cheque \"&TEXT(SUMIF(K6:K45,\"Cheque\",J6:J45),\"#,##0\")&\"  |  Bank transfer \"&TEXT(SUMIF(K6:K45,\"Bank transfer\",J6:J45),\"#,##0\")&\"  |  Card \"&TEXT(SUMIF(K6:K45,\"Card\",J6:J45),\"#,##0\")&\"  |  DD \"&TEXT(SUMIF(K6:K45,\"Demand draft\",J6:J45),\"#,##0\")",
+            "s": "note"
+          }
+        ]
+      }
+    ]
+  }
+}

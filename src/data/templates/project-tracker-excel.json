@@ -1,0 +1,1668 @@
+{
+  "slug": "project-tracker-excel",
+  "category": "excel",
+  "name": "Project Tracker Excel Template",
+  "h1": "Project Tracker Template in Excel (Tasks, Status and Due Dates)",
+  "metaTitle": "Project Tracker Excel Template: Free Task Tracker",
+  "metaDescription": "Free project tracker template in Excel. Track tasks by owner, priority and status, flag overdue work automatically and see a summary by owner. No macros.",
+  "short": "Task tracker with owners, priority, status drop-downs, overdue and due soon flags, and a summary by owner and status.",
+  "accent": "#3F4E7A",
+  "maxPages": 3,
+  "useCases": [
+    "Planning",
+    "Tracking"
+  ],
+  "industries": [
+    "Small business",
+    "Startups",
+    "Professionals",
+    "Corporate"
+  ],
+  "date": "2026-12-07",
+  "intro": "This project tracker keeps every task of a project in one Excel sheet, with who owns it, how urgent it is, its status and its due date. It flags overdue tasks and tasks due within seven days by itself, and a Summary sheet counts tasks by status, by priority and by owner. If you need a timeline with bars, use our Gantt chart template instead.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "On the Lists sheet, type the names of the people on your team. They appear in the Owner drop-down.",
+    "On the Tracker sheet, add your project name, team and project lead at the top.",
+    "Type each task on its own row and pick an owner, a priority and a status from the drop-downs.",
+    "Enter the start date and due date. Days left and Flag fill in by themselves.",
+    "Update the status and % done as work moves on, and enter the Done on date when a task is finished.",
+    "Open the Summary sheet in your team meeting to see open and overdue tasks for each person."
+  ],
+  "guide": [
+    {
+      "h": "What the file contains",
+      "p": [
+        "The Tracker sheet holds up to 35 tasks with columns for task, owner, priority, status, start date, due date, done on date, percent done, days left, flag and notes. Five boxes at the top show overall progress, open tasks, overdue tasks, tasks due in the next seven days and finished tasks. It prints on one landscape A4 page.",
+        "The Summary sheet has three small tables: tasks by status with a share bar, open and overdue tasks by priority, and tasks, done, open, overdue and average progress for each owner. The Lists sheet holds the status values, priorities and up to 12 team member names. The sample is a small company moving to a new office."
+      ]
+    },
+    {
+      "h": "How the flags work",
+      "p": [
+        "The Flag column compares each due date with today's date. A task that is not done and past its due date shows **Overdue** in red. A task due within seven days shows **Due soon** in amber, and anything later shows **On track**. A task with no due date shows **No due date**, so it does not get forgotten.",
+        "When you set the status to Done, the row turns grey and the flag shows **Done**, or **Done late** if the Done on date is after the due date. Cancelled tasks are greyed out and left out of overall progress. Because the flags use today's date, they change each day you open the file."
+      ]
+    },
+    {
+      "h": "Project tracker or Gantt chart?",
+      "p": [
+        "A Gantt chart is best when you need to see how tasks overlap on a calendar. A project tracker is better for the day to day question of who is doing what and what is late. Many teams use a tracker for weekly check-ins and a Gantt chart for the overall plan."
+      ]
+    }
+  ],
+  "tips": [
+    "Write each task as an action, such as Book packers, so it is clear when it is finished.",
+    "Give every task one owner. Use All only for things the whole team does together.",
+    "Sort or filter by the Flag column before a meeting to talk about overdue work first.",
+    "Keep notes short and put the reason a task is waiting in the Notes column."
+  ],
+  "faqs": [
+    {
+      "q": "What should a project tracker include?",
+      "a": "At least the task, the person responsible, the due date and the status. Most teams also add priority, a start date, percent done and notes. This template has all of these, plus automatic overdue and due soon flags."
+    },
+    {
+      "q": "How do I add more team members?",
+      "a": "Type their names in the Team members column on the Lists sheet. There is room for 12 names. They then appear in the Owner drop-down and on the Summary sheet."
+    },
+    {
+      "q": "Can I add more than 35 tasks?",
+      "a": "Yes. Insert new rows inside the task table, above the last row, and copy the formulas in the #, Days left and Flag columns down into them. Then widen the ranges on the Summary sheet if needed."
+    },
+    {
+      "q": "Why did a task change to Overdue on its own?",
+      "a": "The flag uses today's date. Once the due date has passed and the status is not Done or Cancelled, the task shows as Overdue. Update the status or move the due date if the plan changed."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload the file to Google Drive and open it with Google Sheets. The drop-downs, formulas and colour rules work there too."
+    }
+  ],
+  "related": [
+    "gantt-chart-excel",
+    "to-do-list-template",
+    "meeting-minutes-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "pdf-to-excel",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Verdana",
+    "sheets": [
+      {
+        "name": "Tracker",
+        "cols": [
+          4,
+          32,
+          10,
+          9,
+          12,
+          10,
+          10,
+          10,
+          8,
+          8,
+          13,
+          24
+        ],
+        "tab": "#3F4E7A",
+        "freeze": 7,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:L42",
+          "titles": "7:7",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "PROJECT TRACKER",
+            "s": "title"
+          },
+          {
+            "c": "G1",
+            "m": "G1:L1",
+            "v": "[Project name]   |   [Team or client]   |   [Project lead]",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "height": [
+              3,
+              18
+            ]
+          },
+          {
+            "height": [
+              4,
+              30
+            ]
+          },
+          {
+            "c": "A3",
+            "m": "A3:B3",
+            "v": "Overall progress",
+            "s": "label"
+          },
+          {
+            "c": "A4",
+            "m": "A4:B4",
+            "v": "=IFERROR(SUMPRODUCT((B8:B42<>\"\")*(E8:E42<>\"Cancelled\"),I8:I42)/(COUNTA(B8:B42)-COUNTIF(E8:E42,\"Cancelled\")),0)",
+            "s": "big",
+            "fmt": "pct"
+          },
+          {
+            "c": "C3",
+            "m": "C3:D3",
+            "v": "Open tasks",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "C4",
+            "m": "C4:D4",
+            "v": "=COUNTIF(K8:K42,\"Overdue\")+COUNTIF(K8:K42,\"Due soon\")+COUNTIF(K8:K42,\"On track\")+COUNTIF(K8:K42,\"No due date\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "E3",
+            "m": "E3:F3",
+            "v": "Overdue",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "E4",
+            "m": "E4:F4",
+            "v": "=COUNTIF(K8:K42,\"Overdue\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "G3",
+            "m": "G3:H3",
+            "v": "Due in 7 days",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "G4",
+            "m": "G4:H4",
+            "v": "=COUNTIF(K8:K42,\"Due soon\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "I3",
+            "m": "I3:J3",
+            "v": "Done",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "I4",
+            "m": "I4:J4",
+            "v": "=COUNTIF(E8:E42,\"Done\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "K3",
+            "v": "Today",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "K4",
+            "v": "=TODAY()",
+            "s": "calc",
+            "fmt": "dd mmm yyyy",
+            "align": "center"
+          },
+          {
+            "c": "L3",
+            "v": "Lead",
+            "s": "label"
+          },
+          {
+            "c": "L4",
+            "v": "[Name]",
+            "s": "input"
+          },
+          {
+            "height": [
+              6,
+              20
+            ]
+          },
+          {
+            "c": "A6",
+            "m": "A6:L6",
+            "v": "Tasks: fill the white cells. Days left and Flag work out by themselves. Owner names come from the Lists sheet.",
+            "s": "band"
+          },
+          {
+            "height": [
+              7,
+              30
+            ]
+          },
+          {
+            "row": 7,
+            "from": "A",
+            "v": [
+              "#",
+              "Task",
+              "Owner",
+              "Priority",
+              "Status",
+              "Start",
+              "Due",
+              "Done on",
+              "% done",
+              "Days left",
+              "Flag",
+              "Notes"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              8,
+              42
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-7)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "fmt": "dd mmm yy",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "dd mmm yy",
+                "align": "center"
+              },
+              "H": {
+                "s": "input",
+                "fmt": "dd mmm yy",
+                "align": "center"
+              },
+              "I": {
+                "s": "input",
+                "fmt": "pct",
+                "align": "center"
+              },
+              "J": {
+                "v": "=IF(OR(B{r}=\"\",G{r}=\"\",E{r}=\"Done\",E{r}=\"Cancelled\"),\"\",G{r}-TODAY())",
+                "s": "calc",
+                "fmt": "0;[Red]-0",
+                "align": "center"
+              },
+              "K": {
+                "v": "=IF(B{r}=\"\",\"\",IF(E{r}=\"Cancelled\",\"Cancelled\",IF(E{r}=\"Done\",IF(AND(N(H{r})>0,N(G{r})>0,N(H{r})>N(G{r})),\"Done late\",\"Done\"),IF(G{r}=\"\",\"No due date\",IF(G{r}<TODAY(),\"Overdue\",IF(G{r}-TODAY()<=7,\"Due soon\",\"On track\"))))))",
+                "s": "calc",
+                "align": "center"
+              },
+              "L": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "list": "C8:C42",
+            "ref": "Lists!$B$2:$B$13"
+          },
+          {
+            "list": "D8:D42",
+            "items": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          {
+            "list": "E8:E42",
+            "items": [
+              "Not started",
+              "In progress",
+              "Waiting",
+              "Done",
+              "Cancelled"
+            ]
+          },
+          {
+            "data": [
+              [
+                "Shortlist three office spaces",
+                "Meera",
+                "High",
+                "Done",
+                "2026-11-02",
+                "2026-11-13",
+                "2026-11-12",
+                1,
+                null,
+                null,
+                "Picked Baner site"
+              ],
+              [
+                "Sign lease and pay deposit",
+                "Vikram",
+                "High",
+                "Done",
+                "2026-11-16",
+                "2026-11-20",
+                "2026-11-24",
+                1,
+                null,
+                null,
+                "Landlord delayed papers"
+              ],
+              [
+                "Get three quotes for interior work",
+                "Meera",
+                "Medium",
+                "Done",
+                "2026-11-18",
+                "2026-11-27",
+                "2026-11-26",
+                1
+              ],
+              [
+                "Order internet line and Wi-Fi",
+                "Rohan",
+                "High",
+                "Waiting",
+                "2026-12-01",
+                "2026-12-04",
+                null,
+                0.5,
+                null,
+                null,
+                "Waiting for ISP visit"
+              ],
+              [
+                "Update address with bank and GST",
+                "Vikram",
+                "Medium",
+                "In progress",
+                "2026-12-03",
+                "2026-12-11",
+                null,
+                0.3
+              ],
+              [
+                "Book packers and movers",
+                "Vikram",
+                "Medium",
+                "In progress",
+                "2026-12-02",
+                "2026-12-10",
+                null,
+                0.6
+              ],
+              [
+                "Interior and furniture work",
+                "Anil",
+                "High",
+                "In progress",
+                "2026-11-30",
+                "2026-12-24",
+                null,
+                0.4
+              ],
+              [
+                "Second site visit with landlord",
+                "Meera",
+                "Low",
+                "Cancelled",
+                "2026-11-25",
+                "2026-11-26",
+                null,
+                0
+              ],
+              [
+                "Print new letterheads and cards",
+                "Meera",
+                "Low",
+                "Not started",
+                "2026-12-21",
+                "2026-12-31",
+                null,
+                0
+              ],
+              [
+                "Move server and set up network",
+                "Rohan",
+                "High",
+                "Not started",
+                "2026-12-28",
+                "2027-01-02",
+                null,
+                0
+              ],
+              [
+                "Moving day and unpacking",
+                "All",
+                "High",
+                "Not started",
+                "2027-01-02",
+                "2027-01-03",
+                null,
+                0
+              ],
+              [
+                "Tell clients the new address",
+                "Meera",
+                "Low",
+                "Not started",
+                "2026-12-26",
+                "2027-01-05",
+                null,
+                0
+              ],
+              [
+                "Hand back old office keys",
+                "Vikram",
+                "Medium",
+                "Not started",
+                "2027-01-04",
+                "2027-01-08",
+                null,
+                0
+              ]
+            ],
+            "at": "B8"
+          },
+          {
+            "cf": "B8:I42",
+            "rule": "done",
+            "ref": "OR($E8=\"Done\",$E8=\"Cancelled\")"
+          },
+          {
+            "cf": "K8:K42",
+            "rule": "over",
+            "ref": "$K8=\"Overdue\""
+          },
+          {
+            "cf": "K8:K42",
+            "rule": "fill",
+            "ref": "$K8=\"Due soon\"",
+            "color": "#FEF3C7",
+            "text": "#92400E"
+          },
+          {
+            "cf": "K8:K42",
+            "rule": "fill",
+            "ref": "OR($K8=\"Done\",$K8=\"On track\")",
+            "color": "#DCFCE7",
+            "text": "#166534"
+          },
+          {
+            "cf": "K8:K42",
+            "rule": "fill",
+            "ref": "$K8=\"Done late\"",
+            "color": "#E0E7FF",
+            "text": "#3730A3"
+          },
+          {
+            "cf": "D8:D42",
+            "rule": "fill",
+            "ref": "$D8=\"High\"",
+            "color": "#FCE7F3",
+            "text": "#9D174D"
+          },
+          {
+            "cf": "I8:I42",
+            "rule": "bar"
+          },
+          {
+            "height": [
+              8,
+              19
+            ]
+          },
+          {
+            "height": [
+              9,
+              19
+            ]
+          },
+          {
+            "height": [
+              10,
+              19
+            ]
+          },
+          {
+            "height": [
+              11,
+              19
+            ]
+          },
+          {
+            "height": [
+              12,
+              19
+            ]
+          },
+          {
+            "height": [
+              13,
+              19
+            ]
+          },
+          {
+            "height": [
+              14,
+              19
+            ]
+          },
+          {
+            "height": [
+              15,
+              19
+            ]
+          },
+          {
+            "height": [
+              16,
+              19
+            ]
+          },
+          {
+            "height": [
+              17,
+              19
+            ]
+          },
+          {
+            "height": [
+              18,
+              19
+            ]
+          },
+          {
+            "height": [
+              19,
+              19
+            ]
+          },
+          {
+            "height": [
+              20,
+              19
+            ]
+          },
+          {
+            "height": [
+              21,
+              19
+            ]
+          },
+          {
+            "height": [
+              22,
+              19
+            ]
+          },
+          {
+            "height": [
+              23,
+              19
+            ]
+          },
+          {
+            "height": [
+              24,
+              19
+            ]
+          },
+          {
+            "height": [
+              25,
+              19
+            ]
+          },
+          {
+            "height": [
+              26,
+              19
+            ]
+          },
+          {
+            "height": [
+              27,
+              19
+            ]
+          },
+          {
+            "height": [
+              28,
+              19
+            ]
+          },
+          {
+            "height": [
+              29,
+              19
+            ]
+          },
+          {
+            "height": [
+              30,
+              19
+            ]
+          },
+          {
+            "height": [
+              31,
+              19
+            ]
+          },
+          {
+            "height": [
+              32,
+              19
+            ]
+          },
+          {
+            "height": [
+              33,
+              19
+            ]
+          },
+          {
+            "height": [
+              34,
+              19
+            ]
+          },
+          {
+            "height": [
+              35,
+              19
+            ]
+          },
+          {
+            "height": [
+              36,
+              19
+            ]
+          },
+          {
+            "height": [
+              37,
+              19
+            ]
+          },
+          {
+            "height": [
+              38,
+              19
+            ]
+          },
+          {
+            "height": [
+              39,
+              19
+            ]
+          },
+          {
+            "height": [
+              40,
+              19
+            ]
+          },
+          {
+            "height": [
+              41,
+              19
+            ]
+          },
+          {
+            "height": [
+              42,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Summary",
+        "cols": [
+          16,
+          9,
+          10,
+          3,
+          16,
+          9,
+          9,
+          9,
+          10,
+          12
+        ],
+        "tab": "#5B6B99",
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:J21",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Project Summary",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:J2",
+            "v": "Everything on this sheet is worked out from the Tracker sheet. Nothing to type here.",
+            "s": "sub"
+          },
+          {
+            "c": "A4",
+            "m": "A4:C4",
+            "v": "BY STATUS",
+            "s": "band"
+          },
+          {
+            "row": 5,
+            "from": "A",
+            "v": [
+              "Status",
+              "Tasks",
+              "Share"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A6",
+            "v": "Not started",
+            "s": "label"
+          },
+          {
+            "c": "B6",
+            "v": "=COUNTIF(Tracker!$E$8:$E$42,A6)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C6",
+            "v": "=IFERROR(B6/COUNTA(Tracker!$B$8:$B$42),0)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A7",
+            "v": "In progress",
+            "s": "label"
+          },
+          {
+            "c": "B7",
+            "v": "=COUNTIF(Tracker!$E$8:$E$42,A7)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C7",
+            "v": "=IFERROR(B7/COUNTA(Tracker!$B$8:$B$42),0)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A8",
+            "v": "Waiting",
+            "s": "label"
+          },
+          {
+            "c": "B8",
+            "v": "=COUNTIF(Tracker!$E$8:$E$42,A8)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C8",
+            "v": "=IFERROR(B8/COUNTA(Tracker!$B$8:$B$42),0)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A9",
+            "v": "Done",
+            "s": "label"
+          },
+          {
+            "c": "B9",
+            "v": "=COUNTIF(Tracker!$E$8:$E$42,A9)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C9",
+            "v": "=IFERROR(B9/COUNTA(Tracker!$B$8:$B$42),0)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A10",
+            "v": "Cancelled",
+            "s": "label"
+          },
+          {
+            "c": "B10",
+            "v": "=COUNTIF(Tracker!$E$8:$E$42,A10)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C10",
+            "v": "=IFERROR(B10/COUNTA(Tracker!$B$8:$B$42),0)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A11",
+            "v": "All tasks",
+            "s": "total"
+          },
+          {
+            "c": "B11",
+            "v": "=SUM(B6:B10)",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C11",
+            "v": "=SUM(C6:C10)",
+            "s": "total",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "cf": "C6:C10",
+            "rule": "bar"
+          },
+          {
+            "c": "A12",
+            "m": "A12:C13",
+            "v": "If All tasks is less than the number of tasks on the Tracker, some rows have no status. Pick one for each task.",
+            "s": "note"
+          },
+          {
+            "c": "A15",
+            "m": "A15:C15",
+            "v": "BY PRIORITY (OPEN TASKS)",
+            "s": "band"
+          },
+          {
+            "row": 16,
+            "from": "A",
+            "v": [
+              "Priority",
+              "Open",
+              "Overdue"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A17",
+            "v": "High",
+            "s": "label"
+          },
+          {
+            "c": "B17",
+            "v": "=COUNTIFS(Tracker!$D$8:$D$42,A17,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\")",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C17",
+            "v": "=COUNTIFS(Tracker!$D$8:$D$42,A17,Tracker!$K$8:$K$42,\"Overdue\")",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "A18",
+            "v": "Medium",
+            "s": "label"
+          },
+          {
+            "c": "B18",
+            "v": "=COUNTIFS(Tracker!$D$8:$D$42,A18,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\")",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C18",
+            "v": "=COUNTIFS(Tracker!$D$8:$D$42,A18,Tracker!$K$8:$K$42,\"Overdue\")",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "A19",
+            "v": "Low",
+            "s": "label"
+          },
+          {
+            "c": "B19",
+            "v": "=COUNTIFS(Tracker!$D$8:$D$42,A19,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\")",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C19",
+            "v": "=COUNTIFS(Tracker!$D$8:$D$42,A19,Tracker!$K$8:$K$42,\"Overdue\")",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "cf": "C17:C19",
+            "rule": "over",
+            "ref": "C17>0"
+          },
+          {
+            "c": "E4",
+            "m": "E4:J4",
+            "v": "BY OWNER",
+            "s": "band"
+          },
+          {
+            "height": [
+              5,
+              28
+            ]
+          },
+          {
+            "row": 5,
+            "from": "E",
+            "v": [
+              "Owner",
+              "Tasks",
+              "Done",
+              "Open",
+              "Overdue",
+              "Avg % done"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "E6",
+            "v": "=IF(Lists!B2=\"\",\"\",Lists!B2)",
+            "s": "calc"
+          },
+          {
+            "c": "F6",
+            "v": "=IF(E6=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E6))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G6",
+            "v": "=IF(E6=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E6,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H6",
+            "v": "=IF(E6=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E6,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I6",
+            "v": "=IF(E6=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E6,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J6",
+            "v": "=IF(OR(E6=\"\",N(F6)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E6,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E7",
+            "v": "=IF(Lists!B3=\"\",\"\",Lists!B3)",
+            "s": "calc"
+          },
+          {
+            "c": "F7",
+            "v": "=IF(E7=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E7))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G7",
+            "v": "=IF(E7=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E7,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H7",
+            "v": "=IF(E7=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E7,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I7",
+            "v": "=IF(E7=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E7,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J7",
+            "v": "=IF(OR(E7=\"\",N(F7)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E7,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E8",
+            "v": "=IF(Lists!B4=\"\",\"\",Lists!B4)",
+            "s": "calc"
+          },
+          {
+            "c": "F8",
+            "v": "=IF(E8=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E8))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G8",
+            "v": "=IF(E8=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E8,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H8",
+            "v": "=IF(E8=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E8,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I8",
+            "v": "=IF(E8=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E8,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J8",
+            "v": "=IF(OR(E8=\"\",N(F8)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E8,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E9",
+            "v": "=IF(Lists!B5=\"\",\"\",Lists!B5)",
+            "s": "calc"
+          },
+          {
+            "c": "F9",
+            "v": "=IF(E9=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E9))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G9",
+            "v": "=IF(E9=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E9,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H9",
+            "v": "=IF(E9=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E9,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I9",
+            "v": "=IF(E9=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E9,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J9",
+            "v": "=IF(OR(E9=\"\",N(F9)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E9,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E10",
+            "v": "=IF(Lists!B6=\"\",\"\",Lists!B6)",
+            "s": "calc"
+          },
+          {
+            "c": "F10",
+            "v": "=IF(E10=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E10))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G10",
+            "v": "=IF(E10=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E10,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H10",
+            "v": "=IF(E10=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E10,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I10",
+            "v": "=IF(E10=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E10,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J10",
+            "v": "=IF(OR(E10=\"\",N(F10)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E10,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E11",
+            "v": "=IF(Lists!B7=\"\",\"\",Lists!B7)",
+            "s": "calc"
+          },
+          {
+            "c": "F11",
+            "v": "=IF(E11=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E11))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G11",
+            "v": "=IF(E11=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E11,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H11",
+            "v": "=IF(E11=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E11,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I11",
+            "v": "=IF(E11=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E11,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J11",
+            "v": "=IF(OR(E11=\"\",N(F11)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E11,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E12",
+            "v": "=IF(Lists!B8=\"\",\"\",Lists!B8)",
+            "s": "calc"
+          },
+          {
+            "c": "F12",
+            "v": "=IF(E12=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E12))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G12",
+            "v": "=IF(E12=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E12,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H12",
+            "v": "=IF(E12=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E12,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I12",
+            "v": "=IF(E12=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E12,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J12",
+            "v": "=IF(OR(E12=\"\",N(F12)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E12,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E13",
+            "v": "=IF(Lists!B9=\"\",\"\",Lists!B9)",
+            "s": "calc"
+          },
+          {
+            "c": "F13",
+            "v": "=IF(E13=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E13))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G13",
+            "v": "=IF(E13=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E13,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H13",
+            "v": "=IF(E13=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E13,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I13",
+            "v": "=IF(E13=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E13,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J13",
+            "v": "=IF(OR(E13=\"\",N(F13)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E13,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E14",
+            "v": "=IF(Lists!B10=\"\",\"\",Lists!B10)",
+            "s": "calc"
+          },
+          {
+            "c": "F14",
+            "v": "=IF(E14=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E14))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G14",
+            "v": "=IF(E14=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E14,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H14",
+            "v": "=IF(E14=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E14,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I14",
+            "v": "=IF(E14=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E14,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J14",
+            "v": "=IF(OR(E14=\"\",N(F14)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E14,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E15",
+            "v": "=IF(Lists!B11=\"\",\"\",Lists!B11)",
+            "s": "calc"
+          },
+          {
+            "c": "F15",
+            "v": "=IF(E15=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E15))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G15",
+            "v": "=IF(E15=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E15,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H15",
+            "v": "=IF(E15=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E15,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I15",
+            "v": "=IF(E15=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E15,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J15",
+            "v": "=IF(OR(E15=\"\",N(F15)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E15,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E16",
+            "v": "=IF(Lists!B12=\"\",\"\",Lists!B12)",
+            "s": "calc"
+          },
+          {
+            "c": "F16",
+            "v": "=IF(E16=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E16))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G16",
+            "v": "=IF(E16=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E16,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H16",
+            "v": "=IF(E16=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E16,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I16",
+            "v": "=IF(E16=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E16,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J16",
+            "v": "=IF(OR(E16=\"\",N(F16)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E16,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "E17",
+            "v": "=IF(Lists!B13=\"\",\"\",Lists!B13)",
+            "s": "calc"
+          },
+          {
+            "c": "F17",
+            "v": "=IF(E17=\"\",\"\",COUNTIF(Tracker!$C$8:$C$42,E17))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G17",
+            "v": "=IF(E17=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E17,Tracker!$E$8:$E$42,\"Done\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H17",
+            "v": "=IF(E17=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E17,Tracker!$E$8:$E$42,\"<>Done\",Tracker!$E$8:$E$42,\"<>Cancelled\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I17",
+            "v": "=IF(E17=\"\",\"\",COUNTIFS(Tracker!$C$8:$C$42,E17,Tracker!$K$8:$K$42,\"Overdue\"))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J17",
+            "v": "=IF(OR(E17=\"\",N(F17)=0),\"\",IFERROR(AVERAGEIF(Tracker!$C$8:$C$42,E17,Tracker!$I$8:$I$42),\"\"))",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "cf": "I6:I17",
+            "rule": "over",
+            "ref": "N(I6)>0"
+          },
+          {
+            "cf": "J6:J17",
+            "rule": "bar"
+          },
+          {
+            "c": "E19",
+            "m": "E19:J21",
+            "v": "Overall progress on the Tracker is the average % done of all tasks except cancelled ones. Type 0% for tasks not started so they count.",
+            "s": "note"
+          }
+        ]
+      },
+      {
+        "name": "Lists",
+        "cols": [
+          16,
+          20,
+          12
+        ],
+        "tab": "#94A3B8",
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:C18",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "c": "A1",
+            "v": "Status",
+            "s": "header"
+          },
+          {
+            "c": "B1",
+            "v": "Team members",
+            "s": "header"
+          },
+          {
+            "c": "C1",
+            "v": "Priority",
+            "s": "header"
+          },
+          {
+            "rows": [
+              2,
+              6
+            ],
+            "cols": {
+              "A": {
+                "s": "calc"
+              }
+            }
+          },
+          {
+            "rows": [
+              2,
+              4
+            ],
+            "cols": {
+              "C": {
+                "s": "calc"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Not started"
+              ],
+              [
+                "In progress"
+              ],
+              [
+                "Waiting"
+              ],
+              [
+                "Done"
+              ],
+              [
+                "Cancelled"
+              ]
+            ],
+            "at": "A2"
+          },
+          {
+            "rows": [
+              2,
+              13
+            ],
+            "cols": {
+              "B": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Meera"
+              ],
+              [
+                "Vikram"
+              ],
+              [
+                "Rohan"
+              ],
+              [
+                "Anil"
+              ],
+              [
+                "All"
+              ]
+            ],
+            "at": "B2"
+          },
+          {
+            "data": [
+              [
+                "High"
+              ],
+              [
+                "Medium"
+              ],
+              [
+                "Low"
+              ]
+            ],
+            "at": "C2"
+          },
+          {
+            "c": "A15",
+            "m": "A15:C18",
+            "v": "Type up to 12 names in the Team members column. They appear in the Owner drop-down on the Tracker and as rows on the Summary sheet.",
+            "s": "note"
+          }
+        ]
+      }
+    ]
+  }
+}

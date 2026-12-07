@@ -628,8 +628,8 @@
    "slug": "fee-receipt-format",
    "category": "invoice",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-07",
    "note": "School/coaching fee receipt. IN 720/mo."
   },
   {
@@ -637,8 +637,8 @@
    "slug": "project-tracker-excel",
    "category": "excel",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-07",
    "note": "Task list with owner, status, dates and progress. US 480/mo."
   },
   {
@@ -682,8 +682,8 @@
    "slug": "complaint-letter-format",
    "category": "letters",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-07",
    "note": "Formal complaint letter to a company or authority with details and request. IN 8.1k/mo."
   },
   {
