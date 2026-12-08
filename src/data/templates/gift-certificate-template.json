@@ -1,0 +1,418 @@
+{
+ "slug": "gift-certificate-template",
+ "category": "certificates",
+ "name": "Gift Certificate Template",
+ "h1": "Gift Certificate Template (Word and PDF, 3 per Page)",
+ "metaTitle": "Gift Certificate Template: Free Printable Word & PDF",
+ "metaDescription": "Free printable gift certificate template in Word and PDF. Three vouchers per A4 page with value, code and expiry, plus an issue and redemption register.",
+ "short": "Three printable gift vouchers per A4 page with value, number and expiry, plus a register to track them.",
+ "accent": "#0E7490",
+ "useCases": [
+  "Sales",
+  "Billing"
+ ],
+ "industries": [
+  "Small business",
+  "Retail",
+  "Services",
+  "Hospitality"
+ ],
+ "date": "2026-12-08",
+ "intro": "This gift certificate template prints three vouchers on one A4 page, ready to cut apart and sell or give away. Each voucher has the gift value, a certificate number, an expiry date, the names of the giver and the recipient, a short terms line and a space to sign. Page two is a register where you write down each certificate when you issue it and again when it is used.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "In the coloured band of each voucher, replace [YOUR BUSINESS NAME], the address or website and the phone number.",
+  "Type the gift value. The samples show ₹1,000, ₹2,500 and ₹5,000, so change the amount and the currency sign to suit you.",
+  "Give every certificate its own number, such as GC-2026-001, and never use a number twice.",
+  "Fill in the recipient, the giver, the issue date and the expiry date, then edit the terms line to match your own rules.",
+  "Print on thick paper or card, cut along the cut here lines and sign each voucher next to Authorised by.",
+  "Write each certificate in the register on page two. When the customer uses it, add the date and your bill number."
+ ],
+ "guide": [
+  {
+   "h": "What a gift certificate should show",
+   "p": [
+    "Anyone holding the voucher should be able to see who issued it, what it is worth, what it can be used for and when it runs out. The template has a place for each of these, plus a certificate number so you can tell your own vouchers from copies.",
+    "If you give a validity period, such as one year, instead of a fixed date, show the issue date as well so the customer can work out the last day."
+   ]
+  },
+  {
+   "h": "Expiry dates and local rules",
+   "p": [
+    "Gift voucher rules are not the same everywhere. In Australia, most gift cards sold since November 2019 must last at least three years. In Ireland, most vouchers must be valid for at least five years. US federal rules give most gift cards at least five years, though they do not cover paper certificates, and some states, such as Minnesota, go further.",
+    "Some places also limit fees or say what happens to an unused balance. Check your local consumer law, or ask your accountant, before you print the validity period and terms."
+   ]
+  },
+  {
+   "h": "Keeping track with the register",
+   "p": [
+    "The register has columns for certificate number, issue date, buyer, recipient, value, payment method, expiry date, date used, bill number and a signature. Fill in a line when you sell a voucher and finish it when the voucher is used. A line with no date in Used on is a voucher you have been paid for but not yet honoured.",
+    "Two sample lines show how to fill it in. Delete them before you start."
+   ]
+  }
+ ],
+ "tips": [
+  "Print on 200 to 300 gsm card so the voucher feels like a gift.",
+  "Number certificates in one running series and keep the register in the same order.",
+  "Sign or stamp each voucher before you hand it over, so copies are easy to spot.",
+  "Keep the terms line to one or two rules that customers can read at a glance.",
+  "To email a voucher, save the filled file as a PDF instead of printing it."
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between a gift certificate and a gift card?",
+   "a": "A gift certificate is usually a printed paper voucher for a fixed amount. A gift card is often a plastic or digital card, sometimes with a balance you can top up. Some laws treat the two differently."
+  },
+  {
+   "q": "How many certificates are on one page?",
+   "a": "Three, on A4 portrait. Each one runs the full width of the page, so two straight cuts separate them."
+  },
+  {
+   "q": "Can I change the colour and fonts?",
+   "a": "Yes. It is a normal Word document, so you can change the band colour, the fonts and any text. Keep the number and expiry fields."
+  },
+  {
+   "q": "Can I send a gift certificate by email?",
+   "a": "Yes. Fill in one voucher, delete the other two and save the file as a PDF. To send it in a chat app, turn the PDF into an image with the PDF to JPG tool."
+  },
+  {
+   "q": "Do I have to refund an unused balance?",
+   "a": "It depends on where you are. In Ireland, for example, vouchers covered by the law must have a remaining balance over €1 refunded or given as a new voucher. Check your local rules and state your policy in the terms line."
+  }
+ ],
+ "related": [
+  "payment-receipt-template",
+  "cash-memo-format",
+  "certificate-of-appreciation-template"
+ ],
+ "tools": [
+  "word-to-pdf",
+  "edit-pdf",
+  "pdf-to-jpg",
+  "compress-pdf"
+ ],
+ "maxPages": 2,
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 12
+  },
+  "font": "Trebuchet MS",
+  "headFont": "Georgia",
+  "size": 10,
+  "titleSize": 24,
+  "blocks": [
+   {
+    "type": "title",
+    "band": true,
+    "text": "GIFT CERTIFICATE",
+    "sub": "[YOUR BUSINESS NAME]  |  [Address or website]  |  [Phone]",
+    "align": "left",
+    "size": 20
+   },
+   {
+    "type": "columns",
+    "after": 2,
+    "cols": [
+     {
+      "w": 1.35,
+      "lines": [
+       "~ PRESENTED TO",
+       "## [Recipient name]",
+       "~ FROM",
+       "## [Giver name]"
+      ]
+     },
+     {
+      "w": 1,
+      "fill": true,
+      "lines": [
+       "~ GIFT VALUE",
+       "# [₹ 1,000]",
+       "~ Certificate no. **[GC-2026-001]**",
+       "~ Valid until **[DD Month YYYY]**"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Redeemable at [your business name] for goods or services up to the value shown. Not exchangeable for cash. [Add your own terms, such as one use only or balance rules.]",
+    "size": 8.5,
+    "muted": true,
+    "after": 2
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.34,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Issued on",
+      "[DD Month YYYY]"
+     ],
+     [
+      "Authorised by",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "- - - - - - - - - - - - - - - - - - - -   cut here   - - - - - - - - - - - - - - - - - - - -",
+    "align": "center",
+    "size": 8,
+    "color": "#9CA3AF",
+    "before": 6,
+    "after": 8
+   },
+   {
+    "type": "title",
+    "band": true,
+    "text": "GIFT CERTIFICATE",
+    "sub": "[YOUR BUSINESS NAME]  |  [Address or website]  |  [Phone]",
+    "align": "left",
+    "size": 20
+   },
+   {
+    "type": "columns",
+    "after": 2,
+    "cols": [
+     {
+      "w": 1.35,
+      "lines": [
+       "~ PRESENTED TO",
+       "## [Recipient name]",
+       "~ FROM",
+       "## [Giver name]"
+      ]
+     },
+     {
+      "w": 1,
+      "fill": true,
+      "lines": [
+       "~ GIFT VALUE",
+       "# [₹ 2,500]",
+       "~ Certificate no. **[GC-2026-002]**",
+       "~ Valid until **[DD Month YYYY]**"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Redeemable at [your business name] for goods or services up to the value shown. Not exchangeable for cash. [Add your own terms, such as one use only or balance rules.]",
+    "size": 8.5,
+    "muted": true,
+    "after": 2
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.34,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Issued on",
+      "[DD Month YYYY]"
+     ],
+     [
+      "Authorised by",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "- - - - - - - - - - - - - - - - - - - -   cut here   - - - - - - - - - - - - - - - - - - - -",
+    "align": "center",
+    "size": 8,
+    "color": "#9CA3AF",
+    "before": 6,
+    "after": 8
+   },
+   {
+    "type": "title",
+    "band": true,
+    "text": "GIFT CERTIFICATE",
+    "sub": "[YOUR BUSINESS NAME]  |  [Address or website]  |  [Phone]",
+    "align": "left",
+    "size": 20
+   },
+   {
+    "type": "columns",
+    "after": 2,
+    "cols": [
+     {
+      "w": 1.35,
+      "lines": [
+       "~ PRESENTED TO",
+       "## [Recipient name]",
+       "~ FROM",
+       "## [Giver name]"
+      ]
+     },
+     {
+      "w": 1,
+      "fill": true,
+      "lines": [
+       "~ GIFT VALUE",
+       "# [₹ 5,000]",
+       "~ Certificate no. **[GC-2026-003]**",
+       "~ Valid until **[DD Month YYYY]**"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Redeemable at [your business name] for goods or services up to the value shown. Not exchangeable for cash. [Add your own terms, such as one use only or balance rules.]",
+    "size": 8.5,
+    "muted": true,
+    "after": 2
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.34,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Issued on",
+      "[DD Month YYYY]"
+     ],
+     [
+      "Authorised by",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Gift certificate issue and redemption register",
+    "pagebreak": true,
+    "caps": false,
+    "size": 15
+   },
+   {
+    "type": "p",
+    "text": "Write every certificate here when you sell or give it, and again when it is used. Keep this page with your accounts.",
+    "muted": true,
+    "size": 9.5,
+    "after": 6
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.3,
+    "after": 6,
+    "items": [
+     [
+      "Business",
+      "[Your business name]"
+     ],
+     [
+      "Period",
+      "[From] to [To]"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": true,
+    "rowHeight": 9,
+    "small": true,
+    "columns": [
+     {
+      "h": "Cert. no.",
+      "w": 1.2,
+      "align": "center"
+     },
+     {
+      "h": "Issued on",
+      "w": 0.95,
+      "align": "center"
+     },
+     {
+      "h": "Bought by",
+      "w": 1.25
+     },
+     {
+      "h": "For (recipient)",
+      "w": 1.25
+     },
+     {
+      "h": "Value",
+      "w": 0.75,
+      "align": "right"
+     },
+     {
+      "h": "Paid by",
+      "w": 0.75,
+      "align": "center"
+     },
+     {
+      "h": "Valid until",
+      "w": 0.95,
+      "align": "center"
+     },
+     {
+      "h": "Used on",
+      "w": 0.95,
+      "align": "center"
+     },
+     {
+      "h": "Bill no.",
+      "w": 0.75,
+      "align": "center"
+     },
+     {
+      "h": "Sign",
+      "w": 0.6,
+      "align": "center"
+     }
+    ],
+    "rows": [
+     [
+      "GC-2026-001",
+      "02 Dec 2026",
+      "Anita Sharma",
+      "Meera Sharma",
+      "1,000",
+      "UPI",
+      "01 Dec 2027",
+      "",
+      "",
+      ""
+     ],
+     [
+      "GC-2026-002",
+      "05 Dec 2026",
+      "Rahul Verma",
+      "Kavya Iyer",
+      "2,500",
+      "Card",
+      "04 Dec 2027",
+      "20 Dec 2026",
+      "B-1187",
+      ""
+     ]
+    ],
+    "blank": 18,
+    "after": 6
+   },
+   {
+    "type": "p",
+    "text": "**Rules on expiry and unused balances differ by country and state.** Check your local consumer law before you set the validity period and terms printed on the certificate.",
+    "size": 9,
+    "muted": true,
+    "after": 0
+   }
+  ]
+ }
+}

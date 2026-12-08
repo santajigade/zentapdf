@@ -691,8 +691,8 @@
    "slug": "gift-certificate-template",
    "category": "certificates",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-08",
    "note": "Printable gift voucher with amount, code and expiry, several per page. US 9.9k/mo, IN 1.9k/mo."
   },
   {
@@ -700,8 +700,8 @@
    "slug": "stock-register-excel",
    "category": "excel",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-08",
    "note": "Stock register in Excel with opening, inward, outward and closing balance formulas. IN 3.6k/mo."
   },
   {

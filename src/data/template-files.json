@@ -289,6 +289,15 @@
   "previews": 1,
   "built": "2026-11-26"
  },
+ "gift-certificate-template": {
+  "files": {
+   "docx": 13145,
+   "pdf": 171082
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-08"
+ },
  "gst-invoice-format": {
   "files": {
    "docx": 12952,
@@ -593,6 +602,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-15"
+ },
+ "stock-register-excel": {
+  "files": {
+   "xlsx": 20729,
+   "pdf": 47440
+  },
+  "pages": 3,
+  "previews": 3,
+  "built": "2026-12-08"
  },
  "student-resume-template": {
   "files": {
