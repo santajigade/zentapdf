@@ -1,0 +1,539 @@
+{
+  "slug": "job-card-format",
+  "category": "forms",
+  "name": "Job Card Format",
+  "h1": "Job Card Format for Vehicle Service (Word and PDF)",
+  "metaTitle": "Job Card Format: Free Vehicle Service Job Card Word, PDF",
+  "metaDescription": "Free job card format in Word and PDF for garages and service centres. Customer, vehicle, complaints, estimate, approval, work done, parts and final check.",
+  "short": "Two-page workshop job card: check-in, complaints, estimate and approval, then work done, parts and final check.",
+  "accent": "#0B6E78",
+  "useCases": [
+    "Tracking",
+    "Billing"
+  ],
+  "industries": [
+    "Automotive",
+    "Services",
+    "Small business"
+  ],
+  "date": "2026-12-09",
+  "intro": "A job card is the record a garage or service centre keeps for each vehicle that comes in. This Word template has two pages. The service advisor fills in page one at check-in: the vehicle, the customer's complaints, the estimate and the customer's approval. Technicians use page two for the work done, the parts used and the final check before delivery.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your own workshop name, address, phone and GSTIN in place of the placeholders, then save it as your blank master copy.",
+    "When a vehicle arrives, fill in the job card number, date and time, the customer's details and the vehicle's details, including the odometer reading and fuel level.",
+    "Tick the items left inside the vehicle and note any dents or scratches, so nobody argues about them at delivery.",
+    "Write each complaint in the customer's own words. The technician adds the cause once they have checked it.",
+    "Fill in the estimate with parts and labour, go through it with the customer and ask them to sign the approval box. Tick what should happen to the old parts.",
+    "On page two, technicians write down each job with its start and end time, and list every part used with quantity and rate.",
+    "Do the final check, add advice for the next visit and get the customer's signature when they take the vehicle back."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "Page one starts with a header for the job card number, date in, promised delivery and service advisor. Three shaded boxes below it hold the customer, the vehicle and the check-in details: odometer, fuel level, keys and any body damage. Below them are tick boxes for the type of job and items left in the vehicle, a complaints table, an estimate with separate parts and labour columns, and the approval box with two signatures.",
+        "Page two has a labour table (technician, start, end, hours), a parts table (part number, quantity, rate, amount) and a totals block for parts, labour, GST, discount and the amount payable. Final checks, advice, the next service due and three signatures close the page."
+      ]
+    },
+    {
+      "h": "Why the approval box matters",
+      "p": [
+        "The approval box says the workshop will call the customer before doing extra work or going over the estimate,. The customer also chooses whether they want the old parts back. Consumer advice from governments, such as South Australia's, tells car owners to ask for a written quote before work starts and to ask to be contacted before any extra work. This page gives you a place to record both."
+      ]
+    },
+    {
+      "h": "Using it for other kinds of work",
+      "p": [
+        "The sample is filled in for a car service, but the same layout works for two-wheelers, trucks, tractors, and generator or machine repairs. Rename the vehicle fields to suit, for example machine serial number and running hours in place of registration number and odometer."
+      ]
+    }
+  ],
+  "tips": [
+    "Number job cards in order and never reuse a number, so you can trace every visit later.",
+    "Take a few photos of the vehicle at check-in and keep them with the card. JPG to PDF turns them into one PDF.",
+    "Give the customer a copy of page one at check-in and keep the signed original until the bill is paid."
+  ],
+  "faqs": [
+    {
+      "q": "What is a job card in a workshop?",
+      "a": "It is the written record of one vehicle's visit: what the customer asked for, what the workshop found, the estimate the customer approved, the work done, the parts used and who checked the vehicle before delivery."
+    },
+    {
+      "q": "Is this job card format free to use?",
+      "a": "Yes. Download it, add your workshop name and print as many copies as you need."
+    },
+    {
+      "q": "Can I use it as a bill?",
+      "a": "No. The job card is your internal record and the customer's approval. Make a separate invoice from the totals on page two. If you are registered for GST, the invoice has to follow GST rules, so check them with your tax adviser."
+    },
+    {
+      "q": "Does the job card calculate totals?",
+      "a": "No. It is a Word form, so you type the amounts in. The sample figures only show how a filled card looks, so add up parts and labour yourself before you make the bill."
+    },
+    {
+      "q": "Can I fill it in on a phone or tablet?",
+      "a": "Yes. Open the Word file in the Word or Google Docs app, type in the details and share it as a PDF."
+    }
+  ],
+  "related": [
+    "gate-pass-format",
+    "quotation-format",
+    "service-invoice-template",
+    "customer-feedback-form"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 12
+    },
+    "font": "Segoe UI",
+    "headFont": "Rockwell",
+    "size": 9.5,
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.35,
+          1
+        ],
+        "after": 5,
+        "left": [
+          "# JOB CARD",
+          "## [Workshop Name]",
+          "~ [Address, City, PIN]   |   [Phone]   |   GSTIN: [if registered]"
+        ],
+        "right": [
+          "**Job card no.:** JC-2026-1184",
+          "**Date in:** 09 Dec 2026, [10:15 am]",
+          "**Promised delivery:** [date and time]",
+          "**Service advisor:** [Name]"
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 4,
+        "cols": [
+          {
+            "title": "Customer",
+            "fill": true,
+            "lines": [
+              "**Anil Deshmukh**",
+              "Mobile: [98xxxxxx10]",
+              "[House no., Street, Area, City]",
+              "Email: [optional]"
+            ]
+          },
+          {
+            "title": "Vehicle",
+            "fill": true,
+            "lines": [
+              "**Reg. no.:** MH 14 GT 2287",
+              "**Make and model:** [Make, model]",
+              "**Year:** 2021   **Colour:** [ ]",
+              "**Chassis / VIN:** [last 6 digits]"
+            ]
+          },
+          {
+            "title": "At check-in",
+            "fill": true,
+            "lines": [
+              "**Odometer:** 48,560 km",
+              "**Fuel:** ☐ E  ☐ 1/4  ☐ 1/2  ☐ 3/4  ☐ F",
+              "**Keys received:** [1 / 2]",
+              "**Dents or scratches:** [note or mark]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 2,
+        "text": "**Type of job:**   ☐ Free service   ☐ Paid service   ☐ Running repair   ☐ Accident repair   ☐ Warranty   ☐ Other: [ ]"
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 6,
+        "text": "**Items in the vehicle:**   ☐ Spare wheel   ☐ Jack and tools   ☐ Floor mats   ☐ Music system   ☐ Documents (RC, insurance)"
+      },
+      {
+        "type": "heading",
+        "text": "Customer complaints and requests",
+        "size": 11,
+        "before": 4
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 6.8,
+        "after": 3,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.35,
+            "align": "center"
+          },
+          {
+            "h": "Complaint or request (in the customer's words)",
+            "w": 3.1
+          },
+          {
+            "h": "Checked by technician: cause found",
+            "w": 2.6
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "10,000 km service due",
+            "Routine service"
+          ],
+          [
+            "2",
+            "Squeaking noise when braking",
+            "Front brake pads worn to 2 mm"
+          ],
+          [
+            "3",
+            "Car pulls to the left at high speed",
+            "Alignment out, tyres OK"
+          ]
+        ],
+        "blank": 2
+      },
+      {
+        "type": "heading",
+        "text": "Estimate before work starts (GST extra as applicable)",
+        "size": 11,
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 6.5,
+        "after": 3,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.35,
+            "align": "center"
+          },
+          {
+            "h": "Work or part",
+            "w": 4.0
+          },
+          {
+            "h": "Parts",
+            "w": 0.85,
+            "align": "right"
+          },
+          {
+            "h": "Labour",
+            "w": 0.85,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "Periodic service (10,000 km)",
+            "",
+            "1,200.00"
+          ],
+          [
+            "2",
+            "Engine oil and oil filter",
+            "2,450.00",
+            ""
+          ],
+          [
+            "3",
+            "Front brake pads, replace",
+            "1,450.00",
+            "450.00"
+          ],
+          [
+            "4",
+            "Wheel alignment and balancing",
+            "",
+            "800.00"
+          ]
+        ],
+        "blank": 0,
+        "totals": [
+          [
+            "Parts",
+            "3,900.00"
+          ],
+          [
+            "Labour",
+            "2,450.00"
+          ],
+          [
+            "Estimated total",
+            "6,350.00"
+          ]
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Customer approval",
+        "small": true,
+        "after": 2,
+        "lines": [
+          "I agree to the work and the estimate above. If the workshop finds more work is needed, or the cost will go above the estimate, they will call me first and do it only after I agree.",
+          "**Old parts:**   ☐ Give them back to me     ☐ Workshop may dispose of them",
+          "**Extra work approved by customer:** [time, amount, by phone or in person]"
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 12,
+        "after": 0,
+        "items": [
+          "Customer signature and date",
+          "Service advisor signature"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Work done and labour",
+        "size": 11,
+        "pagebreak": true
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "muted": true,
+        "after": 4,
+        "text": "Job card no.: JC-2026-1184   |   Reg. no.: MH 14 GT 2287   |   Filled in by the technician as work is done"
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 7.5,
+        "after": 6,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.35,
+            "align": "center"
+          },
+          {
+            "h": "Job done",
+            "w": 2.6
+          },
+          {
+            "h": "Technician",
+            "w": 1.0
+          },
+          {
+            "h": "Start",
+            "w": 0.65,
+            "align": "center"
+          },
+          {
+            "h": "End",
+            "w": 0.65,
+            "align": "center"
+          },
+          {
+            "h": "Hours",
+            "w": 0.6,
+            "align": "center"
+          },
+          {
+            "h": "Labour",
+            "w": 0.9,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "Periodic service, all filters and fluids checked",
+            "Suresh",
+            "10:40",
+            "12:10",
+            "1.50",
+            "1,200.00"
+          ],
+          [
+            "2",
+            "Front brake pads replaced, discs checked",
+            "Suresh",
+            "12:30",
+            "13:15",
+            "0.75",
+            "450.00"
+          ],
+          [
+            "3",
+            "Wheel alignment and balancing",
+            "Imran",
+            "14:00",
+            "14:45",
+            "0.75",
+            "800.00"
+          ]
+        ],
+        "blank": 3
+      },
+      {
+        "type": "heading",
+        "text": "Parts and materials used",
+        "size": 11,
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 7.5,
+        "after": 6,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.35,
+            "align": "center"
+          },
+          {
+            "h": "Part no.",
+            "w": 1.0
+          },
+          {
+            "h": "Part name",
+            "w": 2.5
+          },
+          {
+            "h": "Qty",
+            "w": 0.5,
+            "align": "center"
+          },
+          {
+            "h": "Rate",
+            "w": 0.85,
+            "align": "right"
+          },
+          {
+            "h": "Amount",
+            "w": 0.95,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "[part no.]",
+            "Engine oil 5W-30, 3.5 L",
+            "1",
+            "2,100.00",
+            "2,100.00"
+          ],
+          [
+            "2",
+            "[part no.]",
+            "Oil filter",
+            "1",
+            "350.00",
+            "350.00"
+          ],
+          [
+            "3",
+            "[part no.]",
+            "Front brake pad set",
+            "1",
+            "1,450.00",
+            "1,450.00"
+          ],
+          [
+            "4",
+            "[part no.]",
+            "Drain plug washer",
+            "1",
+            "30.00",
+            "30.00"
+          ]
+        ],
+        "blank": 3,
+        "totals": [
+          [
+            "Parts total",
+            "3,930.00"
+          ],
+          [
+            "Labour total",
+            "2,450.00"
+          ],
+          [
+            "GST (as applicable)",
+            "[ ]"
+          ],
+          [
+            "Discount",
+            "[ ]"
+          ],
+          [
+            "Amount payable",
+            "[ ]"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Final check before delivery",
+        "size": 11,
+        "before": 2
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "after": 4,
+        "text": "☐ Road test done    ☐ No warning lights    ☐ Brakes and steering OK    ☐ Leak check    ☐ Washed    ☐ Old parts as agreed"
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.27,
+        "rowHeight": 7.5,
+        "after": 2,
+        "items": [
+          [
+            "Advice for next visit",
+            "Rear tyres at about 40% tread, check again at next service"
+          ],
+          [
+            "Next service due",
+            "58,560 km or [date], whichever comes first"
+          ],
+          [
+            "Delivered on",
+            "[date and time]"
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 16,
+        "after": 0,
+        "items": [
+          "Technician",
+          "Supervisor (final check)",
+          "Customer: vehicle received"
+        ]
+      }
+    ]
+  }
+}

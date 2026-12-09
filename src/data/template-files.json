@@ -344,6 +344,15 @@
   "previews": 2,
   "built": "2026-11-07"
  },
+ "job-card-format": {
+  "files": {
+   "docx": 15116,
+   "pdf": 140006
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-09"
+ },
  "joining-letter-format": {
   "files": {
    "docx": 11698,
@@ -657,6 +666,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-12"
+ },
+ "transport-bill-format": {
+  "files": {
+   "xlsx": 11257,
+   "pdf": 45836
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-09"
  },
  "travel-itinerary-template": {
   "files": {

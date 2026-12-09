@@ -709,8 +709,8 @@
    "slug": "job-card-format",
    "category": "forms",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-09",
    "note": "Workshop or service job card with work done, parts and labour. IN 3.6k/mo."
   },
   {
@@ -718,8 +718,8 @@
    "slug": "transport-bill-format",
    "category": "invoice",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-09",
    "note": "Transport or freight bill with LR no., vehicle, route and charges; GST rules vary. IN 2.4k/mo."
   },
   {

@@ -1,0 +1,696 @@
+{
+  "slug": "transport-bill-format",
+  "category": "invoice",
+  "name": "Transport Bill Format",
+  "h1": "Transport Bill Format (Excel and PDF)",
+  "metaTitle": "Transport Bill Format: Free Freight Bill in Excel and PDF",
+  "metaDescription": "Free transport bill format in Excel and PDF. List LRs with vehicle, route and weight. Excel works out freight, extra charges, GST on GTA and the balance.",
+  "short": "Freight bill for transporters that lists LRs and works out freight, extra charges, GST on GTA and balance due.",
+  "accent": "#8A5A00",
+  "useCases": [
+    "Billing",
+    "GST"
+  ],
+  "industries": [
+    "Logistics",
+    "Small business",
+    "Manufacturing"
+  ],
+  "date": "2026-12-09",
+  "intro": "Transporters use a transport bill, or freight bill, to charge the party paying freight for one or more trips. In this Excel template you list each lorry receipt (LR) with its vehicle, route, goods and weight, and Excel works out the freight, extra charges, GST and the balance payable.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Put your transport company name, address, GSTIN, PAN and bank details in place of the placeholders.",
+    "Enter the bill number and bill date. The due date fills itself in as 15 days after the bill date.",
+    "Fill in the party paying the freight, the consignor and consignee, and any e-way bill or invoice number.",
+    "For each LR, enter the LR number, date, vehicle number, from, to, goods and weight. Pick how it is charged (per trip, per tonne or per kg) and type the rate, and Excel works out the freight.",
+    "Enter loading and unloading, detention or halting, toll and other charges, and any advance you have received.",
+    "Pick the tax type and the GST option from the drop-down lists. Excel shows the tax, the bill total and the balance payable.",
+    "Save it as a PDF, sign it and attach the signed LR copies before you send it."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "Under your company details and the bill number and dates are three blocks: the billed party, the shipment, and GST on freight. The main table has ten LR rows.",
+        "On the right, the totals add loading and unloading, detention, toll and other charges to the total freight to give the taxable value. Then come CGST, SGST or IGST, the bill total, the advance and the balance payable. The left side holds bank details, notes and terms, and a signature line for the party receiving the bill."
+      ]
+    },
+    {
+      "h": "How the GST options work",
+      "p": [
+        "GST on goods transport by a goods transport agency (GTA) has four choices in the drop-down, following the rates in force from 22 September 2025: 5% under reverse charge, which the recipient pays; 5% under forward charge without input tax credit; 18% under forward charge with input tax credit; and no GST, for exempt goods or transport that is not by a GTA.",
+        "With reverse charge, the tax is not added to your bill. A line under the notes shows the amount the recipient has to pay instead. With forward charge, the tax is added and split into CGST and SGST, or shown as IGST, depending on the tax type. Some goods, such as food grains, and small consignments are exempt, and forward charge has its own rules, so check the CBIC or GST portal."
+      ]
+    },
+    {
+      "h": "Transport bill, LR and e-way bill",
+      "p": [
+        "The LR (lorry receipt, also called bilty or consignment note) is issued when goods are loaded for a trip. The e-way bill is the GST document generated for moving goods above the limit set by law. The transport bill comes later and charges for one or more LRs together."
+      ]
+    }
+  ],
+  "tips": [
+    "Bill each party on a regular cycle, such as weekly or monthly, and list every LR so they can match it with their own records.",
+    "Per tonne suits part loads, and per trip suits full truck loads.",
+    "Merge the bill and the signed LR copies into one PDF with Merge PDF before you email it."
+  ],
+  "faqs": [
+    {
+      "q": "What is a transport bill?",
+      "a": "It is the bill a transporter sends to the party paying freight. It lists the LRs and shows the freight, extra charges, GST and the amount due."
+    },
+    {
+      "q": "Is GST charged on a transport bill?",
+      "a": "It depends. Goods transport by a GTA can be under reverse charge, where the recipient pays the GST, or under forward charge, where the transporter adds it to the bill. Some goods and small consignments are exempt. The rules change, so check the GST portal or ask a tax adviser."
+    },
+    {
+      "q": "How does the template calculate freight?",
+      "a": "With Per trip, the rate is the freight. With Per tonne, Excel divides the weight in kg by 1,000 and multiplies it by the rate. With Per kg, it multiplies the weight by the rate."
+    },
+    {
+      "q": "Can I add more than ten LRs?",
+      "a": "Yes. Insert rows inside the LR table, above its last row, and the totals will include them. Copy the formulas from the first and last columns into the new rows."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. The formulas and drop-down lists work in Excel, Google Sheets and LibreOffice Calc. There are no macros."
+    }
+  ],
+  "related": [
+    "delivery-challan-format",
+    "gst-invoice-format",
+    "packing-list-template",
+    "payment-receipt-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Candara",
+    "sheets": [
+      {
+        "name": "Transport Bill",
+        "cols": [
+          4.5,
+          10,
+          12.5,
+          15,
+          12.5,
+          12,
+          24,
+          10.5,
+          10.5,
+          10,
+          13.5
+        ],
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:K40",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "v": "[Transport Company Name]",
+            "s": "title",
+            "m": "A1:G1"
+          },
+          {
+            "c": "H1",
+            "v": "TRANSPORT BILL",
+            "s": "big",
+            "m": "H1:K1"
+          },
+          {
+            "c": "A2",
+            "v": "[Office address, City, State, PIN]",
+            "s": "plain",
+            "m": "A2:G2"
+          },
+          {
+            "c": "A3",
+            "v": "[Phone]  |  [Email]",
+            "s": "plain",
+            "m": "A3:G3"
+          },
+          {
+            "c": "A4",
+            "v": "GSTIN: [if registered]   PAN: [PAN]",
+            "s": "sub",
+            "m": "A4:G4"
+          },
+          {
+            "c": "H2",
+            "v": "Bill no.",
+            "s": "label",
+            "m": "H2:I2"
+          },
+          {
+            "c": "J2",
+            "v": "TB-2026-0412",
+            "s": "input",
+            "m": "J2:K2",
+            "align": "right"
+          },
+          {
+            "c": "H3",
+            "v": "Bill date",
+            "s": "label",
+            "m": "H3:I3"
+          },
+          {
+            "c": "J3",
+            "v": "2026-12-09",
+            "s": "input",
+            "m": "J3:K3",
+            "align": "right",
+            "fmt": "date"
+          },
+          {
+            "c": "H4",
+            "v": "Due date (15 days)",
+            "s": "label",
+            "m": "H4:I4"
+          },
+          {
+            "c": "J4",
+            "v": "=IF(J3=\"\",\"\",J3+15)",
+            "s": "calc",
+            "m": "J4:K4",
+            "align": "right",
+            "fmt": "date"
+          },
+          {
+            "height": [
+              5,
+              8
+            ]
+          },
+          {
+            "c": "A6",
+            "v": "BILL TO (PARTY PAYING FREIGHT)",
+            "s": "band",
+            "m": "A6:D6"
+          },
+          {
+            "c": "E6",
+            "v": "SHIPMENT",
+            "s": "band",
+            "m": "E6:G6"
+          },
+          {
+            "c": "H6",
+            "v": "GST ON FREIGHT",
+            "s": "band",
+            "m": "H6:K6"
+          },
+          {
+            "c": "A7",
+            "v": "Shree Ganesh Steel Traders",
+            "s": "input",
+            "m": "A7:D7"
+          },
+          {
+            "c": "A8",
+            "v": "Plot 18, MIDC Bhosari, Pune 411026",
+            "s": "input",
+            "m": "A8:D8"
+          },
+          {
+            "c": "A9",
+            "v": "GSTIN: [party GSTIN, if registered]",
+            "s": "input",
+            "m": "A9:D9"
+          },
+          {
+            "c": "A10",
+            "v": "Contact: [name, phone]",
+            "s": "input",
+            "m": "A10:D10"
+          },
+          {
+            "c": "E7",
+            "v": "Consignor",
+            "s": "label"
+          },
+          {
+            "c": "F7",
+            "v": "Shree Ganesh Steel Traders",
+            "s": "input",
+            "m": "F7:G7"
+          },
+          {
+            "c": "E8",
+            "v": "Consignee",
+            "s": "label"
+          },
+          {
+            "c": "F8",
+            "v": "[as on each LR]",
+            "s": "input",
+            "m": "F8:G8"
+          },
+          {
+            "c": "E9",
+            "v": "E-way bill",
+            "s": "label"
+          },
+          {
+            "c": "F9",
+            "v": "[if any]",
+            "s": "input",
+            "m": "F9:G9"
+          },
+          {
+            "c": "E10",
+            "v": "Invoice no.",
+            "s": "label"
+          },
+          {
+            "c": "F10",
+            "v": "[party invoice no.]",
+            "s": "input",
+            "m": "F10:G10"
+          },
+          {
+            "c": "H7",
+            "v": "Tax type",
+            "s": "label"
+          },
+          {
+            "c": "I7",
+            "v": "Intra-state (CGST + SGST)",
+            "s": "input",
+            "m": "I7:K7"
+          },
+          {
+            "c": "H8",
+            "v": "GST option",
+            "s": "label"
+          },
+          {
+            "c": "I8",
+            "v": "RCM 5% (paid by recipient)",
+            "s": "input",
+            "m": "I8:K8"
+          },
+          {
+            "c": "H9",
+            "v": "GST rate",
+            "s": "label"
+          },
+          {
+            "c": "I9",
+            "v": "=IF(I8=\"No GST (exempt)\",0,IF(I8=\"Forward charge 18% (with ITC)\",0.18,0.05))",
+            "s": "calc",
+            "m": "I9:K9",
+            "fmt": "pct",
+            "align": "left"
+          },
+          {
+            "c": "H10",
+            "v": "Paid by",
+            "s": "label"
+          },
+          {
+            "c": "I10",
+            "v": "=IF(LEFT(I8,3)=\"RCM\",\"Recipient, under reverse charge\",IF(I8=\"No GST (exempt)\",\"Not applicable\",\"Transporter, on this bill\"))",
+            "s": "calc",
+            "m": "I10:K10"
+          },
+          {
+            "list": "I7:K7",
+            "items": [
+              "Intra-state (CGST + SGST)",
+              "Inter-state (IGST)"
+            ]
+          },
+          {
+            "list": "I8:K8",
+            "items": [
+              "RCM 5% (paid by recipient)",
+              "Forward charge 5% (no ITC)",
+              "Forward charge 18% (with ITC)",
+              "No GST (exempt)"
+            ]
+          },
+          {
+            "height": [
+              12,
+              30
+            ]
+          },
+          {
+            "row": 12,
+            "from": "A",
+            "v": [
+              "#",
+              "LR no.",
+              "LR date",
+              "Vehicle no.",
+              "From",
+              "To",
+              "Goods and packages",
+              "Weight (kg)",
+              "Charged",
+              "Rate",
+              "Freight"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              13,
+              22
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-12)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "align": "center"
+              },
+              "C": {
+                "s": "input",
+                "fmt": "date",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input"
+              },
+              "F": {
+                "s": "input"
+              },
+              "G": {
+                "s": "input",
+                "wrap": true
+              },
+              "H": {
+                "s": "input",
+                "fmt": "#,##0",
+                "align": "right"
+              },
+              "I": {
+                "s": "input",
+                "align": "center"
+              },
+              "J": {
+                "s": "input",
+                "fmt": "#,##0.00",
+                "align": "right"
+              },
+              "K": {
+                "v": "=IF(J{r}=\"\",\"\",ROUND(IF(I{r}=\"Per tonne\",N(H{r})/1000*J{r},IF(I{r}=\"Per kg\",N(H{r})*J{r},J{r})),2))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "list": "I13:I22",
+            "items": [
+              "Per trip",
+              "Per tonne",
+              "Per kg"
+            ]
+          },
+          {
+            "data": [
+              [
+                "LR-5521",
+                "2026-12-02",
+                "MH 12 RT 6619",
+                "Pune",
+                "Nashik",
+                "Steel pipes, 40 bundles",
+                9200,
+                "Per tonne",
+                1450
+              ],
+              [
+                "LR-5534",
+                "2026-12-04",
+                "MH 12 RT 6619",
+                "Pune",
+                "Aurangabad",
+                "Electrical panels, 6 crates",
+                2800,
+                "Per trip",
+                16500
+              ],
+              [
+                "LR-5547",
+                "2026-12-06",
+                "MH 14 KC 0384",
+                "Chakan",
+                "Bhiwandi",
+                "Auto parts, 120 cartons",
+                3150,
+                "Per kg",
+                3.2
+              ]
+            ],
+            "at": "B13"
+          },
+          {
+            "height": [
+              23,
+              8
+            ]
+          },
+          {
+            "c": "A24",
+            "v": "BANK DETAILS",
+            "s": "band",
+            "m": "A24:G24"
+          },
+          {
+            "c": "A25",
+            "v": "Bank: [Bank name]    A/c no.: [account number]    IFSC: [IFSC code]    UPI: [UPI ID]",
+            "s": "plain",
+            "m": "A25:G25"
+          },
+          {
+            "c": "A26",
+            "v": "NOTES AND TERMS",
+            "s": "band",
+            "m": "A26:G26"
+          },
+          {
+            "c": "A27",
+            "v": "Freight is billed as per the LR copies listed above. Copies of the signed LRs (proof of delivery) are attached.\n[Your terms, for example who bears the risk of goods in transit and any charge for late payment.]",
+            "s": "plain",
+            "m": "A27:G29",
+            "wrap": true
+          },
+          {
+            "c": "A30",
+            "v": "=IF(LEFT(I8,3)=\"RCM\",\"Reverse charge: GST of \"&TEXT(ROUND(K28*I9,2),\"#,##0.00\")&\" on this bill is payable by the recipient. It is not added to the total.\",\"\")",
+            "s": "label",
+            "m": "A30:G30"
+          },
+          {
+            "c": "A32",
+            "v": "GST on goods transport by a GTA: the options in the list follow the rates in force from 22 September 2025 (5% without input tax credit, under reverse or forward charge, or 18% with credit under forward charge). Some goods and small consignments are exempt, and the rules can change. Check the CBIC or GST portal, or ask your tax adviser.",
+            "s": "note",
+            "m": "A32:G35"
+          },
+          {
+            "c": "H24",
+            "v": "Total freight",
+            "s": "label",
+            "m": "H24:J24"
+          },
+          {
+            "c": "K24",
+            "v": "=SUM(K13:K22)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "H25",
+            "v": "Loading and unloading",
+            "s": "label",
+            "m": "H25:J25"
+          },
+          {
+            "c": "K25",
+            "v": 1800,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "H26",
+            "v": "Detention or halting",
+            "s": "label",
+            "m": "H26:J26"
+          },
+          {
+            "c": "K26",
+            "v": 1500,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "H27",
+            "v": "Toll and other charges",
+            "s": "label",
+            "m": "H27:J27"
+          },
+          {
+            "c": "K27",
+            "v": 650,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "H28",
+            "v": "Taxable value",
+            "s": "label",
+            "m": "H28:J28"
+          },
+          {
+            "c": "K28",
+            "v": "=SUM(K24:K27)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "H29",
+            "v": "CGST",
+            "s": "label",
+            "m": "H29:J29"
+          },
+          {
+            "c": "K29",
+            "v": "=IF(AND(LEFT($I$8,7)=\"Forward\",$I$7=\"Intra-state (CGST + SGST)\"),ROUND(K28*$I$9/2,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "H30",
+            "v": "SGST / UTGST",
+            "s": "label",
+            "m": "H30:J30"
+          },
+          {
+            "c": "K30",
+            "v": "=IF(AND(LEFT($I$8,7)=\"Forward\",$I$7=\"Intra-state (CGST + SGST)\"),ROUND(K28*$I$9,2)-K29,0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "H31",
+            "v": "IGST",
+            "s": "label",
+            "m": "H31:J31"
+          },
+          {
+            "c": "K31",
+            "v": "=IF(AND(LEFT($I$8,7)=\"Forward\",$I$7=\"Inter-state (IGST)\"),ROUND(K28*$I$9,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "H32",
+            "v": "BILL TOTAL",
+            "s": "total",
+            "m": "H32:J32"
+          },
+          {
+            "c": "K32",
+            "v": "=K28+K29+K30+K31",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "H33",
+            "v": "Less: advance received",
+            "s": "label",
+            "m": "H33:J33"
+          },
+          {
+            "c": "K33",
+            "v": 10000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "H34",
+            "v": "BALANCE PAYABLE",
+            "s": "total",
+            "m": "H34:J34"
+          },
+          {
+            "c": "K34",
+            "v": "=K32-K33",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "H36",
+            "v": "For [Transport Company Name]",
+            "s": "label",
+            "m": "H36:K36",
+            "align": "right"
+          },
+          {
+            "height": [
+              37,
+              26
+            ]
+          },
+          {
+            "c": "H38",
+            "v": "Authorised signatory",
+            "s": "sub",
+            "m": "H38:K38",
+            "align": "right"
+          },
+          {
+            "c": "A36",
+            "v": "Received by (billed party)",
+            "s": "label",
+            "m": "A36:D36"
+          },
+          {
+            "c": "A38",
+            "v": "Name, signature, stamp and date",
+            "s": "sub",
+            "m": "A38:D38"
+          },
+          {
+            "height": [
+              39,
+              8
+            ]
+          },
+          {
+            "c": "A40",
+            "v": "Please quote the bill number and LR numbers with your payment. Thank you for your business.",
+            "s": "band",
+            "m": "A40:K40",
+            "align": "center"
+          }
+        ]
+      }
+    ]
+  }
+}
