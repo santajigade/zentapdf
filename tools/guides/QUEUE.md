@@ -96,6 +96,6 @@ Open:
 - [x] HEIC to PNG (heic-to-png), added 2026-12-07, about 12,100/month (Semrush India), done 2026-12-08 (how-to-convert-heic-to-png)
 - [x] Read a PDF online (pdf-reader), added 2026-12-07, about 2,900/month for "pdf reader online" (Semrush India), done 2026-12-09 (how-to-read-pdf-online)
 - [x] GIF to PNG (gif-to-png), added 2026-12-07, about 1,600/month (Semrush India), done 2026-12-09 (how-to-convert-gif-to-png)
-- [ ] Crop a GIF (crop-gif), added 2026-12-07, about 1,000/month (Semrush India)
-- [ ] Change GIF speed (gif-speed), added 2026-12-07, about 880/month for "gif speed" (Semrush India)
+- [x] Crop a GIF (crop-gif), added 2026-12-07, about 1,000/month (Semrush India), done 2026-12-10 (how-to-crop-gif)
+- [x] Change GIF speed (gif-speed), added 2026-12-07, about 880/month for "gif speed" (Semrush India), done 2026-12-10 (how-to-change-gif-speed)
 - [ ] Reverse audio (reverse-audio), added 2026-12-07, about 880/month (Semrush India)
