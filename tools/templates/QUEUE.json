@@ -727,8 +727,8 @@
    "slug": "commercial-invoice-template",
    "category": "invoice",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-10",
    "note": "Export commercial invoice with HS code, incoterms and shipping details. US 2.4k/mo."
   },
   {
@@ -736,8 +736,8 @@
    "slug": "salary-sheet-excel",
    "category": "excel",
    "priority": 4,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-10",
    "note": "Monthly salary sheet for staff with days worked, gross, deductions and net pay formulas. IN 1.9k/mo."
   },
   {

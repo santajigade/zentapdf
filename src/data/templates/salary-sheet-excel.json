@@ -1,0 +1,759 @@
+{
+  "slug": "salary-sheet-excel",
+  "category": "excel",
+  "name": "Salary Sheet Format in Excel",
+  "h1": "Salary Sheet Format in Excel (XLSX and PDF)",
+  "metaTitle": "Salary Sheet Format in Excel: Free Monthly Template",
+  "metaDescription": "Free monthly salary sheet format in Excel for up to 15 staff. Paid days, earned gross, PF, deductions and net pay calculate by themselves. Print or save as PDF.",
+  "short": "Monthly salary sheet for up to 15 staff: paid days, earned gross, deductions and net pay calculate.",
+  "accent": "#2A6F97",
+  "useCases": [
+    "Payroll",
+    "HR"
+  ],
+  "industries": [
+    "Small business",
+    "Retail",
+    "Startups"
+  ],
+  "date": "2026-12-10",
+  "intro": "This salary sheet format in Excel puts your whole team's pay for one month on a single landscape page. Type each person's fixed salary, loss of pay days and deductions, and the sheet works out paid days, earned gross, PF, total deductions and net pay. It holds 15 employees and needs no macros.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Replace the company name and address, then pick the pay month. Days in month fills in by itself.",
+    "Check the PF rate and enter the payment date and your name.",
+    "For each employee, type the name, designation and monthly fixed basic, HRA and other allowances.",
+    "Enter loss of pay days and any overtime or bonus for the month. Paid days, earned gross and gross pay calculate.",
+    "Type ESI, professional tax, TDS and any advance or other deduction for each person. PF, total deductions and net pay work out by themselves.",
+    "Check the totals at the top, print the sheet and have employees sign if you pay by cash or cheque."
+  ],
+  "guide": [
+    {
+      "h": "What is inside the sheet",
+      "p": [
+        "The top shows the pay month, days in month, PF rate, payment date, employee count and a box with total gross pay, total deductions and total net pay.",
+        "The table has 15 rows under four headings: **monthly fixed salary** (basic, HRA, other allowances, fixed gross), **attendance and earnings** (LOP days, paid days, earned gross, overtime or bonus, gross pay), **deductions** (PF, ESI, professional tax, TDS, advance or other) and **payment** (net pay and signature). A total row and prepared by and approved by lines sit below."
+      ]
+    },
+    {
+      "h": "How the formulas work",
+      "p": [
+        "Paid days is days in month minus loss of pay days, and half days such as 0.5 work. Earned gross is fixed gross times paid days divided by days in month, rounded to the nearest rupee. PF is earned basic times the PF rate, with 12% filled in as a starting point. Net pay is gross pay minus total deductions and turns red if it goes below zero.",
+        "White cells are for typing and tinted cells hold formulas."
+      ]
+    },
+    {
+      "h": "Salary sheet vs salary slip",
+      "p": [
+        "A salary sheet lists everyone's pay for the month in one place, so the owner or accountant can check and approve the payroll. A salary slip is the one-page payslip you give each employee. Many small businesses fill in the salary sheet first and then copy each person's figures into a separate salary slip."
+      ]
+    },
+    {
+      "h": "Check deductions and register rules",
+      "p": [
+        "PF wage ceilings, ESI eligibility, professional tax slabs (set by each state) and income tax depend on the law, the state and the salary, and this sheet does not decide them. Labour laws may also require a wage register in a set format that differs by state. Check the EPFO, ESIC, state labour department and Income Tax Department websites, or ask your payroll adviser."
+      ]
+    }
+  ],
+  "tips": [
+    "Duplicate the sheet tab each month and rename it, such as Nov 2026, so you keep a full year in one file.",
+    "Lock the formula cells in Excel (Review, Protect Sheet) if someone else fills in the attendance.",
+    "Take loss of pay days from your attendance register so both records match.",
+    "Keep the fixed salary columns the same as each offer letter or latest increment letter."
+  ],
+  "faqs": [
+    {
+      "q": "How many employees can this salary sheet hold?",
+      "a": "It has 15 rows. For a bigger team, insert rows inside the table, copy the formulas down and check the totals cover every row."
+    },
+    {
+      "q": "How is earned gross calculated?",
+      "a": "Earned gross is fixed gross multiplied by paid days and divided by days in the month. For example, 15,000 fixed gross with 2 LOP days in a 30 day month gives 14,000."
+    },
+    {
+      "q": "Does the sheet calculate ESI and professional tax?",
+      "a": "No. Only PF is calculated, as a rate on earned basic that you can change. ESI, professional tax, TDS and advances are typed in, because their rules depend on the law, the state and the salary."
+    },
+    {
+      "q": "Can I use this salary sheet in Google Sheets?",
+      "a": "Yes. Upload the file to Google Drive and open it with Google Sheets. All formulas work there, and you can download a PDF from the File menu."
+    },
+    {
+      "q": "How do I share the salary sheet as a PDF?",
+      "a": "Use Save as PDF or Export in your spreadsheet app, or upload the Excel file to the free Excel to PDF tool on ZentaPDF. Add an approval signature with Sign PDF."
+    }
+  ],
+  "related": [
+    "salary-slip-format",
+    "attendance-sheet-excel",
+    "timesheet-template-excel",
+    "salary-increment-letter"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "pdf-to-excel",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Bahnschrift",
+    "sheets": [
+      {
+        "name": "Salary Sheet",
+        "cols": [
+          4.5,
+          16.5,
+          16.5,
+          8.5,
+          8,
+          8,
+          9,
+          6,
+          6,
+          9,
+          8,
+          9,
+          8.5,
+          6.5,
+          6.5,
+          7,
+          8.5,
+          9,
+          10,
+          12
+        ],
+        "freeze": 7,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:T27",
+          "fitHeight": 1,
+          "titles": "7:7"
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:L1",
+            "v": "[Company Name]",
+            "s": "title"
+          },
+          {
+            "c": "M1",
+            "m": "M1:T1",
+            "v": "=\"SALARY SHEET: \"&UPPER(TEXT(D3,\"mmmm yyyy\"))",
+            "s": "big"
+          },
+          {
+            "c": "A2",
+            "m": "A2:L2",
+            "v": "[Address, City, PIN]   |   [Phone]   |   [Email]",
+            "s": "sub"
+          },
+          {
+            "c": "A3",
+            "m": "A3:C3",
+            "v": "Pay month",
+            "s": "label"
+          },
+          {
+            "c": "D3",
+            "m": "D3:E3",
+            "v": "2026-11-01",
+            "s": "input",
+            "fmt": "mmmm yyyy",
+            "align": "left"
+          },
+          {
+            "c": "G3",
+            "m": "G3:H3",
+            "v": "Days in month",
+            "s": "label"
+          },
+          {
+            "c": "I3",
+            "v": "=DAY(EOMONTH(D3,0))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "J3",
+            "m": "J3:L3",
+            "v": "PF rate on earned basic",
+            "s": "label"
+          },
+          {
+            "c": "M3",
+            "v": 0.12,
+            "s": "input",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A4",
+            "m": "A4:C4",
+            "v": "Payment date",
+            "s": "label"
+          },
+          {
+            "c": "D4",
+            "m": "D4:E4",
+            "v": "2026-12-01",
+            "s": "input",
+            "fmt": "date",
+            "align": "left"
+          },
+          {
+            "c": "G4",
+            "m": "G4:H4",
+            "v": "Employees",
+            "s": "label"
+          },
+          {
+            "c": "I4",
+            "v": "=COUNTA(B8:B22)",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "J4",
+            "m": "J4:L4",
+            "v": "Prepared by",
+            "s": "label"
+          },
+          {
+            "c": "M4",
+            "m": "M4:N4",
+            "v": "[Name]",
+            "s": "input"
+          },
+          {
+            "c": "P3",
+            "m": "P3:R3",
+            "v": "Total gross pay",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "S3",
+            "m": "S3:T3",
+            "v": "=L23",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "P4",
+            "m": "P4:R4",
+            "v": "Total deductions",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "S4",
+            "m": "S4:T4",
+            "v": "=R23",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "P5",
+            "m": "P5:R5",
+            "v": "Total net pay",
+            "s": "total",
+            "align": "right"
+          },
+          {
+            "c": "S5",
+            "m": "S5:T5",
+            "v": "=S23",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "A6",
+            "m": "A6:C6",
+            "v": "",
+            "s": "band"
+          },
+          {
+            "c": "D6",
+            "m": "D6:G6",
+            "v": "MONTHLY FIXED SALARY",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "H6",
+            "m": "H6:L6",
+            "v": "ATTENDANCE AND EARNINGS",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "M6",
+            "m": "M6:R6",
+            "v": "DEDUCTIONS",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "S6",
+            "m": "S6:T6",
+            "v": "PAYMENT",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "height": [
+              7,
+              40
+            ]
+          },
+          {
+            "row": 7,
+            "from": "A",
+            "v": [
+              "No.",
+              "Employee name",
+              "Designation",
+              "Basic",
+              "HRA",
+              "Other allow.",
+              "Fixed gross",
+              "LOP days",
+              "Paid days",
+              "Earned gross",
+              "OT / bonus",
+              "Gross pay",
+              "PF",
+              "ESI",
+              "Prof. tax",
+              "TDS",
+              "Adv. / other",
+              "Total deduct.",
+              "Net pay",
+              "Signature"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              8,
+              22
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-7)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "F": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "G": {
+                "v": "=IF(B{r}=\"\",\"\",N(D{r})+N(E{r})+N(F{r}))",
+                "s": "calc",
+                "fmt": "int"
+              },
+              "H": {
+                "s": "input",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "I": {
+                "v": "=IF(B{r}=\"\",\"\",$I$3-N(H{r}))",
+                "s": "calc",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "J": {
+                "v": "=IF(B{r}=\"\",\"\",ROUND(G{r}*I{r}/$I$3,0))",
+                "s": "calc",
+                "fmt": "int"
+              },
+              "K": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "L": {
+                "v": "=IF(B{r}=\"\",\"\",J{r}+N(K{r}))",
+                "s": "calc",
+                "fmt": "int"
+              },
+              "M": {
+                "v": "=IF(B{r}=\"\",\"\",ROUND(N(D{r})*I{r}/$I$3*$M$3,0))",
+                "s": "calc",
+                "fmt": "int"
+              },
+              "N": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "O": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "P": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "Q": {
+                "s": "input",
+                "fmt": "int"
+              },
+              "R": {
+                "v": "=IF(B{r}=\"\",\"\",M{r}+N(N{r})+N(O{r})+N(P{r})+N(Q{r}))",
+                "s": "calc",
+                "fmt": "int"
+              },
+              "S": {
+                "v": "=IF(B{r}=\"\",\"\",L{r}-R{r})",
+                "s": "calc",
+                "fmt": "#,##0;[Red]-#,##0",
+                "bold": true
+              },
+              "T": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Priya Nair",
+                "Store Manager",
+                22000,
+                8800,
+                4200,
+                null,
+                0,
+                null,
+                null,
+                0,
+                null,
+                null,
+                0,
+                200,
+                1200,
+                0
+              ],
+              [
+                "Arjun Mehta",
+                "Senior Sales Exec.",
+                13000,
+                5200,
+                3300,
+                null,
+                1,
+                null,
+                null,
+                1500,
+                null,
+                null,
+                0,
+                200,
+                0,
+                2000
+              ],
+              [
+                "Fatima Shaikh",
+                "Accountant",
+                15000,
+                6000,
+                3000,
+                null,
+                0,
+                null,
+                null,
+                0,
+                null,
+                null,
+                0,
+                200,
+                0,
+                0
+              ],
+              [
+                "Ravi Kumar",
+                "Sales Executive",
+                9000,
+                3600,
+                2400,
+                null,
+                2,
+                null,
+                null,
+                800,
+                null,
+                null,
+                111,
+                200,
+                0,
+                0
+              ],
+              [
+                "Sneha Patil",
+                "Cashier",
+                8500,
+                3400,
+                2100,
+                null,
+                0,
+                null,
+                null,
+                600,
+                null,
+                null,
+                110,
+                200,
+                0,
+                0
+              ],
+              [
+                "Mohan Das",
+                "Store Helper",
+                7000,
+                2800,
+                1700,
+                null,
+                3,
+                null,
+                null,
+                900,
+                null,
+                null,
+                84,
+                0,
+                0,
+                1000
+              ],
+              [
+                "Kavya Reddy",
+                "Billing Assistant",
+                8000,
+                3200,
+                1800,
+                null,
+                0.5,
+                null,
+                null,
+                0,
+                null,
+                null,
+                97,
+                200,
+                0,
+                0
+              ],
+              [
+                "Imran Qureshi",
+                "Delivery Associate",
+                7500,
+                3000,
+                2000,
+                null,
+                1,
+                null,
+                null,
+                1200,
+                null,
+                null,
+                101,
+                0,
+                0,
+                500
+              ]
+            ],
+            "at": "B8"
+          },
+          {
+            "height": [
+              23,
+              22
+            ]
+          },
+          {
+            "c": "A23",
+            "m": "A23:C23",
+            "v": "TOTAL",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "D23",
+            "v": "=SUM(D8:D22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E23",
+            "v": "=SUM(E8:E22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F23",
+            "v": "=SUM(F8:F22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G23",
+            "v": "=SUM(G8:G22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H23",
+            "v": "=SUM(H8:H22)",
+            "s": "total",
+            "fmt": "0.0"
+          },
+          {
+            "c": "J23",
+            "v": "=SUM(J8:J22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K23",
+            "v": "=SUM(K8:K22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L23",
+            "v": "=SUM(L8:L22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M23",
+            "v": "=SUM(M8:M22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N23",
+            "v": "=SUM(N8:N22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "O23",
+            "v": "=SUM(O8:O22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "P23",
+            "v": "=SUM(P8:P22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "Q23",
+            "v": "=SUM(Q8:Q22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "R23",
+            "v": "=SUM(R8:R22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "S23",
+            "v": "=SUM(S8:S22)",
+            "s": "total",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I23",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "T23",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "cf": "S8:S22",
+            "rule": "neg"
+          },
+          {
+            "note": "M7",
+            "text": "PF here is earned basic x the PF rate in M3. It is a starting point only. Check PF rules, including any wage ceiling, before you use it."
+          },
+          {
+            "note": "H7",
+            "text": "Loss of pay days. Half days are allowed, for example 0.5."
+          },
+          {
+            "height": [
+              25,
+              16
+            ]
+          },
+          {
+            "c": "A25",
+            "m": "A25:K27",
+            "v": "Earned gross = fixed gross x paid days / days in month. PF = earned basic x PF rate. ESI, professional tax, TDS and advances are typed in, because their rules depend on the law, the state and the salary. Check official sources before you fill them. White cells are for typing; tinted cells calculate.",
+            "s": "note"
+          },
+          {
+            "c": "M26",
+            "m": "M26:O26",
+            "v": "__________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "M27",
+            "m": "M27:O27",
+            "v": "Prepared by",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "Q26",
+            "m": "Q26:T26",
+            "v": "________________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "Q27",
+            "m": "Q27:T27",
+            "v": "Approved by (authorised signatory)",
+            "s": "label",
+            "align": "center"
+          }
+        ]
+      }
+    ]
+  }
+}

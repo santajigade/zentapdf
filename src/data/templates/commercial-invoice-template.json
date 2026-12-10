@@ -1,0 +1,954 @@
+{
+  "slug": "commercial-invoice-template",
+  "category": "invoice",
+  "name": "Commercial Invoice Template",
+  "h1": "Commercial Invoice Template for Export (Excel and PDF)",
+  "metaTitle": "Commercial Invoice Template: Free Excel for Export",
+  "metaDescription": "Free commercial invoice template in Excel for export shipments. HS code, origin, Incoterms, weights and totals that add up by themselves. Print or save as PDF.",
+  "short": "Export invoice in Excel with HS codes, origin, Incoterms, weights and line totals that calculate.",
+  "accent": "#5B3A29",
+  "useCases": [
+    "Billing",
+    "Sales"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Small business",
+    "Logistics"
+  ],
+  "date": "2026-12-10",
+  "intro": "A commercial invoice goes with goods you export. Customs in the buyer's country uses it to check what the goods are, where they were made and what they are worth, and to work out duties and taxes. This Excel template fits parties, shipping details, HS codes, origin, weights and a declaration on one A4 page, and the amounts calculate as you type.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Fill in the exporter block with your business name, address, tax ID or IEC, phone and email, then add the consignee who will receive the goods.",
+    "Add the buyer, notify party and importer of record if they are different from the consignee.",
+    "Type the invoice number, date and buyer order number, and pick the currency, Incoterms rule and named place from the lists.",
+    "Fill in the shipping details: country of origin, final destination, ports, mode of transport, B/L or AWB number, reason for export and type of export.",
+    "List each item with its description, HS code, origin, quantity, unit, unit price and net weight. The amount for each line works out by itself.",
+    "Add freight, insurance, other charges or a discount if needed, then type the total in words.",
+    "Enter packages, gross weight and marks, sign the declaration and save as PDF."
+  ],
+  "guide": [
+    {
+      "h": "What is inside the sheet",
+      "p": [
+        "The top holds the **exporter and consignee**, then the **buyer and other parties** beside the **invoice details** (number, date, currency, Incoterms rule, payment terms). **Shipping details** cover origin, destination, ports, transport, the B/L or AWB number and the reason and type of export.",
+        "The **goods table** has 12 rows. Under it are **packing and weight**, the **totals**, the declaration and a signature line."
+      ]
+    },
+    {
+      "h": "How the formulas work",
+      "p": [
+        "Each line amount is quantity times unit price. The subtotal adds every line, then freight, insurance and other charges are added and any discount is taken off to give the total. Total net weight adds the net weight column. The amount heading and total label show the currency you pick.",
+        "White cells are for typing and tinted cells hold formulas."
+      ]
+    },
+    {
+      "h": "Commercial invoice vs proforma invoice",
+      "p": [
+        "A proforma invoice is sent before the sale, so the buyer can approve the order or pay an advance. The commercial invoice is the final bill for goods that are actually shipped, and customs uses it for clearance. Courier and customs guidance notes that a proforma invoice cannot take its place for customs clearance."
+      ]
+    },
+    {
+      "h": "Check the rules for your shipment",
+      "p": [
+        "There is no single worldwide format, and some countries ask for their own form or extra statements. HS codes, licences and origin rules depend on the goods and the countries involved, so the sample HS codes are left blank. Check with your customs office, freight forwarder or the buyer's import agent before you ship."
+      ]
+    }
+  ],
+  "tips": [
+    "Describe goods clearly, such as brass table lamp, 45 cm, rather than just handicrafts. Vague descriptions can slow customs.",
+    "Use the same invoice number, weights and package count as your packing list and bill of lading.",
+    "Make sure the Incoterms rule matches your sales contract, because it decides who pays freight and insurance.",
+    "Print or send the number of signed copies your forwarder or buyer asks for."
+  ],
+  "faqs": [
+    {
+      "q": "What is a commercial invoice used for?",
+      "a": "It is the main document customs uses to identify exported goods and their value. The buyer's customs office uses it to work out import duties and taxes, and banks may ask for it when payment is made under a letter of credit."
+    },
+    {
+      "q": "Does this template work out duties or taxes?",
+      "a": "No. It adds up the goods value and any freight, insurance and charges you type. Import duties and taxes are worked out by customs in the destination country."
+    },
+    {
+      "q": "Which Incoterms rules are in the list?",
+      "a": "The list has EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DAP, DPU and DDP. Type the named place in the row below, such as the port of loading for FOB."
+    },
+    {
+      "q": "Can I use it for a sample or gift shipment?",
+      "a": "Yes. Pick Sample or Gift as the reason for export and still enter a realistic value for each item, because customs needs a value."
+    },
+    {
+      "q": "How do I send it as a PDF?",
+      "a": "Use Save as PDF or Export in your spreadsheet app, or upload the Excel file to the free Excel to PDF tool on ZentaPDF. You can sign it with Sign PDF and join it with your packing list using Merge PDF."
+    }
+  ],
+  "related": [
+    "proforma-invoice-template",
+    "packing-list-template",
+    "gst-invoice-format",
+    "delivery-challan-format"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Franklin Gothic Book",
+    "sheets": [
+      {
+        "name": "Commercial Invoice",
+        "cols": [
+          4.5,
+          28,
+          10,
+          9,
+          8,
+          8.5,
+          11,
+          10,
+          14
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:I56",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:I1",
+            "v": "COMMERCIAL INVOICE",
+            "s": "title",
+            "align": "center"
+          },
+          {
+            "c": "A2",
+            "m": "A2:I2",
+            "v": "For export shipments and customs clearance",
+            "s": "sub",
+            "align": "center"
+          },
+          {
+            "c": "A4",
+            "m": "A4:D4",
+            "v": "EXPORTER / SHIPPER",
+            "s": "band"
+          },
+          {
+            "c": "E4",
+            "m": "E4:I4",
+            "v": "CONSIGNEE (SHIP TO)",
+            "s": "band"
+          },
+          {
+            "c": "A5",
+            "m": "A5:D5",
+            "v": "[Exporter Company Name]",
+            "s": "input",
+            "bold": true
+          },
+          {
+            "c": "E5",
+            "m": "E5:I5",
+            "v": "Lindenhof Wohnkultur GmbH",
+            "s": "input",
+            "bold": true
+          },
+          {
+            "c": "A6",
+            "m": "A6:D6",
+            "v": "[Street address, Industrial area]",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "E6",
+            "m": "E6:I6",
+            "v": "Speicherstadt 14, Lagerhaus B",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "A7",
+            "m": "A7:D7",
+            "v": "[City, State, PIN], India",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "E7",
+            "m": "E7:I7",
+            "v": "20457 Hamburg, Germany",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "A8",
+            "m": "A8:D8",
+            "v": "Tax ID / IEC: [your number]",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "E8",
+            "m": "E8:I8",
+            "v": "EORI / VAT no.: [consignee number]",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "A9",
+            "m": "A9:D9",
+            "v": "[Phone]  |  [Email]",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "E9",
+            "m": "E9:I9",
+            "v": "Attn: Jonas Weber, [phone]",
+            "s": "input",
+            "bold": false
+          },
+          {
+            "c": "A11",
+            "m": "A11:D11",
+            "v": "BUYER AND OTHER PARTIES",
+            "s": "band"
+          },
+          {
+            "c": "E11",
+            "m": "E11:I11",
+            "v": "INVOICE DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "A12",
+            "m": "A12:B12",
+            "v": "Buyer",
+            "s": "label"
+          },
+          {
+            "c": "C12",
+            "m": "C12:D12",
+            "v": "Same as consignee",
+            "s": "input"
+          },
+          {
+            "c": "A13",
+            "m": "A13:B13",
+            "v": "Buyer address",
+            "s": "label"
+          },
+          {
+            "c": "C13",
+            "m": "C13:D13",
+            "v": "[if different]",
+            "s": "input"
+          },
+          {
+            "c": "A14",
+            "m": "A14:B14",
+            "v": "Notify party",
+            "s": "label"
+          },
+          {
+            "c": "C14",
+            "m": "C14:D14",
+            "v": "[name, phone]",
+            "s": "input"
+          },
+          {
+            "c": "A15",
+            "m": "A15:B15",
+            "v": "Importer of record",
+            "s": "label"
+          },
+          {
+            "c": "C15",
+            "m": "C15:D15",
+            "v": "[if different]",
+            "s": "input"
+          },
+          {
+            "c": "A16",
+            "m": "A16:B16",
+            "v": "Letter of credit no.",
+            "s": "label"
+          },
+          {
+            "c": "C16",
+            "m": "C16:D16",
+            "v": "[if any]",
+            "s": "input"
+          },
+          {
+            "c": "A17",
+            "m": "A17:B17",
+            "v": "Buyer tax ID",
+            "s": "label"
+          },
+          {
+            "c": "C17",
+            "m": "C17:D17",
+            "v": "[EORI / VAT / tax ID]",
+            "s": "input"
+          },
+          {
+            "c": "E12",
+            "m": "E12:F12",
+            "v": "Invoice no.",
+            "s": "label"
+          },
+          {
+            "c": "G12",
+            "m": "G12:I12",
+            "v": "CI-2026-0087",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "E13",
+            "m": "E13:F13",
+            "v": "Invoice date",
+            "s": "label"
+          },
+          {
+            "c": "G13",
+            "m": "G13:I13",
+            "v": "2026-12-10",
+            "s": "input",
+            "align": "left",
+            "fmt": "date"
+          },
+          {
+            "c": "E14",
+            "m": "E14:F14",
+            "v": "Buyer order no.",
+            "s": "label"
+          },
+          {
+            "c": "G14",
+            "m": "G14:I14",
+            "v": "PO-LW-4471",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "E15",
+            "m": "E15:F15",
+            "v": "Currency",
+            "s": "label"
+          },
+          {
+            "c": "G15",
+            "m": "G15:I15",
+            "v": "EUR",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "E16",
+            "m": "E16:F16",
+            "v": "Incoterms rule",
+            "s": "label"
+          },
+          {
+            "c": "G16",
+            "m": "G16:I16",
+            "v": "FOB",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "E17",
+            "m": "E17:F17",
+            "v": "Named place",
+            "s": "label"
+          },
+          {
+            "c": "G17",
+            "m": "G17:I17",
+            "v": "Nhava Sheva, India",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "E18",
+            "m": "E18:F18",
+            "v": "Payment terms",
+            "s": "label"
+          },
+          {
+            "c": "G18",
+            "m": "G18:I18",
+            "v": "30% advance, 70% against documents",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "list": "G15",
+            "items": [
+              "USD",
+              "EUR",
+              "GBP",
+              "AED",
+              "INR",
+              "AUD",
+              "CAD",
+              "SGD",
+              "JPY"
+            ]
+          },
+          {
+            "list": "G16",
+            "items": [
+              "EXW",
+              "FCA",
+              "FAS",
+              "FOB",
+              "CFR",
+              "CIF",
+              "CPT",
+              "CIP",
+              "DAP",
+              "DPU",
+              "DDP"
+            ]
+          },
+          {
+            "note": "G16",
+            "text": "Pick the Incoterms rule agreed with the buyer and type the named place below it. Write the edition too if your contract names one, for example Incoterms 2020."
+          },
+          {
+            "c": "A20",
+            "m": "A20:I20",
+            "v": "SHIPPING DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "A21",
+            "m": "A21:B21",
+            "v": "Country of origin",
+            "s": "label"
+          },
+          {
+            "c": "C21",
+            "m": "C21:D21",
+            "v": "India",
+            "s": "input"
+          },
+          {
+            "c": "E21",
+            "m": "E21:F21",
+            "v": "Destination",
+            "s": "label"
+          },
+          {
+            "c": "G21",
+            "m": "G21:I21",
+            "v": "Germany",
+            "s": "input"
+          },
+          {
+            "c": "A22",
+            "m": "A22:B22",
+            "v": "Loading port",
+            "s": "label"
+          },
+          {
+            "c": "C22",
+            "m": "C22:D22",
+            "v": "Nhava Sheva, India",
+            "s": "input"
+          },
+          {
+            "c": "E22",
+            "m": "E22:F22",
+            "v": "Discharge port",
+            "s": "label"
+          },
+          {
+            "c": "G22",
+            "m": "G22:I22",
+            "v": "Hamburg, Germany",
+            "s": "input"
+          },
+          {
+            "c": "A23",
+            "m": "A23:B23",
+            "v": "Mode of transport",
+            "s": "label"
+          },
+          {
+            "c": "C23",
+            "m": "C23:D23",
+            "v": "Sea",
+            "s": "input"
+          },
+          {
+            "c": "E23",
+            "m": "E23:F23",
+            "v": "B/L or AWB no.",
+            "s": "label"
+          },
+          {
+            "c": "G23",
+            "m": "G23:I23",
+            "v": "[bill of lading or air waybill]",
+            "s": "input"
+          },
+          {
+            "c": "A24",
+            "m": "A24:B24",
+            "v": "Vessel or flight no.",
+            "s": "label"
+          },
+          {
+            "c": "C24",
+            "m": "C24:D24",
+            "v": "[vessel / flight]",
+            "s": "input"
+          },
+          {
+            "c": "E24",
+            "m": "E24:F24",
+            "v": "Export reason",
+            "s": "label"
+          },
+          {
+            "c": "G24",
+            "m": "G24:I24",
+            "v": "Sale",
+            "s": "input"
+          },
+          {
+            "c": "A25",
+            "m": "A25:B25",
+            "v": "Type of export",
+            "s": "label"
+          },
+          {
+            "c": "C25",
+            "m": "C25:D25",
+            "v": "Permanent",
+            "s": "input"
+          },
+          {
+            "c": "E25",
+            "m": "E25:F25",
+            "v": "Licence no.",
+            "s": "label"
+          },
+          {
+            "c": "G25",
+            "m": "G25:I25",
+            "v": "[if required]",
+            "s": "input"
+          },
+          {
+            "list": "C23",
+            "items": [
+              "Sea",
+              "Air",
+              "Road",
+              "Rail",
+              "Courier"
+            ]
+          },
+          {
+            "list": "G24",
+            "items": [
+              "Sale",
+              "Sample",
+              "Gift",
+              "Repair and return",
+              "Return of goods",
+              "Exhibition"
+            ]
+          },
+          {
+            "list": "C25",
+            "items": [
+              "Permanent",
+              "Temporary",
+              "Repair and return"
+            ]
+          },
+          {
+            "height": [
+              27,
+              30
+            ]
+          },
+          {
+            "row": 27,
+            "from": "A",
+            "v": [
+              "#",
+              "Description of goods",
+              "HS code",
+              "Origin",
+              "Qty",
+              "Unit",
+              "Unit price",
+              "Net wt (kg)",
+              "=\"Amount (\"&G15&\")\""
+            ],
+            "s": "header"
+          },
+          {
+            "note": "C27",
+            "text": "The first 6 digits of an HS code are the same in most countries. Many countries add more digits. Check the code in your country's customs tariff."
+          },
+          {
+            "note": "H27",
+            "text": "Total net weight for the whole line, in kg, without packaging."
+          },
+          {
+            "rows": [
+              28,
+              39
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-27)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "#,##0.##",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "#,##0.00"
+              },
+              "H": {
+                "s": "input",
+                "fmt": "#,##0.0"
+              },
+              "I": {
+                "v": "=IF(B{r}=\"\",\"\",ROUND(N(E{r})*N(G{r}),2))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Brass table lamp, antique, 45 cm",
+                "[HS code]",
+                "India",
+                120,
+                "Pcs",
+                18.5,
+                216
+              ],
+              [
+                "Brass candle holder, set of 3",
+                "[HS code]",
+                "India",
+                200,
+                "Sets",
+                9.75,
+                180
+              ],
+              [
+                "Brass bowl, 25 cm, hand engraved",
+                "[HS code]",
+                "India",
+                150,
+                "Pcs",
+                7.2,
+                112.5
+              ],
+              [
+                "Brass wall hook, 5 hooks, lacquered",
+                "[HS code]",
+                "India",
+                300,
+                "Pcs",
+                3.4,
+                75
+              ],
+              [
+                "Brass photo frame, 5 x 7 inch",
+                "[HS code]",
+                "India",
+                250,
+                "Pcs",
+                4.1,
+                62.5
+              ]
+            ],
+            "at": "B28"
+          },
+          {
+            "list": "F28:F39",
+            "items": [
+              "Pcs",
+              "Sets",
+              "Pairs",
+              "Kg",
+              "Litre",
+              "Metre",
+              "Box",
+              "Carton",
+              "Dozen"
+            ]
+          },
+          {
+            "c": "A41",
+            "m": "A41:E41",
+            "v": "PACKING AND WEIGHT",
+            "s": "band"
+          },
+          {
+            "c": "A42",
+            "m": "A42:B42",
+            "v": "Number of packages",
+            "s": "label"
+          },
+          {
+            "c": "C42",
+            "m": "C42:E42",
+            "v": 48,
+            "s": "input",
+            "align": "left",
+            "fmt": "int"
+          },
+          {
+            "c": "A43",
+            "m": "A43:B43",
+            "v": "Type of packing",
+            "s": "label"
+          },
+          {
+            "c": "C43",
+            "m": "C43:E43",
+            "v": "Corrugated cartons",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "A44",
+            "m": "A44:B44",
+            "v": "Total net weight (kg)",
+            "s": "label"
+          },
+          {
+            "c": "C44",
+            "m": "C44:E44",
+            "v": "=SUM(H28:H39)",
+            "s": "calc",
+            "align": "left",
+            "fmt": "#,##0.0"
+          },
+          {
+            "c": "A45",
+            "m": "A45:B45",
+            "v": "Total gross weight (kg)",
+            "s": "label"
+          },
+          {
+            "c": "C45",
+            "m": "C45:E45",
+            "v": 712,
+            "s": "input",
+            "align": "left",
+            "fmt": "#,##0.0"
+          },
+          {
+            "c": "A46",
+            "m": "A46:B46",
+            "v": "Marks and numbers",
+            "s": "label"
+          },
+          {
+            "c": "C46",
+            "m": "C46:E46",
+            "v": "LW/HAM/1-48",
+            "s": "input",
+            "align": "left"
+          },
+          {
+            "c": "G41",
+            "m": "G41:H41",
+            "v": "Subtotal",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I41",
+            "v": "=SUM(I28:I39)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "G42",
+            "m": "G42:H42",
+            "v": "Freight",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I42",
+            "v": 0,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "G43",
+            "m": "G43:H43",
+            "v": "Insurance",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I43",
+            "v": 0,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "G44",
+            "m": "G44:H44",
+            "v": "Other charges",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I44",
+            "v": 0,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "G45",
+            "m": "G45:H45",
+            "v": "Less discount",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "I45",
+            "v": 0,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              46,
+              24
+            ]
+          },
+          {
+            "c": "G46",
+            "m": "G46:H46",
+            "v": "=\"TOTAL (\"&G15&\")\"",
+            "s": "total",
+            "align": "right"
+          },
+          {
+            "c": "I46",
+            "v": "=I41+I42+I43+I44-I45",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "A48",
+            "m": "A48:B48",
+            "v": "Amount in words",
+            "s": "label"
+          },
+          {
+            "c": "C48",
+            "m": "C48:I48",
+            "v": "Euro [amount in words] only",
+            "s": "input"
+          },
+          {
+            "c": "A50",
+            "m": "A50:I50",
+            "v": "DECLARATION",
+            "s": "band"
+          },
+          {
+            "height": [
+              51,
+              30
+            ]
+          },
+          {
+            "c": "A51",
+            "m": "A51:I51",
+            "v": "We declare that this invoice shows the actual price of the goods described, that all particulars are true and correct, and that the goods are of the origin shown above.",
+            "s": "plain",
+            "wrap": true
+          },
+          {
+            "c": "A52",
+            "m": "A52:I52",
+            "v": "[Destination control statement or any other statement your country or the buyer's country requires]",
+            "s": "note"
+          },
+          {
+            "c": "A55",
+            "m": "A55:D55",
+            "v": "Place and date: [City], [date]",
+            "s": "plain"
+          },
+          {
+            "c": "F55",
+            "m": "F55:I55",
+            "v": "______________________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "F56",
+            "m": "F56:I56",
+            "v": "Authorised signatory (name, title, stamp)",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "A56",
+            "m": "A56:D56",
+            "v": "White cells are for typing. Tinted cells calculate.",
+            "s": "note"
+          }
+        ]
+      }
+    ]
+  }
+}
