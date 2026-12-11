@@ -1,0 +1,294 @@
+{
+  "slug": "functional-resume-template",
+  "category": "resume",
+  "name": "Functional Resume Template",
+  "h1": "Functional Resume Template (Word and PDF)",
+  "metaTitle": "Functional Resume Template: Free Skills-Based Word & PDF",
+  "metaDescription": "Free functional resume template in Word and PDF. A skills-based format for career changers and gaps, with skill groups first and a short work history after.",
+  "short": "Skills-based resume with three skill groups up front and a short dated work history. Good for career changes and gaps.",
+  "accent": "#4C3A8C",
+  "useCases": [
+    "Job search",
+    "Job change"
+  ],
+  "industries": [
+    "Professionals",
+    "Corporate",
+    "Education"
+  ],
+  "date": "2026-12-11",
+  "intro": "A functional resume puts your skills first and keeps the job list short. It works well when your past job titles do not match the job you want, or when there is a gap in your work history. This one-page Word template opens with a summary and core skills, then three skill groups with results, a short dated work history, and education and training.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your name, the job title you are aiming for and your contact details in the header.",
+    "Write a two or three line summary: what you are moving into and what you bring from your past work.",
+    "Pick the three skills the job post asks for most and rename the skill headings to match.",
+    "Under each skill, write two to four points that show a result, with a number where you can.",
+    "Fill in the work history table with job title, organisation, city and dates only. Give any gap its own row.",
+    "Add education and training, check it still fits on one page, then save it as PDF."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "Your name and target role sit on the left of the header, with phone, email, city and LinkedIn on the right and a coloured line underneath. Then come a short summary and a row of core skills in three shaded columns.",
+        "The main section has three skill groups for a sample school teacher moving into corporate training: training design and delivery, coaching and communication, and planning and tools. A four-row work history table follows, with a one-year career break, and then education and training side by side. It is all normal Word text you can edit."
+      ]
+    },
+    {
+      "h": "When a functional resume makes sense",
+      "p": [
+        "This format suits career changers, people coming back after a break, and people with many short or unrelated jobs. The reader sees what you can do before they see your job titles.",
+        "There is a downside. Some recruiters want to see what you did in each job, and some applicant tracking systems are built around the usual chronological layout. Many career guides suggest sending a chronological resume through online job portals and keeping a functional one for direct applications and referrals. If you have stayed in one field, use our chronological resume template instead."
+      ]
+    },
+    {
+      "h": "How to write the skill groups",
+      "p": [
+        "Match each skill group to a need in the job post. Start each point with an action word and give a result: how many people, how much time saved, what changed.",
+        "Keep the work history honest. Readers often check dates and job titles, so do not leave them out. A short line such as Career break, family care is enough for a gap."
+      ]
+    }
+  ],
+  "tips": [
+    "Reorder the skill groups for each job, so the one the employer cares about most comes first.",
+    "Use the job post's own words for skills, so both people and software can match them.",
+    "Add any courses or certificates you finished during a break."
+  ],
+  "faqs": [
+    {
+      "q": "What is a functional resume?",
+      "a": "It groups your experience by skill instead of by job. Skills and results come first, and the job list is short, with only titles, places and dates."
+    },
+    {
+      "q": "Is a functional resume ATS friendly?",
+      "a": "This template uses plain text and standard section names, which most systems can read. Some tracking systems and recruiters still expect a chronological layout, so for online portals a chronological resume may work better."
+    },
+    {
+      "q": "How do I show a career gap?",
+      "a": "Give the gap its own row in the work history, with dates and a short reason such as family care, study or travel. You do not need to explain more on the resume."
+    },
+    {
+      "q": "How many skill groups should I use?",
+      "a": "Three fits well on one page. Pick the skills the job post mentions most and leave out the rest."
+    },
+    {
+      "q": "What is the difference between functional and combination resumes?",
+      "a": "A combination resume also starts with skills, but then gives full job entries with bullet points. A functional resume keeps the job list short and puts all the detail under the skills."
+    }
+  ],
+  "related": [
+    "chronological-resume-template",
+    "one-page-resume-template",
+    "cover-letter-template"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "pdf-to-word",
+    "edit-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 14
+    },
+    "size": 9.5,
+    "font": "Tahoma",
+    "headFont": "Trebuchet MS",
+    "titleSize": 24,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "after": 5,
+        "left": [
+          "# [Your Full Name]",
+          "~ Training and Learning Coordinator"
+        ],
+        "right": [
+          "[Phone number]",
+          "[name@email.com]",
+          "[Bengaluru, India]",
+          "[linkedin.com/in/your-profile]"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Summary",
+        "size": 11,
+        "before": 0,
+        "rule": false
+      },
+      {
+        "type": "p",
+        "text": "Mathematics teacher with 6 years of classroom experience, now moving into corporate training. Plans and runs lessons for groups of 40, builds simple online courses and coaches new teachers. Back at work after a one-year family break, with a certificate in instructional design finished in 2023.",
+        "line": 1.1,
+        "after": 4
+      },
+      {
+        "type": "heading",
+        "text": "Core skills",
+        "size": 11,
+        "before": 2,
+        "rule": false
+      },
+      {
+        "type": "columns",
+        "after": 4,
+        "cols": [
+          {
+            "fill": true,
+            "lines": [
+              "Training needs analysis",
+              "Lesson and session design",
+              "Group facilitation"
+            ]
+          },
+          {
+            "fill": true,
+            "lines": [
+              "E-learning in Google Classroom",
+              "Assessments and feedback",
+              "Coaching and mentoring"
+            ]
+          },
+          {
+            "fill": true,
+            "lines": [
+              "Canva and PowerPoint",
+              "Excel tracking sheets",
+              "English, Hindi, Kannada"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Skills and achievements",
+        "size": 12,
+        "before": 2
+      },
+      {
+        "type": "p",
+        "text": "**Training design and delivery**",
+        "after": 1,
+        "color": "#4C3A8C"
+      },
+      {
+        "type": "bullets",
+        "gap": 1,
+        "items": [
+          "Planned and taught maths to 5 classes a year, about 200 students, with average board results rising from [68%] to [79%] over three years.",
+          "Turned the Class 9 syllabus into 30 short video lessons and quizzes in Google Classroom, used by 4 teachers.",
+          "Ran weekend workshops on exam skills for groups of 40 students and their parents."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Coaching and communication**",
+        "after": 1,
+        "color": "#4C3A8C"
+      },
+      {
+        "type": "bullets",
+        "gap": 1,
+        "items": [
+          "Mentored 6 new teachers in their first year with lesson observations and a feedback form I designed.",
+          "Led a monthly meeting of 12 teachers to share teaching methods and review student results.",
+          "Tutored 25 adult and school learners online since 2023, with 1 to 1 sessions planned around each learner's goals."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Planning and tools**",
+        "after": 1,
+        "color": "#4C3A8C"
+      },
+      {
+        "type": "bullets",
+        "gap": 1,
+        "items": [
+          "Built an Excel tracker for marks and attendance that cut report card preparation from 3 days to 1.",
+          "Organised the school science and maths fair for 600 visitors, with a budget of [INR 1.5 lakh].",
+          "Made slide decks and handouts in Canva and PowerPoint for every unit taught."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Work history",
+        "size": 12,
+        "before": 3
+      },
+      {
+        "type": "table",
+        "grid": false,
+        "zebra": true,
+        "rowHeight": 6.2,
+        "after": 4,
+        "headFill": "#ECE8F5",
+        "headText": "#4C3A8C",
+        "columns": [
+          {
+            "h": "Role",
+            "w": 1.3
+          },
+          {
+            "h": "Organisation and city",
+            "w": 1.6
+          },
+          {
+            "h": "Dates",
+            "w": 0.9,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "**Freelance Online Tutor**",
+            "Self-employed, [Bengaluru]",
+            "Jun 2023 to Present"
+          ],
+          [
+            "**Career break**",
+            "Family care",
+            "Apr 2022 to May 2023"
+          ],
+          [
+            "**Mathematics Teacher**",
+            "[School name], [Bengaluru]",
+            "Jun 2017 to Mar 2022"
+          ],
+          [
+            "**Assistant Teacher**",
+            "[School name], [Mysuru]",
+            "Jun 2016 to May 2017"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 0,
+        "cols": [
+          {
+            "title": "Education",
+            "lines": [
+              "**B.Ed**, [University], 2016",
+              "**B.Sc Mathematics**, [College name], 2015"
+            ]
+          },
+          {
+            "title": "Training",
+            "lines": [
+              "Instructional design certificate, [Issuer], 2023",
+              "Google Certified Educator Level 1, [Year]"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1278 @@
+{
+  "slug": "cleaning-schedule-template",
+  "category": "planners",
+  "name": "Cleaning Schedule Template",
+  "h1": "Cleaning Schedule Template (Excel, Word and PDF)",
+  "metaTitle": "Cleaning Schedule Template: Free Excel, Word & PDF",
+  "metaDescription": "Free cleaning schedule template in Excel, Word and printable PDF. Plan daily and weekly jobs by room and person, and track monthly and seasonal cleaning dates.",
+  "short": "Weekly cleaning chart by room, day and person, plus a list of bigger jobs that shows when each is next due.",
+  "accent": "#0F766E",
+  "useCases": [
+    "Planning",
+    "Tracking"
+  ],
+  "industries": [
+    "Personal",
+    "Families",
+    "Small business"
+  ],
+  "date": "2026-12-11",
+  "intro": "A cleaning schedule shows which jobs to do, on which day and by whom. This template has a weekly chart by room and day with a Who column, plus a list of monthly and seasonal jobs such as fans, curtains and AC filters. The Excel file counts what is done and works out when each bigger job is next due.",
+  "howTo": [
+    "Download the Excel file to track the week on screen, or the Word or PDF file to print.",
+    "In Excel, type the first day of the week in B3 on the Weekly Schedule sheet. The day headings follow that date.",
+    "Keep, change or delete the sample rooms and tasks, and add your own in the empty rows.",
+    "Pick Due under the days each task should happen, and write a name in the Who column.",
+    "When a job is finished, change Due to Done. The cell turns green and the totals at the top update.",
+    "On the Monthly and Seasonal sheet, enter how many months go between cleanings and the date you last did each job.",
+    "Once a week, check the Status column and fit any Overdue or Due soon jobs into the next week."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "The Excel file has two sheets. Weekly Schedule lists 14 sample tasks across the kitchen, bathroom, bedrooms, living room, laundry and balcony, with seven day columns, a Who column and counts of jobs planned and done. The bottom row shows how many jobs are left each day, and a task turns grey once all its planned days are done.",
+        "Monthly and Seasonal has 12 bigger jobs, such as the chimney filter, curtains and mattresses. It adds the months to the last done date to give the next due date, days left and a status of OK, Due soon or Overdue. The Word and PDF version has the weekly chart on page one and the bigger jobs on page two, with tick boxes."
+      ]
+    },
+    {
+      "h": "How often to clean what",
+      "p": [
+        "Most guides split jobs into daily, weekly, monthly and seasonal. Daily: dishes, counters, kitchen waste and tidying. Weekly: bathrooms, floors, dusting and bed sheets. Monthly: the microwave, fans and switches. Every few months: windows, the fridge and AC filters.",
+        "Treat these as starting points. A home with small children, pets or a lot of dust may need floors mopped more often, so change the days and months to suit. For appliances, filters and water purifiers, follow the maker's manual."
+      ]
+    },
+    {
+      "h": "Room a day or task a day",
+      "p": [
+        "There are two common ways to spread the work. Room a day gives each room its own day, such as bathrooms on Monday and the kitchen on Wednesday. Task a day does one kind of job across the whole home, such as dusting on Tuesday and floors on Thursday.",
+        "The weekly sheet works for both. Mark Due on the days you choose, and the counts at the bottom show if one day is too full. Give a plan two weeks before you change it."
+      ]
+    }
+  ],
+  "tips": [
+    "Share jobs fairly and rotate the less liked ones, such as bathrooms, every month.",
+    "Keep cleaning supplies near the rooms where you use them.",
+    "Leave one day light, so missed jobs can be caught up.",
+    "Save a copy of the Excel file each week. To start a new week, change B3 and set Done cells back to Due."
+  ],
+  "faqs": [
+    {
+      "q": "How do I make a cleaning schedule?",
+      "a": "List your rooms and the jobs in each, decide how often each job is needed, then give it a day and a person. The template already has these columns, so you only change the sample jobs."
+    },
+    {
+      "q": "Can I use it for an office or shop?",
+      "a": "Yes. Replace the rooms with areas such as reception, washrooms, pantry and desks, and put staff names in the Who column."
+    },
+    {
+      "q": "How does the next due date work?",
+      "a": "Excel adds the number in Every (months) to the Last done date. When you do the job again, type the new date in Last done."
+    },
+    {
+      "q": "Will it work in Google Sheets?",
+      "a": "Yes. Upload the Excel file to Google Drive and open it with Google Sheets. The drop-down lists, formulas and colour rules work there."
+    }
+  ],
+  "related": [
+    "weekly-planner-template",
+    "to-do-list-template",
+    "monthly-planner-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "word-to-pdf",
+    "edit-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "orientation": "landscape",
+      "margin": 10
+    },
+    "size": 9,
+    "font": "Arial",
+    "headFont": "Book Antiqua",
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 4,
+        "left": [
+          "# Weekly Cleaning Schedule",
+          "~ Tick each box when the job is done. Blank boxes mean nothing is planned that day."
+        ],
+        "right": [
+          "**Week of** ____________________",
+          "**Home** ____________________"
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 8,
+        "after": 3,
+        "columns": [
+          {
+            "h": "Room",
+            "w": 0.9
+          },
+          {
+            "h": "Task",
+            "w": 2.4
+          },
+          {
+            "h": "Mon",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Tue",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Wed",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Thu",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Fri",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Sat",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Sun",
+            "w": 0.42,
+            "align": "center"
+          },
+          {
+            "h": "Who",
+            "w": 0.9
+          }
+        ],
+        "rows": [
+          [
+            "**Kitchen**",
+            "Wash dishes and wipe counters",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "All"
+          ],
+          [
+            "**Kitchen**",
+            "Wipe stove and take out kitchen waste",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "Ravi"
+          ],
+          [
+            "**Whole home**",
+            "Sweep floors and tidy living room",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "Meera"
+          ],
+          [
+            "**Bedrooms**",
+            "Make beds and put clothes away",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "Each person"
+          ],
+          [
+            "**Bathroom**",
+            "Clean toilet, sink and mirror",
+            "☐",
+            "",
+            "",
+            "☐",
+            "",
+            "",
+            "",
+            "Ravi"
+          ],
+          [
+            "**Bathroom**",
+            "Scrub shower or bath area and floor",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "☐",
+            "",
+            "Ravi"
+          ],
+          [
+            "**Bathroom**",
+            "Change towels",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "☐",
+            "",
+            "Meera"
+          ],
+          [
+            "**Kitchen**",
+            "Clear old food from fridge",
+            "",
+            "",
+            "",
+            "☐",
+            "",
+            "",
+            "",
+            "Meera"
+          ],
+          [
+            "**Living room**",
+            "Dust shelves, TV unit and fan blades",
+            "",
+            "☐",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Asha"
+          ],
+          [
+            "**Whole home**",
+            "Mop all floors",
+            "",
+            "",
+            "☐",
+            "",
+            "",
+            "☐",
+            "",
+            "Meera"
+          ],
+          [
+            "**Bedrooms**",
+            "Change bed sheets and pillow covers",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "☐",
+            "Asha"
+          ],
+          [
+            "**Laundry**",
+            "Wash, dry and fold clothes",
+            "☐",
+            "",
+            "",
+            "",
+            "☐",
+            "",
+            "",
+            "Asha"
+          ],
+          [
+            "**Whole home**",
+            "Empty all bins and replace bags",
+            "",
+            "☐",
+            "",
+            "",
+            "☐",
+            "",
+            "",
+            "Ravi"
+          ],
+          [
+            "**Balcony**",
+            "Sweep balcony and water plants",
+            "",
+            "",
+            "☐",
+            "",
+            "",
+            "",
+            "☐",
+            "Asha"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Monthly and seasonal jobs",
+        "size": 14,
+        "before": 2,
+        "pagebreak": true
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 8.5,
+        "after": 0,
+        "headFill": "#E3F1EF",
+        "headText": "#0F766E",
+        "columns": [
+          {
+            "h": "Job",
+            "w": 2.4
+          },
+          {
+            "h": "Room",
+            "w": 0.9
+          },
+          {
+            "h": "How often",
+            "w": 0.9
+          },
+          {
+            "h": "Last done",
+            "w": 0.8
+          },
+          {
+            "h": "Next due",
+            "w": 0.8
+          },
+          {
+            "h": "Done",
+            "w": 0.45,
+            "align": "center"
+          }
+        ],
+        "rows": [
+          [
+            "Clean microwave and oven inside",
+            "Kitchen",
+            "Monthly",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Wipe kitchen cabinet doors and handles",
+            "Kitchen",
+            "Monthly",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Wash curtains and cushion covers",
+            "Living room",
+            "Every 3 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Clean ceiling fans and light fittings",
+            "Whole home",
+            "Monthly",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Wipe skirting, switches and door frames",
+            "Whole home",
+            "Monthly",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Deep clean fridge shelves and drawers",
+            "Kitchen",
+            "Every 3 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Clean windows, grills and glass",
+            "Whole home",
+            "Every 3 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Clean exhaust fan and chimney filter",
+            "Kitchen",
+            "Every 3 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Clean AC filters",
+            "Bedrooms",
+            "Every 3 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Flip or turn mattresses",
+            "Bedrooms",
+            "Every 6 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Clean water tank or purifier as per manual",
+            "Utility",
+            "Every 6 months",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "Sort wardrobes and give away unused items",
+            "Bedrooms",
+            "Yearly",
+            "",
+            "",
+            "☐"
+          ]
+        ],
+        "blank": 4
+      }
+    ]
+  },
+  "sheet": {
+    "font": "Arial",
+    "sheets": [
+      {
+        "name": "Weekly Schedule",
+        "cols": [
+          13,
+          36,
+          12,
+          7.5,
+          7.5,
+          7.5,
+          7.5,
+          7.5,
+          7.5,
+          7.5,
+          9,
+          8,
+          9
+        ],
+        "freeze": 7,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:M32",
+          "titles": "7:7",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Weekly Cleaning Schedule",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:M2",
+            "v": "Type the week start date in B3. Pick Done in a day cell when that job is finished. Blank day cells mean nothing is planned.",
+            "s": "sub"
+          },
+          {
+            "c": "A3",
+            "v": "Week starting",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "v": "2026-12-14",
+            "s": "input",
+            "fmt": "dd mmm yyyy",
+            "align": "center"
+          },
+          {
+            "c": "D4",
+            "m": "D4:F4",
+            "v": "JOBS PLANNED",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "G4",
+            "m": "G4:I4",
+            "v": "JOBS DONE",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "J4",
+            "m": "J4:M4",
+            "v": "WEEK COMPLETE",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "height": [
+              5,
+              30
+            ]
+          },
+          {
+            "c": "D5",
+            "m": "D5:F5",
+            "v": "=COUNTIF(D8:J31,\"Due\")+COUNTIF(D8:J31,\"Done\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "G5",
+            "m": "G5:I5",
+            "v": "=COUNTIF(D8:J31,\"Done\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "J5",
+            "m": "J5:M5",
+            "v": "=IF(D5=0,0,G5/D5)",
+            "s": "big",
+            "fmt": "0%"
+          },
+          {
+            "height": [
+              7,
+              30
+            ]
+          },
+          {
+            "row": 7,
+            "from": "A",
+            "v": [
+              "Room",
+              "Task",
+              "Who"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "D7",
+            "v": "=IF($B$3=\"\",\"Mon\",$B$3+0)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "c": "E7",
+            "v": "=IF($B$3=\"\",\"Tue\",$B$3+1)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "c": "F7",
+            "v": "=IF($B$3=\"\",\"Wed\",$B$3+2)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "c": "G7",
+            "v": "=IF($B$3=\"\",\"Thu\",$B$3+3)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "c": "H7",
+            "v": "=IF($B$3=\"\",\"Fri\",$B$3+4)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "c": "I7",
+            "v": "=IF($B$3=\"\",\"Sat\",$B$3+5)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "c": "J7",
+            "v": "=IF($B$3=\"\",\"Sun\",$B$3+6)",
+            "s": "header",
+            "fmt": "ddd d"
+          },
+          {
+            "row": 7,
+            "from": "K",
+            "v": [
+              "Planned",
+              "Done",
+              "Done %"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              8,
+              31
+            ],
+            "cols": {
+              "A": {
+                "s": "input"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "check"
+              },
+              "E": {
+                "s": "check"
+              },
+              "F": {
+                "s": "check"
+              },
+              "G": {
+                "s": "check"
+              },
+              "H": {
+                "s": "check"
+              },
+              "I": {
+                "s": "check"
+              },
+              "J": {
+                "s": "check"
+              },
+              "K": {
+                "v": "=IF(B{r}=\"\",\"\",COUNTIF(D{r}:J{r},\"Due\")+COUNTIF(D{r}:J{r},\"Done\"))",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              },
+              "L": {
+                "v": "=IF(B{r}=\"\",\"\",COUNTIF(D{r}:J{r},\"Done\"))",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              },
+              "M": {
+                "v": "=IF(OR(B{r}=\"\",K{r}=0),\"\",L{r}/K{r})",
+                "s": "calc",
+                "fmt": "0%",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Kitchen",
+                "Wash dishes and wipe counters",
+                "All",
+                "Done",
+                "Done",
+                "Due",
+                "Due",
+                "Due",
+                "Due",
+                "Due"
+              ],
+              [
+                "Kitchen",
+                "Wipe stove and take out kitchen waste",
+                "Ravi",
+                "Done",
+                "Done",
+                "Due",
+                "Due",
+                "Due",
+                "Due",
+                "Due"
+              ],
+              [
+                "Whole home",
+                "Sweep floors and tidy living room",
+                "Meera",
+                "Due",
+                "Due",
+                "Due",
+                "Due",
+                "Due",
+                "Due",
+                "Due"
+              ],
+              [
+                "Bedrooms",
+                "Make beds and put clothes away",
+                "Each person",
+                "Done",
+                "Done",
+                "Due",
+                "Due",
+                "Due",
+                "Due",
+                "Due"
+              ],
+              [
+                "Bathroom",
+                "Clean toilet, sink and mirror",
+                "Ravi",
+                "Done",
+                null,
+                null,
+                "Due",
+                null,
+                null,
+                null
+              ],
+              [
+                "Bathroom",
+                "Scrub shower or bath area and floor",
+                "Ravi",
+                null,
+                null,
+                null,
+                null,
+                null,
+                "Due",
+                null
+              ],
+              [
+                "Bathroom",
+                "Change towels",
+                "Meera",
+                null,
+                null,
+                null,
+                null,
+                null,
+                "Due",
+                null
+              ],
+              [
+                "Kitchen",
+                "Clear old food from fridge",
+                "Meera",
+                null,
+                null,
+                null,
+                "Due",
+                null,
+                null,
+                null
+              ],
+              [
+                "Living room",
+                "Dust shelves, TV unit and fan blades",
+                "Asha",
+                null,
+                "Due",
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                "Whole home",
+                "Mop all floors",
+                "Meera",
+                null,
+                null,
+                "Due",
+                null,
+                null,
+                "Due",
+                null
+              ],
+              [
+                "Bedrooms",
+                "Change bed sheets and pillow covers",
+                "Asha",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "Due"
+              ],
+              [
+                "Laundry",
+                "Wash, dry and fold clothes",
+                "Asha",
+                "Due",
+                null,
+                null,
+                null,
+                "Due",
+                null,
+                null
+              ],
+              [
+                "Whole home",
+                "Empty all bins and replace bags",
+                "Ravi",
+                null,
+                "Done",
+                null,
+                null,
+                "Due",
+                null,
+                null
+              ],
+              [
+                "Balcony",
+                "Sweep balcony and water plants",
+                "Asha",
+                null,
+                null,
+                "Due",
+                null,
+                null,
+                null,
+                "Due"
+              ]
+            ],
+            "at": "A8"
+          },
+          {
+            "c": "A32",
+            "m": "A32:C32",
+            "v": "Jobs left each day",
+            "s": "total"
+          },
+          {
+            "c": "D32",
+            "v": "=COUNTIF(D8:D31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "E32",
+            "v": "=COUNTIF(E8:E31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "F32",
+            "v": "=COUNTIF(F8:F31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "G32",
+            "v": "=COUNTIF(G8:G31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "H32",
+            "v": "=COUNTIF(H8:H31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I32",
+            "v": "=COUNTIF(I8:I31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "J32",
+            "v": "=COUNTIF(J8:J31,\"Due\")",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "K32",
+            "v": "=SUM(K8:K31)",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "L32",
+            "v": "=SUM(L8:L31)",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "M32",
+            "v": "=IF(K32=0,\"\",L32/K32)",
+            "s": "total",
+            "fmt": "0%",
+            "align": "center"
+          },
+          {
+            "list": "D8:J31",
+            "items": [
+              "Due",
+              "Done"
+            ]
+          },
+          {
+            "cf": "D8:J31",
+            "rule": "fill",
+            "ref": "D8=\"Done\"",
+            "color": "#0F766E",
+            "text": "#FFFFFF"
+          },
+          {
+            "cf": "A8:C31",
+            "rule": "done",
+            "ref": "AND($B8<>\"\",$K8>0,$L8=$K8)"
+          },
+          {
+            "note": "D7",
+            "text": "Pick Due for the days a job should happen and Done when it is finished. The dates follow from B3."
+          },
+          {
+            "note": "C7",
+            "text": "Write a name, or All for jobs everyone shares."
+          }
+        ]
+      },
+      {
+        "name": "Monthly and Seasonal",
+        "cols": [
+          38,
+          14,
+          11,
+          13,
+          13,
+          10,
+          11,
+          24
+        ],
+        "freeze": 7,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:H37",
+          "titles": "7:7",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:E1",
+            "v": "Monthly and Seasonal Jobs",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:G2",
+            "v": "Enter how many months between cleanings and the date you last did each job. Next due and Status update by themselves.",
+            "s": "sub"
+          },
+          {
+            "c": "A4",
+            "m": "A4:B4",
+            "v": "OVERDUE",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "C4",
+            "m": "C4:D4",
+            "v": "DUE IN 14 DAYS",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "c": "E4",
+            "m": "E4:G4",
+            "v": "TODAY",
+            "s": "band",
+            "align": "center"
+          },
+          {
+            "height": [
+              5,
+              30
+            ]
+          },
+          {
+            "c": "A5",
+            "m": "A5:B5",
+            "v": "=COUNTIF(G8:G37,\"Overdue\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "C5",
+            "m": "C5:D5",
+            "v": "=COUNTIF(G8:G37,\"Due soon\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "E5",
+            "m": "E5:G5",
+            "v": "=TODAY()",
+            "s": "big",
+            "fmt": "dd mmm yyyy"
+          },
+          {
+            "height": [
+              7,
+              30
+            ]
+          },
+          {
+            "row": 7,
+            "from": "A",
+            "v": [
+              "Job",
+              "Room",
+              "Every (months)",
+              "Last done",
+              "Next due",
+              "Days left",
+              "Status",
+              "Notes"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              8,
+              37
+            ],
+            "cols": {
+              "A": {
+                "s": "input"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "fmt": "0",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "date",
+                "align": "center"
+              },
+              "E": {
+                "v": "=IF(OR(C{r}=\"\",D{r}=\"\"),\"\",EDATE(D{r},C{r}))",
+                "s": "calc",
+                "fmt": "date",
+                "align": "center"
+              },
+              "F": {
+                "v": "=IF(E{r}=\"\",\"\",E{r}-TODAY())",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              },
+              "G": {
+                "v": "=IF(E{r}=\"\",\"\",IF(E{r}<TODAY(),\"Overdue\",IF(E{r}-TODAY()<=14,\"Due soon\",\"OK\")))",
+                "s": "calc",
+                "align": "center"
+              },
+              "H": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Clean microwave and oven inside",
+                "Kitchen",
+                1,
+                "2026-11-15"
+              ],
+              [
+                "Wipe kitchen cabinet doors and handles",
+                "Kitchen",
+                1,
+                "2026-11-02"
+              ],
+              [
+                "Wash curtains and cushion covers",
+                "Living room",
+                3,
+                "2026-09-20"
+              ],
+              [
+                "Clean ceiling fans and light fittings",
+                "Whole home",
+                1,
+                "2026-11-29"
+              ],
+              [
+                "Wipe skirting, switches and door frames",
+                "Whole home",
+                1,
+                "2026-10-25"
+              ],
+              [
+                "Deep clean fridge shelves and drawers",
+                "Kitchen",
+                3,
+                "2026-10-05"
+              ],
+              [
+                "Clean windows, grills and glass",
+                "Whole home",
+                3,
+                "2026-08-30"
+              ],
+              [
+                "Clean exhaust fan and chimney filter",
+                "Kitchen",
+                3,
+                "2026-10-12"
+              ],
+              [
+                "Clean AC filters",
+                "Bedrooms",
+                3,
+                "2026-09-14"
+              ],
+              [
+                "Flip or turn mattresses",
+                "Bedrooms",
+                6,
+                "2026-06-01"
+              ],
+              [
+                "Clean water tank or purifier as per manual",
+                "Utility",
+                6,
+                "2026-07-10"
+              ],
+              [
+                "Sort wardrobes and give away unused items",
+                "Bedrooms",
+                12,
+                "2026-03-15"
+              ]
+            ],
+            "at": "A8"
+          },
+          {
+            "list": "C8:C37",
+            "items": [
+              "1",
+              "2",
+              "3",
+              "6",
+              "12"
+            ]
+          },
+          {
+            "cf": "G8:G37",
+            "rule": "over",
+            "ref": "G8=\"Overdue\""
+          },
+          {
+            "cf": "F8:F37",
+            "rule": "neg"
+          },
+          {
+            "note": "C7",
+            "text": "1 means every month, 3 every quarter, 6 twice a year, 12 once a year."
+          },
+          {
+            "note": "D7",
+            "text": "Update this date each time you do the job. Next due moves forward by itself."
+          }
+        ]
+      }
+    ]
+  },
+  "maxPages": 2
+}

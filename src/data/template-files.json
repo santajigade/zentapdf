@@ -125,6 +125,16 @@
   "previews": 1,
   "built": "2026-11-24"
  },
+ "cleaning-schedule-template": {
+  "files": {
+   "docx": 13253,
+   "xlsx": 17443,
+   "pdf": 134420
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-11"
+ },
  "commercial-invoice-template": {
   "files": {
    "xlsx": 13468,
@@ -279,6 +289,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-07"
+ },
+ "functional-resume-template": {
+  "files": {
+   "docx": 12257,
+   "pdf": 53689
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-11"
  },
  "gantt-chart-excel": {
   "files": {

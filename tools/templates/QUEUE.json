@@ -1,5 +1,5 @@
 {
- "perDay": 3,
+ "perDay": 2,
  "statuses": "queued -> generated -> review (held back, needs a fix or the owner's look) -> published",
  "items": [
   {
@@ -745,8 +745,8 @@
    "slug": "functional-resume-template",
    "category": "resume",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-11",
    "note": "Skills-based resume for career changers and gaps. US 1.9k/mo."
   },
   {
@@ -754,8 +754,8 @@
    "slug": "cleaning-schedule-template",
    "category": "planners",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-11",
    "note": "Weekly home or office cleaning schedule by room and day. US 1.9k/mo."
   },
   {
