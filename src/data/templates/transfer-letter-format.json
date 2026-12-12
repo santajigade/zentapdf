@@ -1,0 +1,251 @@
+{
+  "slug": "transfer-letter-format",
+  "category": "letters",
+  "name": "Transfer Letter Format",
+  "h1": "Transfer Letter Format for Employees (Word and PDF)",
+  "metaTitle": "Transfer Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free employee transfer letter format in Word and PDF. Move a staff member to a new branch or department with dates, reporting details and sign-off.",
+  "short": "Letter moving an employee to another branch or department, with old and new posting, dates and acknowledgement.",
+  "accent": "#0369A1",
+  "useCases": [
+    "HR"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "Banking",
+    "All industries"
+  ],
+  "date": "2026-12-12",
+  "related": [
+    "appointment-letter-format",
+    "relieving-letter-format",
+    "joining-letter-format"
+  ],
+  "intro": "A transfer letter tells an employee that they are moving to another branch, city or department, from which date and who they will report to. The employee carries it to the new office, and HR keeps a signed copy on file. This template has a letterhead, a side by side box comparing the current and new posting, the dates to hand over and report, a line on pay and allowances, and an acknowledgement slip for the employee.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your company name, address and contact details in the header, or delete them if you print on letterhead.",
+    "Fill in the reference number, date and the employee's name, ID and designation.",
+    "In the two boxes, write the current branch or department and the new one, with the location, reporting manager and designation for each.",
+    "Enter the last working day at the current posting, the joining time allowed and the date to report at the new office.",
+    "Edit the paragraph on salary and allowances so it matches your transfer policy, and delete any line that does not apply.",
+    "Sign the letter, give it to the employee and keep the copy they sign and return."
+  ],
+  "guide": [
+    {
+      "h": "What a transfer letter should say",
+      "p": [
+        "The employee's name, ID and designation, where they work now and where they are going, and the exact date the move takes effect. HR guides also suggest naming the new reporting manager, giving the reason for the transfer in one line, and saying clearly whether pay and other terms change. Avoid vague dates such as \"as soon as possible\". The letter in this file has a place for each of these.",
+        "For a temporary transfer, add an end date. For a move to a group company, the letter often covers what happens to service, leave and PF, so speak to your payroll team before you send it."
+      ]
+    },
+    {
+      "h": "Pay, allowances and relocation",
+      "p": [
+        "Many transfers keep the same pay, grade and terms, and the sample text says so. A move to another city can still change things such as HRA or professional tax, so check before you promise that nothing changes. If you pay for travel, packing, moving or a short hotel stay, name what is covered and how the employee should claim it. The sample has one line for this, with [placeholders] for your policy."
+      ]
+    },
+    {
+      "h": "Check the rules that apply to you",
+      "p": [
+        "Whether you can transfer someone, and on what terms, depends on the transfer clause in their appointment letter, your company policy and labour rules where you operate. In India, standing orders and the labour codes may set conditions for workers, such as notice and joining time. These rules vary by state and by type of employee and they change, so check the current rules or ask an employment lawyer. This template is a format, not legal advice."
+      ]
+    }
+  ],
+  "tips": [
+    "Give the letter early enough for the employee to hand over work and plan the move.",
+    "Use the same designation and ID as in your payroll records.",
+    "Tell the new branch manager the joining date before the employee arrives.",
+    "Save the final letter as a PDF before you email it so the layout stays the same."
+  ],
+  "faqs": [
+    {
+      "q": "Who issues a transfer letter?",
+      "a": "The HR department or an authorised manager of the employer. It goes on company letterhead with the signatory's name and designation."
+    },
+    {
+      "q": "Can an employee refuse a transfer?",
+      "a": "It depends on the employment contract, the transfer clause in the appointment letter, company policy and local labour rules. Check those before you issue the letter."
+    },
+    {
+      "q": "Does the salary change on transfer?",
+      "a": "Not always. Many transfers keep the same pay and terms, but a move to another city can change allowances. Write any change in the letter, or say that pay stays the same."
+    },
+    {
+      "q": "What is joining time?",
+      "a": "The days allowed between leaving the old posting and reporting at the new one, often used for travel and moving. Your policy or the applicable rules decide how many days. The letter has a field for it."
+    },
+    {
+      "q": "Can I use this letter for a department transfer in the same office?",
+      "a": "Yes. Write the same location in both boxes, change the department and reporting manager, and delete the relocation line."
+    },
+    {
+      "q": "Why should the employee sign it?",
+      "a": "The signed slip shows they received the letter and know the dates. It records receipt, so keep the signed copy in their file."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "edit-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 17
+    },
+    "font": "Trebuchet MS",
+    "headFont": "Palatino Linotype",
+    "size": 10,
+    "titleSize": 20,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "after": 3,
+        "left": [
+          "# [Company Name Pvt Ltd]",
+          "~ [Registered office address, City, PIN code]"
+        ],
+        "right": [
+          "[Phone]",
+          "[hr@company.com]",
+          "[www.company.com]"
+        ]
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 6,
+        "left": [
+          "**Ref. no.:** [HR/TR/2026/031]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[Mr / Ms Full Name]**\nEmployee ID: [EMP-1187]   |   [Senior Accounts Executive]",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Transfer from [Pune branch] to [Nashik branch]**",
+        "color": "#0369A1",
+        "after": 7
+      },
+      {
+        "type": "p",
+        "text": "Dear [First Name],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "With reference to [business needs at our Nashik branch], you are transferred to the posting below with effect from **[5 January 2027]**. The details of your current and new posting are given here.",
+        "line": 1.2,
+        "after": 7
+      },
+      {
+        "type": "columns",
+        "after": 7,
+        "cols": [
+          {
+            "title": "Current posting",
+            "fill": true,
+            "lines": [
+              "## [Pune branch]",
+              "Department: [Accounts]",
+              "Designation: [Senior Accounts Executive]",
+              "Reporting to: [Manager Name, Branch Accounts Head]",
+              "Address: [Office address, Pune 411001]"
+            ]
+          },
+          {
+            "title": "New posting",
+            "fill": true,
+            "lines": [
+              "## [Nashik branch]",
+              "Department: [Accounts]",
+              "Designation: [Senior Accounts Executive]",
+              "Reporting to: [Manager Name, Regional Finance Manager]",
+              "Address: [Office address, Nashik 422002]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.5,
+        "rowHeight": 7,
+        "after": 7,
+        "items": [
+          [
+            "Last working day here",
+            "[31 Dec 2026]"
+          ],
+          [
+            "Joining time",
+            "[4 days]"
+          ],
+          [
+            "Report on",
+            "[5 Jan 2027]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Please hand over your current work, files and company assets to [Name, Designation] before your last working day, and report to [Manager Name] at the new office at [10:00 am] on the date above.",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Your salary, grade and other terms of employment remain the same. [The company will pay your travel and moving expenses as per the transfer policy. Submit bills to HR within 30 days of joining.]",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "We wish you well in your new posting. For any questions, contact [HR Name] at [phone or email].",
+        "line": 1.2,
+        "after": 9
+      },
+      {
+        "type": "p",
+        "text": "Yours sincerely,\nFor **[Company Name Pvt Ltd]**",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 26,
+        "items": [
+          "**[Authorised Signatory Name]**\n[HR Manager]",
+          "Copy to: [New branch manager], [Payroll]"
+        ],
+        "after": 10
+      },
+      {
+        "type": "box",
+        "title": "Employee acknowledgement",
+        "small": true,
+        "after": 0,
+        "lines": [
+          "I have received this transfer letter and noted the dates above.",
+          "Signature: ______________________     Name: [Full Name]     Date: [DD Month YYYY]"
+        ]
+      }
+    ]
+  }
+}

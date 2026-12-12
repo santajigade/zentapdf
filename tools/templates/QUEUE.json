@@ -763,8 +763,8 @@
    "slug": "transfer-letter-format",
    "category": "letters",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-12",
    "note": "Employer letter transferring an employee to another branch or department. IN 1.3k/mo."
   },
   {
@@ -772,8 +772,8 @@
    "slug": "exit-interview-form",
    "category": "forms",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-12",
    "note": "Exit interview questionnaire for leaving employees with ratings. US 390/mo, IN 390/mo."
   },
   {

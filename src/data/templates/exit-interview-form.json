@@ -1,0 +1,597 @@
+{
+  "slug": "exit-interview-form",
+  "category": "forms",
+  "name": "Exit Interview Form",
+  "h1": "Exit Interview Form Template (Word and PDF)",
+  "metaTitle": "Exit Interview Form: Free Word & PDF Template",
+  "metaDescription": "Free exit interview form in Word and PDF. Ask leaving employees why they are going, rate pay, manager and culture, and record notes for HR follow-up.",
+  "short": "Two page form for leaving employees: reasons to tick, a five point rating grid, open questions and HR notes.",
+  "accent": "#4338CA",
+  "useCases": [
+    "HR"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "Startups",
+    "All industries"
+  ],
+  "date": "2026-12-12",
+  "related": [
+    "employee-information-form",
+    "relieving-letter-format",
+    "resignation-letter-template"
+  ],
+  "intro": "An exit interview form records why an employee is leaving and what they thought of the job, the manager and the company. HR uses the answers to spot patterns, such as many people leaving one team or for the same reason. This form has employee details, a tick list of reasons for leaving, a rating grid for 11 areas of work plus an overall score, open questions and a section for HR to note follow-up actions.",
+  "howTo": [
+    "Download the Word file and add your company name at the top.",
+    "Edit the reasons list and the rating grid so they fit your company, such as adding shift timing or travel.",
+    "Send the form to the employee a few days before their last working day so they can think about the answers.",
+    "Ask them to fill it in on paper or in the Word file, or use it as a script and write their answers yourself during the meeting.",
+    "Fill in the HR section after the interview, including any issue that needs urgent action.",
+    "Keep the completed form in a confidential file, separate from the employee's appraisal records."
+  ],
+  "guide": [
+    {
+      "h": "Questions this form asks",
+      "p": [
+        "The questions follow what HR guides such as SHRM and SurveyMonkey suggest: the main reason for leaving and what could have changed it, what the employee liked most and least, whether they felt valued and listened to, how they got on with their manager, and whether training was enough. It also asks whether they would come back or recommend the company. The rating grid uses a scale from 1 for very dissatisfied to 5 for very satisfied."
+      ]
+    },
+    {
+      "h": "Who should hold the interview and when",
+      "p": [
+        "Guides suggest someone other than the direct manager, usually HR, so the employee can speak freely about their team. Many companies hold it in the last week or on the last day, in person or by video call, and send the questions in advance. Keep it short. The form takes about 15 to 20 minutes.",
+        "Tell the employee why you are asking and who will see the answers. If you promise confidentiality, keep it."
+      ]
+    },
+    {
+      "h": "What to do with the answers",
+      "p": [
+        "One form tells you about one person. Read the forms together every quarter or half year and look for repeated reasons, ratings that stay low or one manager named again and again. Share the trends, not individual answers, with leaders and act on them. If an employee reports harassment, discrimination or anything illegal, pass it to the head of HR at once and follow your company's process."
+      ]
+    }
+  ],
+  "tips": [
+    "Do not ask for details you do not need, such as ID numbers or bank details.",
+    "Listen more than you speak, and do not argue with the employee's reasons.",
+    "Note the date the form was completed so you can compare by period.",
+    "Scan signed paper forms to PDF so they are easy to store and search."
+  ],
+  "faqs": [
+    {
+      "q": "Is an exit interview compulsory?",
+      "a": "Usually not. Most companies offer it as a choice, and the employee can decline or skip questions. Check your own policy."
+    },
+    {
+      "q": "Should the employee sign the form?",
+      "a": "It is optional. The form has a signature line, but you can remove it if you want answers to feel more open."
+    },
+    {
+      "q": "Can the form be filled in online?",
+      "a": "Yes. Fill in the Word file on screen and save it, or convert it to PDF and add text with a PDF editor."
+    },
+    {
+      "q": "Who should see the completed form?",
+      "a": "Only the HR staff who need it. Share overall trends with managers instead of individual forms."
+    },
+    {
+      "q": "Can I use it for employees who were let go?",
+      "a": "Some companies do, but guides differ. Many hold exit interviews only for people who resign. If you use it for other exits, edit the reasons list."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "edit-pdf",
+    "sign-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 13
+    },
+    "font": "Arial",
+    "headFont": "Garamond",
+    "size": 9.5,
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 5,
+        "left": [
+          "# Exit Interview Form",
+          "~ [Company Name Pvt Ltd]   |   Human Resources"
+        ],
+        "right": [
+          "**Confidential**",
+          "Form no.: [EXIT-2026-014]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Thank you for your time with us. Your honest answers help us make this a better place to work. Only the HR team will read this form.",
+        "italic": true,
+        "muted": true,
+        "after": 6
+      },
+      {
+        "type": "heading",
+        "text": "1. About you",
+        "caps": false,
+        "size": 12,
+        "before": 2
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 7,
+        "after": 6,
+        "items": [
+          [
+            "Name",
+            ""
+          ],
+          [
+            "Employee ID",
+            ""
+          ],
+          [
+            "Designation",
+            ""
+          ],
+          [
+            "Department",
+            ""
+          ],
+          [
+            "Manager",
+            ""
+          ],
+          [
+            "Date of joining",
+            ""
+          ],
+          [
+            "Last working day",
+            ""
+          ],
+          [
+            "Interview date",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Why are you leaving?",
+        "caps": false,
+        "size": 12,
+        "before": 2
+      },
+      {
+        "type": "p",
+        "text": "Tick all that apply and circle the main reason.",
+        "size": 8.5,
+        "muted": true,
+        "after": 2
+      },
+      {
+        "type": "columns",
+        "after": 3,
+        "cols": [
+          {
+            "lines": [
+              "☐  Better pay or benefits",
+              "☐  Workload or stress",
+              "☐  Personal or family reasons",
+              "☐  Company culture"
+            ]
+          },
+          {
+            "lines": [
+              "☐  Career growth",
+              "☐  Work hours or shifts",
+              "☐  Higher studies",
+              "☐  Job security"
+            ]
+          },
+          {
+            "lines": [
+              "☐  Relationship with manager",
+              "☐  Commute or relocation",
+              "☐  Change of career",
+              "☐  Other: ____________"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.42,
+        "rowHeight": 7.5,
+        "after": 6,
+        "items": [
+          [
+            "What could we have done to keep you?",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3. Rate your experience",
+        "caps": false,
+        "size": 12,
+        "before": 2
+      },
+      {
+        "type": "p",
+        "text": "1 = Very dissatisfied   2 = Dissatisfied   3 = Neutral   4 = Satisfied   5 = Very satisfied",
+        "size": 8.5,
+        "muted": true,
+        "after": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 6.3,
+        "after": 4,
+        "headFill": "#E0E7FF",
+        "headText": "#4338CA",
+        "columns": [
+          {
+            "h": "Area",
+            "w": 3.4
+          },
+          {
+            "h": "1",
+            "w": 0.5,
+            "align": "center"
+          },
+          {
+            "h": "2",
+            "w": 0.5,
+            "align": "center"
+          },
+          {
+            "h": "3",
+            "w": 0.5,
+            "align": "center"
+          },
+          {
+            "h": "4",
+            "w": 0.5,
+            "align": "center"
+          },
+          {
+            "h": "5",
+            "w": 0.5,
+            "align": "center"
+          }
+        ],
+        "rows": [
+          [
+            "Pay compared with the work you did",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Benefits and leave",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "The work itself and use of your skills",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Workload and work-life balance",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Support and feedback from your manager",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Recognition for good work",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Training and learning",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Chances for growth or promotion",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Team and colleagues",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Communication from management",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "Tools, equipment and working conditions",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ],
+          [
+            "**Overall experience**",
+            "☐",
+            "☐",
+            "☐",
+            "☐",
+            "☐"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "4. Tell us more",
+        "caps": false,
+        "size": 12,
+        "before": 2,
+        "pagebreak": true
+      },
+      {
+        "type": "p",
+        "text": "**What did you like most about working here?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**What did you like least?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Did you feel valued and listened to? Why or why not?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**How would you describe your manager's style and the feedback you got?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Was your training enough for the job?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**What is your new role offering that we did not?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**What one thing should we change?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Would you work here again?**   ☐ Yes     ☐ Maybe     ☐ No",
+        "after": 3
+      },
+      {
+        "type": "p",
+        "text": "**Would you recommend us to a friend as an employer?**   ☐ Yes     ☐ Maybe     ☐ No",
+        "after": 9
+      },
+      {
+        "type": "p",
+        "text": "**Anything else you want to tell us?**",
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 6,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 16,
+        "items": [
+          "Employee signature (optional)",
+          "Interviewer name and signature"
+        ],
+        "after": 8
+      },
+      {
+        "type": "box",
+        "title": "For HR use only",
+        "small": true,
+        "after": 0,
+        "lines": [
+          "Interviewed by: ..............................     Mode: ☐ In person   ☐ Video call   ☐ Form only",
+          "Main reason recorded: ..................................................................................................",
+          "Issue needing urgent action:  ☐ No   ☐ Yes (details): .......................................................",
+          "Follow-up action and owner: ..................................................................................................",
+          "Eligible for rehire:  ☐ Yes   ☐ No   ☐ Discuss          Filed on: ....................."
+        ]
+      }
+    ]
+  }
+}
