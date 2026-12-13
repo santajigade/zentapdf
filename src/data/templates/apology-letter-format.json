@@ -1,0 +1,271 @@
+{
+  "slug": "apology-letter-format",
+  "category": "letters",
+  "name": "Apology Letter Format",
+  "h1": "Apology Letter Format: Formal Samples in Word and PDF",
+  "metaTitle": "Apology Letter Format: Free Word & PDF Samples",
+  "metaDescription": "Free formal apology letter format in Word and PDF, with one letter from a business to a customer and one from an employee to a manager. Edit and send.",
+  "short": "Two formal apology letters: a business to a customer, and an employee to a manager, with fix and next steps.",
+  "accent": "#5A6B8C",
+  "useCases": [
+    "Personal",
+    "HR"
+  ],
+  "industries": [
+    "Small business",
+    "Corporate",
+    "Services",
+    "All industries"
+  ],
+  "date": "2026-12-13",
+  "related": [
+    "complaint-letter-format",
+    "business-letter-format",
+    "leave-application-letter"
+  ],
+  "intro": "A formal apology letter says sorry in writing when a spoken apology is not enough, such as a late delivery, a billing error or a missed deadline at work. This file has two ready letters on two pages. Page 1 is from a business to a customer, with a short box that records the complaint, and page 2 is from an employee to their manager.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Pick the letter that fits. Use page 1 for a customer and page 2 for a manager, teacher or anyone you report to, and delete the page you do not need.",
+    "Replace every grey [placeholder] with your own name, address, date and reference number.",
+    "Write the subject line so it names the issue, for example \"Apology for the delayed delivery of order [12345]\".",
+    "In the first paragraph, say sorry and state plainly what went wrong. Keep the explanation to one or two sentences.",
+    "Edit the lines on what you have done to fix it and what will change, so they match what you can really deliver.",
+    "Sign the letter, save it as a PDF and send it by email or post, keeping a copy."
+  ],
+  "guide": [
+    {
+      "h": "The parts of a formal apology letter",
+      "p": [
+        "Like other formal letters, it has a sender block, date, recipient, a short subject line, a salutation, the body and a sign-off with your name. Writing guides suggest the body follows a simple order: apologise first, name the mistake and its effect on the reader, take responsibility, say how you will put it right, and close by restating your apology. Both letters here follow it.",
+        "Keep it short. One page with two to four paragraphs is enough for most situations, and the samples stay within that."
+      ]
+    },
+    {
+      "h": "What to avoid",
+      "p": [
+        "Do not blame the reader or other people, and avoid lines such as \"I am sorry you feel that way\", which sound like you are not really sorry. Skip long backstories and excuses. A brief reason is fine if it helps the reader understand. Keep the focus on them. Do not promise a refund, discount or change you cannot keep, and do not demand forgiveness or a quick reply."
+      ]
+    },
+    {
+      "h": "Customer apologies and legal points",
+      "p": [
+        "If a customer complaint may lead to a refund claim or a consumer case, keep the letter factual and check with your manager or legal adviser before you admit fault in detail. Consumer rules and refund rights differ by country and change over time, so check official sources before you state what the customer is entitled to. This file is a format, not legal advice."
+      ]
+    }
+  ],
+  "tips": [
+    "Send the apology soon after the problem, while it still matters to the reader.",
+    "Use the reader's name and the exact order, invoice or task reference.",
+    "Name one concrete fix, such as a replacement date or a new checking step.",
+    "Read it aloud once. If a line sounds defensive, cut it."
+  ],
+  "faqs": [
+    {
+      "q": "How do I start an apology letter?",
+      "a": "Start with the apology itself, for example \"Please accept my sincere apology for...\", followed by what happened. That way the reader sees it in the first lines instead of after a long explanation."
+    },
+    {
+      "q": "Can I use this format for a school or college?",
+      "a": "Yes. Use page 2, address it to your teacher or principal, and change the subject to the issue, such as a late assignment or missed class. Add your class, roll number and section near your name."
+    },
+    {
+      "q": "Should an apology letter give a reason?",
+      "a": "A short, honest reason can help, but keep it to one or two sentences and do not use it as an excuse. Most of the letter should be about the effect on the reader and the fix."
+    },
+    {
+      "q": "Should I send it by email or as a printed letter?",
+      "a": "Either works. Email is faster for customers and colleagues. A signed printed letter suits more serious matters. If you email it, attach the PDF or paste the text into the email body."
+    },
+    {
+      "q": "Does a business apology letter admit legal liability?",
+      "a": "It can be read that way in some places. For complaints that may turn into claims, keep to the facts and get advice before you send it."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "edit-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 18
+    },
+    "font": "Candara",
+    "headFont": "Garamond",
+    "size": 10.5,
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "title",
+        "text": "[Brightway Home Appliances]",
+        "align": "center",
+        "sub": "[Shop 12, MG Road, Bengaluru 560001]   |   [+91 98765 43210]   |   [care@brightway.in]",
+        "size": 22
+      },
+      {
+        "type": "rule",
+        "accent": true,
+        "weight": 12,
+        "after": 8
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 6,
+        "left": [
+          "**Ref.:** [BW/CS/2026/118]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[Ms Ananya Rao]**\n[Flat 4B, Green Park Apartments]\n[Indiranagar, Bengaluru 560038]",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Apology for the delayed delivery of order no. [BW-45821]**",
+        "color": "#5A6B8C",
+        "after": 7
+      },
+      {
+        "type": "p",
+        "text": "Dear [Ms Rao],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "Please accept our sincere apology for the delay in delivering your [refrigerator]. We promised delivery on [2 December 2026], and it reached you only on [9 December 2026]. We understand this caused you real trouble at home, and we are sorry.",
+        "line": 1.25,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "The delay was our mistake. [Your order was not passed to our delivery partner on time.] This should not have happened, and we take full responsibility.",
+        "line": 1.25,
+        "after": 7
+      },
+      {
+        "type": "box",
+        "title": "Your complaint and what we have done",
+        "after": 7,
+        "lines": [
+          "Complaint no.: [CS-2026-0457]     Received on: [3 December 2026]",
+          "What went wrong: [Delivery made 7 days after the promised date]",
+          "What we have done: [Refunded the delivery charge of Rs 499 to your original payment method]",
+          "What will change: [Every order is now checked daily until it leaves our warehouse]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We value your trust and hope to serve you better in future. If you have any further concern, please contact me directly at [phone or email].",
+        "line": 1.25,
+        "after": 7
+      },
+      {
+        "type": "p",
+        "text": "With sincere regards,\nFor **[Brightway Home Appliances]**",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 24,
+        "items": [
+          "**[Rahul Menon]**\n[Customer Service Manager]"
+        ],
+        "after": 0
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "header",
+        "split": [
+          1.4,
+          1
+        ],
+        "after": 8,
+        "left": [
+          "# [Your Full Name]",
+          "~ [Designation], [Department]   |   Employee ID: [EMP-2041]"
+        ],
+        "right": [
+          "[your.email@company.com]",
+          "[Mobile number]",
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[Mr Suresh Iyer]**\n[Team Lead, Finance Operations]\n[Company Name, Office location]",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Apology for missing the [month-end report] deadline**",
+        "color": "#5A6B8C",
+        "after": 7
+      },
+      {
+        "type": "p",
+        "text": "Dear [Mr Iyer],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I sincerely apologise for not submitting the [November month-end report] by the agreed deadline of [5 December 2026]. I sent it on [8 December 2026], and I know this held up [the review with the finance head].",
+        "line": 1.25,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "I did not plan my time well that week and did not tell you early enough that I was behind. That was my responsibility, and I should have raised it sooner.",
+        "line": 1.25,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "**To make sure this does not happen again, I will:**",
+        "after": 2
+      },
+      {
+        "type": "bullets",
+        "numbered": true,
+        "gap": 2,
+        "items": [
+          "[Start the report three working days before the deadline.]",
+          "[Share a short status update with you two days before it is due.]",
+          "[Tell you at once if any data I need is late.]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Thank you for your patience. I am happy to discuss this further whenever it suits you.",
+        "line": 1.25,
+        "after": 7
+      },
+      {
+        "type": "p",
+        "text": "Yours sincerely,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 24,
+        "items": [
+          "**[Your Full Name]**\n[Designation]"
+        ],
+        "after": 0
+      }
+    ]
+  }
+}

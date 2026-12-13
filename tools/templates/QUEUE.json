@@ -781,8 +781,8 @@
    "slug": "apology-letter-format",
    "category": "letters",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-13",
    "note": "Formal apology letter to a customer, employer or school. IN 8.1k/mo."
   },
   {
@@ -790,8 +790,8 @@
    "slug": "request-letter-format",
    "category": "letters",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-13",
    "note": "Formal request letter with purpose, details and requested action. IN 8.1k/mo."
   },
   {
@@ -910,6 +910,141 @@
    "status": "queued",
    "date": "",
    "note": "Resume for nurses with licence, clinical skills and ward experience. US 1.6k/mo."
+  },
+  {
+   "keyword": "permission letter format",
+   "slug": "permission-letter-format",
+   "category": "letters",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Formal letter asking for permission (school, office, society, event) with dates and purpose. IN 2.9k/mo."
+  },
+  {
+   "keyword": "recommendation letter format",
+   "slug": "recommendation-letter-format",
+   "category": "letters",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Letter recommending a student or employee for a job, course or scholarship. IN 880/mo, US 5.4k/mo."
+  },
+  {
+   "keyword": "termination letter format",
+   "slug": "termination-letter-format",
+   "category": "letters",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Employment termination letter with reason, last day and dues; rules vary, check labour law. IN 1k/mo."
+  },
+  {
+   "keyword": "construction bill format",
+   "slug": "construction-bill-format",
+   "category": "invoice",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Contractor or construction running bill with work items, measurements, rates and retention; check GST rules. IN 720/mo, US 1.3k/mo (construction invoice)."
+  },
+  {
+   "keyword": "rent invoice format",
+   "slug": "rent-invoice-format",
+   "category": "invoice",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Monthly rent invoice for shops or offices with rent, maintenance and tax lines; check GST rules. IN 720/mo, US 590/mo."
+  },
+  {
+   "keyword": "balance sheet format in excel",
+   "slug": "balance-sheet-format-excel",
+   "category": "excel",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Simple balance sheet in Excel with assets, liabilities and capital that must balance; not a statutory Schedule III format. IN 1.3k/mo."
+  },
+  {
+   "keyword": "profit and loss account format in excel",
+   "slug": "profit-and-loss-statement-excel",
+   "category": "excel",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Profit and loss statement in Excel with income, expenses, gross and net profit by month. IN 390/mo."
+  },
+  {
+   "keyword": "admission form format",
+   "slug": "admission-form-format",
+   "category": "forms",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "School or coaching admission form with student, parent, previous school and documents checklist. IN 1.3k/mo."
+  },
+  {
+   "keyword": "goods received note format",
+   "slug": "goods-received-note-format",
+   "category": "forms",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "GRN to record goods received against a purchase order: quantity ordered, received, accepted, rejected. IN 390/mo."
+  },
+  {
+   "keyword": "certificate of achievement template",
+   "slug": "certificate-of-achievement-template",
+   "category": "certificates",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Certificate of achievement for school, sports or work milestones. IN 590/mo, US 880/mo."
+  },
+  {
+   "keyword": "sports certificate format",
+   "slug": "sports-certificate-format",
+   "category": "certificates",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Sports day or tournament certificate with event, position and date. IN 720/mo."
+  },
+  {
+   "keyword": "content calendar template",
+   "slug": "content-calendar-template",
+   "category": "planners",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Monthly social media and blog content calendar with channel, topic, status and owner. IN 1.3k/mo, US 9.9k/mo."
+  },
+  {
+   "keyword": "yearly planner template",
+   "slug": "yearly-planner-template",
+   "category": "planners",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Year at a glance planner with 12 months, goals and key dates on one page. IN 480/mo (yearly planner)."
+  },
+  {
+   "keyword": "software engineer resume template",
+   "slug": "software-engineer-resume-template",
+   "category": "resume",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for software engineers with tech stack, projects and impact bullets. IN 720/mo, US 1k/mo."
+  },
+  {
+   "keyword": "accountant resume format",
+   "slug": "accountant-resume-format",
+   "category": "resume",
+   "priority": 6,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for accountants with Tally, GST, reconciliation and audit skills. IN 590/mo."
   }
  ]
 }

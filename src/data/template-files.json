@@ -1,4 +1,13 @@
 {
+ "apology-letter-format": {
+  "files": {
+   "docx": 12153,
+   "pdf": 51216
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-13"
+ },
  "appointment-letter-format": {
   "files": {
    "docx": 13000,
@@ -575,6 +584,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-11"
+ },
+ "request-letter-format": {
+  "files": {
+   "docx": 12351,
+   "pdf": 65549
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-13"
  },
  "resignation-letter-template": {
   "files": {

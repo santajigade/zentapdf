@@ -1,0 +1,267 @@
+{
+  "slug": "request-letter-format",
+  "category": "letters",
+  "name": "Request Letter Format",
+  "h1": "Request Letter Format with Samples (Word and PDF)",
+  "metaTitle": "Request Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free formal request letter format in Word and PDF, with a request summary box, enclosure list and sample paragraphs for bank, school, office and government.",
+  "short": "Formal request letter with a request summary, enclosure list and sample paragraphs for bank, school and office.",
+  "accent": "#4338CA",
+  "useCases": [
+    "Personal",
+    "Study"
+  ],
+  "industries": [
+    "Personal",
+    "Students",
+    "Banking",
+    "All industries"
+  ],
+  "date": "2026-12-13",
+  "related": [
+    "authorization-letter-format",
+    "complaint-letter-format",
+    "leave-application-letter"
+  ],
+  "intro": "A request letter politely asks a person or office for something: a document, a permission, a change in your records or some information. This file has a one page formal request letter with a small summary box that shows what you want and by when, plus a second page of sample paragraphs for common requests to a bank, a school, your employer and a government office.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your name, address, phone and email in the coloured band at the top.",
+    "Fill in the date and the name, designation and address of the person or office you are writing to.",
+    "Write a subject line that states the request in a few words, such as \"Request for bonafide certificate\".",
+    "Complete the summary box: what you are asking for, any account, roll or reference number, the date you need it by and how you want to receive it.",
+    "Replace the sample body with your own reason, or copy the matching paragraph from page 2. Delete page 2 before you send the letter.",
+    "Tick the documents you are attaching, then sign, date and send the letter, keeping a copy."
+  ],
+  "guide": [
+    {
+      "h": "Structure of a formal request letter",
+      "p": [
+        "A formal request letter has the sender's details, the date, the recipient's name and address, a subject line, a salutation, the body, a closing such as \"Yours sincerely\" or \"Yours faithfully\", your signature and a list of enclosures. The body usually has three parts: why you are writing, the details of the request, and a polite close that says what you would like the reader to do.",
+        "Most guides suggest keeping it to one A4 page. Put proof, such as ID copies or fee receipts, in the enclosures instead of the letter."
+      ]
+    },
+    {
+      "h": "Why the summary box helps",
+      "p": [
+        "Banks, schools and government offices get many letters a day. With the box near the top, the reader sees your request, reference number and date needed without reading every line and can pass the letter to the right desk more easily. If a field does not apply, delete it rather than leave it blank."
+      ]
+    },
+    {
+      "h": "Check the office's own rules",
+      "p": [
+        "Many banks, universities and government departments have their own form, list of documents or online process for common requests, such as updating a mobile number or asking for a certificate. Check their website or ask at the counter first, because your letter may need to go with that form. Each office sets its own fees and processing times."
+      ]
+    }
+  ],
+  "tips": [
+    "Ask for one thing per letter so it is easy to approve.",
+    "Use \"Yours faithfully\" with \"Dear Sir or Madam\" and \"Yours sincerely\" when you use the reader's name.",
+    "Give a realistic date and leave enough time for the office to act.",
+    "Ask for a stamped or signed copy when you hand the letter in, as proof of the date."
+  ],
+  "faqs": [
+    {
+      "q": "What is the format of a request letter?",
+      "a": "Sender details, date, recipient details, subject, salutation, two or three short body paragraphs, a polite closing, your name and signature, and a list of enclosures. This template follows that order."
+    },
+    {
+      "q": "How do I end a request letter?",
+      "a": "Thank the reader, say what you would like them to do, such as approve, reply or issue a document, and sign off with \"Yours sincerely\" or \"Yours faithfully\" followed by your name."
+    },
+    {
+      "q": "Can I email a request letter?",
+      "a": "Yes, if the office accepts email. Put the subject line in the email subject, attach the letter as a PDF with your enclosures, and keep the email body short."
+    },
+    {
+      "q": "How long should a request letter be?",
+      "a": "Usually one page. State the request early, give only the details the reader needs, and move proof into enclosures."
+    },
+    {
+      "q": "Is a request letter different from an application?",
+      "a": "In India the words are often used for the same thing. A request letter usually asks for a document, a change or information, while a job or leave application asks to be considered for something."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "jpg-to-pdf",
+    "merge-pdf",
+    "sign-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 17
+    },
+    "font": "Corbel",
+    "headFont": "Bookman Old Style",
+    "size": 10.5,
+    "titleSize": 18,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "text": "[Priya Sharma]",
+        "sub": "[House no. 21, Sector 9, Rohini, New Delhi 110085]\n[+91 98100 12345]   |   [priya.sharma@example.com]",
+        "size": 18
+      },
+      {
+        "type": "header",
+        "split": [
+          1.4,
+          1
+        ],
+        "rule": false,
+        "after": 4,
+        "left": [
+          "To",
+          "**[The Branch Manager]**",
+          "[Bank Name], [Rohini Sector 9 branch]",
+          "[New Delhi 110085]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Request to update the registered mobile number in my savings account**",
+        "color": "#4338CA",
+        "after": 6
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.42,
+        "rowHeight": 6.6,
+        "after": 7,
+        "items": [
+          [
+            "Request",
+            "[Update mobile number]"
+          ],
+          [
+            "Account / ref. no.",
+            "[XXXX XXXX 4521]"
+          ],
+          [
+            "Needed by",
+            "[20 December 2026]"
+          ],
+          [
+            "Reply by",
+            "[SMS / email / in person]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dear Sir or Madam,",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I hold savings account no. [XXXX XXXX 4521] at your branch. I am writing to request you to update the registered mobile number on this account, as I no longer use my old number [98XXXXXX10].",
+        "line": 1.25,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Please change it to my new number **[98100 12345]**, which is in my name. I have enclosed the documents listed below and can visit the branch to complete any form or verification you need.",
+        "line": 1.25,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "I would be grateful if this could be done by [20 December 2026]. Thank you for your help.",
+        "line": 1.25,
+        "after": 7
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Enclosures",
+            "lines": [
+              "☐ [Copy of passbook first page]",
+              "☐ [Copy of PAN card]",
+              "☐ [Copy of Aadhaar card]"
+            ]
+          },
+          {
+            "title": "For office use",
+            "fill": true,
+            "lines": [
+              "Received on: ____________",
+              "Request no.: ____________",
+              "Signature and stamp:"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Yours faithfully,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 22,
+        "items": [
+          "**[Priya Sharma]**\n[Account holder]"
+        ],
+        "after": 0
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Sample paragraphs for common requests",
+        "sub": "Copy the paragraph that fits into the body on page 1, change the details, then delete this page.",
+        "size": 15
+      },
+      {
+        "type": "box",
+        "title": "To a school or college: bonafide certificate",
+        "after": 6,
+        "lines": [
+          "I am a student of [Class XII, Section B / B.Com second year], roll no. [24], at your [school / college]. I request you to issue me a bonafide certificate, as I need it to apply for [a scholarship / an education loan]. I would be grateful to receive it by [date]."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "To your employer: work from home",
+        "after": 6,
+        "lines": [
+          "I request permission to work from home from [date] to [date] because [short reason, such as a family member needs my care]. I will be online during working hours, attend all meetings and keep my work on schedule. My manager, [name], can be contacted about my tasks."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "To a bank: account statement",
+        "after": 6,
+        "lines": [
+          "I hold [savings / current] account no. [number] at your branch. Please issue a signed statement of this account for the period [from date] to [to date], as I need it for [a visa application / a loan]. I will pay any charges that apply."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "To a government office: copy of a record",
+        "after": 6,
+        "lines": [
+          "I request a certified copy of [document name, such as a birth certificate] for [name], registered on [date] under registration no. [number]. I have enclosed a copy of my ID proof and the fee receipt. Please let me know if any other document or form is needed."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Each office has its own rules, forms, fees and timelines. Check them before you send your letter.",
+        "muted": true,
+        "italic": true,
+        "size": 9.5,
+        "after": 0
+      }
+    ]
+  }
+}
