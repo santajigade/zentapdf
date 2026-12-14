@@ -1,0 +1,259 @@
+{
+  "slug": "promotion-letter-format",
+  "category": "letters",
+  "name": "Promotion Letter Format",
+  "h1": "Promotion Letter Format for Employees (Word and PDF)",
+  "metaTitle": "Promotion Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free promotion letter format in Word and PDF. Confirm an employee's new designation, effective date, responsibilities and revised CTC, with an acceptance slip.",
+  "short": "Employer letter confirming a promotion, with old and new role side by side, duties, revised CTC and an acceptance slip.",
+  "accent": "#8C6D1F",
+  "useCases": [
+    "HR"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "Startups",
+    "All industries"
+  ],
+  "date": "2026-12-14",
+  "related": [
+    "salary-increment-letter",
+    "appointment-letter-format",
+    "transfer-letter-format"
+  ],
+  "intro": "A promotion letter tells an employee about their new designation, from which date it applies and what changes with it. The employee keeps it as proof of the new role, and HR files it with their records. This template puts the current and new role side by side, lists the key duties of the new role, shows the previous and revised annual CTC, and ends with an acceptance slip for the employee to sign.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the company name, address and contact line at the top, or delete them if you print on letterhead.",
+    "Fill in the reference number, date, employee name, employee ID and department.",
+    "Write the new designation and the effective date in the subject line and the first paragraph, along with the reason for the promotion.",
+    "Update the two role boxes with the old and new designation, grade, department and reporting manager.",
+    "Edit the responsibilities and enter the previous and revised annual CTC. Attach the salary breakup as an annexure if you have one.",
+    "Save the letter as a PDF, sign it and send it to the employee. Ask them to sign the acceptance slip and return a copy to HR."
+  ],
+  "guide": [
+    {
+      "h": "What a promotion letter should include",
+      "p": [
+        "The date and a reference number, the employee's name, ID and department, the new designation, the date the promotion takes effect and the revised pay. Most HR teams also add the main duties of the new role, who the employee will report to, and a line asking the employee to sign and accept. This file has a place for each of these.",
+        "The two boxes in the middle show the current and new designation, grade, department and reporting manager side by side."
+      ]
+    },
+    {
+      "h": "Promotion letter or increment letter?",
+      "p": [
+        "An increment letter is about pay alone. A promotion letter is about a change of role, and a pay rise usually comes with it. This template gives the previous and revised CTC on two lines and points to an annexure for the full breakup. To show every pay component, use it together with the salary increment letter template on ZentaPDF."
+      ]
+    },
+    {
+      "h": "Check your own rules",
+      "p": [
+        "Some companies have a review period in a new role, a change in notice period at a higher grade, or new duties that need training. These depend on your HR policy and your employment contracts, not on this template. Pay structure also affects PF, gratuity and tax, and the rules change. Check your policy and the current official rules, or ask your HR or payroll adviser, before you send the letter."
+      ]
+    }
+  ],
+  "tips": [
+    "Give the letter on or before the effective date, so payroll and the employee work from the same date.",
+    "Make sure the CTC in the letter matches what payroll will pay.",
+    "Keep the reason for the promotion to one plain sentence that names real work."
+  ],
+  "faqs": [
+    {
+      "q": "What is a promotion letter?",
+      "a": "It is a letter from the employer confirming that an employee has moved to a higher role. It states the new designation, the effective date and usually the revised salary."
+    },
+    {
+      "q": "Who signs a promotion letter?",
+      "a": "An authorised person from the company, usually from HR or the employee's senior manager. The employee then signs the acceptance slip at the bottom to show they received and accepted it."
+    },
+    {
+      "q": "Can I use this letter for a promotion without a pay rise?",
+      "a": "Yes. Delete the revised salary section, or write that the salary stays the same, and keep the rest of the letter."
+    },
+    {
+      "q": "Should the full salary breakup be in the letter?",
+      "a": "It is up to you. This template keeps the letter short with the previous and revised annual CTC, and refers to Annexure A for the breakup. Some companies put the breakup on a second page."
+    },
+    {
+      "q": "Is a promotion letter legally required?",
+      "a": "There is no single rule that applies everywhere. Many employers give one as standard practice, and employees often need it for loans, visas or future jobs. Check your local labour rules and your company policy."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "edit-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 17
+    },
+    "font": "Constantia",
+    "headFont": "Segoe UI",
+    "size": 10,
+    "titleSize": 19,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.7,
+          1
+        ],
+        "after": 6,
+        "left": [
+          "# [Company Name Pvt Ltd]",
+          "~ [Office address, City, PIN code]",
+          "~ [Phone]   |   [hr@company.com]"
+        ],
+        "right": [
+          "## PROMOTION LETTER",
+          "~ Ref. no. [HR/PRM/2026/031]",
+          "~ Date: [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[Ms Priya Nair]**\nEmployee ID: [EMP-2087]   |   [Customer Success]",
+        "after": 7
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Promotion to [Team Lead, Customer Success]**",
+        "color": "#8C6D1F",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Dear [Priya],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "We are pleased to inform you that you have been promoted to **[Team Lead, Customer Success]** with effect from **[1 January 2027]**. This follows your [annual performance review for 2026] and recognises your work in [raising customer renewals and training new team members].",
+        "line": 1.2,
+        "after": 7
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "title": "Current role",
+            "fill": true,
+            "w": 1,
+            "lines": [
+              "## [Senior Executive]",
+              "Grade: [G4]",
+              "Department: [Customer Success]",
+              "Reports to: [Manager, Customer Success]"
+            ]
+          },
+          {
+            "w": 0.16,
+            "lines": [
+              "",
+              "## →"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "New role from [1 Jan 2027]",
+            "fill": true,
+            "w": 1,
+            "lines": [
+              "## [Team Lead]",
+              "Grade: [G5]",
+              "Department: [Customer Success]",
+              "Reports to: [Head of Customer Success]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Key responsibilities in your new role",
+        "size": 10.5,
+        "before": 4
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Lead a team of [six] customer success executives and plan their daily work.",
+          "Track [monthly renewal and support targets] with the team and report progress to [your manager].",
+          "Train new joiners and handle escalated customer issues.",
+          "[Add, change or remove points to match the role.]"
+        ],
+        "gap": 2
+      },
+      {
+        "type": "heading",
+        "text": "Revised salary",
+        "size": 10.5,
+        "before": 2
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.5,
+        "rowHeight": 6.5,
+        "after": 6,
+        "items": [
+          [
+            "Previous annual CTC",
+            "[Rs 7,80,000]"
+          ],
+          [
+            "Revised annual CTC",
+            "[Rs 9,60,000]"
+          ],
+          [
+            "Effective from",
+            "[1 January 2027]"
+          ],
+          [
+            "Salary breakup",
+            "[See Annexure A]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "All other terms of your appointment remain the same. [If your policy has a review period in the new role, mention it here.] Please sign the copy of this letter and return it to HR by **[DD Month YYYY]** to confirm your acceptance.",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Congratulations, and we wish you every success in your new role.",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "Yours sincerely,\nFor **[Company Name Pvt Ltd]**",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "items": [
+          "[Authorised Signatory Name], [HR Manager]"
+        ],
+        "space": 20,
+        "after": 6
+      },
+      {
+        "type": "box",
+        "title": "Acceptance by employee",
+        "small": true,
+        "lines": [
+          "I, [Priya Nair], accept the promotion to [Team Lead, Customer Success] on the terms set out in this letter.",
+          "",
+          "Signature: ______________________________          Date: ____________________"
+        ],
+        "after": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "slug": "hotel-bill-format",
+  "category": "invoice",
+  "name": "Hotel Bill Format",
+  "h1": "Hotel Bill Format with GST (Excel and PDF)",
+  "metaTitle": "Hotel Bill Format: Free Excel Template with GST",
+  "metaDescription": "Free hotel bill format in Excel and PDF. Guest and stay details, room nights, extra bed and food charges, GST at 0, 5 or 18% per line, advance and balance due.",
+  "short": "Hotel bill in Excel with stay dates, nights, room and food lines, GST per line, advance and balance due.",
+  "accent": "#6B2148",
+  "useCases": [
+    "Billing",
+    "GST"
+  ],
+  "industries": [
+    "Hospitality",
+    "Small business"
+  ],
+  "date": "2026-12-14",
+  "intro": "This hotel bill format is for small hotels, lodges, guest houses and homestays that bill guests at check-out. You enter the guest and stay details, add one line for each charge, and Excel works out the nights, GST, round off and balance due. It prints on one A4 page.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Type your hotel name, address, phone, email and GSTIN at the top, then the bill number, bill date and booking reference.",
+    "Fill in the guest's name, company, address and phone. Add the guest GSTIN only if their company needs a GST bill.",
+    "Enter the room number and type, check-in and check-out dates and times, number of guests and the meal plan. The number of nights works out by itself.",
+    "Add one line for each charge, such as the room, extra bed, restaurant or room service. Enter the quantity or nights, the rate and any discount, then pick the GST rate.",
+    "Pick the tax type, enter any advance paid, the payment mode and the amount in words.",
+    "Print or save as PDF, sign it and ask the guest to sign before they leave."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "The bill has your hotel details with SAC 9963, the bill number and dates, a guest block and a stay block with check-in, check-out, nights, guests and meal plan (EP, CP, MAP or AP). The charges table has ten lines. Each line works out the taxable value after discount, the GST at the rate you pick, and the line total.",
+        "On the right you get the taxable value, CGST and SGST or IGST, round off to the nearest rupee, the bill total, the advance and the balance due. The sample is a two-night stay with an extra bed, a dinner, a room service order and a discount on the room."
+      ]
+    },
+    {
+      "h": "How GST works on a hotel bill",
+      "p": [
+        "From 22 September 2025, rooms with a value of up to Rs 7,500 per night are taxed at 5% without input tax credit, and rooms above Rs 7,500 at 18%. The test is the value per room per day. The Room GST check box divides the first line by its nights and suggests 5% or 18%, but you pick the rate on each line yourself.",
+        "Food served in a hotel restaurant has its own rule, which depends on the hotel's room tariffs in the previous financial year. Sources word these rules differently and rates change, so check the GST portal or ask your CA."
+      ]
+    },
+    {
+      "h": "When to use CGST and SGST or IGST",
+      "p": [
+        "Most hotel bills split GST into equal CGST and SGST. The tax type drop-down also has IGST in case your CA tells you it applies. If your hotel is not registered for GST, set every line to 0% and remove the GSTIN line."
+      ]
+    }
+  ],
+  "tips": [
+    "Use a new bill number for every stay and never reuse one, even after a cancellation.",
+    "For business guests, check the company name and GSTIN before you print.",
+    "Keep extras such as laundry or airport pickup on their own lines, so the guest can see each charge.",
+    "Merge the bill with any restaurant or minibar slips using Merge PDF before you email it."
+  ],
+  "faqs": [
+    {
+      "q": "What should a hotel bill contain?",
+      "a": "The hotel name, address and GSTIN, a bill number and date, guest details, check-in and check-out dates, each charge with its rate and GST, the total, any advance and the balance."
+    },
+    {
+      "q": "What is the GST rate on a hotel room?",
+      "a": "From 22 September 2025 it is 5% for a room value up to Rs 7,500 per night and 18% above that. Rates change, so check the GST portal before you rely on them."
+    },
+    {
+      "q": "How does the template count nights?",
+      "a": "It subtracts the check-in date from the check-out date. You still type the nights on the room line, so you can bill a half day or a different number if your policy says so."
+    },
+    {
+      "q": "Can I use it if my hotel is not registered for GST?",
+      "a": "Yes. Set the GST rate on every line to 0% and delete the GSTIN and SAC line from the header."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. The formulas and drop-down lists work in Excel, Google Sheets and LibreOffice Calc. There are no macros."
+    }
+  ],
+  "related": [
+    "gst-invoice-format",
+    "cash-memo-format",
+    "payment-receipt-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "compress-pdf",
+    "merge-pdf"
+  ],
+  "sheet": {
+    "font": "Segoe UI",
+    "sheets": [
+      {
+        "name": "Hotel Bill",
+        "cols": [
+          4.5,
+          31,
+          8,
+          11,
+          10,
+          13,
+          10.5,
+          11,
+          14
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:I42",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "[Hotel Name]",
+            "s": "title"
+          },
+          {
+            "c": "G1",
+            "m": "G1:I1",
+            "v": "HOTEL BILL",
+            "s": "big"
+          },
+          {
+            "c": "A2",
+            "m": "A2:F2",
+            "v": "[Street address, City, State, PIN]",
+            "s": "plain"
+          },
+          {
+            "c": "A3",
+            "m": "A3:F3",
+            "v": "[Phone]   |   [reservations@hotel.com]   |   [www.hotel.com]",
+            "s": "plain"
+          },
+          {
+            "c": "A4",
+            "m": "A4:F4",
+            "v": "GSTIN: [your GSTIN]      SAC: 9963 (accommodation and food services)",
+            "s": "sub"
+          },
+          {
+            "c": "G2",
+            "v": "Bill no.",
+            "s": "label"
+          },
+          {
+            "c": "H2",
+            "m": "H2:I2",
+            "v": "HB-2026-1187",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "c": "G3",
+            "v": "Bill date",
+            "s": "label"
+          },
+          {
+            "c": "H3",
+            "m": "H3:I3",
+            "v": "2026-12-14",
+            "s": "input",
+            "fmt": "date",
+            "align": "right"
+          },
+          {
+            "c": "G4",
+            "v": "Booking ref.",
+            "s": "label"
+          },
+          {
+            "c": "H4",
+            "m": "H4:I4",
+            "v": "BK-24871",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "height": [
+              5,
+              8
+            ]
+          },
+          {
+            "height": [
+              6,
+              20
+            ]
+          },
+          {
+            "c": "A6",
+            "m": "A6:D6",
+            "v": "GUEST DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "E6",
+            "m": "E6:I6",
+            "v": "STAY DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "A7",
+            "m": "A7:D7",
+            "v": "Mr Rohan Deshmukh",
+            "s": "input"
+          },
+          {
+            "c": "A8",
+            "m": "A8:D8",
+            "v": "Company: Nexa Pumps Pvt Ltd",
+            "s": "input"
+          },
+          {
+            "c": "A9",
+            "m": "A9:D9",
+            "v": "14 Shivaji Nagar, Pune 411005, Maharashtra",
+            "s": "input"
+          },
+          {
+            "c": "A10",
+            "m": "A10:D10",
+            "v": "Phone: 98220 14567",
+            "s": "input"
+          },
+          {
+            "c": "A11",
+            "m": "A11:D11",
+            "v": "Guest GSTIN: [only if the company needs a GST bill]",
+            "s": "input"
+          },
+          {
+            "c": "E7",
+            "m": "E7:F7",
+            "v": "Room no. / type",
+            "s": "label"
+          },
+          {
+            "c": "G7",
+            "m": "G7:I7",
+            "v": "305 / Deluxe double",
+            "s": "input"
+          },
+          {
+            "c": "E8",
+            "m": "E8:F8",
+            "v": "Check-in date, time",
+            "s": "label"
+          },
+          {
+            "c": "G8",
+            "m": "G8:H8",
+            "v": "2026-12-12",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "I8",
+            "v": "13:30",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E9",
+            "m": "E9:F9",
+            "v": "Check-out date, time",
+            "s": "label"
+          },
+          {
+            "c": "G9",
+            "m": "G9:H9",
+            "v": "2026-12-14",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "I9",
+            "v": "11:15",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E10",
+            "m": "E10:F10",
+            "v": "Nights",
+            "s": "label"
+          },
+          {
+            "c": "G10",
+            "m": "G10:I10",
+            "v": "=IF(OR(G8=\"\",G9=\"\"),\"\",G9-G8)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "E11",
+            "m": "E11:F11",
+            "v": "Guests / meal plan",
+            "s": "label"
+          },
+          {
+            "c": "G11",
+            "v": "2 adults",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "H11",
+            "m": "H11:I11",
+            "v": "CP (breakfast)",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "list": "H11",
+            "items": [
+              "EP (room only)",
+              "CP (breakfast)",
+              "MAP (2 meals)",
+              "AP (all meals)"
+            ]
+          },
+          {
+            "height": [
+              12,
+              8
+            ]
+          },
+          {
+            "height": [
+              13,
+              30
+            ]
+          },
+          {
+            "row": 13,
+            "from": "A",
+            "v": [
+              "#",
+              "Description",
+              "Qty or nights",
+              "Rate",
+              "Discount",
+              "Taxable value",
+              "GST %",
+              "GST",
+              "Line total"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              14,
+              23
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-13)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "F": {
+                "v": "=IF(B{r}=\"\",\"\",ROUND(N(C{r})*N(D{r})-N(E{r}),2))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "0\"%\"",
+                "align": "center"
+              },
+              "H": {
+                "v": "=IF(F{r}=\"\",\"\",ROUND(F{r}*N(G{r})/100,2))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "I": {
+                "v": "=IF(F{r}=\"\",\"\",F{r}+H{r})",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Deluxe double room, 12 to 14 Dec",
+                2,
+                4200,
+                420,
+                null,
+                5
+              ],
+              [
+                "Extra bed",
+                2,
+                800,
+                null,
+                null,
+                5
+              ],
+              [
+                "Restaurant: dinner, 12 Dec",
+                1,
+                1450,
+                null,
+                null,
+                5
+              ],
+              [
+                "Room service: snacks, 13 Dec",
+                1,
+                620,
+                null,
+                null,
+                5
+              ]
+            ],
+            "at": "B14"
+          },
+          {
+            "list": "G14:G23",
+            "items": [
+              "0",
+              "5",
+              "18"
+            ]
+          },
+          {
+            "height": [
+              24,
+              22
+            ]
+          },
+          {
+            "c": "A24",
+            "m": "A24:E24",
+            "v": "Total",
+            "s": "total",
+            "align": "right"
+          },
+          {
+            "c": "F24",
+            "v": "=SUM(F14:F23)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "G24",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "H24",
+            "v": "=SUM(H14:H23)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "I24",
+            "v": "=SUM(I14:I23)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "A26",
+            "m": "A26:E26",
+            "v": "ROOM GST CHECK",
+            "s": "band"
+          },
+          {
+            "c": "A27",
+            "m": "A27:C27",
+            "v": "Room value per night (line 1, after discount)",
+            "s": "label"
+          },
+          {
+            "c": "D27",
+            "m": "D27:E27",
+            "v": "=IF(OR(N(C14)=0,F14=\"\"),\"\",ROUND(F14/C14,2))",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A28",
+            "m": "A28:C28",
+            "v": "Usual GST rate for this room",
+            "s": "label"
+          },
+          {
+            "c": "D28",
+            "m": "D28:E28",
+            "v": "=IF(D27=\"\",\"\",IF(D27>7500,18,5))",
+            "s": "calc",
+            "fmt": "0\"%\"",
+            "align": "center"
+          },
+          {
+            "c": "A29",
+            "m": "A29:E31",
+            "v": "Based on rates in force from 22 Sep 2025: room value up to Rs 7,500 per night 5% (no input tax credit), above Rs 7,500 18%. Food in the hotel has its own rule. Rates change, so check the GST portal or your CA.",
+            "s": "note"
+          },
+          {
+            "height": [
+              29,
+              17
+            ]
+          },
+          {
+            "height": [
+              30,
+              17
+            ]
+          },
+          {
+            "height": [
+              31,
+              17
+            ]
+          },
+          {
+            "c": "G26",
+            "m": "G26:H26",
+            "v": "Taxable value",
+            "s": "label"
+          },
+          {
+            "c": "I26",
+            "v": "=F24",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "G27",
+            "m": "G27:H27",
+            "v": "Tax type",
+            "s": "label"
+          },
+          {
+            "c": "I27",
+            "v": "CGST + SGST",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "list": "I27",
+            "items": [
+              "CGST + SGST",
+              "IGST"
+            ]
+          },
+          {
+            "c": "G28",
+            "m": "G28:H28",
+            "v": "CGST",
+            "s": "label"
+          },
+          {
+            "c": "I28",
+            "v": "=IF(I27=\"IGST\",0,ROUND(H24/2,2))",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "G29",
+            "m": "G29:H29",
+            "v": "SGST",
+            "s": "label"
+          },
+          {
+            "c": "I29",
+            "v": "=IF(I27=\"IGST\",0,H24-I28)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "G30",
+            "m": "G30:H30",
+            "v": "IGST",
+            "s": "label"
+          },
+          {
+            "c": "I30",
+            "v": "=IF(I27=\"IGST\",H24,0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "G31",
+            "m": "G31:H31",
+            "v": "Round off",
+            "s": "label"
+          },
+          {
+            "c": "I31",
+            "v": "=ROUND(I26+H24,0)-(I26+H24)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              32,
+              22
+            ]
+          },
+          {
+            "c": "G32",
+            "m": "G32:H32",
+            "v": "Bill total",
+            "s": "total"
+          },
+          {
+            "c": "I32",
+            "v": "=I26+I28+I29+I30+I31",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "G33",
+            "m": "G33:H33",
+            "v": "Advance paid",
+            "s": "label"
+          },
+          {
+            "c": "I33",
+            "v": 3000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              34,
+              24
+            ]
+          },
+          {
+            "c": "G34",
+            "m": "G34:H34",
+            "v": "Balance due",
+            "s": "label"
+          },
+          {
+            "c": "I34",
+            "v": "=I32-N(I33)",
+            "s": "big",
+            "fmt": "#,##0.00"
+          },
+          {
+            "cf": "I34",
+            "rule": "neg"
+          },
+          {
+            "c": "A33",
+            "m": "A33:B33",
+            "v": "Payment mode",
+            "s": "label"
+          },
+          {
+            "c": "C33",
+            "m": "C33:E33",
+            "v": "UPI",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "list": "C33",
+            "items": [
+              "UPI",
+              "Card",
+              "Cash",
+              "Bank transfer",
+              "Bill to company"
+            ]
+          },
+          {
+            "c": "A34",
+            "m": "A34:B34",
+            "v": "Reference",
+            "s": "label"
+          },
+          {
+            "c": "C34",
+            "m": "C34:E34",
+            "v": "[UPI or card reference]",
+            "s": "input"
+          },
+          {
+            "c": "A35",
+            "m": "A35:B35",
+            "v": "Amount in words",
+            "s": "label"
+          },
+          {
+            "c": "C35",
+            "m": "C35:I35",
+            "v": "Twelve thousand two hundred thirty three rupees only",
+            "s": "input"
+          },
+          {
+            "c": "A37",
+            "m": "A37:I38",
+            "v": "Check-out time is [11 am]. Please check this bill before you sign it. [Add your cancellation, late check-out or damage policy here.]",
+            "s": "note"
+          },
+          {
+            "c": "B41",
+            "m": "B41:C41",
+            "v": "______________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "B42",
+            "m": "B42:C42",
+            "v": "Guest signature",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "G41",
+            "m": "G41:I41",
+            "v": "______________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "G42",
+            "m": "G42:I42",
+            "v": "For [Hotel Name]: front office",
+            "s": "label",
+            "align": "center"
+          }
+        ]
+      }
+    ]
+  }
+}

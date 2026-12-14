@@ -799,8 +799,8 @@
    "slug": "promotion-letter-format",
    "category": "letters",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-14",
    "note": "Letter confirming an employee promotion, new role and effective date. IN 720/mo."
   },
   {
@@ -808,8 +808,8 @@
    "slug": "hotel-bill-format",
    "category": "invoice",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-14",
    "note": "Hotel room bill with stay dates, room charges, extras and tax; check GST rules. IN 9.9k/mo."
   },
   {
