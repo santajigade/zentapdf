@@ -106,6 +106,6 @@ Open:
 - [x] Markdown to PDF (markdown-to-pdf), added 2026-12-11, about 480/month for "markdown to pdf" (Semrush India), done 2026-12-13 (how-to-convert-markdown-to-pdf)
 - [x] PDF to GIF (pdf-to-gif), added 2026-12-11, about 320/month (Semrush India), done 2026-12-14 (how-to-convert-pdf-to-gif)
 - [x] Split a GIF into frames (split-gif), added 2026-12-11, about 260/month for "gif to frames" (Semrush India), done 2026-12-14 (how-to-split-gif-into-frames)
-- [ ] Normalize audio volume (audio-normalizer), added 2026-12-11, about 260/month for "normalize audio" (Semrush India)
-- [ ] Reverse a GIF (reverse-gif), added 2026-12-11, about 210/month for "reverse gif" (Semrush India)
+- [x] Normalize audio volume (audio-normalizer), added 2026-12-11, about 260/month for "normalize audio" (Semrush India), done 2026-12-15 (how-to-normalize-audio)
+- [x] Reverse a GIF (reverse-gif), added 2026-12-11, about 210/month for "reverse gif" (Semrush India), done 2026-12-15 (how-to-reverse-gif)
 - [ ] View photo EXIF data (exif-viewer), added 2026-12-11, about 880/month for "exif viewer" (Semrush India); check overlap with how-to-remove-exif-data-from-photos first
