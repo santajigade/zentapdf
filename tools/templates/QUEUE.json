@@ -817,8 +817,8 @@
    "slug": "restaurant-bill-format",
    "category": "invoice",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-15",
    "note": "Restaurant bill with items, quantity, tax and service charge note. IN 2.4k/mo."
   },
   {
@@ -826,8 +826,8 @@
    "slug": "donation-receipt-format",
    "category": "invoice",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-15",
    "note": "Receipt for donations to a trust or NGO; 80G details only if registered, check official rules. IN 720/mo."
   },
   {

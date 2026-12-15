@@ -1,0 +1,408 @@
+{
+  "slug": "donation-receipt-format",
+  "category": "invoice",
+  "name": "Donation Receipt Format",
+  "h1": "Donation Receipt Format for Trusts and NGOs (Word and PDF)",
+  "metaTitle": "Donation Receipt Format: Free Word Template for NGOs",
+  "metaDescription": "Free donation receipt format in Word and PDF for trusts, NGOs and temples. Donor and PAN details, 80G box, office copy and a monthly donation register.",
+  "short": "Donation receipt in Word with donor PAN, an optional 80G box, a cut-off office copy and a monthly register.",
+  "accent": "#A16207",
+  "useCases": [
+    "Billing"
+  ],
+  "industries": [
+    "NGOs",
+    "Schools",
+    "Small business"
+  ],
+  "date": "2026-12-15",
+  "intro": "This donation receipt format is for trusts, NGOs, societies, temples and school committees that collect donations. Page 1 is the receipt you give the donor, with an office copy to cut off at the bottom. Page 2 is a donation register for keeping every receipt of the month in one list.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the grey text at the top with your organisation's name, address, phone, email, registration number and PAN.",
+    "Fill in the receipt number, date and donor details. Ask for the donor's PAN if they want to claim a tax deduction.",
+    "Enter the amount in figures and words, how it was paid, the reference number and what the donation is for.",
+    "If your organisation has 80G registration, fill in the number and validity in the tax box. If it does not, delete the whole box.",
+    "Copy the main details into the office copy at the bottom, print, sign and stamp, then cut along the line.",
+    "Add the receipt to the register on page 2 the same day."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "The receipt has your organisation's details at the top, the receipt number and date, a line saying who the donation came from and how much, and a block for the donor's name, PAN, address, phone, payment mode, reference and donation type. A small table shows what the donation is for and the total. Below that come the 80G box, a line saying the donation was voluntary, and signature lines.",
+        "The office copy at the bottom repeats the receipt number, date, amount, donor, PAN, mode, purpose and who received it, with a tick box for the register. Page 2 is a register with 19 rows, three filled as samples, and totals for cash and other modes."
+      ]
+    },
+    {
+      "h": "Receipt and 80G certificate are not the same",
+      "p": [
+        "If your organisation is registered under 80G, donors can claim a tax deduction, but a receipt alone is not enough for that. The organisation files a yearly statement of donations, and the Income Tax portal then produces the donation certificate the donor uses. Under the Income-tax Act, 2025 these forms are Form 113 (the statement, earlier Form 10BD) and Form 114 (the certificate, earlier Form 10BE). The statement is due by 31 May after the tax year ends.",
+        "Under the old rules, cash donations above Rs 2,000 did not qualify for the deduction. Rules and section numbers have changed with the new Act, so check the Income Tax Department website or ask your CA before you tell donors what they can claim."
+      ]
+    },
+    {
+      "h": "When a donor gives goods instead of money",
+      "p": [
+        "You can use the same receipt for things like books or rice. Write what was given in the \"Donation towards\" line and leave the amount blank or write the value the donor states. Ask your CA whether such donations count for tax, and do not fill in the 80G box for them unless you are sure."
+      ]
+    }
+  ],
+  "tips": [
+    "Number receipts in order and never skip or reuse a number, even if you cancel one.",
+    "Collect the donor's PAN at the time of the donation. It is much harder to get later.",
+    "Keep the office copies with the register so your accountant can match them to the bank statement.",
+    "Save each receipt as a PDF and add a digital signature with Sign PDF before you email it."
+  ],
+  "faqs": [
+    {
+      "q": "What should a donation receipt contain?",
+      "a": "The organisation's name, address, registration number and PAN, a receipt number and date, the donor's name and address, the amount in figures and words, the payment mode and reference, the purpose, and a signature with the seal."
+    },
+    {
+      "q": "Is this receipt enough for the 80G tax deduction?",
+      "a": "No. It shows that you received the money. For the deduction, the donor needs the donation certificate that comes after the organisation files its statement of donations on the Income Tax portal."
+    },
+    {
+      "q": "Can I use it if we are not registered under 80G?",
+      "a": "Yes. Delete the tax details box so the receipt does not suggest the donor can claim a deduction."
+    },
+    {
+      "q": "Why does the receipt ask for the donor's PAN?",
+      "a": "The statement of donations lists each donor with an ID such as PAN, so you need it if the donor wants a donation certificate. Check the current form for the exact details it asks for."
+    },
+    {
+      "q": "Can I edit it in Google Docs?",
+      "a": "Yes. Upload the Word file to Google Drive and open it with Google Docs. The layout uses simple tables, so it stays in place."
+    }
+  ],
+  "related": [
+    "payment-receipt-template",
+    "fee-receipt-format",
+    "rent-receipt-template"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 13,
+      "border": {
+        "size": 6,
+        "space": 16
+      }
+    },
+    "font": "Georgia",
+    "headFont": "Garamond",
+    "size": 10,
+    "titleSize": 19,
+    "blocks": [
+      {
+        "type": "title",
+        "text": "Annapurna Seva Trust",
+        "align": "center",
+        "size": 21,
+        "sub": "[Registered office address, City, State, PIN]   |   [Phone]   |   [Email]\nRegistered as a [public charitable trust / society / Section 8 company], Reg. no. [000/2015]   |   PAN: [AAATS1234K]"
+      },
+      {
+        "type": "header",
+        "split": [
+          1.2,
+          1
+        ],
+        "after": 6,
+        "left": [
+          "# DONATION RECEIPT",
+          "~ Original for the donor"
+        ],
+        "right": [
+          "**Receipt no.:**  DR-2026-0457",
+          "**Date:**  15 Dec 2026"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Received with thanks from **Mrs Kavita Iyer** a donation of **Rs 5,000** (Five thousand rupees only) towards the work of the trust, as detailed below.",
+        "line": 1.25,
+        "after": 7
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.8,
+        "after": 6,
+        "items": [
+          [
+            "Donor name",
+            "Kavita Iyer"
+          ],
+          [
+            "Donor PAN",
+            "[ABCPI1234K]"
+          ],
+          [
+            "Address",
+            "B-12, Lake View Apts, Chennai 600041"
+          ],
+          [
+            "Phone / email",
+            "[98400 12345]"
+          ],
+          [
+            "Payment mode",
+            "UPI"
+          ],
+          [
+            "Transaction ref.",
+            "[UPI ref. no.]"
+          ],
+          [
+            "Donation type",
+            "General donation"
+          ],
+          [
+            "Paid on",
+            "15 Dec 2026"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "columns": [
+          {
+            "h": "Donation towards",
+            "w": 2.8
+          },
+          {
+            "h": "Mode",
+            "w": 1,
+            "align": "center"
+          },
+          {
+            "h": "Amount (Rs)",
+            "w": 1.2,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "Child education programme, [project or campaign name]",
+            "UPI",
+            "5,000.00"
+          ]
+        ],
+        "rowHeight": 7.5,
+        "totals": [
+          [
+            "Total received",
+            "5,000.00"
+          ]
+        ],
+        "after": 6
+      },
+      {
+        "type": "box",
+        "title": "Tax details (delete this box if the trust has no 80G registration)",
+        "after": 6,
+        "small": true,
+        "lines": [
+          "80G registration / URN: [AAATS1234KF20214]   |   Valid from [AY 2022-23] to [AY 2026-27]",
+          "This receipt is an acknowledgement. The donation certificate for the tax deduction (Form 10BE, now Form 114) is issued after the trust files its statement of donations for the year."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The donor has given this amount voluntarily and has received no goods or services in return.",
+        "size": 9.5,
+        "italic": true,
+        "muted": true,
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "items": [
+          "Donor (optional)",
+          "For Annapurna Seva Trust: authorised signatory and seal"
+        ],
+        "space": 16,
+        "after": 2
+      },
+      {
+        "type": "p",
+        "text": "- - - - - - - - - - - - - - - - - - - - - - -   office copy: cut here   - - - - - - - - - - - - - - - - - - - - - - -",
+        "align": "center",
+        "size": 8,
+        "muted": true,
+        "before": 4,
+        "after": 6
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.47,
+        "rowHeight": 6.2,
+        "after": 2,
+        "items": [
+          [
+            "Receipt no.",
+            "DR-2026-0457"
+          ],
+          [
+            "Date",
+            "15 Dec 2026"
+          ],
+          [
+            "Amount",
+            "Rs 5,000.00"
+          ],
+          [
+            "Donor",
+            "Kavita Iyer"
+          ],
+          [
+            "Donor PAN",
+            "[ABCPI1234K]"
+          ],
+          [
+            "Mode",
+            "UPI"
+          ],
+          [
+            "Purpose",
+            "Child education"
+          ],
+          [
+            "Received by",
+            "[Name]"
+          ],
+          [
+            "In register",
+            "☐ Yes"
+          ]
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Donation Register",
+        "size": 16,
+        "sub": "One line per receipt. Total it each month and use it when you prepare the statement of donations."
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.3,
+        "rowHeight": 6.5,
+        "after": 5,
+        "items": [
+          [
+            "Month",
+            "[December 2026]"
+          ],
+          [
+            "Receipt nos.",
+            "[DR-2026-0451 to DR-2026-0470]"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "small": true,
+        "rowHeight": 7.2,
+        "columns": [
+          {
+            "h": "Date",
+            "w": 0.9
+          },
+          {
+            "h": "Receipt no.",
+            "w": 1.3
+          },
+          {
+            "h": "Donor name",
+            "w": 1.5
+          },
+          {
+            "h": "PAN / ID",
+            "w": 1.1
+          },
+          {
+            "h": "Mode",
+            "w": 0.75,
+            "align": "center"
+          },
+          {
+            "h": "Purpose",
+            "w": 1.15
+          },
+          {
+            "h": "Amount (Rs)",
+            "w": 1,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "12 Dec",
+            "DR-2026-0455",
+            "Suresh Pillai",
+            "[PAN]",
+            "Cheque",
+            "Food drive",
+            "2,500.00"
+          ],
+          [
+            "14 Dec",
+            "DR-2026-0456",
+            "Anand Traders",
+            "[PAN]",
+            "NEFT",
+            "General",
+            "25,000.00"
+          ],
+          [
+            "15 Dec",
+            "DR-2026-0457",
+            "Kavita Iyer",
+            "[PAN]",
+            "UPI",
+            "Child education",
+            "5,000.00"
+          ]
+        ],
+        "blank": 16,
+        "totals": [
+          [
+            "Cash",
+            "[0.00]"
+          ],
+          [
+            "Cheque, UPI, bank",
+            "[32,500.00]"
+          ],
+          [
+            "Total for the month",
+            "[32,500.00]"
+          ]
+        ],
+        "after": 4
+      },
+      {
+        "type": "p",
+        "text": "Keep the donor's PAN or other ID on file if you plan to report the donation. Check what the current rules ask for.",
+        "size": 8.5,
+        "muted": true,
+        "italic": true,
+        "after": 0
+      }
+    ]
+  }
+}

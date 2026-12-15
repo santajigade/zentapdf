@@ -217,6 +217,15 @@
   "previews": 1,
   "built": "2026-11-15"
  },
+ "donation-receipt-format": {
+  "files": {
+   "docx": 14163,
+   "pdf": 199914
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-15"
+ },
  "employee-information-form": {
   "files": {
    "docx": 13389,
@@ -620,6 +629,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-07"
+ },
+ "restaurant-bill-format": {
+  "files": {
+   "xlsx": 12442,
+   "pdf": 44162
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-15"
  },
  "salary-certificate-format": {
   "files": {
