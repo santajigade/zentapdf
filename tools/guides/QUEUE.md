@@ -108,4 +108,14 @@ Open:
 - [x] Split a GIF into frames (split-gif), added 2026-12-11, about 260/month for "gif to frames" (Semrush India), done 2026-12-14 (how-to-split-gif-into-frames)
 - [x] Normalize audio volume (audio-normalizer), added 2026-12-11, about 260/month for "normalize audio" (Semrush India), done 2026-12-15 (how-to-normalize-audio)
 - [x] Reverse a GIF (reverse-gif), added 2026-12-11, about 210/month for "reverse gif" (Semrush India), done 2026-12-15 (how-to-reverse-gif)
-- [ ] View photo EXIF data (exif-viewer), added 2026-12-11, about 880/month for "exif viewer" (Semrush India); check overlap with how-to-remove-exif-data-from-photos first
+- [x] View photo EXIF data (exif-viewer), added 2026-12-11, about 880/month for "exif viewer" (Semrush India), done 2026-12-16 (how-to-view-exif-data-of-photo; covers viewing and reading the data, removal stays in how-to-remove-exif-data-from-photos)
+- [x] Add image to PDF (edit-pdf), added 2026-12-16, about 18,100/month for "add image to pdf" and 4,400 for "add photo to pdf" (Semrush India), done 2026-12-16 (how-to-add-image-to-pdf)
+- [ ] PNG to PDF (jpg-to-pdf), added 2026-12-16, about 135,000/month (Semrush India); check overlap with how-to-convert-jpg-to-pdf (angle: transparent PNG, screenshots, quality)
+- [ ] JPEG to JPG (convert-image), added 2026-12-16, about 49,500/month for "jpeg to jpg converter" (Semrush India); explain that the format is the same and when renaming is enough
+- [ ] QR code for Instagram profile (qr-code-generator), added 2026-12-16, about 60,500/month for "qr code for instagram" (Semrush India); cover Instagram's own QR feature too
+- [ ] Merge PDF and JPG into one PDF (jpg-to-pdf, merge-pdf), added 2026-12-16, about 6,600/month for "merge pdf and jpg" (Semrush India)
+- [ ] Screenshots to PDF (images-to-pdf), added 2026-12-16, about 2,900/month for "screenshot to pdf" (Semrush India)
+- [ ] QR code for a YouTube channel (qr-code-generator), added 2026-12-16, about 1,900/month for "youtube qr code generator" (Semrush India)
+- [ ] WhatsApp QR code (qr-code-generator), added 2026-12-16, about 1,300/month for "whatsapp qr code generator" (Semrush India)
+- [ ] Type or write on a PDF (edit-pdf), added 2026-12-16, about 1,900/month for "write on pdf" (Semrush India); check overlap with how-to-edit-text-in-pdf-free first
+- [ ] Compress PDF without losing quality (compress-pdf), added 2026-12-16, about 3,600/month (Semrush India); check overlap with how-to-compress-pdf-for-email first
