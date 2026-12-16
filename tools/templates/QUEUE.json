@@ -835,8 +835,8 @@
    "slug": "bank-reconciliation-statement-excel",
    "category": "excel",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-16",
    "note": "BRS in Excel matching cash book and bank statement balances. IN 2.9k/mo."
   },
   {
@@ -844,8 +844,8 @@
    "slug": "stock-statement-format",
    "category": "excel",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-16",
    "note": "Monthly stock statement for bank drawing power: opening, purchases, sales, closing. IN 1.9k/mo."
   },
   {

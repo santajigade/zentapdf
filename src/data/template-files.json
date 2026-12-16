@@ -35,6 +35,15 @@
   "previews": 1,
   "built": "2026-12-06"
  },
+ "bank-reconciliation-statement-excel": {
+  "files": {
+   "xlsx": 12982,
+   "pdf": 39090
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-16"
+ },
  "bill-of-materials-template": {
   "files": {
    "xlsx": 12529,
@@ -720,6 +729,15 @@
   "pages": 3,
   "previews": 3,
   "built": "2026-12-08"
+ },
+ "stock-statement-format": {
+  "files": {
+   "xlsx": 13451,
+   "pdf": 133096
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-16"
  },
  "student-resume-template": {
   "files": {

@@ -1,0 +1,873 @@
+{
+  "slug": "bank-reconciliation-statement-excel",
+  "category": "excel",
+  "name": "Bank Reconciliation Statement Format in Excel",
+  "h1": "Bank Reconciliation Statement Format in Excel (XLSX and PDF)",
+  "metaTitle": "Bank Reconciliation Statement Format in Excel: Free BRS",
+  "metaDescription": "Free bank reconciliation statement format in Excel. Pick each item from a list and it adds or deducts itself, works with overdrafts and flags any difference.",
+  "short": "BRS from the cash book balance: pick each item type, it adds or deducts, then checks against your bank statement.",
+  "accent": "#5E548E",
+  "maxPages": 2,
+  "useCases": [
+    "Tracking",
+    "Billing"
+  ],
+  "industries": [
+    "Small business",
+    "Retail",
+    "Students"
+  ],
+  "date": "2026-12-16",
+  "intro": "A bank reconciliation statement (BRS) explains why the bank column of your cash book and your bank statement show different balances on the same date. In this Excel template you start from the cash book balance and list each item that causes a difference. You pick its type from a drop-down, and the sheet puts it in the Add or Less column, works out the bank balance and tells you whether it matches.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Type your business name, bank, account number and the date you are reconciling to, usually the last day of the month.",
+    "Enter the balance from the bank column of your cash book on that date. Choose Dr if you have money in the bank, or Cr if the cash book shows an overdraft.",
+    "Tick off every entry that appears in both the cash book and the bank statement. Whatever is left over is what you list in the BRS.",
+    "For each item left over, type the date, cheque or reference number, particulars and amount, then pick the item type. Add, Less and Update cash book? fill in by themselves.",
+    "Type the closing balance from your bank statement and choose Cr or Dr. If the Difference is zero, the box shows Reconciled.",
+    "Enter the items marked Yes in your cash book, then sign and date the statement."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The **BRS** sheet has the starting cash book balance, 20 rows for items, Add and Less totals, the worked out bank balance, a check against the real one and the adjusted cash book balance. The sample is a November reconciliation for a hardware shop, and it prints on one A4 page.",
+        "The **Item Types** sheet lists 12 common causes of difference, each with its Add or Less treatment, whether your cash book needs an entry, and what it means. Three empty rows are for your own types."
+      ]
+    },
+    {
+      "h": "Why the two balances differ",
+      "p": [
+        "Some differences are only about timing. A cheque you issued is in your cash book but has not been presented yet, or a cheque you deposited has not been credited yet. These clear on their own and need no entry.",
+        "Others are things the bank recorded first, such as charges, interest, direct deposits, ECS debits and dishonoured cheques. Those must go into your cash book. Errors by you or the bank cause the rest. From a cash book debit balance, add unpresented cheques, direct deposits and interest, and deduct uncredited cheques, charges, direct debits and dishonoured cheques."
+      ]
+    },
+    {
+      "h": "Overdraft balances",
+      "p": [
+        "If the cash book shows an overdraft, pick Cr. The sheet then treats the balance as a minus figure, so the same Add and Less rules still give the right answer, and the result shows Dr with the overdraft amount."
+      ]
+    }
+  ],
+  "tips": [
+    "Reconcile every month as soon as the bank statement arrives.",
+    "Follow up on cheques that stay unpresented for a long time. Your bank can tell you how long a cheque stays valid.",
+    "If the Difference will not go to zero, look for two swapped digits. A difference that divides exactly by 9 often points to that."
+  ],
+  "faqs": [
+    {
+      "q": "Can I start from the bank statement balance instead?",
+      "a": "This sheet starts from the cash book balance. If you start from the bank statement, every rule flips: what is added here is deducted there. The final check works either way, because it compares both balances."
+    },
+    {
+      "q": "What does Update cash book? mean?",
+      "a": "Yes means the bank recorded something you have not, such as charges, interest or a dishonoured cheque, so you need to enter it in your cash book. No means it is a timing item or a bank error, which you do not enter. Ask the bank to correct its errors."
+    },
+    {
+      "q": "Can I use this for a class 11 accounts question?",
+      "a": "Yes. Pick Dr or Cr for the given balance, enter each item and compare the result with your answer. It follows the same add and deduct rules used in school accountancy books."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload the file to Google Drive and open it with Google Sheets. The drop-downs and formulas work there and in LibreOffice, and there are no macros."
+    }
+  ],
+  "related": [
+    "cash-book-excel",
+    "petty-cash-book-excel",
+    "expense-tracker-excel",
+    "monthly-budget-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "pdf-to-excel",
+    "compress-pdf",
+    "merge-pdf"
+  ],
+  "sheet": {
+    "font": "Trebuchet MS",
+    "sheets": [
+      {
+        "name": "BRS",
+        "cols": [
+          11,
+          13,
+          30,
+          31,
+          14,
+          13,
+          13,
+          12
+        ],
+        "freeze": 9,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:H45",
+          "fitHeight": 1,
+          "pageNumbers": false
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:E1",
+            "v": "Bank Reconciliation Statement",
+            "s": "title"
+          },
+          {
+            "c": "F1",
+            "m": "F1:H1",
+            "v": "Cash book to bank statement",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A2",
+            "m": "A2:H2",
+            "v": "Start from the bank column of your cash book. List each item that explains a difference and pick its type. The sheet adds or deducts it and checks the result against your bank statement.",
+            "s": "note"
+          },
+          {
+            "height": [
+              2,
+              28
+            ]
+          },
+          {
+            "c": "A3",
+            "v": "Business",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "m": "B3:D3",
+            "v": "[Kaveri Hardware Stores, Pune]",
+            "s": "input"
+          },
+          {
+            "c": "E3",
+            "v": "Bank",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F3",
+            "m": "F3:H3",
+            "v": "[Bank name, branch]",
+            "s": "input"
+          },
+          {
+            "c": "A4",
+            "v": "Account no.",
+            "s": "label"
+          },
+          {
+            "c": "B4",
+            "m": "B4:D4",
+            "v": "[XXXX XXXX 4821]",
+            "s": "input"
+          },
+          {
+            "c": "E4",
+            "v": "As on",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F4",
+            "m": "F4:H4",
+            "v": "2026-11-30",
+            "s": "input",
+            "fmt": "date",
+            "align": "left"
+          },
+          {
+            "height": [
+              6,
+              22
+            ]
+          },
+          {
+            "c": "A6",
+            "m": "A6:H6",
+            "v": "STARTING POINT",
+            "s": "band"
+          },
+          {
+            "height": [
+              7,
+              22
+            ]
+          },
+          {
+            "c": "A7",
+            "m": "A7:C7",
+            "v": "Balance as per cash book (bank column)",
+            "s": "label"
+          },
+          {
+            "c": "D7",
+            "v": "Dr (money in bank)",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E7",
+            "v": 84250,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "F7",
+            "m": "F7:H7",
+            "v": "Pick Cr for an overdraft",
+            "s": "sub"
+          },
+          {
+            "list": "D7",
+            "items": [
+              "Dr (money in bank)",
+              "Cr (overdraft)"
+            ]
+          },
+          {
+            "height": [
+              9,
+              32
+            ]
+          },
+          {
+            "row": 9,
+            "from": "A",
+            "v": [
+              "Date",
+              "Cheque or ref no.",
+              "Particulars",
+              "Item type",
+              "Amount",
+              "Add",
+              "Less",
+              "Update cash book?"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              10,
+              29
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "fmt": "dd mmm yy",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "align": "center"
+              },
+              "C": {
+                "s": "input"
+              },
+              "D": {
+                "s": "input"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "F": {
+                "v": "=IF(OR(D{r}=\"\",N(E{r})=0),\"\",IF(IFERROR(VLOOKUP(D{r},'Item Types'!$A$6:$C$20,2,0),\"\")=\"Add\",E{r},\"\"))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "G": {
+                "v": "=IF(OR(D{r}=\"\",N(E{r})=0),\"\",IF(IFERROR(VLOOKUP(D{r},'Item Types'!$A$6:$C$20,2,0),\"\")=\"Less\",E{r},\"\"))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "H": {
+                "v": "=IF(D{r}=\"\",\"\",IFERROR(VLOOKUP(D{r},'Item Types'!$A$6:$C$20,3,0),\"Check type\"))",
+                "s": "calc",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "2026-11-26",
+                "Chq 245131",
+                "Rajesh Steel Suppliers",
+                "Cheque issued, not yet presented",
+                18500
+              ],
+              [
+                "2026-11-28",
+                "Chq 245134",
+                "Shop rent for November",
+                "Cheque issued, not yet presented",
+                22000
+              ],
+              [
+                "2026-11-29",
+                "Chq 671204",
+                "Received from Mehta Traders",
+                "Cheque deposited, not yet credited",
+                15600
+              ],
+              [
+                "2026-11-30",
+                "",
+                "SMS and account service charges",
+                "Bank charges or fees",
+                354
+              ],
+              [
+                "2026-11-30",
+                "",
+                "Savings interest",
+                "Interest credited by bank",
+                412
+              ],
+              [
+                "2026-11-24",
+                "NEFT",
+                "Sai Enterprises paid bill no. 318",
+                "Direct deposit received",
+                9800
+              ],
+              [
+                "2026-11-21",
+                "ECS",
+                "Shop insurance premium",
+                "Direct debit or ECS",
+                4250
+              ],
+              [
+                "2026-11-18",
+                "Chq 553890",
+                "Kale Stores cheque returned",
+                "Cheque dishonoured",
+                7200
+              ],
+              [
+                "2026-11-15",
+                "Chq 245119",
+                "Paid 2,450 but entered as 2,540",
+                "Cash book error, bank figure higher",
+                90
+              ]
+            ],
+            "at": "A10"
+          },
+          {
+            "list": "D10:D29",
+            "ref": "'Item Types'!$A$6:$C$20"
+          },
+          {
+            "c": "A30",
+            "m": "A30:E30",
+            "v": "Totals",
+            "s": "total"
+          },
+          {
+            "c": "F30",
+            "v": "=SUM(F10:F29)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "G30",
+            "v": "=SUM(G10:G29)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "H30",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "height": [
+              32,
+              22
+            ]
+          },
+          {
+            "c": "A32",
+            "m": "A32:H32",
+            "v": "RESULT",
+            "s": "band"
+          },
+          {
+            "c": "A33",
+            "m": "A33:D33",
+            "v": "Balance as per cash book (an overdraft counts as minus)",
+            "s": "label"
+          },
+          {
+            "c": "E33",
+            "v": "=IF(LEFT(D7,2)=\"Cr\",-N(E7),N(E7))",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A34",
+            "m": "A34:D34",
+            "v": "Add: total of the Add column",
+            "s": "label"
+          },
+          {
+            "c": "E34",
+            "v": "=F30",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A35",
+            "m": "A35:D35",
+            "v": "Less: total of the Less column",
+            "s": "label"
+          },
+          {
+            "c": "E35",
+            "v": "=G30",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              36,
+              28
+            ]
+          },
+          {
+            "c": "A36",
+            "m": "A36:D36",
+            "v": "Balance as per bank statement, worked out",
+            "s": "label"
+          },
+          {
+            "c": "E36",
+            "v": "=E33+E34-E35",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F36",
+            "m": "F36:H36",
+            "v": "=IF(E36<0,\"Dr: overdraft of \"&FIXED(-E36,2),\"Cr: in your favour\")",
+            "s": "sub"
+          },
+          {
+            "c": "A37",
+            "m": "A37:C37",
+            "v": "Balance on your bank statement",
+            "s": "label"
+          },
+          {
+            "c": "D37",
+            "v": "Cr (in your favour)",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E37",
+            "v": 107648,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "list": "D37",
+            "items": [
+              "Cr (in your favour)",
+              "Dr (overdraft)"
+            ]
+          },
+          {
+            "c": "A38",
+            "m": "A38:D38",
+            "v": "Difference",
+            "s": "label"
+          },
+          {
+            "c": "E38",
+            "v": "=IF(E37=\"\",\"\",ROUND(E36-IF(LEFT(D37,2)=\"Dr\",-N(E37),N(E37)),2))",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F38",
+            "m": "F38:H38",
+            "v": "=IF(E37=\"\",\"Type the bank statement balance\",IF(E38=0,\"Reconciled\",\"Not matching: look for a missing item\"))",
+            "s": "check"
+          },
+          {
+            "cf": "F38:H38",
+            "rule": "fill",
+            "ref": "AND(ISNUMBER($E$38),$E$38=0)",
+            "color": "#2F7D4F",
+            "text": "#FFFFFF"
+          },
+          {
+            "cf": "F38:H38",
+            "rule": "over",
+            "ref": "AND(ISNUMBER($E$38),$E$38<>0)"
+          },
+          {
+            "height": [
+              40,
+              22
+            ]
+          },
+          {
+            "c": "A40",
+            "m": "A40:H40",
+            "v": "YOUR CASH BOOK AFTER UPDATES",
+            "s": "band"
+          },
+          {
+            "c": "A41",
+            "m": "A41:D41",
+            "v": "Net of items marked Yes in Update cash book?",
+            "s": "label"
+          },
+          {
+            "c": "E41",
+            "v": "=SUMIFS(F10:F29,H10:H29,\"Yes\")-SUMIFS(G10:G29,H10:H29,\"Yes\")",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "A42",
+            "m": "A42:D42",
+            "v": "Adjusted cash book balance",
+            "s": "label"
+          },
+          {
+            "c": "E42",
+            "v": "=E33+E41",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "A43",
+            "m": "A43:H43",
+            "v": "Enter the Yes items in your cash book. The adjusted balance should then differ from the bank statement only by the cheques not yet presented or credited.",
+            "s": "note"
+          },
+          {
+            "height": [
+              43,
+              26
+            ]
+          },
+          {
+            "height": [
+              45,
+              26
+            ]
+          },
+          {
+            "c": "A45",
+            "v": "Prepared by",
+            "s": "label"
+          },
+          {
+            "c": "B45",
+            "m": "B45:C45",
+            "v": "[Name]",
+            "s": "input"
+          },
+          {
+            "c": "D45",
+            "v": "Checked by",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E45",
+            "m": "E45:F45",
+            "v": "[Name]",
+            "s": "input"
+          },
+          {
+            "c": "G45",
+            "v": "Date",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "H45",
+            "v": "",
+            "s": "input",
+            "fmt": "dd mmm yy"
+          },
+          {
+            "cf": "E33",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "name": "Item Types",
+        "cols": [
+          34,
+          14,
+          13,
+          56
+        ],
+        "freeze": 5,
+        "tab": "#8B82B8",
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:D20",
+          "titles": "5:5",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              30
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:C1",
+            "v": "Item Types",
+            "s": "title"
+          },
+          {
+            "c": "D1",
+            "v": "Used by the drop-down on the BRS sheet",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A2",
+            "m": "A2:D2",
+            "v": "Add or Less is the treatment when you start from the cash book balance. Rows 18 to 20 are free for your own types. If you rename a type here, pick it again on the BRS sheet.",
+            "s": "note"
+          },
+          {
+            "height": [
+              2,
+              28
+            ]
+          },
+          {
+            "height": [
+              5,
+              30
+            ]
+          },
+          {
+            "row": 5,
+            "from": "A",
+            "v": [
+              "Item type",
+              "Starting from cash book",
+              "Update cash book?",
+              "What it means"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              6,
+              20
+            ],
+            "cols": {
+              "A": {
+                "s": "input"
+              },
+              "B": {
+                "s": "input",
+                "align": "center"
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "wrap": true
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Cheque issued, not yet presented",
+                "Add",
+                "No",
+                "You wrote the cheque and entered it in the cash book, but the payee has not cashed it yet."
+              ],
+              [
+                "Cheque deposited, not yet credited",
+                "Less",
+                "No",
+                "You deposited the cheque and entered it, but the bank has not cleared it by the statement date."
+              ],
+              [
+                "Bank charges or fees",
+                "Less",
+                "Yes",
+                "SMS, service, cheque book or other charges the bank debited."
+              ],
+              [
+                "Interest credited by bank",
+                "Add",
+                "Yes",
+                "Interest the bank added to your account."
+              ],
+              [
+                "Interest on overdraft",
+                "Less",
+                "Yes",
+                "Interest the bank charged on an overdraft or cash credit."
+              ],
+              [
+                "Direct deposit received",
+                "Add",
+                "Yes",
+                "A customer paid straight into the account by NEFT, RTGS, UPI or cash deposit."
+              ],
+              [
+                "Direct debit or ECS",
+                "Less",
+                "Yes",
+                "EMI, insurance premium or other payment the bank made on a standing instruction."
+              ],
+              [
+                "Cheque dishonoured",
+                "Less",
+                "Yes",
+                "A cheque you deposited bounced and the bank reversed it."
+              ],
+              [
+                "Cash book error, bank figure higher",
+                "Add",
+                "Yes",
+                "A mistake in your cash book that makes it lower than it should be."
+              ],
+              [
+                "Cash book error, bank figure lower",
+                "Less",
+                "Yes",
+                "A mistake in your cash book that makes it higher than it should be."
+              ],
+              [
+                "Bank error, bank figure higher",
+                "Add",
+                "No",
+                "The bank wrongly credited you or missed a debit. Ask the bank to correct it."
+              ],
+              [
+                "Bank error, bank figure lower",
+                "Less",
+                "No",
+                "The bank wrongly debited you or missed a credit. Ask the bank to correct it."
+              ]
+            ],
+            "at": "A6"
+          },
+          {
+            "list": "B6:B20",
+            "items": [
+              "Add",
+              "Less"
+            ]
+          },
+          {
+            "list": "C6:C20",
+            "items": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "height": [
+              6,
+              30
+            ]
+          },
+          {
+            "height": [
+              7,
+              30
+            ]
+          },
+          {
+            "height": [
+              8,
+              30
+            ]
+          },
+          {
+            "height": [
+              9,
+              30
+            ]
+          },
+          {
+            "height": [
+              10,
+              30
+            ]
+          },
+          {
+            "height": [
+              11,
+              30
+            ]
+          },
+          {
+            "height": [
+              12,
+              30
+            ]
+          },
+          {
+            "height": [
+              13,
+              30
+            ]
+          },
+          {
+            "height": [
+              14,
+              30
+            ]
+          },
+          {
+            "height": [
+              15,
+              30
+            ]
+          },
+          {
+            "height": [
+              16,
+              30
+            ]
+          },
+          {
+            "height": [
+              17,
+              30
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
