@@ -1,0 +1,504 @@
+{
+  "slug": "work-order-format",
+  "category": "forms",
+  "name": "Work Order Format",
+  "h1": "Work Order Format (Word and PDF)",
+  "metaTitle": "Work Order Format: Free Template in Word and PDF",
+  "metaDescription": "Free work order format in Word and PDF. Record the job, location, priority, tasks, materials, labour and cost, plus safety checks, completion and sign-off.",
+  "short": "Two-page work order for repair and maintenance jobs: tasks, materials, labour, safety, completion and sign-off.",
+  "accent": "#9A6700",
+  "useCases": [
+    "Tracking",
+    "Purchase"
+  ],
+  "industries": [
+    "Services",
+    "Manufacturing",
+    "Small business",
+    "All industries"
+  ],
+  "date": "2026-12-17",
+  "intro": "A work order tells a technician or contractor what job to do, where, by when and at what cost. It also becomes the record of what was done. This Word template has two pages. Page one is filled in when the job is assigned, and page two by the technician on site.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the grey placeholders in the top band with your company or facility details.",
+    "Give the work order a number and date, then fill in who asked for the work, who will do it and the start and finish dates.",
+    "Tick the priority and type of work, and fill in the location, the asset and the contact person on site.",
+    "Describe the problem and the work required, and list the tasks in the order they should be done.",
+    "Add the materials and, on page two, the estimated labour hours. The technician fills in actual hours and the totals once the job is done.",
+    "After the job, the technician completes page two. Collect the three signatures, then save the file as a PDF for your records."
+  ],
+  "guide": [
+    {
+      "h": "What is in the template",
+      "p": [
+        "**Page one** has the work order number, dates, requester, assigned person, priority and type of work. Three boxes cover the location, the asset or equipment and the contact on site. Below them are the problem and work required, a task list with tick boxes and a materials table.",
+        "**Page two** is for the technician. It has a labour table with estimated and actual hours, and a totals block for materials, labour, other charges and tax. Then come a safety checklist and a completion report: status, cause found, work done, parts replaced, completion date and any follow-up. It ends with signature lines for the person who approved the work, the technician and the requester.",
+        "The sample is an office AC repair. Every grey placeholder is a field to replace."
+      ]
+    },
+    {
+      "h": "Work order, work request and job card",
+      "p": [
+        "A work request is how someone reports a problem or asks for a job. A work order is what a supervisor or manager issues after reviewing it. It assigns the job, sets the timeline and lists the resources. That is why this form has a space for the request reference number.",
+        "A purchase order is different again: it is for buying goods or services from a supplier. For vehicle repairs at a garage, our job card format fits better."
+      ]
+    },
+    {
+      "h": "Tax and safety rules",
+      "p": [
+        "If you bill a client from this form, whether you charge GST or another tax depends on your registration and the type of work, so check with your accountant. The safety checklist is a basic sample. Add your own site rules and any permit your work needs, such as for electrical work or work at height."
+      ]
+    }
+  ],
+  "tips": [
+    "Number your work orders in one series so you can look up any job later.",
+    "Ask the technician to take photos before and after the work and keep them with the form.",
+    "Use the Sign PDF tool if the requester wants to sign on a phone instead of on paper."
+  ],
+  "faqs": [
+    {
+      "q": "Who fills in a work order?",
+      "a": "Usually a maintenance supervisor, facility manager or the owner fills in page one when assigning the job. The technician or contractor fills in page two and the actual hours after doing the work."
+    },
+    {
+      "q": "Can I use this for contractor jobs at a client's site?",
+      "a": "Yes. Put the client as the requester and your team in Assigned to. The cost block can then support your bill or invoice."
+    },
+    {
+      "q": "Is a work order the same as a job card?",
+      "a": "They are close. In India a job card often means the form a garage or service centre fills in for each vehicle. A work order is the wider term for repair, maintenance, installation and inspection jobs in offices, factories and buildings."
+    },
+    {
+      "q": "Can I fill it in on a computer and print it?",
+      "a": "Yes. Fill it in Word or Google Docs and print it, or print it blank and fill it by hand on site. It is A4 size and fits on two pages."
+    },
+    {
+      "q": "How do I keep a digital copy?",
+      "a": "Save the Word file as a PDF, or scan the signed paper copy. Use Merge PDF if you want the form, photos and supplier bills in one file."
+    }
+  ],
+  "related": [
+    "job-card-format",
+    "purchase-order-template",
+    "gate-pass-format",
+    "service-invoice-template"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "jpg-to-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 13
+    },
+    "font": "Franklin Gothic Book",
+    "headFont": "Bahnschrift",
+    "size": 9.5,
+    "titleSize": 24,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "text": "WORK ORDER",
+        "sub": "[Company or Facility Name]   |   [Address, City, PIN]   |   [Phone]   |   [Email]",
+        "align": "left"
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.36,
+        "rowHeight": 6.8,
+        "after": 3,
+        "items": [
+          [
+            "Work order no.",
+            "**WO-2026-0457**"
+          ],
+          [
+            "Date issued",
+            "17 Dec 2026"
+          ],
+          [
+            "Requested by",
+            "Priya Nair, Admin"
+          ],
+          [
+            "Request ref. no.",
+            "[if raised from a request]"
+          ],
+          [
+            "Assigned to",
+            "[Technician or contractor name]"
+          ],
+          [
+            "Phone",
+            "[Mobile number]"
+          ],
+          [
+            "Start on",
+            "[Date and time]"
+          ],
+          [
+            "Complete by",
+            "[Date and time]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 2,
+        "text": "**Priority:**   ☐ Emergency   ☐ High   ☐ Medium   ☐ Low"
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 6,
+        "text": "**Type of work:**   ☐ Repair   ☐ Preventive maintenance   ☐ Inspection   ☐ Installation   ☐ Other: [ ]"
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "Where",
+            "lines": [
+              "**Site:** [Branch or building]",
+              "**Floor and room:** 3rd floor, Conference room B",
+              "**Access hours:** [9 am to 6 pm]"
+            ]
+          },
+          {
+            "title": "Asset or equipment",
+            "lines": [
+              "**Item:** 1.5 ton split AC (indoor unit 2)",
+              "**Asset ID:** [AC-03-02]",
+              "**Last service:** [date]"
+            ]
+          },
+          {
+            "title": "Contact on site",
+            "lines": [
+              "**Name:** [Name]",
+              "**Phone:** [Mobile number]",
+              "**Permit needed:** ☐ Yes  ☐ No"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Problem reported and work required",
+        "size": 11,
+        "before": 2
+      },
+      {
+        "type": "box",
+        "small": true,
+        "after": 4,
+        "lines": [
+          "**Problem:** AC runs but does not cool the room. Water drips from the indoor unit.",
+          "**Work required:** Check the AC, clean the filters, coils and drain pipe, find the cause of low cooling and fix it. Call the requester before any part is replaced or the cost goes above the estimate."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tasks",
+        "size": 11,
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 6.8,
+        "after": 4,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.35,
+            "align": "center"
+          },
+          {
+            "h": "Task",
+            "w": 3.6
+          },
+          {
+            "h": "Done by",
+            "w": 1.1
+          },
+          {
+            "h": "Done",
+            "w": 0.6,
+            "align": "center"
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "Switch off power at the isolator and check the unit",
+            "",
+            "☐"
+          ],
+          [
+            "2",
+            "Clean filters, indoor coil and drain pipe",
+            "",
+            "☐"
+          ],
+          [
+            "3",
+            "Check gas pressure and look for leaks",
+            "",
+            "☐"
+          ],
+          [
+            "4",
+            "Run the AC for 30 minutes and check cooling",
+            "",
+            "☐"
+          ]
+        ],
+        "blank": 1
+      },
+      {
+        "type": "heading",
+        "text": "Materials and parts",
+        "size": 11,
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 6.5,
+        "after": 4,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.35,
+            "align": "center"
+          },
+          {
+            "h": "Item",
+            "w": 2.9
+          },
+          {
+            "h": "Qty",
+            "w": 0.55,
+            "align": "center"
+          },
+          {
+            "h": "Unit",
+            "w": 0.6,
+            "align": "center"
+          },
+          {
+            "h": "Rate",
+            "w": 0.85,
+            "align": "right"
+          },
+          {
+            "h": "Amount",
+            "w": 0.95,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "Drain pipe, 3 m",
+            "1",
+            "pc",
+            "180.00",
+            "180.00"
+          ],
+          [
+            "2",
+            "Coil cleaning chemical",
+            "1",
+            "can",
+            "350.00",
+            "350.00"
+          ],
+          [
+            "3",
+            "[Part name]",
+            "[ ]",
+            "[ ]",
+            "[ ]",
+            "[ ]"
+          ]
+        ],
+        "blank": 0
+      },
+      {
+        "type": "heading",
+        "text": "Labour and cost",
+        "size": 11,
+        "pagebreak": true
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "muted": true,
+        "after": 4,
+        "text": "Work order no.: WO-2026-0457   |   Page two is filled in by the technician on site"
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 6.5,
+        "after": 3,
+        "columns": [
+          {
+            "h": "Technician",
+            "w": 1.7
+          },
+          {
+            "h": "Date",
+            "w": 1.0,
+            "align": "center"
+          },
+          {
+            "h": "Est. hours",
+            "w": 0.8,
+            "align": "center"
+          },
+          {
+            "h": "Actual hours",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Rate per hour",
+            "w": 0.95,
+            "align": "right"
+          },
+          {
+            "h": "Amount",
+            "w": 0.95,
+            "align": "right"
+          }
+        ],
+        "rows": [
+          [
+            "Ramesh K.",
+            "18 Dec 2026",
+            "2.0",
+            "[ ]",
+            "400.00",
+            "[ ]"
+          ]
+        ],
+        "blank": 1,
+        "totals": [
+          [
+            "Materials",
+            "530.00"
+          ],
+          [
+            "Labour",
+            "[ ]"
+          ],
+          [
+            "Other charges",
+            "[ ]"
+          ],
+          [
+            "Tax, if applicable",
+            "[ ]"
+          ],
+          [
+            "Total cost",
+            "[ ]"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safety before work starts",
+        "size": 11,
+        "before": 4
+      },
+      {
+        "type": "checklist",
+        "gap": 2,
+        "items": [
+          "Power switched off and isolator tagged",
+          "Ladder or platform checked and safe",
+          "Gloves, goggles and other protective gear worn",
+          "Area marked off so others keep clear",
+          "[Site rule or permit condition]"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Completion report",
+        "size": 11,
+        "before": 4
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 3,
+        "text": "**Status:**   ☐ Completed   ☐ Partly done   ☐ Not done, reason below"
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.27,
+        "rowHeight": 7.5,
+        "after": 4,
+        "items": [
+          [
+            "Cause found",
+            "[What was wrong]"
+          ],
+          [
+            "Work done",
+            "[What was done]"
+          ],
+          [
+            "Parts replaced",
+            "[Part and quantity, or none]"
+          ],
+          [
+            "Completed on",
+            "[Date and time]"
+          ],
+          [
+            "Follow-up needed",
+            "[Next visit or part on order]"
+          ],
+          [
+            "Notes",
+            "[Anything the requester should know]"
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 16,
+        "after": 4,
+        "items": [
+          "Approved by (name, date)",
+          "Completed by technician (name, date)",
+          "Accepted by requester (name, date)"
+        ]
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "muted": true,
+        "after": 0,
+        "text": "Keep one copy with the maintenance file and give one to the requester. Attach photos or the supplier bill if parts were bought."
+      }
+    ]
+  }
+}

@@ -853,8 +853,8 @@
    "slug": "marksheet-format-excel",
    "category": "excel",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-17",
    "note": "Student marksheet with totals, percentage, grade and result. IN 880/mo."
   },
   {
@@ -862,8 +862,8 @@
    "slug": "work-order-format",
    "category": "forms",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-17",
    "note": "Work order with job details, materials, labour and sign-off. IN 4.4k/mo."
   },
   {

@@ -1,0 +1,1651 @@
+{
+  "slug": "marksheet-format-excel",
+  "category": "excel",
+  "name": "Marksheet Format in Excel",
+  "h1": "Marksheet Format in Excel (XLSX and PDF)",
+  "metaTitle": "Marksheet Format in Excel: Free Result Sheet and Grades",
+  "metaDescription": "Free marksheet format in Excel. Enter the whole class's marks once to get totals, percentage, grade, pass or fail and rank, then print each student's marksheet.",
+  "short": "Class result sheet and a printable marksheet: totals, percentage, grade, result and rank fill in by themselves.",
+  "accent": "#8B3A3A",
+  "maxPages": 3,
+  "useCases": [
+    "Study",
+    "Tracking"
+  ],
+  "industries": [
+    "Schools",
+    "Education",
+    "Students"
+  ],
+  "date": "2026-12-17",
+  "intro": "After an exam, teachers need a result sheet for the class and a marksheet for each student. This Excel template makes both from one set of marks. You type the marks once, and it works out each student's total, percentage, grade, pass or fail and class rank. Then you pick a roll number and print that student's marksheet.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "On the Class Result sheet, type your school name, exam, session, class and class teacher.",
+    "Type your subject names in the coloured header row and each subject's maximum marks in the row under it. If you have fewer than six subjects, clear the extra names and marks.",
+    "Set the pass mark. It is a percentage of each subject's maximum marks, and the sample uses 33%.",
+    "Enter each student's roll number, name and marks. Type AB if a student was absent. Total, %, Grade, Result and Rank fill in by themselves.",
+    "Open the Grade Scale sheet and change the bands to the ones your school uses.",
+    "Go to the Marksheet sheet, pick a roll number in cell B5, add attendance and a remark, and print. Repeat for each student."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The **Class Result** sheet has room for 30 students and six subjects. Below the list, a summary shows the average marks in each subject, the number of students who passed and failed, the pass percentage, the class average and the topper.",
+        "The **Marksheet** sheet is a one-page statement of marks for one student. It shows each subject's maximum marks, marks obtained, percentage, grade and a remark, then the total, overall grade, result and class rank. Below that are the teacher's remarks and signature lines for the class teacher, principal and parent.",
+        "The **Grade Scale** sheet holds the nine grade bands the other two sheets use."
+      ]
+    },
+    {
+      "h": "How pass, fail and rank are worked out",
+      "p": [
+        "A student passes when every subject is at or above the pass mark. Marks below it, and AB, are shaded red. If any subject falls short, the result shows Fail with the number of subjects in brackets, for example Fail (2).",
+        "Rank is based on the total marks. Students with the same total get the same rank, and the ranks after them skip a number. The top three ranks are highlighted."
+      ]
+    },
+    {
+      "h": "About the grade bands",
+      "p": [
+        "The sample scale goes from E2 up to A1 in nine bands on percentage of marks, a style many Indian schools use for class tests and school exams. It is only a starting point. CBSE board exams, state boards and schools in other countries all have their own grading and pass rules. Check your board's latest circular or school policy and edit the Grade Scale sheet to match. Keep the nine rows in order from lowest to highest, because the lookup reads them that way."
+      ]
+    }
+  ],
+  "tips": [
+    "Keep a separate copy of the file for each class and exam so you can compare results later.",
+    "Check the summary row before printing. A very low subject average often points to a typing mistake in the marks.",
+    "To save all the marksheets as one PDF, print each student to PDF and join the files with the Merge PDF tool."
+  ],
+  "faqs": [
+    {
+      "q": "Can I change the number of subjects or the maximum marks?",
+      "a": "Yes, up to six subjects. Type the names and maximum marks in rows 6 and 7. Each subject can have its own maximum, like 50 for Computer in the sample."
+    },
+    {
+      "q": "How do I print a marksheet for every student?",
+      "a": "Go to the Marksheet sheet, pick a roll number from the drop-down in B5 and print. Then pick the next roll number. The sheet is set to fit one A4 page."
+    },
+    {
+      "q": "Does it show CBSE grades?",
+      "a": "It shows the grades from the Grade Scale sheet, which you can edit. CBSE and other boards set their own rules for board exam results, so use their latest official guidance for those."
+    },
+    {
+      "q": "What if a student was absent for a subject?",
+      "a": "Type AB in that subject. The marksheet shows it as absent, it counts as a subject below the pass mark and adds nothing to the total. Change the result by hand if your school treats absence differently."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Open it from Google Drive with Google Sheets. The formulas and drop-down also work in LibreOffice, and there are no macros."
+    }
+  ],
+  "related": [
+    "attendance-sheet-excel",
+    "study-timetable-template",
+    "bonafide-certificate-format",
+    "fee-receipt-format"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "merge-pdf",
+    "pdf-to-excel",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Corbel",
+    "sheets": [
+      {
+        "name": "Class Result",
+        "cols": [
+          8,
+          22,
+          10,
+          9,
+          12,
+          9,
+          10,
+          10,
+          8,
+          8,
+          7,
+          9,
+          6
+        ],
+        "freeze": 7,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:M42",
+          "fitHeight": 1,
+          "pageNumbers": false
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:H1",
+            "v": "Class Result Sheet",
+            "s": "title"
+          },
+          {
+            "c": "I1",
+            "m": "I1:M1",
+            "v": "Marks, grade, result and rank",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "height": [
+              2,
+              28
+            ]
+          },
+          {
+            "c": "A2",
+            "m": "A2:M2",
+            "v": "Type the subject names, maximum marks and pass mark once, then enter each student's marks. Total, percentage, grade, result and rank fill in by themselves. Type AB for an absent student. The Marksheet sheet prints one student at a time.",
+            "s": "note"
+          },
+          {
+            "height": [
+              3,
+              22
+            ]
+          },
+          {
+            "height": [
+              4,
+              22
+            ]
+          },
+          {
+            "c": "A3",
+            "v": "School",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "m": "B3:F3",
+            "v": "[Sunrise Public School, Nashik]",
+            "s": "input"
+          },
+          {
+            "c": "G3",
+            "v": "Exam",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "H3",
+            "m": "H3:J3",
+            "v": "Half-yearly Examination",
+            "s": "input"
+          },
+          {
+            "c": "K3",
+            "v": "Session",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "L3",
+            "m": "L3:M3",
+            "v": "2026-27",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "A4",
+            "v": "Class",
+            "s": "label"
+          },
+          {
+            "c": "B4",
+            "m": "B4:C4",
+            "v": "IX A",
+            "s": "input"
+          },
+          {
+            "c": "D4",
+            "v": "Teacher",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E4",
+            "m": "E4:F4",
+            "v": "[Class teacher]",
+            "s": "input"
+          },
+          {
+            "c": "G4",
+            "v": "Pass mark",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "H4",
+            "v": 0.33,
+            "s": "input",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "I4",
+            "m": "I4:M4",
+            "v": "of each subject's maximum marks",
+            "s": "sub"
+          },
+          {
+            "height": [
+              6,
+              32
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "Roll no.",
+              "Student name",
+              "English",
+              "Hindi",
+              "Mathematics",
+              "Science",
+              "Social Science",
+              "Computer",
+              "Total",
+              "%",
+              "Grade",
+              "Result",
+              "Rank"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A7",
+            "m": "A7:B7",
+            "v": "Maximum marks",
+            "s": "band"
+          },
+          {
+            "row": 7,
+            "from": "C",
+            "v": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              50
+            ],
+            "s": "input",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "I7",
+            "v": "=SUM(C7:H7)",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "J7",
+            "m": "J7:M7",
+            "v": "Fail (n) = subjects below pass",
+            "s": "sub"
+          },
+          {
+            "rows": [
+              8,
+              37
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "align": "center"
+              },
+              "H": {
+                "s": "input",
+                "align": "center"
+              },
+              "I": {
+                "v": "=IF(B{r}=\"\",\"\",SUM(C{r}:H{r}))",
+                "s": "calc",
+                "fmt": "int",
+                "align": "center"
+              },
+              "J": {
+                "v": "=IF(OR(B{r}=\"\",N($I$7)=0),\"\",I{r}/$I$7)",
+                "s": "calc",
+                "fmt": "pct1",
+                "align": "center"
+              },
+              "K": {
+                "v": "=IF(J{r}=\"\",\"\",VLOOKUP(ROUND(J{r}*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+                "s": "calc",
+                "align": "center"
+              },
+              "L": {
+                "v": "=IF(B{r}=\"\",\"\",IF(SUMPRODUCT(($C$6:$H$6<>\"\")*(1-ISNUMBER(C{r}:H{r})+ISNUMBER(C{r}:H{r})*(C{r}:H{r}<$C$7:$H$7*$H$4)))=0,\"Pass\",\"Fail (\"&SUMPRODUCT(($C$6:$H$6<>\"\")*(1-ISNUMBER(C{r}:H{r})+ISNUMBER(C{r}:H{r})*(C{r}:H{r}<$C$7:$H$7*$H$4)))&\")\"))",
+                "s": "calc",
+                "align": "center"
+              },
+              "M": {
+                "v": "=IF(I{r}=\"\",\"\",RANK(I{r},$I$8:$I$37))",
+                "s": "calc",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                1,
+                "Aarav Patil",
+                78,
+                72,
+                85,
+                81,
+                74,
+                44
+              ],
+              [
+                2,
+                "Ananya Kulkarni",
+                92,
+                88,
+                95,
+                94,
+                90,
+                48
+              ],
+              [
+                3,
+                "Rohan Deshmukh",
+                54,
+                61,
+                29,
+                47,
+                52,
+                31
+              ],
+              [
+                4,
+                "Sana Shaikh",
+                81,
+                84,
+                76,
+                79,
+                83,
+                42
+              ],
+              [
+                5,
+                "Kabir Jadhav",
+                66,
+                58,
+                71,
+                63,
+                60,
+                38
+              ],
+              [
+                6,
+                "Isha More",
+                88,
+                91,
+                82,
+                86,
+                89,
+                45
+              ],
+              [
+                7,
+                "Vihaan Pawar",
+                45,
+                52,
+                38,
+                41,
+                49,
+                27
+              ],
+              [
+                8,
+                "Meera Joshi",
+                73,
+                79,
+                68,
+                75,
+                77,
+                40
+              ],
+              [
+                9,
+                "Arjun Shinde",
+                39,
+                44,
+                24,
+                30,
+                42,
+                15
+              ],
+              [
+                10,
+                "Diya Gaikwad",
+                95,
+                90,
+                98,
+                96,
+                93,
+                49
+              ],
+              [
+                11,
+                "Yash Bhosale",
+                62,
+                "AB",
+                57,
+                55,
+                59,
+                33
+              ],
+              [
+                12,
+                "Tanvi Kale",
+                84,
+                80,
+                89,
+                87,
+                82,
+                46
+              ]
+            ],
+            "at": "A8"
+          },
+          {
+            "cf": "C8:H37",
+            "rule": "over",
+            "ref": "AND(C$6<>\"\",$B8<>\"\",OR(NOT(ISNUMBER(C8)),C8<C$7*$H$4))"
+          },
+          {
+            "cf": "L8:L37",
+            "rule": "over",
+            "ref": "LEFT($L8,4)=\"Fail\""
+          },
+          {
+            "cf": "M8:M37",
+            "rule": "fill",
+            "ref": "AND(ISNUMBER($M8),$M8<=3)",
+            "color": "#8B3A3A",
+            "text": "#FFFFFF"
+          },
+          {
+            "height": [
+              39,
+              22
+            ]
+          },
+          {
+            "c": "A39",
+            "m": "A39:M39",
+            "v": "CLASS SUMMARY",
+            "s": "band"
+          },
+          {
+            "c": "A40",
+            "m": "A40:B40",
+            "v": "Subject average",
+            "s": "label"
+          },
+          {
+            "c": "C40",
+            "v": "=IF(OR(C$6=\"\",COUNT(C8:C37)=0),\"\",AVERAGE(C8:C37))",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "D40",
+            "v": "=IF(OR(D$6=\"\",COUNT(D8:D37)=0),\"\",AVERAGE(D8:D37))",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "E40",
+            "v": "=IF(OR(E$6=\"\",COUNT(E8:E37)=0),\"\",AVERAGE(E8:E37))",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "F40",
+            "v": "=IF(OR(F$6=\"\",COUNT(F8:F37)=0),\"\",AVERAGE(F8:F37))",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "G40",
+            "v": "=IF(OR(G$6=\"\",COUNT(G8:G37)=0),\"\",AVERAGE(G8:G37))",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "H40",
+            "v": "=IF(OR(H$6=\"\",COUNT(H8:H37)=0),\"\",AVERAGE(H8:H37))",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "I40",
+            "m": "I40:J40",
+            "v": "Students",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "K40",
+            "v": "=COUNTIF(B8:B37,\"?*\")",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "A41",
+            "m": "A41:B41",
+            "v": "Passed",
+            "s": "label"
+          },
+          {
+            "c": "C41",
+            "v": "=COUNTIF(L8:L37,\"Pass\")",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "D41",
+            "v": "Failed",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E41",
+            "v": "=COUNTIF(L8:L37,\"Fail*\")",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "F41",
+            "v": "Pass %",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "G41",
+            "v": "=IF(K40=0,\"\",C41/K40)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "H41",
+            "m": "H41:I41",
+            "v": "Class average",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "J41",
+            "v": "=IF(K40=0,\"\",AVERAGE(J8:J37))",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "height": [
+              42,
+              22
+            ]
+          },
+          {
+            "c": "A42",
+            "m": "A42:B42",
+            "v": "Class topper",
+            "s": "label"
+          },
+          {
+            "c": "C42",
+            "m": "C42:F42",
+            "v": "=IF(K40=0,\"\",INDEX(B8:B37,MATCH(MAX(I8:I37),I8:I37,0)))",
+            "s": "total"
+          },
+          {
+            "c": "G42",
+            "v": "Total",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "H42",
+            "v": "=IF(K40=0,\"\",MAX(I8:I37))",
+            "s": "total",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "I42",
+            "m": "I42:M42",
+            "v": "Ties share the same rank.",
+            "s": "sub"
+          },
+          {
+            "cf": "G41",
+            "rule": "pos"
+          }
+        ]
+      },
+      {
+        "name": "Marksheet",
+        "cols": [
+          7,
+          24,
+          11,
+          12,
+          10,
+          9,
+          22
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:G27",
+          "fitHeight": 1,
+          "pageNumbers": false
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              36
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:G1",
+            "v": "=IF('Class Result'!B3=\"\",\"[School name]\",'Class Result'!B3)",
+            "s": "title",
+            "align": "center"
+          },
+          {
+            "c": "A2",
+            "m": "A2:G2",
+            "v": "='Class Result'!H3&\"   |   Session \"&'Class Result'!L3",
+            "s": "sub",
+            "align": "center"
+          },
+          {
+            "height": [
+              3,
+              26
+            ]
+          },
+          {
+            "c": "A3",
+            "m": "A3:G3",
+            "v": "STATEMENT OF MARKS",
+            "s": "big"
+          },
+          {
+            "height": [
+              5,
+              22
+            ]
+          },
+          {
+            "height": [
+              6,
+              22
+            ]
+          },
+          {
+            "height": [
+              7,
+              22
+            ]
+          },
+          {
+            "c": "A5",
+            "v": "Roll no.",
+            "s": "label"
+          },
+          {
+            "c": "B5",
+            "v": 2,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "list": "B5",
+            "ref": "'Class Result'!$A$8:$A$37"
+          },
+          {
+            "c": "C5",
+            "v": "Student",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "D5",
+            "m": "D5:G5",
+            "v": "=IF(IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\",\"Pick a roll no. from the list\",INDEX('Class Result'!$B$8:$B$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")))",
+            "s": "calc",
+            "bold": true
+          },
+          {
+            "c": "A6",
+            "v": "Class",
+            "s": "label"
+          },
+          {
+            "c": "B6",
+            "v": "='Class Result'!B4",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C6",
+            "v": "Attendance",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "D6",
+            "m": "D6:E6",
+            "v": "[ ] of [ ] days",
+            "s": "input"
+          },
+          {
+            "c": "F6",
+            "v": "Issued on",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "G6",
+            "v": "2026-10-24",
+            "s": "input",
+            "fmt": "dd mmm yyyy",
+            "align": "center"
+          },
+          {
+            "height": [
+              8,
+              30
+            ]
+          },
+          {
+            "row": 8,
+            "from": "A",
+            "v": [
+              "No.",
+              "Subject",
+              "Max marks",
+              "Marks obtained",
+              "Percent",
+              "Grade",
+              "Remark"
+            ],
+            "s": "header"
+          },
+          {
+            "height": [
+              9,
+              22
+            ]
+          },
+          {
+            "c": "A9",
+            "v": "=IF(B9=\"\",\"\",1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B9",
+            "v": "=IF(INDEX('Class Result'!$C$6:$H$6,1)=\"\",\"\",INDEX('Class Result'!$C$6:$H$6,1))",
+            "s": "calc"
+          },
+          {
+            "c": "C9",
+            "v": "=IF(B9=\"\",\"\",INDEX('Class Result'!$C$7:$H$7,1))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D9",
+            "v": "=IF(OR(B9=\"\",IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\"),\"\",IF(INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),1)=\"\",\"-\",INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),1)))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "E9",
+            "v": "=IF(OR(NOT(ISNUMBER(D9)),N(C9)=0),\"\",D9/C9)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F9",
+            "v": "=IF(E9=\"\",\"\",VLOOKUP(ROUND(E9*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G9",
+            "v": "=IF(OR(B9=\"\",D9=\"\"),\"\",IF(NOT(ISNUMBER(D9)),\"Absent or not entered\",IF(D9<C9*'Class Result'!$H$4,\"Below pass mark\",VLOOKUP(ROUND(E9*100,6),'Grade Scale'!$A$6:$D$14,4,TRUE))))",
+            "s": "calc"
+          },
+          {
+            "height": [
+              10,
+              22
+            ]
+          },
+          {
+            "c": "A10",
+            "v": "=IF(B10=\"\",\"\",2)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B10",
+            "v": "=IF(INDEX('Class Result'!$C$6:$H$6,2)=\"\",\"\",INDEX('Class Result'!$C$6:$H$6,2))",
+            "s": "calc"
+          },
+          {
+            "c": "C10",
+            "v": "=IF(B10=\"\",\"\",INDEX('Class Result'!$C$7:$H$7,2))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D10",
+            "v": "=IF(OR(B10=\"\",IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\"),\"\",IF(INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),2)=\"\",\"-\",INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),2)))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "E10",
+            "v": "=IF(OR(NOT(ISNUMBER(D10)),N(C10)=0),\"\",D10/C10)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F10",
+            "v": "=IF(E10=\"\",\"\",VLOOKUP(ROUND(E10*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G10",
+            "v": "=IF(OR(B10=\"\",D10=\"\"),\"\",IF(NOT(ISNUMBER(D10)),\"Absent or not entered\",IF(D10<C10*'Class Result'!$H$4,\"Below pass mark\",VLOOKUP(ROUND(E10*100,6),'Grade Scale'!$A$6:$D$14,4,TRUE))))",
+            "s": "calc"
+          },
+          {
+            "height": [
+              11,
+              22
+            ]
+          },
+          {
+            "c": "A11",
+            "v": "=IF(B11=\"\",\"\",3)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B11",
+            "v": "=IF(INDEX('Class Result'!$C$6:$H$6,3)=\"\",\"\",INDEX('Class Result'!$C$6:$H$6,3))",
+            "s": "calc"
+          },
+          {
+            "c": "C11",
+            "v": "=IF(B11=\"\",\"\",INDEX('Class Result'!$C$7:$H$7,3))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D11",
+            "v": "=IF(OR(B11=\"\",IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\"),\"\",IF(INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),3)=\"\",\"-\",INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),3)))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "E11",
+            "v": "=IF(OR(NOT(ISNUMBER(D11)),N(C11)=0),\"\",D11/C11)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F11",
+            "v": "=IF(E11=\"\",\"\",VLOOKUP(ROUND(E11*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G11",
+            "v": "=IF(OR(B11=\"\",D11=\"\"),\"\",IF(NOT(ISNUMBER(D11)),\"Absent or not entered\",IF(D11<C11*'Class Result'!$H$4,\"Below pass mark\",VLOOKUP(ROUND(E11*100,6),'Grade Scale'!$A$6:$D$14,4,TRUE))))",
+            "s": "calc"
+          },
+          {
+            "height": [
+              12,
+              22
+            ]
+          },
+          {
+            "c": "A12",
+            "v": "=IF(B12=\"\",\"\",4)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B12",
+            "v": "=IF(INDEX('Class Result'!$C$6:$H$6,4)=\"\",\"\",INDEX('Class Result'!$C$6:$H$6,4))",
+            "s": "calc"
+          },
+          {
+            "c": "C12",
+            "v": "=IF(B12=\"\",\"\",INDEX('Class Result'!$C$7:$H$7,4))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D12",
+            "v": "=IF(OR(B12=\"\",IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\"),\"\",IF(INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),4)=\"\",\"-\",INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),4)))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "E12",
+            "v": "=IF(OR(NOT(ISNUMBER(D12)),N(C12)=0),\"\",D12/C12)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F12",
+            "v": "=IF(E12=\"\",\"\",VLOOKUP(ROUND(E12*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G12",
+            "v": "=IF(OR(B12=\"\",D12=\"\"),\"\",IF(NOT(ISNUMBER(D12)),\"Absent or not entered\",IF(D12<C12*'Class Result'!$H$4,\"Below pass mark\",VLOOKUP(ROUND(E12*100,6),'Grade Scale'!$A$6:$D$14,4,TRUE))))",
+            "s": "calc"
+          },
+          {
+            "height": [
+              13,
+              22
+            ]
+          },
+          {
+            "c": "A13",
+            "v": "=IF(B13=\"\",\"\",5)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B13",
+            "v": "=IF(INDEX('Class Result'!$C$6:$H$6,5)=\"\",\"\",INDEX('Class Result'!$C$6:$H$6,5))",
+            "s": "calc"
+          },
+          {
+            "c": "C13",
+            "v": "=IF(B13=\"\",\"\",INDEX('Class Result'!$C$7:$H$7,5))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D13",
+            "v": "=IF(OR(B13=\"\",IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\"),\"\",IF(INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),5)=\"\",\"-\",INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),5)))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "E13",
+            "v": "=IF(OR(NOT(ISNUMBER(D13)),N(C13)=0),\"\",D13/C13)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F13",
+            "v": "=IF(E13=\"\",\"\",VLOOKUP(ROUND(E13*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G13",
+            "v": "=IF(OR(B13=\"\",D13=\"\"),\"\",IF(NOT(ISNUMBER(D13)),\"Absent or not entered\",IF(D13<C13*'Class Result'!$H$4,\"Below pass mark\",VLOOKUP(ROUND(E13*100,6),'Grade Scale'!$A$6:$D$14,4,TRUE))))",
+            "s": "calc"
+          },
+          {
+            "height": [
+              14,
+              22
+            ]
+          },
+          {
+            "c": "A14",
+            "v": "=IF(B14=\"\",\"\",6)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B14",
+            "v": "=IF(INDEX('Class Result'!$C$6:$H$6,6)=\"\",\"\",INDEX('Class Result'!$C$6:$H$6,6))",
+            "s": "calc"
+          },
+          {
+            "c": "C14",
+            "v": "=IF(B14=\"\",\"\",INDEX('Class Result'!$C$7:$H$7,6))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D14",
+            "v": "=IF(OR(B14=\"\",IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\"),\"\",IF(INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),6)=\"\",\"-\",INDEX('Class Result'!$C$8:$H$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"),6)))",
+            "s": "calc",
+            "fmt": "int",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "E14",
+            "v": "=IF(OR(NOT(ISNUMBER(D14)),N(C14)=0),\"\",D14/C14)",
+            "s": "calc",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F14",
+            "v": "=IF(E14=\"\",\"\",VLOOKUP(ROUND(E14*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G14",
+            "v": "=IF(OR(B14=\"\",D14=\"\"),\"\",IF(NOT(ISNUMBER(D14)),\"Absent or not entered\",IF(D14<C14*'Class Result'!$H$4,\"Below pass mark\",VLOOKUP(ROUND(E14*100,6),'Grade Scale'!$A$6:$D$14,4,TRUE))))",
+            "s": "calc"
+          },
+          {
+            "cf": "G9:G14",
+            "rule": "over",
+            "ref": "OR($G9=\"Below pass mark\",$G9=\"Absent or not entered\")"
+          },
+          {
+            "height": [
+              15,
+              24
+            ]
+          },
+          {
+            "c": "A15",
+            "m": "A15:B15",
+            "v": "Total",
+            "s": "total"
+          },
+          {
+            "c": "C15",
+            "v": "=SUM(C9:C14)",
+            "s": "total",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D15",
+            "v": "=IF(IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\",\"\",SUM(D9:D14))",
+            "s": "total",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "E15",
+            "v": "=IF(OR(D15=\"\",N(C15)=0),\"\",D15/C15)",
+            "s": "total",
+            "fmt": "pct1",
+            "align": "center"
+          },
+          {
+            "c": "F15",
+            "v": "=IF(E15=\"\",\"\",VLOOKUP(ROUND(E15*100,6),'Grade Scale'!$A$6:$C$14,3,TRUE))",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "G15",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "height": [
+              17,
+              22
+            ]
+          },
+          {
+            "c": "A17",
+            "m": "A17:G17",
+            "v": "RESULT",
+            "s": "band"
+          },
+          {
+            "height": [
+              18,
+              30
+            ]
+          },
+          {
+            "c": "A18",
+            "m": "A18:B18",
+            "v": "Result",
+            "s": "label"
+          },
+          {
+            "c": "C18",
+            "m": "C18:D18",
+            "v": "=IF(IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\",\"\",INDEX('Class Result'!$L$8:$L$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")))",
+            "s": "big"
+          },
+          {
+            "c": "E18",
+            "v": "Class rank",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F18",
+            "m": "F18:G18",
+            "v": "=IF(IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\")=\"\",\"\",INDEX('Class Result'!$M$8:$M$37,IFERROR(MATCH($B$5,'Class Result'!$A$8:$A$37,0),\"\"))&\" of \"&'Class Result'!$K$40)",
+            "s": "big"
+          },
+          {
+            "cf": "C18:D18",
+            "rule": "over",
+            "ref": "LEFT($C$18,4)=\"Fail\""
+          },
+          {
+            "height": [
+              19,
+              22
+            ]
+          },
+          {
+            "c": "A19",
+            "m": "A19:B19",
+            "v": "Pass mark used",
+            "s": "label"
+          },
+          {
+            "c": "C19",
+            "m": "C19:G19",
+            "v": "=\"At least \"&TEXT('Class Result'!$H$4,\"0%\")&\" in each subject\"",
+            "s": "plain"
+          },
+          {
+            "c": "A21",
+            "m": "A21:G21",
+            "v": "Class teacher's remarks",
+            "s": "label"
+          },
+          {
+            "height": [
+              22,
+              46
+            ]
+          },
+          {
+            "c": "A22",
+            "m": "A22:G22",
+            "v": "[Write a short remark on the student's progress and what to work on next.]",
+            "s": "input",
+            "wrap": true
+          },
+          {
+            "height": [
+              24,
+              44
+            ]
+          },
+          {
+            "c": "A24",
+            "m": "A24:B24",
+            "v": "",
+            "s": "input"
+          },
+          {
+            "c": "C24",
+            "m": "C24:E24",
+            "v": "",
+            "s": "input"
+          },
+          {
+            "c": "F24",
+            "m": "F24:G24",
+            "v": "",
+            "s": "input"
+          },
+          {
+            "c": "A25",
+            "m": "A25:B25",
+            "v": "Class teacher",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "C25",
+            "m": "C25:E25",
+            "v": "Principal",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "F25",
+            "m": "F25:G25",
+            "v": "Parent or guardian",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "height": [
+              27,
+              30
+            ]
+          },
+          {
+            "c": "A27",
+            "m": "A27:G27",
+            "v": "Grades come from the Grade Scale sheet. Edit it to match your board or school rules. Pick another roll no. in B5 to print the next student.",
+            "s": "note"
+          }
+        ]
+      },
+      {
+        "name": "Grade Scale",
+        "cols": [
+          13,
+          13,
+          10,
+          30
+        ],
+        "freeze": 5,
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:D14",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:D1",
+            "v": "Grade Scale",
+            "s": "title"
+          },
+          {
+            "height": [
+              2,
+              46
+            ]
+          },
+          {
+            "c": "A2",
+            "m": "A2:D2",
+            "v": "Sample 9-band scale on percentage of marks. Boards and schools use different grades and pass rules, so change the minimum % and grade names to match yours. Keep the 9 rows in order from lowest to highest.",
+            "s": "note"
+          },
+          {
+            "height": [
+              5,
+              28
+            ]
+          },
+          {
+            "row": 5,
+            "from": "A",
+            "v": [
+              "Minimum %",
+              "Range",
+              "Grade",
+              "Remark"
+            ],
+            "s": "header"
+          },
+          {
+            "height": [
+              6,
+              22
+            ]
+          },
+          {
+            "c": "A6",
+            "v": 0,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B6",
+            "v": "=A6&\" to \"&(A7-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C6",
+            "v": "E2",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D6",
+            "v": "Needs a lot of support",
+            "s": "input"
+          },
+          {
+            "height": [
+              7,
+              22
+            ]
+          },
+          {
+            "c": "A7",
+            "v": 21,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B7",
+            "v": "=A7&\" to \"&(A8-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C7",
+            "v": "E1",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D7",
+            "v": "Needs improvement",
+            "s": "input"
+          },
+          {
+            "height": [
+              8,
+              22
+            ]
+          },
+          {
+            "c": "A8",
+            "v": 33,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B8",
+            "v": "=A8&\" to \"&(A9-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C8",
+            "v": "D",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D8",
+            "v": "Fair",
+            "s": "input"
+          },
+          {
+            "height": [
+              9,
+              22
+            ]
+          },
+          {
+            "c": "A9",
+            "v": 41,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B9",
+            "v": "=A9&\" to \"&(A10-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C9",
+            "v": "C2",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D9",
+            "v": "Fair",
+            "s": "input"
+          },
+          {
+            "height": [
+              10,
+              22
+            ]
+          },
+          {
+            "c": "A10",
+            "v": 51,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B10",
+            "v": "=A10&\" to \"&(A11-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C10",
+            "v": "C1",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D10",
+            "v": "Satisfactory",
+            "s": "input"
+          },
+          {
+            "height": [
+              11,
+              22
+            ]
+          },
+          {
+            "c": "A11",
+            "v": 61,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B11",
+            "v": "=A11&\" to \"&(A12-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C11",
+            "v": "B2",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D11",
+            "v": "Good",
+            "s": "input"
+          },
+          {
+            "height": [
+              12,
+              22
+            ]
+          },
+          {
+            "c": "A12",
+            "v": 71,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B12",
+            "v": "=A12&\" to \"&(A13-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C12",
+            "v": "B1",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D12",
+            "v": "Very good",
+            "s": "input"
+          },
+          {
+            "height": [
+              13,
+              22
+            ]
+          },
+          {
+            "c": "A13",
+            "v": 81,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B13",
+            "v": "=A13&\" to \"&(A14-1)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C13",
+            "v": "A2",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D13",
+            "v": "Excellent",
+            "s": "input"
+          },
+          {
+            "height": [
+              14,
+              22
+            ]
+          },
+          {
+            "c": "A14",
+            "v": 91,
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "B14",
+            "v": "=A14&\" to 100\"",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "C14",
+            "v": "A1",
+            "s": "input",
+            "align": "center",
+            "bold": true
+          },
+          {
+            "c": "D14",
+            "v": "Outstanding",
+            "s": "input"
+          }
+        ]
+      }
+    ]
+  }
+}
