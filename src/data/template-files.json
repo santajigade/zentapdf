@@ -390,6 +390,15 @@
   "previews": 1,
   "built": "2026-12-14"
  },
+ "incident-report-format": {
+  "files": {
+   "docx": 13300,
+   "pdf": 111327
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-18"
+ },
  "internship-certificate-template": {
   "files": {
    "docx": 11382,
@@ -701,6 +710,15 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-11-21"
+ },
+ "self-declaration-form": {
+  "files": {
+   "docx": 12182,
+   "pdf": 56861
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-18"
  },
  "service-invoice-template": {
   "files": {

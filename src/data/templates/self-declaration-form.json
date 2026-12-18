@@ -1,0 +1,291 @@
+{
+  "slug": "self-declaration-form",
+  "category": "forms",
+  "name": "Self Declaration Form",
+  "h1": "Self Declaration Form Format (Word and PDF)",
+  "metaTitle": "Self Declaration Form Format: Free Word & PDF",
+  "metaDescription": "Free self declaration form format in Word and PDF. Fill in your details, numbered statements, documents attached, place, date and signature. Sample included.",
+  "short": "One page self declaration with numbered statements and a document list, plus a filled address sample.",
+  "accent": "#0F6B5C",
+  "useCases": [
+    "Personal",
+    "Study"
+  ],
+  "industries": [
+    "Personal",
+    "Students",
+    "Families",
+    "All industries"
+  ],
+  "date": "2026-12-18",
+  "related": [
+    "authorization-letter-format",
+    "request-letter-format",
+    "noc-letter-format"
+  ],
+  "intro": "A self declaration is a signed statement in which you confirm facts about yourself, such as your address, income or that your documents are genuine. Schools, banks, employers and government offices often ask for one with an application. This file has a blank one page format with numbered statements, a list of attached documents, place, date and signature, plus a filled sample for an address declaration.",
+  "howTo": [
+    "Download the Word file and check which office or person the declaration is for. Put their name and address in the To section.",
+    "Write the subject in a few words, such as residential address or income.",
+    "Fill in your full name, your parent's or spouse's name, your age and your full address with PIN code.",
+    "Replace the bracketed statements with your own facts. Keep one fact in each numbered point and delete the points you do not need.",
+    "List the documents you are attaching, then sign each photocopy and write self-attested on it if the office asks for that.",
+    "Add the place and date, print the page and sign it in ink, or save it as a PDF and sign it online if the office accepts that."
+  ],
+  "guide": [
+    {
+      "h": "What a self declaration usually contains",
+      "p": [
+        "Most formats, including those on government websites, ask for the same things: your name, your father's, mother's or spouse's name, age, address, the statements you are declaring, the place and date, and your signature. Many also ask for a phone number, an email and the documents you attach. The closing paragraph says the information is true and that you understand a false statement can lead to legal action."
+      ]
+    },
+    {
+      "h": "Self declaration or affidavit?",
+      "p": [
+        "A self declaration is signed by you alone. It usually needs no stamp paper and no notary. An affidavit is a sworn statement signed in front of a notary or other authorised official, often on stamp paper. In India many offices now accept a self declaration or self-attested copies where they once asked for an affidavit, but not all do. Some offices also have their own printed declaration form. Before you submit, check what the office asks for on its website or notice."
+      ]
+    },
+    {
+      "h": "Writing the statements",
+      "p": [
+        "Write each statement as a plain fact that can be checked, starting with \"That\". Give dates and names where they matter, such as the month you moved to an address. Do not add opinions or anything you are not sure of. If you are declaring something for another person, such as your child, name them in full. Read the sample on page 2 to see how a filled declaration looks."
+      ]
+    }
+  ],
+  "tips": [
+    "Use your name exactly as it appears on your ID proof.",
+    "Only give the ID number the office asks for. Many offices accept a masked Aadhaar number.",
+    "Keep a signed copy or a scan for your records.",
+    "Use the same signature as on your other documents."
+  ],
+  "faqs": [
+    {
+      "q": "Does a self declaration need stamp paper or a notary?",
+      "a": "Usually not, because you sign it yourself. If the office asks for an affidavit or a notarised declaration, you need to follow that instead."
+    },
+    {
+      "q": "Can I type the declaration and sign it?",
+      "a": "Yes. Type your details in the Word file, print it and sign by hand. Some offices also accept a PDF signed online."
+    },
+    {
+      "q": "What happens if a self declaration is false?",
+      "a": "You may face legal action, and any admission, account or benefit given on the basis of it may be cancelled. Only declare facts you know are true."
+    },
+    {
+      "q": "Can a parent sign a declaration for a child?",
+      "a": "Often yes, for things like school admission. Write the declaration in your own name and name the child in the statements, as in the sample. Check what the school or office accepts."
+    },
+    {
+      "q": "Can I use this for a name change or income declaration?",
+      "a": "Yes, change the subject and the statements. Some purposes, such as a legal name change, may need an affidavit or a gazette notice, so check the official rules first."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 18,
+      "border": {
+        "double": true,
+        "size": 10,
+        "space": 14
+      }
+    },
+    "font": "Constantia",
+    "headFont": "Candara",
+    "size": 10.5,
+    "titleSize": 21,
+    "blocks": [
+      {
+        "type": "title",
+        "text": "SELF DECLARATION",
+        "band": true,
+        "align": "center",
+        "size": 20,
+        "sub": "(To be filled in and signed by the declarant)"
+      },
+      {
+        "type": "p",
+        "after": 8,
+        "text": "To,\n[The officer or authority, e.g. The Principal / The Branch Manager / The Tahsildar]\n[Name of office or institution]\n[Address, City, PIN code]"
+      },
+      {
+        "type": "p",
+        "color": "#0F6B5C",
+        "after": 8,
+        "text": "**Subject: Self declaration regarding [subject, e.g. residential address / income / name change / gap in education]**"
+      },
+      {
+        "type": "p",
+        "line": 1.35,
+        "after": 6,
+        "text": "I, **[Full Name]**, [son / daughter / wife / husband] of **[Father's, Mother's or Spouse's Name]**, aged **[ ]** years, residing at **[full address with PIN code]**, do hereby declare as follows:"
+      },
+      {
+        "type": "bullets",
+        "numbered": true,
+        "after": 6,
+        "items": [
+          "That [first statement of fact, e.g. I have been living at the above address since June 2019].",
+          "That [second statement of fact, if any].",
+          "That the copies of documents listed below are true copies of the originals and are self-attested by me.",
+          "That this declaration is made for the purpose of [purpose, e.g. admission to Class XI / opening a bank account / a scholarship application]."
+        ]
+      },
+      {
+        "type": "p",
+        "line": 1.35,
+        "after": 8,
+        "text": "I declare that the information given above is true and correct to the best of my knowledge and belief, and that I have not hidden any fact. I understand that if any statement is found to be false, I may face legal action and any benefit given to me on the basis of this declaration may be cancelled."
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.38,
+        "rowHeight": 7.4,
+        "after": 6,
+        "items": [
+          [
+            "Mobile number",
+            ""
+          ],
+          [
+            "Email",
+            ""
+          ],
+          [
+            "ID proof type",
+            "[Aadhaar / PAN / Voter ID / Passport]"
+          ],
+          [
+            "ID number",
+            "[as the office asks]"
+          ]
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Documents attached (self-attested)",
+        "small": true,
+        "after": 10,
+        "lines": [
+          "1. ............................................................................................................",
+          "2. ............................................................................................................",
+          "3. ............................................................................................................"
+        ]
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 0,
+        "left": [
+          "**Place:** [City]",
+          "**Date:** [DD Month YYYY]"
+        ],
+        "right": [
+          "",
+          "",
+          "**Signature of declarant**",
+          "[Full Name]"
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "SAMPLE: ADDRESS DECLARATION",
+        "band": true,
+        "align": "center",
+        "size": 17,
+        "sub": "A filled example. Replace every detail with your own."
+      },
+      {
+        "type": "p",
+        "after": 8,
+        "text": "To,\nThe Principal\n[Name of School], Pune"
+      },
+      {
+        "type": "p",
+        "color": "#0F6B5C",
+        "after": 8,
+        "text": "**Subject: Self declaration regarding residential address**"
+      },
+      {
+        "type": "p",
+        "line": 1.35,
+        "after": 6,
+        "text": "I, **Sunita Rajesh Patil**, wife of **Rajesh Vasant Patil**, aged **38** years, residing at **Flat 12, Shree Ganesh Apartments, Karve Nagar, Pune 411052**, do hereby declare as follows:"
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "**1.**  That I have been living at the above address with my family since June 2019."
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "**2.**  That my son, Aarav Rajesh Patil, also lives with me at this address."
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "**3.**  That the copies of documents listed below are true copies of the originals and are self-attested by me."
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 8,
+        "text": "**4.**  That this declaration is made for the purpose of my son's admission to Class V for the year 2027-28."
+      },
+      {
+        "type": "p",
+        "line": 1.35,
+        "after": 8,
+        "text": "I declare that the information given above is true and correct to the best of my knowledge and belief, and that I have not hidden any fact. I understand that if any statement is found to be false, I may face legal action and any benefit given to me on the basis of this declaration may be cancelled."
+      },
+      {
+        "type": "box",
+        "title": "Documents attached (self-attested)",
+        "small": true,
+        "after": 12,
+        "lines": [
+          "1. Electricity bill for November 2026",
+          "2. Rent agreement dated 1 June 2026",
+          "3. Aadhaar card of the declarant"
+        ]
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 0,
+        "left": [
+          "**Place:** Pune",
+          "**Date:** 18 December 2026"
+        ],
+        "right": [
+          "",
+          "",
+          "**Signature of declarant**",
+          "Sunita Rajesh Patil"
+        ]
+      }
+    ]
+  }
+}

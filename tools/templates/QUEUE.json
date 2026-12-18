@@ -871,8 +871,8 @@
    "slug": "incident-report-format",
    "category": "forms",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-18",
    "note": "Workplace incident report: what happened, people involved, actions taken. IN 1.9k/mo."
   },
   {
@@ -880,8 +880,8 @@
    "slug": "self-declaration-form",
    "category": "forms",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-18",
    "note": "General self declaration format with declarant details and signature; check what the office accepts. IN 18.1k/mo."
   },
   {

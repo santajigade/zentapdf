@@ -1,0 +1,595 @@
+{
+  "slug": "incident-report-format",
+  "category": "forms",
+  "name": "Incident Report Format",
+  "h1": "Incident Report Format (Word and PDF)",
+  "metaTitle": "Incident Report Format: Free Word & PDF Template",
+  "metaDescription": "Free incident report format in Word and PDF. Record what happened at work, who was involved, injuries, witnesses, causes and the actions to prevent it again.",
+  "short": "Two page workplace incident form: details, people, injury, witnesses, five whys and actions.",
+  "accent": "#A3261B",
+  "useCases": [
+    "HR",
+    "Tracking"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Corporate",
+    "Small business",
+    "All industries"
+  ],
+  "date": "2026-12-18",
+  "related": [
+    "warning-letter-format",
+    "gate-pass-format",
+    "job-card-format"
+  ],
+  "intro": "An incident report records an accident, injury, near miss or damage at work while the facts are fresh. This two page form covers when and where it happened, the people involved, injury and first aid, witnesses and the immediate action taken. Page 2 helps you find the cause, list actions to stop it happening again and collect sign-off from the reporter, supervisor and safety officer or HR.",
+  "howTo": [
+    "Download the Word file and add your company name, site and report number at the top.",
+    "Edit the incident types and cause tick boxes to suit your work, such as adding chemical exposure in a lab.",
+    "Keep printed blank copies where supervisors can reach them quickly, or fill the Word file on screen.",
+    "Fill in sections 1 to 6 on the same day, while people still remember the details. Write facts, not opinions.",
+    "Talk to the people involved and the witnesses, then work through the five whys in section 7 with the safety officer.",
+    "Agree the actions in section 8, give each one an owner and a date, and tick them off as they are done.",
+    "Get the three signatures, save the form as a PDF and file it with any photos and witness statements."
+  ],
+  "guide": [
+    {
+      "h": "What a good incident report contains",
+      "p": [
+        "OSHA's guide on incident investigations lists the basics most company forms ask for: the people involved and their jobs, the date, time and exact place, what happened, injuries, eyewitness accounts and what caused or allowed the incident. This form follows that order. Keep the description factual: \"the ladder slipped on a wet floor\", not \"he was careless\"."
+      ]
+    },
+    {
+      "h": "Report near misses too",
+      "p": [
+        "A near miss could have hurt someone but did not, such as a box falling from a shelf beside a worker. OSHA strongly encourages employers to look into these close calls as well as incidents that cause harm, because they show the same hazards before anyone is injured. Tick near miss and fill in the form the same way."
+      ]
+    },
+    {
+      "h": "Find the cause, not someone to blame",
+      "p": [
+        "OSHA advises investigators to focus on root causes, not fault, because stopping at \"human error\" hides the real problem. The five whys table helps. The worker slipped because the floor was wet, because a pipe was leaking, because no one reported the leak, because there is no simple way to report repairs. The last answer points to a fix. Tell people the aim is fact finding so they speak openly."
+      ]
+    },
+    {
+      "h": "When an incident must also go to the authorities",
+      "p": [
+        "This form is an internal record. Serious incidents often must also be reported to a government body within a short time. In the US, OSHA requires a work-related death to be reported within 8 hours, and an in-patient hospitalisation, amputation or loss of an eye within 24 hours. In India and elsewhere the rules depend on the laws that cover your workplace. Check the official rules and your insurer's terms, and note the date you informed them on page 2."
+      ]
+    }
+  ],
+  "tips": [
+    "Take photos of the spot and any damaged equipment before things are moved, unless it is unsafe.",
+    "Get witness statements in their own words and keep them with the report.",
+    "Give each report a number so you can track trends, such as several slips in one area."
+  ],
+  "faqs": [
+    {
+      "q": "Who should fill in the incident report?",
+      "a": "Usually the person involved, a witness or their supervisor. The safety officer or HR then completes the cause and action sections."
+    },
+    {
+      "q": "How soon should the report be written?",
+      "a": "As soon as possible, ideally the same day, while details are fresh. Your company policy may set a deadline."
+    },
+    {
+      "q": "Is this the same as an accident report?",
+      "a": "Mostly, yes. Incident is the wider word because the form also covers near misses, damage and security events where no one was hurt."
+    },
+    {
+      "q": "Does filling in this form meet legal reporting rules?",
+      "a": "Not by itself. Some incidents must also be reported to a government authority on their own forms. Check the official rules that apply to your workplace."
+    },
+    {
+      "q": "Can I fill it in on a phone or computer?",
+      "a": "Yes. Fill the Word file on screen, or convert it to PDF, type into it with a PDF editor and sign it online."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "edit-pdf",
+    "sign-pdf",
+    "jpg-to-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 13
+    },
+    "font": "Corbel",
+    "headFont": "Rockwell",
+    "size": 9.5,
+    "titleSize": 23,
+    "blocks": [
+      {
+        "type": "title",
+        "text": "INCIDENT REPORT",
+        "align": "left",
+        "sub": "[Company Name Pvt Ltd]   |   [Site or branch name]   |   Safety / HR",
+        "subSize": 9
+      },
+      {
+        "type": "rule",
+        "accent": true,
+        "weight": 24,
+        "after": 6
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.45,
+        "rowHeight": 6.8,
+        "after": 5,
+        "items": [
+          [
+            "Report no.",
+            "[IR-2026-031]"
+          ],
+          [
+            "Date of report",
+            ""
+          ],
+          [
+            "Reported by",
+            ""
+          ],
+          [
+            "Designation",
+            ""
+          ],
+          [
+            "Phone",
+            ""
+          ],
+          [
+            "Report received by",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "1. When and where",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.36,
+        "rowHeight": 6.8,
+        "after": 4,
+        "items": [
+          [
+            "Date of incident",
+            ""
+          ],
+          [
+            "Time",
+            "[ ] am / pm"
+          ],
+          [
+            "Site or building",
+            ""
+          ],
+          [
+            "Department or area",
+            ""
+          ],
+          [
+            "Exact spot",
+            "[e.g. loading bay 2, near forklift charging point]"
+          ],
+          [
+            "Supervisor on duty",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 2,
+        "text": "**Type of incident** (tick all that apply)"
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "lines": [
+              "☐  Injury",
+              "☐  Illness or health effect",
+              "☐  Near miss (no one hurt)"
+            ]
+          },
+          {
+            "lines": [
+              "☐  Damage to property or equipment",
+              "☐  Vehicle incident",
+              "☐  Fire or electrical"
+            ]
+          },
+          {
+            "lines": [
+              "☐  Spill or leak",
+              "☐  Security or theft",
+              "☐  Other: ____________"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. People involved",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 7.2,
+        "after": 5,
+        "headFill": "#F7E4E1",
+        "headText": "#A3261B",
+        "columns": [
+          {
+            "h": "Name",
+            "w": 1.7
+          },
+          {
+            "h": "Employee / contractor / visitor",
+            "w": 1.6
+          },
+          {
+            "h": "Department or company",
+            "w": 1.4
+          },
+          {
+            "h": "Hurt?",
+            "w": 0.55,
+            "align": "center"
+          },
+          {
+            "h": "Phone",
+            "w": 1.1
+          }
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "☐",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "☐",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "☐",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3. What happened",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "muted": true,
+        "after": 2,
+        "text": "Describe the facts in order: what the person was doing, what went wrong, and what happened next. Write what you saw or were told, not who is to blame."
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "4. Injury and first aid",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.42,
+        "rowHeight": 6.8,
+        "after": 2,
+        "items": [
+          [
+            "Nature of injury",
+            "[cut, burn, sprain, fracture, other]"
+          ],
+          [
+            "Part of body",
+            ""
+          ],
+          [
+            "First aid given by",
+            ""
+          ],
+          [
+            "Time first aid given",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 2,
+        "text": "**Sent to:**   ☐ Back to work   ☐ Clinic or doctor   ☐ Hospital: [name]   ☐ Home"
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 0,
+        "text": "**Expected time off work:**   ☐ None   ☐ Rest of shift   ☐ [ ] days   ☐ Not known yet"
+      },
+      {
+        "type": "heading",
+        "text": "5. Witnesses",
+        "size": 11.5,
+        "before": 3,
+        "pagebreak": true
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 7.2,
+        "after": 5,
+        "headFill": "#F7E4E1",
+        "headText": "#A3261B",
+        "columns": [
+          {
+            "h": "Name",
+            "w": 1.8
+          },
+          {
+            "h": "Role",
+            "w": 1.3
+          },
+          {
+            "h": "Phone",
+            "w": 1.2
+          },
+          {
+            "h": "Statement taken",
+            "w": 1.0,
+            "align": "center"
+          },
+          {
+            "h": "Date",
+            "w": 0.9
+          }
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "☐ Yes  ☐ No",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "☐ Yes  ☐ No",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "6. Immediate action taken",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "muted": true,
+        "after": 2,
+        "text": "For example: area closed off, machine switched off and tagged, spill cleaned, power isolated."
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.01,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ],
+          [
+            " ",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "7. Why did it happen?",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "muted": true,
+        "after": 2,
+        "text": "Ask \"why\" again after each answer until you reach a cause you can fix, such as a missing guard, an unclear procedure or no training."
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 7.2,
+        "after": 3,
+        "headFill": "#F7E4E1",
+        "headText": "#A3261B",
+        "columns": [
+          {
+            "h": "",
+            "w": 0.7
+          },
+          {
+            "h": "Answer",
+            "w": 5.3
+          }
+        ],
+        "rows": [
+          [
+            "**Why 1**",
+            ""
+          ],
+          [
+            "**Why 2**",
+            ""
+          ],
+          [
+            "**Why 3**",
+            ""
+          ],
+          [
+            "**Why 4**",
+            ""
+          ],
+          [
+            "**Why 5**",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "size": 9,
+        "after": 7,
+        "text": "**Causes found in:**   ☐ Equipment   ☐ Procedure   ☐ Training   ☐ Work area   ☐ Supervision   ☐ Other"
+      },
+      {
+        "type": "heading",
+        "text": "8. Actions to stop it happening again",
+        "size": 11.5,
+        "before": 3
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 7.2,
+        "after": 5,
+        "headFill": "#F7E4E1",
+        "headText": "#A3261B",
+        "columns": [
+          {
+            "h": "Action",
+            "w": 3.0
+          },
+          {
+            "h": "Owner",
+            "w": 1.3
+          },
+          {
+            "h": "Target date",
+            "w": 1.0
+          },
+          {
+            "h": "Done",
+            "w": 0.6,
+            "align": "center"
+          }
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "",
+            "",
+            "",
+            "☐"
+          ],
+          [
+            "",
+            "",
+            "",
+            "☐"
+          ]
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Who was told",
+        "small": true,
+        "after": 8,
+        "lines": [
+          "Supervisor or manager: ................................   Date and time: ....................",
+          "Safety officer or HR: ....................................   Date and time: ....................",
+          "Government authority or insurer (only if the law or policy requires it): ..............................   Date: .............."
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 16,
+        "after": 0,
+        "items": [
+          "Reported by\nName, signature and date",
+          "Supervisor\nName, signature and date",
+          "Safety officer or HR\nName, signature and date"
+        ]
+      }
+    ]
+  }
+}
