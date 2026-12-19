@@ -114,8 +114,8 @@ Open:
 - [x] JPEG to JPG (convert-image), added 2026-12-16, about 49,500/month for "jpeg to jpg converter" (Semrush India), done 2026-12-17 (how-to-convert-jpeg-to-jpg)
 - [x] QR code for Instagram profile (qr-code-generator), added 2026-12-16, about 60,500/month for "qr code for instagram" (Semrush India); cover Instagram's own QR feature too, done 2026-12-18 (how-to-make-qr-code-for-instagram)
 - [x] Merge PDF and JPG into one PDF (jpg-to-pdf, merge-pdf), added 2026-12-16, about 6,600/month for "merge pdf and jpg" (Semrush India), done 2026-12-18 (how-to-merge-pdf-and-jpg)
-- [ ] Screenshots to PDF (images-to-pdf), added 2026-12-16, about 2,900/month for "screenshot to pdf" (Semrush India)
-- [ ] QR code for a YouTube channel (qr-code-generator), added 2026-12-16, about 1,900/month for "youtube qr code generator" (Semrush India)
-- [ ] WhatsApp QR code (qr-code-generator), added 2026-12-16, about 1,300/month for "whatsapp qr code generator" (Semrush India)
+- [x] Screenshots to PDF (images-to-pdf), added 2026-12-16, about 2,900/month for "screenshot to pdf" (Semrush India), skipped 2026-12-19: already covered by how-to-convert-png-to-pdf (screenshots angle)
+- [x] QR code for a YouTube channel (qr-code-generator), added 2026-12-16, about 1,900/month for "youtube qr code generator" (Semrush India), done 2026-12-19 (how-to-make-qr-code-for-youtube-channel)
+- [x] WhatsApp QR code (qr-code-generator), added 2026-12-16, about 1,300/month for "whatsapp qr code generator" (Semrush India), done 2026-12-19 (how-to-make-whatsapp-qr-code)
 - [ ] Type or write on a PDF (edit-pdf), added 2026-12-16, about 1,900/month for "write on pdf" (Semrush India); check overlap with how-to-edit-text-in-pdf-free first
 - [ ] Compress PDF without losing quality (compress-pdf), added 2026-12-16, about 3,600/month (Semrush India); check overlap with how-to-compress-pdf-for-email first
