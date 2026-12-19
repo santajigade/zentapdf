@@ -889,17 +889,17 @@
    "slug": "training-certificate-format",
    "category": "certificates",
    "priority": 5,
-   "status": "queued",
+   "status": "review",
    "date": "",
-   "note": "Certificate for completing a training programme with dates and hours. IN 720/mo."
+   "note": "Certificate for completing a training programme with dates and hours. IN 720/mo. HELD 2026-12-19: overlaps certificate-of-completion-template (already covers training with hours); owner to decide if a separate page is worth it."
   },
   {
    "keyword": "goal setting template",
    "slug": "goal-setting-template",
    "category": "planners",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-19",
    "note": "Goal planner with goals, steps, deadlines and progress review. US 1.9k/mo."
   },
   {
@@ -907,8 +907,8 @@
    "slug": "nurse-resume-template",
    "category": "resume",
    "priority": 5,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-19",
    "note": "Resume for nurses with licence, clinical skills and ward experience. US 1.6k/mo."
   },
   {

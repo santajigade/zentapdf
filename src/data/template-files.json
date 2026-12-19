@@ -362,6 +362,16 @@
   "previews": 2,
   "built": "2026-12-08"
  },
+ "goal-setting-template": {
+  "files": {
+   "docx": 12697,
+   "xlsx": 16380,
+   "pdf": 151826
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-19"
+ },
  "gst-invoice-format": {
   "files": {
    "docx": 12952,
@@ -516,6 +526,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-18"
+ },
+ "nurse-resume-template": {
+  "files": {
+   "docx": 12456,
+   "pdf": 66724
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-19"
  },
  "offer-acceptance-letter": {
   "files": {

@@ -1,0 +1,252 @@
+{
+ "slug": "nurse-resume-template",
+ "category": "resume",
+ "name": "Nurse Resume Template",
+ "h1": "Nurse Resume Template (Word and PDF)",
+ "metaTitle": "Nurse Resume Template: Free Word & PDF Format",
+ "metaDescription": "Free nurse resume template in Word and PDF. One page with nursing council registration, BLS and ACLS, ward and ICU experience, education and clinical skills.",
+ "short": "One-page staff nurse resume with a registration and licence box, ward experience, education table and clinical skills.",
+ "accent": "#A61E4D",
+ "useCases": [
+  "Job search",
+  "Job change"
+ ],
+ "industries": [
+  "Healthcare",
+  "Professionals"
+ ],
+ "date": "2026-12-19",
+ "related": [
+  "chronological-resume-template",
+  "fresher-resume-template",
+  "cover-letter-template"
+ ],
+ "intro": "This nurse resume template fits a staff nurse's whole profile on one A4 page. Your nursing council registration and life support certificates sit in a shaded box right under your name, where a hospital recruiter looks first. Below that come a short profile, ward and ICU experience with patient numbers, an education table and your clinical skills.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "Type your name, the job you want (for example Staff Nurse, ICU) and your phone, email and city in the header.",
+  "Fill in the registration box: your nursing council, registration number and the date it is valid till, then each certificate with its expiry date.",
+  "Rewrite the profile in three or four lines: your qualification, years of experience, the units you know best and one result.",
+  "For each job, give the hospital, city, department, bed count and dates, then three or four points about what you did. Put your latest job first.",
+  "Fill the education table with your B.Sc Nursing, GNM or other course, the college, the year and your score.",
+  "Edit the skills rows so they match the job post, then save as PDF and check that it still fits on one page."
+ ],
+ "guide": [
+  {
+   "h": "What a nurse resume needs",
+   "p": [
+    "Nursing guides from hospitals and colleges list much the same sections: contact details, a short summary, licence and certifications, clinical experience, skills and education. This template has all of them on one page, plus space for activities and languages in the skills rows.",
+    "Recruiters check whether you are registered before anything else, which is why the registration box sits near the top. In India that means your State Nursing Council or Indian Nursing Council registration. Abroad it usually means your licence, the state or country that issued it and its expiry date. Ask the hospital or the council what they need to see, because the rules differ by country and state."
+   ]
+  },
+  {
+   "h": "Writing clinical experience that shows your workload",
+   "p": [
+    "Name the setting and the patients you looked after, then add numbers where you can. \"Cared for 5 to 6 patients a shift in a 24-bed medical ICU\" tells a nurse manager far more than \"worked in ICU\". Other useful facts are the department, the kind of cases, equipment you used, and any training or audit work you led.",
+    "If you have had many jobs, give the full detail for the three most recent and keep the older ones to one line each."
+   ]
+  },
+  {
+   "h": "One page or two",
+   "p": [
+    "Most staff nurses can fit everything on one page, and this template is set up for that. Some college guides say two pages is fine after about ten years of work. Some government hospitals in India ask for a fuller biodata with a photo, so always follow the format the job post asks for."
+   ]
+  }
+ ],
+ "tips": [
+  "Keep certificate expiry dates up to date. An expired BLS card on a resume raises questions.",
+  "Copy key words from the job post, such as ICU, dialysis or ventilator care, into your skills rows.",
+  "Do not put patient names or any patient details on your resume.",
+  "Save and send it as a PDF so the layout does not move. Use Compress PDF if a job portal has a small file limit."
+ ],
+ "faqs": [
+  {
+   "q": "Should I put my nursing registration number on my resume?",
+   "a": "Most nursing guides say yes, because employers use it to check that you are registered. Some people prefer to give it only when asked. The template has a line for it that you can keep or delete."
+  },
+  {
+   "q": "Can a fresher nurse use this template?",
+   "a": "Yes. Replace the job entries with your clinical postings from your course, for example the wards and hospitals where you trained and for how many weeks. Put the education table above the experience section if it is your strongest part."
+  },
+  {
+   "q": "Which certificates should I list?",
+   "a": "List the ones you hold that are still valid, such as BLS, ACLS, PALS or NRP, and any training like infection control, dialysis or ventilator care. Give each one an expiry date if it has one."
+  },
+  {
+   "q": "Do I need a photo on my nurse resume?",
+   "a": "Private hospitals and most jobs abroad do not need one. Some government posts in India ask for a biodata with a photo. Follow what the job post says."
+  },
+  {
+   "q": "Can I use this resume to apply abroad?",
+   "a": "Yes, but check what the country's nursing regulator and the employer ask for, as many need exams, licence details or a set CV format. Change the registration box to show the licence they expect."
+  }
+ ],
+ "tools": [
+  "word-to-pdf",
+  "pdf-to-word",
+  "compress-pdf",
+  "edit-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 12
+  },
+  "size": 9.5,
+  "font": "Verdana",
+  "headFont": "Constantia",
+  "titleSize": 25,
+  "blocks": [
+   {
+    "type": "header",
+    "split": [1.6, 1],
+    "after": 5,
+    "left": [
+     "# [Your Full Name], RN",
+     "## Staff Nurse, Medical and Surgical ICU",
+     "~ B.Sc Nursing  |  6 years in tertiary care hospitals"
+    ],
+    "right": [
+     "[+91 98XXX XXXXX]",
+     "[name@email.com]",
+     "[Pune, Maharashtra]",
+     "[linkedin.com/in/your-profile]"
+    ]
+   },
+   {
+    "type": "box",
+    "title": "Registration and certifications",
+    "after": 4,
+    "lines": [
+     "**Nursing council:** [Maharashtra Nursing Council], Reg. no. [XXXXXX], valid till [MM YYYY]",
+     "**Life support:** BLS (valid till [MM YYYY])  |  ACLS (valid till [MM YYYY])",
+     "**Other training:** [Infection control and hand hygiene]  |  [Ventilator care workshop, 2025]"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Profile",
+    "size": 11,
+    "before": 2
+   },
+   {
+    "type": "p",
+    "text": "Registered nurse with 6 years in medical, surgical and cardiac ICUs. Looks after 2 to 3 ventilated patients a shift, handles central lines and drips, and trains new staff on the unit. Leads the monthly central line bundle audit.",
+    "line": 1.1,
+    "after": 3
+   },
+   {
+    "type": "heading",
+    "text": "Clinical experience",
+    "size": 11,
+    "before": 2
+   },
+   {
+    "type": "header",
+    "rule": false,
+    "after": 0,
+    "split": [3, 1.2],
+    "left": [
+     "## Senior Staff Nurse, Medical ICU",
+     "[Hospital name], [City]  |  24-bed ICU, 1:2 nurse to patient ratio"
+    ],
+    "right": [
+     "**Mar 2023 to Present**"
+    ]
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Care for 2 to 3 critical patients a shift, including ventilated and post-cardiac arrest patients.",
+     "Set up and monitor ventilators, pumps and cardiac monitors; assist with intubation and central lines.",
+     "Run the unit's central line bundle audit each month and share results at the nursing meeting.",
+     "Train and supervise [4] new nurses a year during their first month on the unit."
+    ]
+   },
+   {
+    "type": "header",
+    "rule": false,
+    "after": 0,
+    "split": [3, 1.2],
+    "left": [
+     "## Staff Nurse, Surgical Ward",
+     "[Hospital name], [City]  |  40-bed general surgery ward"
+    ],
+    "right": [
+     "**Jul 2020 to Feb 2023**"
+    ]
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Looked after 6 to 8 patients a shift before and after surgery: vitals, wounds, drains and pain.",
+     "Gave medicines and IV fluids as prescribed and kept charts and handover notes complete.",
+     "Taught patients and families about wound care and medicines before discharge."
+    ]
+   },
+   {
+    "type": "header",
+    "rule": false,
+    "after": 0,
+    "split": [3, 1.2],
+    "left": [
+     "## Clinical Postings (B.Sc Nursing)",
+     "[Teaching hospital name], [City]  |  Medicine, surgery, paediatrics, maternity"
+    ],
+    "right": [
+     "**2016 to 2020**"
+    ]
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Completed one-year internship with rotations in emergency, OT and ICU."
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Education",
+    "size": 11,
+    "before": 2
+   },
+   {
+    "type": "table",
+    "zebra": true,
+    "rowHeight": 5.6,
+    "after": 3,
+    "columns": [
+     { "h": "Course", "w": 1.2 },
+     { "h": "College or board", "w": 2 },
+     { "h": "Year", "w": 0.5, "align": "center" },
+     { "h": "Score", "w": 0.6, "align": "center" }
+    ],
+    "rows": [
+     ["B.Sc Nursing", "[College of Nursing], [University]", "2020", "[71%]"],
+     ["Class 12 (Science, PCB)", "[School name], [Board]", "2016", "[82%]"]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Skills",
+    "size": 11,
+    "before": 2
+   },
+   {
+    "type": "fields",
+    "labelWidth": 0.17,
+    "rowHeight": 5,
+    "lines": false,
+    "after": 0,
+    "items": [
+     ["Clinical", "Critical care, ventilator care, ABG sampling, central and arterial lines, wound care, CPR"],
+     ["Equipment", "Ventilators, defibrillator, infusion and syringe pumps, multipara monitors, ECG machine"],
+     ["Records", "Nursing notes, handover (SBAR), hospital software [HIS name], MS Office"],
+     ["Languages", "English, Hindi, Marathi"]
+    ]
+   }
+  ]
+ }
+}

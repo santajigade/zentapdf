@@ -1,0 +1,1037 @@
+{
+ "slug": "goal-setting-template",
+ "category": "planners",
+ "name": "Goal Setting Template",
+ "h1": "Goal Setting Template (Excel, Word and PDF)",
+ "metaTitle": "Goal Setting Template: Free Excel, Word & PDF",
+ "metaDescription": "Free goal setting template with a printable SMART goal worksheet and an Excel tracker that works out progress, days left and whether each goal is on track.",
+ "short": "Two-page SMART goal planner to print, plus an Excel tracker that shows progress, days left and on track or behind.",
+ "accent": "#9B2C2C",
+ "maxPages": 2,
+ "useCases": [
+  "Planning",
+  "Tracking",
+  "Personal"
+ ],
+ "industries": [
+  "Personal",
+  "Students",
+  "Professionals"
+ ],
+ "date": "2026-12-19",
+ "related": [
+  "habit-tracker-template",
+  "monthly-planner-template",
+  "to-do-list-template"
+ ],
+ "intro": "This goal setting template comes in two parts. The Word and PDF version is a two-page planner for a single goal: you test it against the five SMART questions, split it into action steps, check your progress for 12 weeks and review it on the target date. The Excel version tracks up to 15 goals and tells you which ones are on track, behind or overdue.",
+ "howTo": [
+  "Print the PDF, or open the Word file to type on it. Use one planner for each goal.",
+  "Write the goal in one line, then why it matters to you. Fill in the start and target dates.",
+  "Answer the five SMART questions. If you cannot say how you will measure the goal, rewrite it until you can.",
+  "Break the goal into up to seven action steps, each with a due date, and tick them off as you finish them.",
+  "Once a week, fill in a row of the progress check on page 2: the date, how far you have got, what helped, what got in the way and your next step. On the target date, fill in the review at the bottom.",
+  "In Excel, type each goal on the Goals sheet with a start value, target value and the value now. Progress, time used, days left and status fill in by themselves.",
+  "On the Action Steps sheet, type the goal number, the step and its due date, and pick Yes when it is done. The Goals sheet counts the steps done for each goal."
+ ],
+ "guide": [
+  {
+   "h": "What SMART means",
+   "p": [
+    "SMART stands for Specific, Measurable, Achievable, Relevant and Time-bound. Specific means you say exactly what you will do. Measurable means there is a number or result you can check. Achievable asks whether you have the time, money and skills. Relevant asks why the goal matters. Time-bound means it has a deadline.",
+    "\"Get fit\" is hard to check. \"Walk 8,000 steps on 5 days a week until 31 March\" is a SMART goal, because you can check it every week. The worksheet puts each question next to a box, so a vague goal shows up as an empty box."
+   ]
+  },
+  {
+   "h": "How the Excel tracker works out progress",
+   "p": [
+    "Progress is how far the value now has moved from the start value towards the target value. It works for goals that go down as well as up: a weight goal from 78 kg to 72 kg shows 25% at 76.5 kg. Time used is the share of days gone between the start and target dates.",
+    "Status compares the two. A goal is **Behind** when progress trails time used by more than 10 points, **Overdue** when the target date has passed and it is not done, and **Done** when progress reaches 100%. Behind and Overdue show in red, and the totals at the top count each status."
+   ]
+  },
+  {
+   "h": "Reviewing your goals",
+   "p": [
+    "Pick the same day each week for the progress check, even if it only takes five minutes. Update the value now in Excel and read the status column. If a goal stays behind for a few weeks, change the plan, the deadline or the goal itself rather than letting it drift."
+   ]
+  }
+ ],
+ "tips": [
+  "Work on three to five goals at a time, so the weekly review stays short.",
+  "Write action steps as things you can do in one sitting, such as \"book the exam date\".",
+  "Keep the printed worksheet where you will see it, such as on a desk or fridge.",
+  "Delete the sample goals in Excel before you add your own, but keep the formula columns."
+ ],
+ "faqs": [
+  {
+   "q": "Is this template only for SMART goals?",
+   "a": "The worksheet is built around the SMART questions, but you can use the action steps and weekly check for any goal. In Excel, goals that have no number can use 0 and 1 as the start and target values, and you type 1 when the goal is done."
+  },
+  {
+   "q": "Can I use it for work goals?",
+   "a": "Yes. The Area column has Career and Business in its list, and you can use one worksheet page per goal for a review meeting with your manager."
+  },
+  {
+   "q": "Why does a goal show Behind when I have made progress?",
+   "a": "Behind compares your progress with the share of time used. If 60% of the time has gone but you are only 40% of the way, the goal is behind. Update the value now each week so the status stays right."
+  },
+  {
+   "q": "Does the Excel file work in Google Sheets?",
+   "a": "Yes. Upload the file to Google Drive and open it with Google Sheets. The formulas, drop-down lists and colour rules carry over."
+  },
+  {
+   "q": "How many goals can I track?",
+   "a": "The Goals sheet has 15 rows and the Action Steps sheet has 35. To add more, insert rows inside the table and copy the formulas down from the row above."
+  }
+ ],
+ "tools": [
+  "excel-to-pdf",
+  "word-to-pdf",
+  "edit-pdf",
+  "merge-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 13
+  },
+  "font": "Franklin Gothic Book",
+  "headFont": "Bookman Old Style",
+  "size": 10,
+  "titleSize": 24,
+  "blocks": [
+   {
+    "type": "title",
+    "text": "Goal Setting Planner",
+    "align": "left",
+    "size": 26,
+    "sub": "One goal per planner. Make it SMART, break it into steps and check your progress every week."
+   },
+   {
+    "type": "rule",
+    "accent": true,
+    "weight": 12,
+    "after": 4
+   },
+   {
+    "type": "fields",
+    "cols": 3,
+    "labelWidth": 0.42,
+    "rowHeight": 8,
+    "after": 2,
+    "items": [
+     [
+      "Name",
+      ""
+     ],
+     [
+      "Start date",
+      ""
+     ],
+     [
+      "Target date",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 1,
+    "labelWidth": 0.16,
+    "rowHeight": 10,
+    "after": 4,
+    "items": [
+     [
+      "My goal",
+      ""
+     ],
+     [
+      " ",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Make it SMART",
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "rowHeight": 14,
+    "after": 4,
+    "headFill": "#FDE2E2",
+    "headText": "#9B2C2C",
+    "columns": [
+     {
+      "h": "",
+      "w": 0.28,
+      "align": "center"
+     },
+     {
+      "h": "Ask yourself",
+      "w": 1.55
+     },
+     {
+      "h": "My answer",
+      "w": 2.6
+     }
+    ],
+    "rows": [
+     [
+      "**S**",
+      "**Specific:** what exactly will I do, and who else is involved?",
+      ""
+     ],
+     [
+      "**M**",
+      "**Measurable:** what number or result will show my progress?",
+      ""
+     ],
+     [
+      "**A**",
+      "**Achievable:** what time, money and skills do I need? Do I have them?",
+      ""
+     ],
+     [
+      "**R**",
+      "**Relevant:** why does this goal matter to me now?",
+      ""
+     ],
+     [
+      "**T**",
+      "**Time-bound:** what is the deadline, and what are the checkpoints?",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Action steps",
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "rowHeight": 8,
+    "after": 0,
+    "columns": [
+     {
+      "h": "#",
+      "w": 0.25,
+      "align": "center"
+     },
+     {
+      "h": "Step",
+      "w": 2.6
+     },
+     {
+      "h": "Help or resources needed",
+      "w": 1.5
+     },
+     {
+      "h": "Due date",
+      "w": 0.75,
+      "align": "center"
+     },
+     {
+      "h": "Done",
+      "w": 0.45,
+      "align": "center"
+     }
+    ],
+    "rows": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "2",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "3",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "4",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "5",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "6",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "7",
+      "",
+      "",
+      "",
+      "☐"
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Weekly progress check",
+    "size": 11.5,
+    "pagebreak": true
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": true,
+    "rowHeight": 10,
+    "after": 4,
+    "columns": [
+     {
+      "h": "Week",
+      "w": 0.4,
+      "align": "center"
+     },
+     {
+      "h": "Date",
+      "w": 0.6,
+      "align": "center"
+     },
+     {
+      "h": "Progress",
+      "w": 0.6,
+      "align": "center"
+     },
+     {
+      "h": "What helped",
+      "w": 1.5
+     },
+     {
+      "h": "What got in the way",
+      "w": 1.5
+     },
+     {
+      "h": "Next step",
+      "w": 1.4
+     }
+    ],
+    "rows": [
+     [
+      "1",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "____ %",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "after": 4,
+    "cols": [
+     {
+      "title": "Obstacles and my plan for them",
+      "fill": true,
+      "lines": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "title": "My reward when I reach it",
+      "fill": true,
+      "w": 0.7,
+      "lines": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Review on the target date",
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "fields",
+    "cols": 1,
+    "labelWidth": 0.26,
+    "rowHeight": 9,
+    "after": 0,
+    "items": [
+     [
+      "Did I reach it?",
+      "Yes  /  Partly  /  No"
+     ],
+     [
+      "What I learned",
+      ""
+     ],
+     [
+      " ",
+      ""
+     ],
+     [
+      "My next goal",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ "sheet": {
+  "font": "Calibri",
+  "sheets": [
+   {
+    "name": "Goals",
+    "cols": [
+     5,
+     30,
+     11,
+     18,
+     11.5,
+     11.5,
+     9,
+     9,
+     9,
+     10,
+     9,
+     8,
+     9,
+     10
+    ],
+    "freeze": 6,
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:N24",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       32
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Goal Setting Tracker",
+      "s": "title",
+      "m": "A1:F1"
+     },
+     {
+      "c": "G1",
+      "v": "White cells are for you. Tinted cells work themselves out.",
+      "s": "sub",
+      "m": "G1:N1",
+      "align": "right"
+     },
+     {
+      "c": "A3",
+      "v": "Today",
+      "s": "label",
+      "m": "A3:B3"
+     },
+     {
+      "c": "C3",
+      "v": "=TODAY()",
+      "s": "calc",
+      "fmt": "date",
+      "m": "C3:D3",
+      "align": "center"
+     },
+     {
+      "height": [
+       3,
+       26
+      ]
+     },
+     {
+      "c": "E3",
+      "v": "Goals",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F3",
+      "v": "=COUNTA(B7:B21)",
+      "s": "big"
+     },
+     {
+      "c": "G3",
+      "v": "Done",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "H3",
+      "v": "=COUNTIF(N7:N21,\"Done\")",
+      "s": "big"
+     },
+     {
+      "c": "I3",
+      "v": "On track",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "J3",
+      "v": "=COUNTIF(N7:N21,\"On track\")",
+      "s": "big"
+     },
+     {
+      "c": "K3",
+      "v": "Behind",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "L3",
+      "v": "=COUNTIF(N7:N21,\"Behind\")",
+      "s": "big"
+     },
+     {
+      "c": "M3",
+      "v": "Overdue",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "N3",
+      "v": "=COUNTIF(N7:N21,\"Overdue\")",
+      "s": "big"
+     },
+     {
+      "c": "A5",
+      "v": "MY GOALS",
+      "s": "band",
+      "m": "A5:N5"
+     },
+     {
+      "height": [
+       6,
+       30
+      ]
+     },
+     {
+      "row": 6,
+      "from": "A",
+      "v": [
+       "No.",
+       "Goal",
+       "Area",
+       "How I measure it",
+       "Start date",
+       "Target date",
+       "Start value",
+       "Target value",
+       "Value now",
+       "Progress",
+       "Time used",
+       "Days left",
+       "Steps done",
+       "Status"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       7,
+       21
+      ],
+      "cols": {
+       "A": {
+        "v": "={r}-6",
+        "s": "calc",
+        "align": "center"
+       },
+       "B": {
+        "s": "input",
+        "wrap": true
+       },
+       "C": {
+        "s": "input",
+        "align": "center"
+       },
+       "D": {
+        "s": "input",
+        "wrap": true
+       },
+       "E": {
+        "s": "input",
+        "fmt": "date",
+        "align": "center"
+       },
+       "F": {
+        "s": "input",
+        "fmt": "date",
+        "align": "center"
+       },
+       "G": {
+        "s": "input",
+        "fmt": "#,##0.##",
+        "align": "center"
+       },
+       "H": {
+        "s": "input",
+        "fmt": "#,##0.##",
+        "align": "center"
+       },
+       "I": {
+        "s": "input",
+        "fmt": "#,##0.##",
+        "align": "center"
+       },
+       "J": {
+        "v": "=IF(OR(G{r}=\"\",H{r}=\"\",I{r}=\"\"),\"\",IF(H{r}=G{r},IF(I{r}=H{r},1,0),MAX(0,MIN(1,(I{r}-G{r})/(H{r}-G{r})))))",
+        "s": "calc",
+        "fmt": "pct",
+        "align": "center"
+       },
+       "K": {
+        "v": "=IF(OR(E{r}=\"\",F{r}=\"\"),\"\",IF(F{r}<=E{r},1,MAX(0,MIN(1,($C$3-E{r})/(F{r}-E{r})))))",
+        "s": "calc",
+        "fmt": "pct",
+        "align": "center"
+       },
+       "L": {
+        "v": "=IF(F{r}=\"\",\"\",F{r}-$C$3)",
+        "s": "calc",
+        "fmt": "0",
+        "align": "center"
+       },
+       "M": {
+        "v": "=IF(COUNTIF('Action Steps'!$A$6:$A$40,A{r})=0,\"\",COUNTIFS('Action Steps'!$A$6:$A$40,A{r},'Action Steps'!$E$6:$E$40,\"Yes\")&\" of \"&COUNTIF('Action Steps'!$A$6:$A$40,A{r}))",
+        "s": "calc",
+        "align": "center"
+       },
+       "N": {
+        "v": "=IF(B{r}=\"\",\"\",IF(J{r}=\"\",\"No data\",IF(J{r}>=1,\"Done\",IF(L{r}<0,\"Overdue\",IF(K{r}=\"\",\"On track\",IF(J{r}+0.1<K{r},\"Behind\",\"On track\"))))))",
+        "s": "calc",
+        "align": "center",
+        "bold": true
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "Build an emergency fund",
+        "Money",
+        "Rupees saved",
+        "2026-10-01",
+        "2027-03-31",
+        0,
+        60000,
+        21000
+       ],
+       [
+        "Lose weight and keep it off",
+        "Health",
+        "Weight in kg",
+        "2026-11-01",
+        "2027-02-28",
+        78,
+        72,
+        76.5
+       ],
+       [
+        "Finish an online Excel course",
+        "Learning",
+        "Modules finished",
+        "2026-11-15",
+        "2027-01-31",
+        0,
+        12,
+        5
+       ],
+       [
+        "Read 12 books this year",
+        "Personal",
+        "Books read",
+        "2026-01-01",
+        "2026-12-31",
+        0,
+        12,
+        12
+       ],
+       [
+        "Pass a cloud certification exam",
+        "Career",
+        "Practice tests passed",
+        "2026-09-01",
+        "2026-12-10",
+        0,
+        5,
+        3
+       ]
+      ],
+      "at": "B7"
+     },
+     {
+      "list": "C7:C21",
+      "items": [
+       "Career",
+       "Health",
+       "Money",
+       "Learning",
+       "Personal",
+       "Family",
+       "Business"
+      ]
+     },
+     {
+      "cf": "J7:J21",
+      "rule": "bar"
+     },
+     {
+      "cf": "N7:N21",
+      "rule": "over",
+      "ref": "OR($N7=\"Overdue\",$N7=\"Behind\")"
+     },
+     {
+      "cf": "B7:I21",
+      "rule": "done",
+      "ref": "$N7=\"Done\""
+     },
+     {
+      "note": "G6",
+      "text": "The value at the start, for example 0 rupees or 78 kg. Progress works for goals that go up or down."
+     },
+     {
+      "note": "N6",
+      "text": "Behind means progress is more than 10 points below the share of time used."
+     },
+     {
+      "c": "A23",
+      "v": "Progress = (Value now minus Start value) / (Target value minus Start value). Time used = days gone / total days. A goal is Behind when progress trails time used by more than 10 points, and Overdue when the target date has passed.",
+      "s": "note",
+      "m": "A23:N24"
+     },
+     {
+      "height": [
+       23,
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Action Steps",
+    "cols": [
+     9,
+     30,
+     38,
+     14,
+     8,
+     14
+    ],
+    "freeze": 5,
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:F40",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       32
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Action Steps",
+      "s": "title",
+      "m": "A1:C1"
+     },
+     {
+      "c": "D1",
+      "v": "Type the goal number in column A.",
+      "s": "sub",
+      "m": "D1:F1",
+      "align": "right"
+     },
+     {
+      "c": "A3",
+      "v": "Steps done",
+      "s": "label",
+      "m": "A3:B3"
+     },
+     {
+      "c": "C3",
+      "v": "=COUNTIF(E6:E40,\"Yes\")&\" of \"&COUNTA(C6:C40)",
+      "s": "big"
+     },
+     {
+      "c": "D3",
+      "v": "Late steps",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "E3",
+      "v": "=COUNTIF(F6:F40,\"Late\")",
+      "s": "big"
+     },
+     {
+      "height": [
+       3,
+       26
+      ]
+     },
+     {
+      "height": [
+       5,
+       24
+      ]
+     },
+     {
+      "row": 5,
+      "from": "A",
+      "v": [
+       "Goal no.",
+       "Goal",
+       "Step",
+       "Due date",
+       "Done?",
+       "Status"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       6,
+       40
+      ],
+      "cols": {
+       "A": {
+        "s": "input",
+        "align": "center"
+       },
+       "B": {
+        "v": "=IF(A{r}=\"\",\"\",IFERROR(INDEX(Goals!$B$7:$B$21,A{r}),\"\"))",
+        "s": "calc"
+       },
+       "C": {
+        "s": "input",
+        "wrap": true
+       },
+       "D": {
+        "s": "input",
+        "fmt": "date",
+        "align": "center"
+       },
+       "E": {
+        "s": "check"
+       },
+       "F": {
+        "v": "=IF(C{r}=\"\",\"\",IF(E{r}=\"Yes\",\"Done\",IF(D{r}=\"\",\"No date\",IF(D{r}<TODAY(),\"Late\",IF(D{r}-TODAY()<=7,\"Due this week\",\"Open\")))))",
+        "s": "calc",
+        "align": "center"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        1,
+        null,
+        "Open a separate savings account",
+        "2026-10-05",
+        "Yes"
+       ],
+       [
+        1,
+        null,
+        "Set up an automatic transfer on salary day",
+        "2026-10-10",
+        "Yes"
+       ],
+       [
+        1,
+        null,
+        "Review the balance and raise the transfer",
+        "2027-01-05",
+        "No"
+       ],
+       [
+        2,
+        null,
+        "Walk 30 minutes on 5 days a week",
+        "2026-11-30",
+        "Yes"
+       ],
+       [
+        2,
+        null,
+        "Plan meals for the week every Sunday",
+        "2027-01-15",
+        "No"
+       ],
+       [
+        3,
+        null,
+        "Finish modules 6 to 8",
+        "2027-01-10",
+        "No"
+       ],
+       [
+        5,
+        null,
+        "Book the exam date",
+        "2026-11-15",
+        "Yes"
+       ],
+       [
+        5,
+        null,
+        "Pass two more practice tests",
+        "2026-12-10",
+        "No"
+       ]
+      ],
+      "at": "A6"
+     },
+     {
+      "list": "E6:E40",
+      "items": [
+       "Yes",
+       "No"
+      ]
+     },
+     {
+      "cf": "A6:F40",
+      "rule": "done",
+      "ref": "$E6=\"Yes\""
+     },
+     {
+      "cf": "F6:F40",
+      "rule": "over",
+      "ref": "$F6=\"Late\""
+     }
+    ]
+   }
+  ]
+ }
+}
