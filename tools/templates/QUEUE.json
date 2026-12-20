@@ -916,8 +916,8 @@
    "slug": "permission-letter-format",
    "category": "letters",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-20",
    "note": "Formal letter asking for permission (school, office, society, event) with dates and purpose. IN 2.9k/mo."
   },
   {
@@ -925,8 +925,8 @@
    "slug": "recommendation-letter-format",
    "category": "letters",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-20",
    "note": "Letter recommending a student or employee for a job, course or scholarship. IN 880/mo, US 5.4k/mo."
   },
   {
@@ -1045,6 +1045,141 @@
    "status": "queued",
    "date": "",
    "note": "Resume for accountants with Tally, GST, reconciliation and audit skills. IN 590/mo."
+  },
+  {
+   "keyword": "no dues certificate format",
+   "slug": "no-dues-certificate-format",
+   "category": "certificates",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Certificate that an employee, student or tenant has cleared all dues, with department sign-off rows. IN 3.6k/mo."
+  },
+  {
+   "keyword": "lesson plan format",
+   "slug": "lesson-plan-format",
+   "category": "planners",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Teacher lesson plan with objectives, materials, activities, timing and assessment. IN 9.9k/mo, US 14.8k/mo (lesson plan template)."
+  },
+  {
+   "keyword": "invitation letter format",
+   "slug": "invitation-letter-format",
+   "category": "letters",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Formal invitation letter for an event, seminar, function or chief guest with date, venue and RSVP. IN 2.9k/mo."
+  },
+  {
+   "keyword": "data analyst resume template",
+   "slug": "data-analyst-resume-template",
+   "category": "resume",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for data analysts with skills (SQL, Excel, BI tools), projects and measurable results. IN 2.9k/mo (data analyst resume), US 320/mo."
+  },
+  {
+   "keyword": "workout planner template",
+   "slug": "workout-planner-template",
+   "category": "planners",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Weekly workout planner with exercises, sets, reps and progress log; general fitness only, no medical advice. IN 9.9k/mo (workout planner), US 590/mo."
+  },
+  {
+   "keyword": "consent form format",
+   "slug": "consent-form-format",
+   "category": "forms",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "General consent form (event, photo, activity participation) with details and signatures; legal or medical consent rules vary, check official rules. IN 1k/mo, US 880/mo."
+  },
+  {
+   "keyword": "certificate of recognition template",
+   "slug": "certificate-of-recognition-template",
+   "category": "certificates",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Certificate of recognition for service, contribution or achievement, distinct design from appreciation certificate. IN 1k/mo, US 390/mo."
+  },
+  {
+   "keyword": "internship letter format",
+   "slug": "internship-letter-format",
+   "category": "letters",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Internship offer or confirmation letter with role, duration, stipend and reporting details. IN 880/mo."
+  },
+  {
+   "keyword": "consultancy invoice format",
+   "slug": "consultancy-invoice-format",
+   "category": "invoice",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Invoice for consultants with professional fees, hours or milestones, expenses and tax lines; check GST rules. IN 590/mo, US 880/mo (consulting invoice template)."
+  },
+  {
+   "keyword": "cash flow statement format in excel",
+   "slug": "cash-flow-statement-excel",
+   "category": "excel",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Simple cash flow statement in Excel with operating, investing and financing sections and opening and closing cash; not a statutory format. IN 480/mo, US 260/mo."
+  },
+  {
+   "keyword": "labour bill format",
+   "slug": "labour-bill-format",
+   "category": "invoice",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Labour contractor bill with workers, days, daily rates and advances; check GST and labour rules. IN 480/mo."
+  },
+  {
+   "keyword": "daily report format",
+   "slug": "daily-report-format",
+   "category": "forms",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Daily work report with tasks done, hours, issues and plan for tomorrow. IN 720/mo, US 590/mo (daily report template)."
+  },
+  {
+   "keyword": "shift schedule template excel",
+   "slug": "shift-schedule-excel",
+   "category": "excel",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Weekly staff shift schedule in Excel with shift codes, hours per person and coverage counts. US 720/mo (shift schedule template)."
+  },
+  {
+   "keyword": "sales resume template",
+   "slug": "sales-resume-template",
+   "category": "resume",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for sales roles with targets achieved, key accounts and sales skills. US 880/mo, IN 170/mo (sales executive resume format)."
+  },
+  {
+   "keyword": "thank you letter format",
+   "slug": "thank-you-letter-format",
+   "category": "letters",
+   "priority": 7,
+   "status": "queued",
+   "date": "",
+   "note": "Formal thank you letter for an interview, a client, a guest or a donor with sample paragraphs. IN 480/mo, US 1k/mo (thank you letter template)."
   }
  ]
 }

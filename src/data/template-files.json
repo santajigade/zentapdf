@@ -582,6 +582,15 @@
   "previews": 1,
   "built": "2026-11-14"
  },
+ "permission-letter-format": {
+  "files": {
+   "docx": 13123,
+   "pdf": 176252
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-20"
+ },
  "petty-cash-book-excel": {
   "files": {
    "xlsx": 10761,
@@ -638,6 +647,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-08"
+ },
+ "recommendation-letter-format": {
+  "files": {
+   "docx": 13026,
+   "pdf": 48353
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-20"
  },
  "relieving-letter-format": {
   "files": {

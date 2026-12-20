@@ -1,0 +1,294 @@
+{
+  "slug": "recommendation-letter-format",
+  "category": "letters",
+  "name": "Recommendation Letter Format",
+  "h1": "Recommendation Letter Format for Job and Study (Word and PDF)",
+  "metaTitle": "Recommendation Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free recommendation letter format in Word and PDF for a student or employee, with a candidate summary, evidence paragraphs and a job versus study guide.",
+  "short": "Letter recommending a student or employee, with a candidate summary, evidence paragraphs and a job or study guide.",
+  "accent": "#3D5A80",
+  "useCases": [
+    "Job search",
+    "Study",
+    "HR"
+  ],
+  "industries": [
+    "Students",
+    "Education",
+    "Corporate",
+    "All industries"
+  ],
+  "date": "2026-12-20",
+  "related": [
+    "cover-letter-template",
+    "relieving-letter-format",
+    "request-letter-format"
+  ],
+  "intro": "A recommendation letter is written by a teacher, manager or mentor to support someone applying for a job, a course or a scholarship. This Word file has a one page letter with a small candidate summary, paragraphs for evidence and personal qualities, and a signature block. Page 2 is a planning guide that shows how to change each part for a job or for study, with a checklist to use before you sign.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your name, designation, organisation and contact details in the heading at the top, or copy the letter onto your official letterhead.",
+    "Add the date and the name of the person, committee or company you are writing to.",
+    "Fill in the candidate summary: name, what they are applying for, since when you have known them and in what capacity.",
+    "Replace the sample paragraphs with your own examples. Page 2 shows what to write for a job and for study.",
+    "Delete page 2, read the letter once more, then sign it and send it the way the employer or institution asks."
+  ],
+  "guide": [
+    {
+      "h": "What a good recommendation letter contains",
+      "p": [
+        "Most writing guides suggest four parts. Start with who you are and how you know the candidate, including for how long. Then give specific examples of their work, skills and character. Compare them with other people you have taught or managed if you honestly can. End with a clear recommendation and offer to answer questions.",
+        "Readers trust examples more than general praise. \"Hard-working\" means little on its own, but a project they finished, a result they achieved or a problem they solved shows it. Do not just repeat the CV, which the reader usually already has."
+      ]
+    },
+    {
+      "h": "Length, letterhead and who it is addressed to",
+      "p": [
+        "University writing centres often say a strong letter runs about one to one and a half pages. Use official letterhead when you can and sign by hand or with a digital signature. Address the letter to a named person or committee where possible, as \"To whom it may concern\" can feel less personal."
+      ]
+    },
+    {
+      "h": "Recommendation letter or reference letter",
+      "p": [
+        "Many people use the two names for the same thing. A recommendation letter is usually written for one specific job, course or award. A reference letter is often more general and may be given to the candidate to use for several applications. This template works for both: change the recipient and the closing line to suit."
+      ]
+    }
+  ],
+  "tips": [
+    "Ask the candidate for their CV and the job or course details before you start.",
+    "Mention grades only briefly, because the reader often has the transcript.",
+    "Keep comparisons honest and say what group you are comparing with.",
+    "If you cannot write a strong, positive letter, politely say no."
+  ],
+  "faqs": [
+    {
+      "q": "What is the format of a recommendation letter?",
+      "a": "Your details or letterhead, the date, the recipient, a salutation, an opening that says how you know the candidate, one or two paragraphs of specific examples, a closing recommendation, and your name, designation and signature."
+    },
+    {
+      "q": "How long should a recommendation letter be?",
+      "a": "Usually one page, and sometimes up to one and a half pages for university applications. This template fits the letter on one A4 page."
+    },
+    {
+      "q": "Who should write a recommendation letter?",
+      "a": "Someone who knows the candidate's work well, such as a teacher, project guide, manager or supervisor. A person who can give real examples is better than a senior person who barely knows them."
+    },
+    {
+      "q": "Can a candidate write their own recommendation letter?",
+      "a": "Some referees ask the candidate for a draft, but the letter should reflect the referee's own views and be signed by them. Check the institution's rules, as some ask referees to submit letters directly and confidentially."
+    },
+    {
+      "q": "How do I send a recommendation letter?",
+      "a": "Follow the instructions you are given. Many universities and employers use an online portal or ask for an email from the referee, while some still want a signed letter in a sealed envelope. Save the letter as a PDF before you upload or email it."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "edit-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 19,
+      "border": {
+        "size": 6,
+        "space": 18
+      }
+    },
+    "font": "Cambria",
+    "headFont": "Century Gothic",
+    "size": 10.5,
+    "titleSize": 16,
+    "blocks": [
+      {
+        "type": "title",
+        "align": "center",
+        "caps": true,
+        "text": "[Dr. Ananya Rao]",
+        "sub": "[Associate Professor, Department of Computer Science]\n[ABC Institute of Technology, Hyderabad 500032]\n[+91 90000 11223]   |   [ananya.rao@abcit.edu.in]",
+        "size": 16
+      },
+      {
+        "type": "rule",
+        "accent": true,
+        "weight": 10,
+        "after": 6
+      },
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "rule": false,
+        "after": 4,
+        "left": [
+          "To",
+          "**[The Admissions Committee]**",
+          "[MS in Data Science Programme]",
+          "[University Name, City, Country]"
+        ],
+        "right": [
+          "**Date:** [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Re: Recommendation for [Karan Mehta]**",
+        "color": "#3D5A80",
+        "after": 6
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.42,
+        "rowHeight": 6.4,
+        "after": 10,
+        "items": [
+          [
+            "Candidate",
+            "[Karan Mehta]"
+          ],
+          [
+            "Applying for",
+            "[MS in Data Science]"
+          ],
+          [
+            "Known since",
+            "[July 2023]"
+          ],
+          [
+            "Capacity",
+            "[Teacher and project guide]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dear [Members of the Committee],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I am pleased to recommend [Karan Mehta] for [the MS in Data Science programme]. I have known Karan since [July 2023] as his teacher for [Machine Learning and Database Systems] and as the guide for his final year project at [ABC Institute of Technology].",
+        "line": 1.4,
+        "after": 9
+      },
+      {
+        "type": "p",
+        "text": "[Karan stands out for his careful, independent work.] In his final year project, he [built a model to predict bus arrival times using two years of city transport data], and [he cleaned the data, tested three methods and explained his results clearly to the review panel]. [Of the 60 students I taught in this course, I would place him in the top five.]",
+        "line": 1.4,
+        "after": 9
+      },
+      {
+        "type": "p",
+        "text": "[He also works well with others.] [As class representative, he organised weekly doubt-clearing sessions for juniors and handled feedback between students and faculty politely and on time.] [Add one more specific example of a skill or quality the reader cares about.]",
+        "line": 1.4,
+        "after": 9
+      },
+      {
+        "type": "p",
+        "text": "I believe [Karan] will do very well in [your programme], and I recommend him [strongly / without reservation]. Please contact me at the email or phone number above if you need any more information.",
+        "line": 1.4,
+        "after": 9
+      },
+      {
+        "type": "p",
+        "text": "Yours sincerely,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 24,
+        "items": [
+          "**[Dr. Ananya Rao]**\n[Associate Professor, Department of Computer Science]\n[ABC Institute of Technology]"
+        ],
+        "after": 0
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Adapting the letter for a job or for study",
+        "sub": "Use this page to plan the letter, then delete it before you sign and send.",
+        "size": 15
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "top": true,
+        "small": true,
+        "after": 7,
+        "columns": [
+          {
+            "h": "Part of the letter",
+            "w": 1
+          },
+          {
+            "h": "For a job",
+            "w": 1.7
+          },
+          {
+            "h": "For university or a scholarship",
+            "w": 1.7
+          }
+        ],
+        "rows": [
+          [
+            "Opening",
+            "Your role, the company, and how long you managed or worked with the person.",
+            "Your post, the subjects you taught or the project you guided, and since when."
+          ],
+          [
+            "Main evidence",
+            "A result they delivered, such as a target met, a process improved or a client handled well.",
+            "A project, paper, lab work or class performance, with one detail that shows how they think."
+          ],
+          [
+            "Personal qualities",
+            "Reliability, teamwork, how they handle pressure and feedback, backed by an example.",
+            "Curiosity, independence, discipline and how they work with classmates, backed by an example."
+          ],
+          [
+            "Comparison",
+            "How they compare with others you have managed in the same role.",
+            "How they compare with other students you have taught, for example \"top five of 60\"."
+          ],
+          [
+            "Closing",
+            "Recommend them for the named role and offer to answer questions.",
+            "Recommend them for the named course or award and offer to answer questions."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before you sign",
+        "size": 10.5
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Ask the candidate for a CV, the job or course details and the deadline.",
+          "Address the letter to a named person or committee where you can.",
+          "Give at least two specific examples instead of only adjectives.",
+          "Leave out personal details that are not relevant, such as age, religion or health.",
+          "Print on official letterhead if you have it and sign by hand or with a digital signature.",
+          "Check how the letter must be sent: sealed envelope, email or the institution's online portal."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you cannot write a positive and detailed letter, it is better to say no politely so the candidate can ask someone else.",
+        "muted": true,
+        "size": 9,
+        "before": 4,
+        "after": 0
+      }
+    ]
+  }
+}

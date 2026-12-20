@@ -1,0 +1,288 @@
+{
+  "slug": "permission-letter-format",
+  "category": "letters",
+  "name": "Permission Letter Format",
+  "h1": "Permission Letter Format with Approval Slip (Word and PDF)",
+  "metaTitle": "Permission Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free permission letter format in Word and PDF with an activity details table, an undertaking and an approval slip, plus samples for school, office and society.",
+  "short": "Formal letter asking for permission, with an activity details table, undertaking, approval slip and sample paragraphs.",
+  "accent": "#0B6E4F",
+  "useCases": [
+    "Personal",
+    "Study",
+    "Events"
+  ],
+  "industries": [
+    "Personal",
+    "Students",
+    "Education",
+    "All industries"
+  ],
+  "date": "2026-12-20",
+  "related": [
+    "request-letter-format",
+    "authorization-letter-format",
+    "leave-application-letter"
+  ],
+  "intro": "A permission letter asks someone in charge, such as a principal, manager or society secretary, to allow you to do something on a set date. This Word file has a one page letter with a table for the activity details, a short undertaking and an approval slip the authority can tick, sign and return. Page 2 has sample paragraphs for a school trip, a college event, office training and flat repairs.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the name, address, phone and email at the top with your own, and add the date.",
+    "Write the name, designation and address of the person who can give the permission.",
+    "Change the subject line so it says what you want permission for and when.",
+    "Fill in the activity table: purpose, dates, time, place, number of people and the person in charge.",
+    "Edit the body and the undertaking to match your request, or use a paragraph from page 2. Delete page 2 before you send it.",
+    "Sign the letter, keep a copy, and ask the authority to fill in the approval slip and give you a signed copy."
+  ],
+  "guide": [
+    {
+      "h": "Parts of a permission letter",
+      "p": [
+        "A permission letter follows the usual formal letter order: your address, the date, the recipient's name and address, a one line subject, a salutation, the body, a closing and your signature. The body has three short parts. Say who you are, say what you want to do and why, then thank the reader and say when you need a reply.",
+        "Keep the tone formal and polite, and keep it short. One page is enough for most requests. Check the recipient's name and designation before you send it."
+      ]
+    },
+    {
+      "h": "Why the activity table and approval slip help",
+      "p": [
+        "The person approving your letter usually wants the same facts every time: what, when, where, how many people and who is responsible. The table puts these in one place so nothing is missed. The approval slip at the bottom lets the authority grant, grant with conditions or refuse, and sign and stamp it, so you have the decision in writing."
+      ]
+    },
+    {
+      "h": "When you need an official form instead",
+      "p": [
+        "Schools, offices and housing societies often accept a simple letter. Public events, loudspeakers, processions or filming in public places usually need permission from the police or the local municipal office, and they may have their own form, fees and timelines. Rules differ from city to city, so ask the office or check its website first, and attach your letter to their form if they want one."
+      ]
+    }
+  ],
+  "tips": [
+    "Ask for one thing per letter so it is easy to approve.",
+    "Send the letter well before the date so there is time to reply.",
+    "Use \"Yours faithfully\" with \"Dear Sir or Madam\" and \"Yours sincerely\" when you use the reader's name.",
+    "Hand in two copies and ask for one back with a signature or stamp as proof."
+  ],
+  "faqs": [
+    {
+      "q": "What is the format of a permission letter?",
+      "a": "Your address, date, recipient's name and address, subject, salutation, two or three short paragraphs, a closing such as \"Yours faithfully\", and your name and signature. This template also adds an activity details table, an undertaking and an approval slip."
+    },
+    {
+      "q": "How do I start a permission letter?",
+      "a": "After the salutation, say who you are in one line, for example your class and roll number or your flat number, and then ask for permission for the specific activity and date."
+    },
+    {
+      "q": "Is a permission letter the same as a request letter?",
+      "a": "A permission letter is a kind of request letter. It asks to be allowed to do something, such as use a hall or hold an event, while other request letters ask for a document, a change in records or information."
+    },
+    {
+      "q": "Can I send a permission letter by email?",
+      "a": "Yes, if the person accepts email. Put the subject line in the email subject, attach the signed letter as a PDF and ask them to reply with their decision or return the signed approval slip."
+    },
+    {
+      "q": "What should the undertaking say?",
+      "a": "It should say what you will take responsibility for, such as guests' conduct, damage, noise limits and cleaning up. Change the sample text to match the place's own rules."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 16
+    },
+    "font": "Franklin Gothic Book",
+    "headFont": "Georgia",
+    "size": 10,
+    "titleSize": 17,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "after": 6,
+        "left": [
+          "# [Rahul Verma]",
+          "~ [Flat 302, Green Park Society, Baner, Pune 411045]",
+          "~ [+91 98220 45678]   |   [rahul.verma@example.com]"
+        ],
+        "right": [
+          "## PERMISSION LETTER",
+          "~ Date: [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[The Secretary]**\n[Green Park Co-operative Housing Society]\n[Baner, Pune 411045]",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Permission to use the society clubhouse for a family function on [10 January 2027]**",
+        "color": "#0B6E4F",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Dear Sir or Madam,",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "I am a resident of [Flat 302, B Wing] and a member of the society. I am writing to ask for your permission to use the society clubhouse for [my daughter's birthday function] on the date and time given below.",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "table",
+        "columns": [
+          {
+            "h": "Activity",
+            "w": 0.32
+          },
+          {
+            "h": "Details",
+            "w": 0.68
+          }
+        ],
+        "rows": [
+          [
+            "**Purpose**",
+            "[Birthday function for family and friends]"
+          ],
+          [
+            "**Date(s)**",
+            "[Sunday, 10 January 2027]"
+          ],
+          [
+            "**Time**",
+            "[5:00 pm to 9:30 pm]"
+          ],
+          [
+            "**Place / venue**",
+            "[Society clubhouse, ground floor]"
+          ],
+          [
+            "**People expected**",
+            "[About 40 guests]"
+          ],
+          [
+            "**Person in charge**",
+            "[Rahul Verma, +91 98220 45678]"
+          ]
+        ],
+        "after": 6,
+        "grid": true,
+        "rowHeight": 5,
+        "small": true
+      },
+      {
+        "type": "p",
+        "text": "I will pay any booking charge or deposit the society asks for and will follow the society's rules for the clubhouse. Thank you for considering my request. I would be grateful for your reply by **[5 January 2027]**.",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "box",
+        "title": "Undertaking",
+        "small": true,
+        "after": 6,
+        "lines": [
+          "I take responsibility for the conduct of my guests and for any damage to society property during the function. I will keep noise within the society's time limits and hand the clubhouse back clean by [10:00 pm]."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Yours faithfully,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 14,
+        "items": [
+          "**[Rahul Verma]**\n[Flat 302, B Wing]"
+        ],
+        "after": 6
+      },
+      {
+        "type": "columns",
+        "after": 0,
+        "cols": [
+          {
+            "title": "Approval (for the authority)",
+            "fill": true,
+            "lines": [
+              "☐ Permission granted",
+              "☐ Granted with conditions",
+              "☐ Not granted",
+              "Remarks: __________________"
+            ]
+          },
+          {
+            "title": "Approved by",
+            "fill": true,
+            "lines": [
+              "Name: ______________________",
+              "Designation: _______________",
+              "Signature and stamp:",
+              "Date: ______________________"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Sample paragraphs for other permission letters",
+        "sub": "Pick the one that fits, paste it into the body on page 1, change the details and the activity table, then delete this page.",
+        "size": 15
+      },
+      {
+        "type": "box",
+        "title": "To a school principal: educational trip or event",
+        "after": 6,
+        "lines": [
+          "I am [Neha Kulkarni], a student of [Class X, Section A], roll no. [18]. On behalf of [our class], I request your permission to [organise a one-day visit to the science museum] on [DD Month YYYY]. [Our class teacher, Mrs Joshi], has agreed to go with us, and we will bring signed consent forms from our parents before the trip."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "To a college: using the auditorium for a club event",
+        "after": 6,
+        "lines": [
+          "As the coordinator of the [College Coding Club], I request permission to use the [main auditorium] on [DD Month YYYY] from [10:00 am to 1:00 pm] for [an inter-college quiz]. Our faculty advisor, [Prof. R. Iyer], will be present throughout, and the club will take care of seating and cleaning after the event."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "To a manager: attending a training programme in office hours",
+        "after": 6,
+        "lines": [
+          "I request your permission to attend [a two-day workshop on data analysis] organised by [Institute Name] on [DD and DD Month YYYY]. I will hand over my pending work to [Amit Shah] before I leave and share what I learn with the team when I am back. The fee of [Rs 4,500] [will be paid by me / is requested from the training budget]."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "To a housing society: repair or renovation work",
+        "after": 6,
+        "lines": [
+          "I request permission to carry out [bathroom repair and retiling] in my flat, [Flat 302, B Wing], from [DD Month] to [DD Month YYYY]. Work will be done only between [10:00 am and 6:00 pm] on working days, the debris will be removed by the contractor, and I will pay for any damage to common areas."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For public events, processions, loudspeakers or shooting in public places, the police or local municipal office usually has its own application form, fee and timeline. Check with them first and attach your letter to their form if they ask for one.",
+        "muted": true,
+        "size": 9,
+        "after": 0
+      }
+    ]
+  }
+}
