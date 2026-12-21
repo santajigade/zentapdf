@@ -119,3 +119,13 @@ Open:
 - [x] WhatsApp QR code (qr-code-generator), added 2026-12-16, about 1,300/month for "whatsapp qr code generator" (Semrush India), done 2026-12-19 (how-to-make-whatsapp-qr-code)
 - [x] Type or write on a PDF (edit-pdf), added 2026-12-16, about 1,900/month for "write on pdf" (Semrush India); check overlap with how-to-edit-text-in-pdf-free first, done 2026-12-20 (how-to-write-on-pdf; angle: typing and drawing on printed forms, editing existing text stays in how-to-edit-text-in-pdf-free)
 - [x] Compress PDF without losing quality (compress-pdf), added 2026-12-16, about 3,600/month (Semrush India); check overlap with how-to-compress-pdf-for-email first, done 2026-12-20 (how-to-compress-pdf-without-losing-quality; angle: quality test of each level with real numbers, size limits stay in how-to-compress-pdf-for-email)
+- [x] Word to JPG (word-to-pdf, pdf-to-jpg), added 2026-12-21, about 110,000/month (Semrush India), done 2026-12-21 (how-to-convert-word-to-jpg)
+- [x] UPI QR code (qr-code-generator, Text tab), added 2026-12-21, about 74,000/month for "upi qr code generator" (Semrush India), done 2026-12-21 (how-to-make-upi-qr-code)
+- [ ] JFIF to JPG (convert-image), added 2026-12-21, about 33,100/month, plus 22,200 for "jfif to pdf" (Semrush India); check first that the tool opens .jfif files, and overlap with how-to-convert-jpeg-to-jpg
+- [ ] Excel to JPG (excel-to-pdf, pdf-to-jpg), added 2026-12-21, about 18,100/month (Semrush India); keep apart from how-to-convert-word-to-jpg
+- [ ] PAN card PDF password (unlock-pdf), added 2026-12-21, about 8,100/month (Semrush India); verify the e-PAN password format on official sites
+- [ ] Google review QR code (qr-code-generator), added 2026-12-21, about 6,600/month (Semrush India)
+- [ ] WhatsApp DP size (crop-image, resize-image), added 2026-12-21, about 6,600/month (Semrush India)
+- [ ] Bank statement PDF to Excel (pdf-to-excel), added 2026-12-21, about 5,400/month (Semrush India); check overlap with how-to-convert-pdf-to-excel first
+- [ ] PDF to CSV (pdf-to-excel), added 2026-12-21, about 4,400/month (Semrush India); check overlap with how-to-convert-pdf-to-excel first
+- [ ] ISBN barcode for a book (barcode-generator), added 2026-12-21, about 2,900/month (Semrush India); check first which barcode types the tool supports
