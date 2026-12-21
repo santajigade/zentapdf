@@ -934,8 +934,8 @@
    "slug": "termination-letter-format",
    "category": "letters",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-21",
    "note": "Employment termination letter with reason, last day and dues; rules vary, check labour law. IN 1k/mo."
   },
   {
@@ -943,8 +943,8 @@
    "slug": "construction-bill-format",
    "category": "invoice",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-21",
    "note": "Contractor or construction running bill with work items, measurements, rates and retention; check GST rules. IN 720/mo, US 1.3k/mo (construction invoice)."
   },
   {

@@ -1,0 +1,1624 @@
+{
+ "slug": "construction-bill-format",
+ "category": "invoice",
+ "name": "Construction Bill Format",
+ "h1": "Construction Bill Format in Excel (with PDF)",
+ "metaTitle": "Construction Bill Format in Excel: Free RA Bill and PDF",
+ "metaDescription": "Free construction bill format in Excel and PDF. Enter site measurements and Excel works out quantities, this bill, GST, retention, deductions and net payable.",
+ "short": "Contractor running bill that turns site measurements into quantities, GST, retention and the net amount.",
+ "accent": "#2B5F75",
+ "useCases": [
+  "Billing",
+  "GST"
+ ],
+ "industries": [
+  "Construction",
+  "Small business",
+  "Services"
+ ],
+ "date": "2026-12-21",
+ "intro": "A construction bill charges the client for the work a contractor has finished on site. This Excel file is built for running account (RA) bills, where a long job is billed in stages. You type the site measurements, and it works out the quantity of each item, the value since the last bill, GST, retention and the net amount payable. The sample is the third bill for a store room and boundary wall.",
+ "howTo": [
+  "Open the file in Excel, Google Sheets or LibreOffice Calc and put your own details on the Bill sheet.",
+  "On the Work Done sheet, enter each work order item with its unit, quantity and rate. Add the quantity already billed under \"Earlier bills qty\".",
+  "On the Measurements sheet, enter the item number, location, number of pieces and sizes. For openings, type a minus number under Nos.",
+  "List approved work that is not in the work order under extra items, with the approval reference.",
+  "Go back to the Bill sheet and set the GST rate, GST type, and the retention, TDS and cess rates. Type any advance recovery and other deductions.",
+  "Check the net amount and the retention held so far, then get the measurements signed on site.",
+  "Save the file as a PDF and send it with your supporting papers. For the next bill, make a copy and update the earlier quantities and the retention held."
+ ],
+ "guide": [
+  {
+   "h": "The three sheets",
+   "p": [
+    "**Bill** is the one-page summary. Each line has a letter, from A for work done up to date to P for the net amount, and a column shows how the figure is worked out. Below are the retention held, bank details, notes and signature spaces.",
+    "**Work Done** has 13 item rows and three rows for extra items. If the quantity done goes over the work order quantity, the cell turns red.",
+    "**Measurements** has 40 rows and multiplies pieces, length, breadth and height. A blank size is skipped, so the same table works for concrete, plaster and steel by weight."
+   ]
+  },
+  {
+   "h": "How this bill amount is found",
+   "p": [
+    "An RA bill counts all the work done since the job began and takes away what was billed earlier. In the sample, brickwork stood at 18 cum in earlier bills and 12.42 cum was measured this time, so the total is 30.42 cum and only the new 12.42 cum is charged."
+   ]
+  },
+  {
+   "h": "GST, retention and TDS",
+   "p": [
+    "Retention is money the client holds back until the work is complete or the defect period is over. Around 5% to 10% is common, but your contract decides. The sheet charges GST on the full taxable value before retention, which is how tax guides explain it for India.",
+    "The sample uses 18% GST, 5% retention and 2% TDS. These are examples, and you can type over them. GST depends on the type of work, TDS depends on who the contractor is, and labour cess does not apply to every job. Check the GST and income tax portals or ask your tax adviser."
+   ]
+  }
+ ],
+ "tips": [
+  "Measure together with the client's engineer and sign the sheet the same day.",
+  "Get extra work approved in writing before you bill it.",
+  "Join the bill, measurement sheets and site photos into one file with Merge PDF."
+ ],
+ "faqs": [
+  {
+   "q": "What is an RA bill?",
+   "a": "RA stands for running account. It is a part bill raised while the work is still going on. The last one, after the work is complete, is the final bill."
+  },
+  {
+   "q": "Can I use it for a small job with one bill?",
+   "a": "Yes. Choose \"Single bill\" as the bill type and leave the earlier quantities blank."
+  },
+  {
+   "q": "Is retention taken before or after GST?",
+   "a": "In this file it is a percentage of the taxable value, before GST. If your contract says something else, change the formula in that row."
+  },
+  {
+   "q": "Can I add more items?",
+   "a": "Yes. Insert rows above the last item row on the Work Done sheet and copy the formulas down. The totals will include them."
+  },
+  {
+   "q": "Is this a GST tax invoice?",
+   "a": "It has places for both GSTINs, the bill number, date and tax. A tax invoice needs more, such as the SAC code and place of supply. Use our GST Invoice Format template if you need one."
+  }
+ ],
+ "related": [
+  "work-order-format",
+  "gst-invoice-format",
+  "quotation-format",
+  "bill-of-materials-template"
+ ],
+ "tools": [
+  "excel-to-pdf",
+  "merge-pdf",
+  "sign-pdf",
+  "compress-pdf"
+ ],
+ "maxPages": 3,
+ "sheet": {
+  "font": "Arial",
+  "sheets": [
+   {
+    "name": "Bill",
+    "cols": [
+     6,
+     36,
+     13,
+     21,
+     20
+    ],
+    "page": {
+     "area": "A1:E45",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       34
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "[Contractor Company Name]",
+      "s": "title",
+      "m": "A1:C1"
+     },
+     {
+      "c": "D1",
+      "v": "CONSTRUCTION BILL",
+      "s": "big",
+      "m": "D1:E1"
+     },
+     {
+      "c": "A2",
+      "v": "[Office address, City, State, PIN]",
+      "s": "plain",
+      "m": "A2:C2"
+     },
+     {
+      "c": "A3",
+      "v": "[Phone]  |  [Email]",
+      "s": "plain",
+      "m": "A3:C3"
+     },
+     {
+      "c": "A4",
+      "v": "GSTIN: [if registered]    PAN: [PAN]",
+      "s": "sub",
+      "m": "A4:C4"
+     },
+     {
+      "c": "D2",
+      "v": "Bill no.",
+      "s": "label"
+     },
+     {
+      "c": "E2",
+      "v": "RA-03",
+      "s": "input",
+      "align": "right"
+     },
+     {
+      "c": "D3",
+      "v": "Bill date",
+      "s": "label"
+     },
+     {
+      "c": "E3",
+      "v": "2026-12-21",
+      "s": "input",
+      "fmt": "date",
+      "align": "right"
+     },
+     {
+      "c": "D4",
+      "v": "Bill type",
+      "s": "label"
+     },
+     {
+      "c": "E4",
+      "v": "Running bill",
+      "s": "input",
+      "align": "right"
+     },
+     {
+      "list": "E4",
+      "items": [
+       "Running bill",
+       "Final bill",
+       "Single bill"
+      ]
+     },
+     {
+      "height": [
+       5,
+       8
+      ]
+     },
+     {
+      "c": "A6",
+      "v": "BILL TO",
+      "s": "band",
+      "m": "A6:C6"
+     },
+     {
+      "c": "D6",
+      "v": "CONTRACT",
+      "s": "band",
+      "m": "D6:E6"
+     },
+     {
+      "c": "A7",
+      "v": "Sahyadri Cold Storage LLP",
+      "s": "input",
+      "m": "A7:C7"
+     },
+     {
+      "c": "A8",
+      "v": "Gat no. 214, Dindori Road, Nashik 422004",
+      "s": "input",
+      "m": "A8:C8"
+     },
+     {
+      "c": "A9",
+      "v": "GSTIN: [client GSTIN, if registered]",
+      "s": "input",
+      "m": "A9:C9"
+     },
+     {
+      "c": "A10",
+      "v": "Contact: [name, phone]",
+      "s": "input",
+      "m": "A10:C10"
+     },
+     {
+      "c": "A11",
+      "v": "Work: Store room and boundary wall, Dindori Road site",
+      "s": "input",
+      "m": "A11:C11"
+     },
+     {
+      "c": "A12",
+      "v": "Work period: 21 Nov 2026 to 20 Dec 2026",
+      "s": "input",
+      "m": "A12:C12"
+     },
+     {
+      "c": "D7",
+      "v": "Work order no.",
+      "s": "label"
+     },
+     {
+      "c": "E7",
+      "v": "WO/2026/058",
+      "s": "input",
+      "align": "right"
+     },
+     {
+      "c": "D8",
+      "v": "Work order date",
+      "s": "label"
+     },
+     {
+      "c": "E8",
+      "v": "2026-09-14",
+      "s": "input",
+      "fmt": "date",
+      "align": "right"
+     },
+     {
+      "c": "D9",
+      "v": "Contract value",
+      "s": "label"
+     },
+     {
+      "c": "E9",
+      "v": "='Work Done'!L18",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D10",
+      "v": "Work done so far",
+      "s": "label"
+     },
+     {
+      "c": "E10",
+      "v": "=IF(E9=0,0,E16/E9)",
+      "s": "calc",
+      "fmt": "pct1"
+     },
+     {
+      "c": "D11",
+      "v": "GST rate",
+      "s": "label"
+     },
+     {
+      "c": "E11",
+      "v": 0.18,
+      "s": "input",
+      "fmt": "0.##%",
+      "align": "right"
+     },
+     {
+      "c": "D12",
+      "v": "GST type",
+      "s": "label"
+     },
+     {
+      "c": "E12",
+      "v": "CGST + SGST",
+      "s": "input",
+      "align": "right"
+     },
+     {
+      "list": "E12",
+      "items": [
+       "CGST + SGST",
+       "IGST",
+       "No GST"
+      ]
+     },
+     {
+      "height": [
+       13,
+       8
+      ]
+     },
+     {
+      "height": [
+       14,
+       8
+      ]
+     },
+     {
+      "row": 15,
+      "v": [
+       "Ref",
+       "Particulars",
+       "Rate",
+       "Worked out from",
+       "Amount"
+      ],
+      "s": "header"
+     },
+     {
+      "height": [
+       15,
+       24
+      ]
+     },
+     {
+      "c": "A16",
+      "v": "A",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B16",
+      "v": "Value of work done up to date",
+      "s": "calc"
+     },
+     {
+      "c": "C16",
+      "v": "",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D16",
+      "v": "Work Done sheet",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E16",
+      "v": "='Work Done'!J18",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A17",
+      "v": "B",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B17",
+      "v": "Less: value in earlier bills",
+      "s": "calc"
+     },
+     {
+      "c": "C17",
+      "v": "",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D17",
+      "v": "Work Done sheet",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E17",
+      "v": "='Work Done'!K18",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A18",
+      "v": "C",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B18",
+      "v": "Value of work in this bill",
+      "s": "calc"
+     },
+     {
+      "c": "C18",
+      "v": "",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D18",
+      "v": "A - B",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E18",
+      "v": "=E16-E17",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A19",
+      "v": "D",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B19",
+      "v": "Extra items approved",
+      "s": "calc"
+     },
+     {
+      "c": "C19",
+      "v": "",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D19",
+      "v": "Work Done sheet",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E19",
+      "v": "='Work Done'!I25",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A20",
+      "v": "E",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "B20",
+      "v": "Taxable value",
+      "s": "total"
+     },
+     {
+      "c": "C20",
+      "v": "",
+      "s": "total",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D20",
+      "v": "C + D",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "E20",
+      "v": "=E18+E19",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "A21",
+      "v": "F",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B21",
+      "v": "CGST",
+      "s": "calc"
+     },
+     {
+      "c": "C21",
+      "v": "=IF(E12=\"CGST + SGST\",E11/2,0)",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D21",
+      "v": "Rate x E",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E21",
+      "v": "=ROUND(E20*C21,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A22",
+      "v": "G",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B22",
+      "v": "SGST",
+      "s": "calc"
+     },
+     {
+      "c": "C22",
+      "v": "=IF(E12=\"CGST + SGST\",E11/2,0)",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D22",
+      "v": "Rate x E",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E22",
+      "v": "=ROUND(E20*C22,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A23",
+      "v": "H",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B23",
+      "v": "IGST",
+      "s": "calc"
+     },
+     {
+      "c": "C23",
+      "v": "=IF(E12=\"IGST\",E11,0)",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D23",
+      "v": "Rate x E",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E23",
+      "v": "=ROUND(E20*C23,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A24",
+      "v": "I",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "B24",
+      "v": "Bill total with GST",
+      "s": "total"
+     },
+     {
+      "c": "C24",
+      "v": "",
+      "s": "total",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D24",
+      "v": "E + F + G + H",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "E24",
+      "v": "=SUM(E20:E23)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "A25",
+      "v": "J",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B25",
+      "v": "Less: retention money",
+      "s": "calc"
+     },
+     {
+      "c": "C25",
+      "v": 0.05,
+      "s": "input",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D25",
+      "v": "Rate x E",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E25",
+      "v": "=ROUND(E20*C25,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A26",
+      "v": "K",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B26",
+      "v": "Less: recovery of advance",
+      "s": "calc"
+     },
+     {
+      "c": "C26",
+      "v": "",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D26",
+      "v": "Type the amount",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E26",
+      "v": 15000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "A27",
+      "v": "L",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B27",
+      "v": "Less: income tax TDS",
+      "s": "calc"
+     },
+     {
+      "c": "C27",
+      "v": 0.02,
+      "s": "input",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D27",
+      "v": "Rate x E",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E27",
+      "v": "=ROUND(E20*C27,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A28",
+      "v": "M",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B28",
+      "v": "Less: labour cess, if deducted",
+      "s": "calc"
+     },
+     {
+      "c": "C28",
+      "v": 0,
+      "s": "input",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D28",
+      "v": "Rate x E",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E28",
+      "v": "=ROUND(E20*C28,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A29",
+      "v": "N",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "B29",
+      "v": "Less: material, water, power, other",
+      "s": "calc"
+     },
+     {
+      "c": "C29",
+      "v": "",
+      "s": "calc",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D29",
+      "v": "Type the amount",
+      "s": "calc",
+      "align": "center"
+     },
+     {
+      "c": "E29",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "A30",
+      "v": "O",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "B30",
+      "v": "Total deductions",
+      "s": "total"
+     },
+     {
+      "c": "C30",
+      "v": "",
+      "s": "total",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D30",
+      "v": "J + K + L + M + N",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "E30",
+      "v": "=SUM(E25:E29)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "A31",
+      "v": "P",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "B31",
+      "v": "NET AMOUNT PAYABLE",
+      "s": "total"
+     },
+     {
+      "c": "C31",
+      "v": "",
+      "s": "total",
+      "fmt": "0.##%",
+      "align": "center"
+     },
+     {
+      "c": "D31",
+      "v": "I - O",
+      "s": "total",
+      "align": "center"
+     },
+     {
+      "c": "E31",
+      "v": "=E24-E30",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       31,
+       26
+      ]
+     },
+     {
+      "height": [
+       32,
+       8
+      ]
+     },
+     {
+      "c": "A33",
+      "v": "RETENTION HELD BY CLIENT",
+      "s": "band",
+      "m": "A33:C33"
+     },
+     {
+      "c": "D33",
+      "v": "  BANK DETAILS",
+      "s": "band",
+      "m": "D33:E33"
+     },
+     {
+      "c": "A34",
+      "v": "In earlier bills (type the amount)",
+      "s": "label",
+      "m": "A34:B34"
+     },
+     {
+      "c": "C34",
+      "v": 31560,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "A35",
+      "v": "In this bill",
+      "s": "label",
+      "m": "A35:B35"
+     },
+     {
+      "c": "C35",
+      "v": "=E25",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A36",
+      "v": "Total held so far",
+      "s": "label",
+      "m": "A36:B36"
+     },
+     {
+      "c": "C36",
+      "v": "=C34+C35",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "D34",
+      "v": "   [Bank name, branch]",
+      "s": "plain",
+      "m": "D34:E34"
+     },
+     {
+      "c": "D35",
+      "v": "   A/c no.: [account number]",
+      "s": "plain",
+      "m": "D35:E35"
+     },
+     {
+      "c": "D36",
+      "v": "   IFSC: [code]   UPI: [UPI ID]",
+      "s": "plain",
+      "m": "D36:E36"
+     },
+     {
+      "height": [
+       37,
+       8
+      ]
+     },
+     {
+      "c": "A38",
+      "v": "NOTES",
+      "s": "band",
+      "m": "A38:E38"
+     },
+     {
+      "c": "A39",
+      "v": "Amounts are in [INR]. Quantities are taken from the joint measurements in the Measurements sheet. Payment is due within [number] days as per the work order.",
+      "s": "plain",
+      "m": "A39:E40",
+      "wrap": true
+     },
+     {
+      "c": "A41",
+      "v": "GST, TDS and labour cess depend on the type of work and on who the contractor and client are. Check the rates on official sites or with your tax adviser.",
+      "s": "note",
+      "m": "A41:E42"
+     },
+     {
+      "height": [
+       43,
+       34
+      ]
+     },
+     {
+      "c": "A44",
+      "v": "For the contractor",
+      "s": "label",
+      "m": "A44:B44"
+     },
+     {
+      "c": "C44",
+      "v": "Measured and checked by",
+      "s": "label",
+      "m": "C44:D44"
+     },
+     {
+      "c": "E44",
+      "v": "Approved by client",
+      "s": "label"
+     },
+     {
+      "c": "A45",
+      "v": "Name, signature, date",
+      "s": "sub",
+      "m": "A45:B45"
+     },
+     {
+      "c": "C45",
+      "v": "Site engineer, date",
+      "s": "sub",
+      "m": "C45:D45"
+     },
+     {
+      "c": "E45",
+      "v": "Name, date",
+      "s": "sub"
+     }
+    ]
+   },
+   {
+    "name": "Work Done",
+    "cols": [
+     6,
+     38,
+     7,
+     11,
+     11,
+     11,
+     11,
+     11,
+     14,
+     14,
+     14,
+     14
+    ],
+    "freeze": 4,
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:L25",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       30
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Work done and value",
+      "s": "title",
+      "m": "A1:G1"
+     },
+     {
+      "c": "H1",
+      "v": "=\"Bill no. \"&Bill!E2",
+      "s": "big",
+      "m": "H1:L1"
+     },
+     {
+      "c": "A2",
+      "v": "Fill the white cells. \"This bill\" quantity comes from the Measurements sheet. A quantity over the work order turns red.",
+      "s": "sub",
+      "m": "A2:L2"
+     },
+     {
+      "height": [
+       4,
+       34
+      ]
+     },
+     {
+      "row": 4,
+      "v": [
+       "Item",
+       "Description of work",
+       "Unit",
+       "Work order qty",
+       "Rate",
+       "Earlier bills qty",
+       "This bill qty",
+       "Up to date qty",
+       "This bill amount",
+       "Up to date amount",
+       "Earlier bills amount",
+       "Work order amount"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       5,
+       17
+      ],
+      "cols": {
+       "A": {
+        "s": "input",
+        "align": "center"
+       },
+       "B": {
+        "s": "input",
+        "wrap": true
+       },
+       "C": {
+        "s": "input",
+        "align": "center"
+       },
+       "D": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "E": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "F": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "G": {
+        "v": "=IF(A{r}=\"\",\"\",SUMIF(Measurements!$B$5:$B$44,A{r},Measurements!$I$5:$I$44))",
+        "s": "calc",
+        "fmt": "#,##0.00"
+       },
+       "H": {
+        "v": "=IF(A{r}=\"\",\"\",N(F{r})+G{r})",
+        "s": "calc",
+        "fmt": "#,##0.00"
+       },
+       "I": {
+        "v": "=IF(A{r}=\"\",\"\",J{r}-K{r})",
+        "s": "calc",
+        "fmt": "money"
+       },
+       "J": {
+        "v": "=IF(A{r}=\"\",\"\",ROUND(H{r}*N(E{r}),2))",
+        "s": "calc",
+        "fmt": "money"
+       },
+       "K": {
+        "v": "=IF(A{r}=\"\",\"\",ROUND(N(F{r})*N(E{r}),2))",
+        "s": "calc",
+        "fmt": "money"
+       },
+       "L": {
+        "v": "=IF(A{r}=\"\",\"\",ROUND(N(D{r})*N(E{r}),2))",
+        "s": "calc",
+        "fmt": "money"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        1,
+        "Excavation in ordinary soil",
+        "cum",
+        120,
+        320,
+        110
+       ],
+       [
+        2,
+        "Plain cement concrete 1:4:8 in foundation",
+        "cum",
+        18,
+        5200,
+        16
+       ],
+       [
+        3,
+        "Reinforced concrete M25 in columns and beams",
+        "cum",
+        42,
+        8900,
+        20
+       ],
+       [
+        4,
+        "TMT steel reinforcement, cut and fixed",
+        "kg",
+        3800,
+        82,
+        1800
+       ],
+       [
+        5,
+        "Brickwork 230 mm thick in cement mortar 1:6",
+        "cum",
+        65,
+        6400,
+        18
+       ],
+       [
+        6,
+        "Cement plaster 12 mm thick",
+        "sqm",
+        480,
+        290,
+        0
+       ],
+       [
+        7,
+        "Formwork for columns and beams",
+        "sqm",
+        310,
+        480,
+        150
+       ]
+      ],
+      "at": "A5"
+     },
+     {
+      "c": "A18",
+      "v": "Total",
+      "s": "total",
+      "m": "A18:H18"
+     },
+     {
+      "c": "I18",
+      "v": "=SUM(I5:I17)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "J18",
+      "v": "=SUM(J5:J17)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "K18",
+      "v": "=SUM(K5:K17)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "L18",
+      "v": "=SUM(L5:L17)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "cf": "H5:H17",
+      "rule": "over",
+      "ref": "AND($A5<>\"\",N($H5)>N($D5))"
+     },
+     {
+      "c": "A20",
+      "v": "EXTRA ITEMS IN THIS BILL (NOT IN THE WORK ORDER)",
+      "s": "band",
+      "m": "A20:L20"
+     },
+     {
+      "c": "A21",
+      "v": "No.",
+      "s": "header"
+     },
+     {
+      "c": "B21",
+      "v": "Description",
+      "s": "header"
+     },
+     {
+      "c": "C21",
+      "v": "Unit",
+      "s": "header"
+     },
+     {
+      "c": "D21",
+      "v": "Approval ref. and date",
+      "s": "header",
+      "m": "D21:F21"
+     },
+     {
+      "c": "G21",
+      "v": "Qty",
+      "s": "header"
+     },
+     {
+      "c": "H21",
+      "v": "Rate",
+      "s": "header"
+     },
+     {
+      "c": "I21",
+      "v": "Amount",
+      "s": "header"
+     },
+     {
+      "c": "A22",
+      "v": "X1",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "B22",
+      "v": "",
+      "s": "input",
+      "wrap": true
+     },
+     {
+      "c": "C22",
+      "v": "",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "D22",
+      "v": "",
+      "s": "input",
+      "m": "D22:F22"
+     },
+     {
+      "c": "G22",
+      "v": null,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "H22",
+      "v": null,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "I22",
+      "v": "=ROUND(N(G22)*N(H22),2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A23",
+      "v": "X2",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "B23",
+      "v": "",
+      "s": "input",
+      "wrap": true
+     },
+     {
+      "c": "C23",
+      "v": "",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "D23",
+      "v": "",
+      "s": "input",
+      "m": "D23:F23"
+     },
+     {
+      "c": "G23",
+      "v": null,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "H23",
+      "v": null,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "I23",
+      "v": "=ROUND(N(G23)*N(H23),2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A24",
+      "v": "X3",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "B24",
+      "v": "",
+      "s": "input",
+      "wrap": true
+     },
+     {
+      "c": "C24",
+      "v": "",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "D24",
+      "v": "",
+      "s": "input",
+      "m": "D24:F24"
+     },
+     {
+      "c": "G24",
+      "v": null,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "H24",
+      "v": null,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "I24",
+      "v": "=ROUND(N(G24)*N(H24),2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B22",
+      "v": "Breaking old foundation and removing debris",
+      "s": "input",
+      "wrap": true
+     },
+     {
+      "c": "C22",
+      "v": "job",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "D22",
+      "v": "Email dated 28 Nov 2026",
+      "s": "input"
+     },
+     {
+      "c": "G22",
+      "v": 1,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "H22",
+      "v": 8500,
+      "s": "input",
+      "fmt": "#,##0.00"
+     },
+     {
+      "c": "A25",
+      "v": "Total of extra items",
+      "s": "total",
+      "m": "A25:H25"
+     },
+     {
+      "c": "I25",
+      "v": "=SUM(I22:I24)",
+      "s": "total",
+      "fmt": "money"
+     }
+    ]
+   },
+   {
+    "name": "Measurements",
+    "cols": [
+     13,
+     7,
+     36,
+     10,
+     9,
+     10,
+     10,
+     11,
+     13
+    ],
+    "freeze": 4,
+    "page": {
+     "area": "A1:I44",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       30
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Measurements for this bill",
+      "s": "title",
+      "m": "A1:F1"
+     },
+     {
+      "c": "G1",
+      "v": "=\"Bill no. \"&Bill!E2",
+      "s": "big",
+      "m": "G1:I1"
+     },
+     {
+      "c": "A2",
+      "v": "Type the item number from the Work Done sheet. Leave a size blank if it does not apply. Use a minus number in Nos for openings.",
+      "s": "sub",
+      "m": "A2:I2"
+     },
+     {
+      "height": [
+       4,
+       30
+      ]
+     },
+     {
+      "row": 4,
+      "v": [
+       "Date",
+       "Item",
+       "Location or details",
+       "Unit",
+       "Nos",
+       "Length",
+       "Breadth",
+       "Height or depth",
+       "Quantity"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       5,
+       44
+      ],
+      "cols": {
+       "A": {
+        "s": "input",
+        "fmt": "date",
+        "align": "center"
+       },
+       "B": {
+        "s": "input",
+        "align": "center"
+       },
+       "C": {
+        "s": "input",
+        "wrap": true
+       },
+       "D": {
+        "v": "=IF(B{r}=\"\",\"\",IFERROR(INDEX('Work Done'!$C$5:$C$17,MATCH(B{r},'Work Done'!$A$5:$A$17,0)),\"Check item\"))",
+        "s": "calc",
+        "align": "center"
+       },
+       "E": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "F": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "G": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "H": {
+        "s": "input",
+        "fmt": "#,##0.00"
+       },
+       "I": {
+        "v": "=IF(OR(B{r}=\"\",E{r}=\"\"),\"\",ROUND(E{r}*IF(F{r}=\"\",1,F{r})*IF(G{r}=\"\",1,G{r})*IF(H{r}=\"\",1,H{r}),3))",
+        "s": "calc",
+        "fmt": "#,##0.000"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "2026-11-24",
+        3,
+        "Columns C5 to C10",
+        null,
+        6,
+        0.3,
+        0.3,
+        3
+       ],
+       [
+        "2026-11-24",
+        7,
+        "Column sides, C5 to C10",
+        null,
+        6,
+        1.2,
+        null,
+        3
+       ],
+       [
+        "2026-11-26",
+        4,
+        "Column and beam steel, weighed",
+        null,
+        420
+       ],
+       [
+        "2026-12-02",
+        3,
+        "Plinth beams, grid 2 to 5",
+        null,
+        4,
+        4.5,
+        0.23,
+        0.45
+       ],
+       [
+        "2026-12-02",
+        7,
+        "Plinth beam sides, both faces",
+        null,
+        8,
+        4.5,
+        null,
+        0.45
+       ],
+       [
+        "2026-12-10",
+        5,
+        "Store room, long walls",
+        null,
+        2,
+        12,
+        0.23,
+        2.4
+       ],
+       [
+        "2026-12-10",
+        5,
+        "Less: window openings W1",
+        null,
+        -2,
+        1.2,
+        0.23,
+        1.5
+       ],
+       [
+        "2026-12-17",
+        6,
+        "Store room, inside face of long walls",
+        null,
+        2,
+        12,
+        null,
+        2.4
+       ],
+       [
+        "2026-12-17",
+        6,
+        "Less: window openings W1",
+        null,
+        -2,
+        1.2,
+        null,
+        1.5
+       ]
+      ],
+      "at": "A5"
+     },
+     {
+      "cf": "D5:D44",
+      "rule": "over",
+      "ref": "$D5=\"Check item\""
+     }
+    ]
+   }
+  ]
+ }
+}

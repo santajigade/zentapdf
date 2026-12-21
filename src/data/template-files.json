@@ -171,6 +171,15 @@
   "previews": 2,
   "built": "2026-12-07"
  },
+ "construction-bill-format": {
+  "files": {
+   "xlsx": 17270,
+   "pdf": 54089
+  },
+  "pages": 3,
+  "previews": 3,
+  "built": "2026-12-21"
+ },
  "cover-letter-template": {
   "files": {
    "docx": 11294,
@@ -829,6 +838,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-25"
+ },
+ "termination-letter-format": {
+  "files": {
+   "docx": 14592,
+   "pdf": 76627
+  },
+  "pages": 3,
+  "previews": 3,
+  "built": "2026-12-21"
  },
  "timesheet-template-excel": {
   "files": {
