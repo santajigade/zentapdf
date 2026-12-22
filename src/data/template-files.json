@@ -35,6 +35,15 @@
   "previews": 1,
   "built": "2026-12-06"
  },
+ "balance-sheet-format-excel": {
+  "files": {
+   "xlsx": 11994,
+   "pdf": 51056
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-22"
+ },
  "bank-reconciliation-statement-excel": {
   "files": {
    "xlsx": 12982,
@@ -674,6 +683,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-18"
+ },
+ "rent-invoice-format": {
+  "files": {
+   "xlsx": 12688,
+   "pdf": 40458
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-22"
  },
  "rent-receipt-template": {
   "files": {

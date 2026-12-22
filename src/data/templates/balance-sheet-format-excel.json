@@ -1,0 +1,1382 @@
+{
+ "slug": "balance-sheet-format-excel",
+ "category": "excel",
+ "name": "Balance Sheet Format in Excel",
+ "h1": "Balance Sheet Format in Excel (XLSX and PDF) for Small Business",
+ "metaTitle": "Balance Sheet Format in Excel: Free Template with PDF",
+ "metaDescription": "Free balance sheet format in Excel for small businesses. Two year columns, capital with drawings, a check that it balances and six key ratios worked out.",
+ "short": "Two year balance sheet for a small business with a balance check and key ratios worked out for you.",
+ "accent": "#7B4B94",
+ "maxPages": 2,
+ "useCases": [
+  "Tracking",
+  "Planning"
+ ],
+ "industries": [
+  "Small business",
+  "Retail",
+  "Students"
+ ],
+ "date": "2026-12-22",
+ "intro": "A balance sheet shows what a business owns, what it owes and what belongs to the owner on one date, usually the last day of the financial year. This Excel template uses a simple vertical format with this year and last year side by side. You type the figures, and it adds up the totals, tells you whether the sheet balances and works out six key ratios.",
+ "howTo": [
+  "Open the file in Excel, Google Sheets or LibreOffice Calc. All formulas work in all three, with no macros.",
+  "Type your business name and the balance sheet date, such as 31 March 2026. The column headings follow it.",
+  "Enter last year's opening capital. This year's opening capital is copied from last year's closing capital.",
+  "Enter capital brought in, net profit from your profit and loss account, and drawings as a plus figure.",
+  "Fill in loans and current liabilities, then fixed assets at cost, with total depreciation to date on its own line.",
+  "Add investments and current assets, including closing stock, debtors, cash and bank.",
+  "If Status says Check entries, find the missing or wrong figure until the difference is zero.",
+  "Read the Key Ratios tab, then print or save both tabs as PDF."
+ ],
+ "guide": [
+  {
+   "h": "What is in the file",
+   "p": [
+    "The **Balance Sheet** tab has two parts. Capital and Liabilities covers owner's capital with drawings and net profit, long-term loans and six current liability lines. Assets covers five fixed asset lines less depreciation, investments and six current asset lines. A Change column shows how each line moved since last year, and Status turns green when the sheet balances.",
+    "The **Key Ratios** tab works out working capital, current ratio, quick ratio, debt to capital, the owner's share of assets and net profit on capital for both years, each with a short note on what it means. The sample is a small trading business in Nagpur."
+   ]
+  },
+  {
+   "h": "How the balance sheet balances",
+   "p": [
+    "Assets always equal liabilities plus the owner's capital. Closing capital is opening capital plus fresh capital and profit, less drawings. If the totals do not match, a figure is missing, typed twice or in the wrong place. Common slips are forgetting depreciation, leaving out the bank overdraft and using a closing stock that differs from the one in your profit and loss account."
+   ]
+  },
+  {
+   "h": "Who this format is for",
+   "p": [
+    "It suits sole traders, partnerships, shops, freelancers and students learning final accounts. Companies registered in India must follow Schedule III of the Companies Act, 2013, and banks may ask for a balance sheet prepared or certified by a chartered accountant, so use this one for your own tracking and planning."
+   ]
+  }
+ ],
+ "tips": [
+  "Take every closing figure from your books on the same date, so cash, bank, stock and debtors match that day.",
+  "Leave last year's figures alone once they are final, so the Change column stays useful.",
+  "Reconcile the bank balance with your bank statement before you finish.",
+  "Save a PDF each year so you can compare several years later."
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between the vertical and horizontal formats?",
+   "a": "The horizontal format puts liabilities on the left and assets on the right. The vertical format lists capital and liabilities first and assets below. This file is vertical, which is easier to read with two years side by side."
+  },
+  {
+   "q": "Where does the net profit figure come from?",
+   "a": "From your profit and loss account for the same year. Type a loss as a minus figure."
+  },
+  {
+   "q": "Why does my balance sheet not balance?",
+   "a": "Something is missing or entered twice. Check depreciation, the overdraft, closing stock and drawings first, then compare each figure with your ledger. The Difference row shows the gap you are looking for."
+  },
+  {
+   "q": "Can a company use this format?",
+   "a": "Not for its official accounts, which must follow Schedule III in India. It still works for a quick internal view."
+  }
+ ],
+ "related": [
+  "cash-book-excel",
+  "bank-reconciliation-statement-excel",
+  "stock-statement-format",
+  "petty-cash-book-excel"
+ ],
+ "tools": [
+  "excel-to-pdf",
+  "pdf-to-excel",
+  "merge-pdf",
+  "compress-pdf"
+ ],
+ "sheet": {
+  "font": "Palatino Linotype",
+  "sheets": [
+   {
+    "name": "Balance Sheet",
+    "cols": [
+     5,
+     44,
+     16,
+     16,
+     15
+    ],
+    "freeze": 5,
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:E53",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       36
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:C1",
+      "v": "Balance Sheet",
+      "s": "title"
+     },
+     {
+      "c": "D1",
+      "m": "D1:E1",
+      "v": "Simple format for a small business",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "c": "A2",
+      "m": "A2:B2",
+      "v": "[Sharma Trading Co., Nagpur]",
+      "s": "input",
+      "bold": true
+     },
+     {
+      "c": "C2",
+      "v": "As at",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "D2",
+      "v": "2026-03-31",
+      "s": "input",
+      "fmt": "date",
+      "align": "center"
+     },
+     {
+      "c": "E2",
+      "v": "=IF(D2=\"\",\"\",\"Previous: \"&TEXT(EDATE(D2,-12),\"dd mmm yy\"))",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "height": [
+       3,
+       28
+      ]
+     },
+     {
+      "c": "A3",
+      "m": "A3:E3",
+      "v": "Type figures in the white cells for this year and last year. Shaded cells add up by themselves. Type drawings and depreciation as plus figures: the sheet takes them away.",
+      "s": "note"
+     },
+     {
+      "height": [
+       5,
+       30
+      ]
+     },
+     {
+      "c": "A5",
+      "m": "A5:B5",
+      "v": "Particulars",
+      "s": "header"
+     },
+     {
+      "c": "C5",
+      "v": "=IF(D2=\"\",\"This year\",\"As at \"&TEXT(D2,\"dd mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "D5",
+      "v": "=IF(D2=\"\",\"Last year\",\"As at \"&TEXT(EDATE(D2,-12),\"dd mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "E5",
+      "v": "Change",
+      "s": "header"
+     },
+     {
+      "c": "A6",
+      "m": "A6:E6",
+      "v": "A.  CAPITAL AND LIABILITIES",
+      "s": "band"
+     },
+     {
+      "height": [
+       6,
+       22
+      ]
+     },
+     {
+      "c": "A7",
+      "v": "1",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "B7",
+      "v": "Owner's capital",
+      "s": "label"
+     },
+     {
+      "c": "B8",
+      "v": "    Opening capital",
+      "s": "plain"
+     },
+     {
+      "c": "C8",
+      "v": "=D12",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D8",
+      "v": 800000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E8",
+      "v": "=IF(AND(C8=\"\",D8=\"\"),\"\",N(C8)-N(D8))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B9",
+      "v": "    Add: capital brought in",
+      "s": "plain"
+     },
+     {
+      "c": "C9",
+      "v": 100000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D9",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E9",
+      "v": "=IF(AND(C9=\"\",D9=\"\"),\"\",N(C9)-N(D9))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B10",
+      "v": "    Add: net profit (type a loss as minus)",
+      "s": "plain"
+     },
+     {
+      "c": "C10",
+      "v": 365000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D10",
+      "v": 310000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E10",
+      "v": "=IF(AND(C10=\"\",D10=\"\"),\"\",N(C10)-N(D10))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B11",
+      "v": "    Less: drawings",
+      "s": "plain"
+     },
+     {
+      "c": "C11",
+      "v": 270000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D11",
+      "v": 240000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E11",
+      "v": "=IF(AND(C11=\"\",D11=\"\"),\"\",N(C11)-N(D11))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B12",
+      "v": "    Closing capital",
+      "s": "label"
+     },
+     {
+      "c": "C12",
+      "v": "=C8+N(C9)+N(C10)-N(C11)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D12",
+      "v": "=D8+N(D9)+N(D10)-N(D11)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "E12",
+      "v": "=IF(AND(C12=\"\",D12=\"\"),\"\",N(C12)-N(D12))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A13",
+      "v": "2",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "B13",
+      "v": "Long-term liabilities",
+      "s": "label"
+     },
+     {
+      "c": "B14",
+      "v": "    Term loan from bank",
+      "s": "plain"
+     },
+     {
+      "c": "C14",
+      "v": 280000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D14",
+      "v": 350000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E14",
+      "v": "=IF(AND(C14=\"\",D14=\"\"),\"\",N(C14)-N(D14))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B15",
+      "v": "    Other long-term loans",
+      "s": "plain"
+     },
+     {
+      "c": "C15",
+      "v": 50000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D15",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E15",
+      "v": "=IF(AND(C15=\"\",D15=\"\"),\"\",N(C15)-N(D15))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B16",
+      "v": "    Total long-term liabilities",
+      "s": "label"
+     },
+     {
+      "c": "C16",
+      "v": "=SUM(C14:C15)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D16",
+      "v": "=SUM(D14:D15)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "E16",
+      "v": "=IF(AND(C16=\"\",D16=\"\"),\"\",N(C16)-N(D16))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A17",
+      "v": "3",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "B17",
+      "v": "Current liabilities",
+      "s": "label"
+     },
+     {
+      "c": "B18",
+      "v": "    Trade creditors (suppliers to pay)",
+      "s": "plain"
+     },
+     {
+      "c": "C18",
+      "v": 298000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D18",
+      "v": 265000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E18",
+      "v": "=IF(AND(C18=\"\",D18=\"\"),\"\",N(C18)-N(D18))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B19",
+      "v": "    Bank overdraft or short-term loan",
+      "s": "plain"
+     },
+     {
+      "c": "C19",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D19",
+      "v": 80000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E19",
+      "v": "=IF(AND(C19=\"\",D19=\"\"),\"\",N(C19)-N(D19))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B20",
+      "v": "    Outstanding expenses",
+      "s": "plain"
+     },
+     {
+      "c": "C20",
+      "v": 25500,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D20",
+      "v": 22000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E20",
+      "v": "=IF(AND(C20=\"\",D20=\"\"),\"\",N(C20)-N(D20))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B21",
+      "v": "    GST and other taxes payable",
+      "s": "plain"
+     },
+     {
+      "c": "C21",
+      "v": 21400,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D21",
+      "v": 18500,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E21",
+      "v": "=IF(AND(C21=\"\",D21=\"\"),\"\",N(C21)-N(D21))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B22",
+      "v": "    Advances from customers",
+      "s": "plain"
+     },
+     {
+      "c": "C22",
+      "v": 15000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D22",
+      "v": 10000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E22",
+      "v": "=IF(AND(C22=\"\",D22=\"\"),\"\",N(C22)-N(D22))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B23",
+      "v": "    Other current liabilities",
+      "s": "plain"
+     },
+     {
+      "c": "C23",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D23",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E23",
+      "v": "=IF(AND(C23=\"\",D23=\"\"),\"\",N(C23)-N(D23))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B24",
+      "v": "    Total current liabilities",
+      "s": "label"
+     },
+     {
+      "c": "C24",
+      "v": "=SUM(C18:C23)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D24",
+      "v": "=SUM(D18:D23)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "E24",
+      "v": "=IF(AND(C24=\"\",D24=\"\"),\"\",N(C24)-N(D24))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       25,
+       24
+      ]
+     },
+     {
+      "c": "B25",
+      "v": "TOTAL CAPITAL AND LIABILITIES",
+      "s": "total"
+     },
+     {
+      "c": "C25",
+      "v": "=C12+C16+C24",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "D25",
+      "v": "=D12+D16+D24",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "E25",
+      "v": "=IF(AND(C25=\"\",D25=\"\"),\"\",N(C25)-N(D25))",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "A25",
+      "v": "",
+      "s": "total"
+     },
+     {
+      "c": "A27",
+      "m": "A27:E27",
+      "v": "B.  ASSETS",
+      "s": "band"
+     },
+     {
+      "height": [
+       27,
+       22
+      ]
+     },
+     {
+      "c": "A28",
+      "v": "4",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "B28",
+      "v": "Fixed assets",
+      "s": "label"
+     },
+     {
+      "c": "B29",
+      "v": "    Land and building",
+      "s": "plain"
+     },
+     {
+      "c": "C29",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D29",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E29",
+      "v": "=IF(AND(C29=\"\",D29=\"\"),\"\",N(C29)-N(D29))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B30",
+      "v": "    Plant and machinery",
+      "s": "plain"
+     },
+     {
+      "c": "C30",
+      "v": 210000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D30",
+      "v": 150000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E30",
+      "v": "=IF(AND(C30=\"\",D30=\"\"),\"\",N(C30)-N(D30))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B31",
+      "v": "    Furniture and fittings",
+      "s": "plain"
+     },
+     {
+      "c": "C31",
+      "v": 180000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D31",
+      "v": 180000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E31",
+      "v": "=IF(AND(C31=\"\",D31=\"\"),\"\",N(C31)-N(D31))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B32",
+      "v": "    Vehicles",
+      "s": "plain"
+     },
+     {
+      "c": "C32",
+      "v": 420000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D32",
+      "v": 420000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E32",
+      "v": "=IF(AND(C32=\"\",D32=\"\"),\"\",N(C32)-N(D32))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B33",
+      "v": "    Computers and office equipment",
+      "s": "plain"
+     },
+     {
+      "c": "C33",
+      "v": 130000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D33",
+      "v": 95000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E33",
+      "v": "=IF(AND(C33=\"\",D33=\"\"),\"\",N(C33)-N(D33))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B34",
+      "v": "    Less: total depreciation to date",
+      "s": "plain"
+     },
+     {
+      "c": "C34",
+      "v": 310000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D34",
+      "v": 215000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E34",
+      "v": "=IF(AND(C34=\"\",D34=\"\"),\"\",N(C34)-N(D34))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B35",
+      "v": "    Net fixed assets",
+      "s": "label"
+     },
+     {
+      "c": "C35",
+      "v": "=SUM(C29:C33)-N(C34)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D35",
+      "v": "=SUM(D29:D33)-N(D34)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "E35",
+      "v": "=IF(AND(C35=\"\",D35=\"\"),\"\",N(C35)-N(D35))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A36",
+      "v": "5",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "B36",
+      "v": "Investments",
+      "s": "label"
+     },
+     {
+      "c": "B37",
+      "v": "    Long-term investments (FDs, shares, others)",
+      "s": "plain"
+     },
+     {
+      "c": "C37",
+      "v": 150000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D37",
+      "v": 100000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E37",
+      "v": "=IF(AND(C37=\"\",D37=\"\"),\"\",N(C37)-N(D37))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A38",
+      "v": "6",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "B38",
+      "v": "Current assets",
+      "s": "label"
+     },
+     {
+      "c": "B39",
+      "v": "    Closing stock",
+      "s": "plain"
+     },
+     {
+      "c": "C39",
+      "v": 520000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D39",
+      "v": 455000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E39",
+      "v": "=IF(AND(C39=\"\",D39=\"\"),\"\",N(C39)-N(D39))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B40",
+      "v": "    Trade debtors (customers who owe you)",
+      "s": "plain"
+     },
+     {
+      "c": "C40",
+      "v": 318000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D40",
+      "v": 290000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E40",
+      "v": "=IF(AND(C40=\"\",D40=\"\"),\"\",N(C40)-N(D40))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B41",
+      "v": "    Cash in hand",
+      "s": "plain"
+     },
+     {
+      "c": "C41",
+      "v": 31500,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D41",
+      "v": 28000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E41",
+      "v": "=IF(AND(C41=\"\",D41=\"\"),\"\",N(C41)-N(D41))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B42",
+      "v": "    Bank balance",
+      "s": "plain"
+     },
+     {
+      "c": "C42",
+      "v": 64400,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D42",
+      "v": 77500,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E42",
+      "v": "=IF(AND(C42=\"\",D42=\"\"),\"\",N(C42)-N(D42))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B43",
+      "v": "    Advances, deposits and prepaid expenses",
+      "s": "plain"
+     },
+     {
+      "c": "C43",
+      "v": 41000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D43",
+      "v": 35000,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E43",
+      "v": "=IF(AND(C43=\"\",D43=\"\"),\"\",N(C43)-N(D43))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B44",
+      "v": "    Other current assets",
+      "s": "plain"
+     },
+     {
+      "c": "C44",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D44",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "E44",
+      "v": "=IF(AND(C44=\"\",D44=\"\"),\"\",N(C44)-N(D44))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "B45",
+      "v": "    Total current assets",
+      "s": "label"
+     },
+     {
+      "c": "C45",
+      "v": "=SUM(C39:C44)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D45",
+      "v": "=SUM(D39:D44)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "E45",
+      "v": "=IF(AND(C45=\"\",D45=\"\"),\"\",N(C45)-N(D45))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       46,
+       24
+      ]
+     },
+     {
+      "c": "B46",
+      "v": "TOTAL ASSETS",
+      "s": "total"
+     },
+     {
+      "c": "C46",
+      "v": "=C35+N(C37)+C45",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "D46",
+      "v": "=D35+N(D37)+D45",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "E46",
+      "v": "=IF(AND(C46=\"\",D46=\"\"),\"\",N(C46)-N(D46))",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "A46",
+      "v": "",
+      "s": "total"
+     },
+     {
+      "c": "A48",
+      "m": "A48:B48",
+      "v": "Difference (assets minus capital and liabilities)",
+      "s": "label"
+     },
+     {
+      "c": "C48",
+      "v": "=ROUND(C46-C25,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D48",
+      "v": "=ROUND(D46-D25,2)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       49,
+       24
+      ]
+     },
+     {
+      "c": "A49",
+      "m": "A49:B49",
+      "v": "Status",
+      "s": "label"
+     },
+     {
+      "c": "C49",
+      "v": "=IF(C48=0,\"Balanced\",\"Check entries\")",
+      "s": "check"
+     },
+     {
+      "c": "D49",
+      "v": "=IF(D48=0,\"Balanced\",\"Check entries\")",
+      "s": "check"
+     },
+     {
+      "cf": "C49:D49",
+      "rule": "fill",
+      "ref": "C48=0",
+      "color": "#2F7D4F",
+      "text": "#FFFFFF"
+     },
+     {
+      "cf": "C49:D49",
+      "rule": "over",
+      "ref": "C48<>0"
+     },
+     {
+      "cf": "E8:E46",
+      "rule": "neg"
+     },
+     {
+      "c": "C52",
+      "m": "C52:E52",
+      "v": "______________________________",
+      "s": "plain",
+      "align": "center"
+     },
+     {
+      "c": "C53",
+      "m": "C53:E53",
+      "v": "Proprietor or partner",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "A52",
+      "m": "A52:B53",
+      "v": "Prepared by: [Name]    Date: [dd mmm yyyy]",
+      "s": "note"
+     }
+    ]
+   },
+   {
+    "name": "Key Ratios",
+    "cols": [
+     26,
+     18,
+     18,
+     62
+    ],
+    "tab": "#A98BBE",
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:D12",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       34
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:B1",
+      "v": "Key Ratios",
+      "s": "title"
+     },
+     {
+      "c": "C1",
+      "m": "C1:D1",
+      "v": "Worked out from the Balance Sheet tab",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "c": "A2",
+      "m": "A2:D2",
+      "v": "Use these to compare this year with last year. What counts as healthy depends on your trade, so read them as questions to ask, not as a verdict.",
+      "s": "note"
+     },
+     {
+      "height": [
+       2,
+       28
+      ]
+     },
+     {
+      "height": [
+       4,
+       30
+      ]
+     },
+     {
+      "row": 4,
+      "v": [
+       "Ratio",
+       "='Balance Sheet'!C5",
+       "='Balance Sheet'!D5",
+       "How it is worked out and what it tells you"
+      ],
+      "s": "header"
+     },
+     {
+      "height": [
+       5,
+       34
+      ]
+     },
+     {
+      "c": "A5",
+      "v": "Working capital",
+      "s": "label"
+     },
+     {
+      "c": "B5",
+      "v": "='Balance Sheet'!C45-'Balance Sheet'!C24",
+      "s": "calc",
+      "fmt": "money",
+      "align": "right"
+     },
+     {
+      "c": "C5",
+      "v": "='Balance Sheet'!D45-'Balance Sheet'!D24",
+      "s": "calc",
+      "fmt": "money",
+      "align": "right"
+     },
+     {
+      "c": "D5",
+      "v": "Current assets minus current liabilities. The money left to run the business day to day after paying short-term dues.",
+      "s": "plain",
+      "wrap": true
+     },
+     {
+      "height": [
+       6,
+       34
+      ]
+     },
+     {
+      "c": "A6",
+      "v": "Current ratio",
+      "s": "label"
+     },
+     {
+      "c": "B6",
+      "v": "=IF('Balance Sheet'!C24=0,\"\",'Balance Sheet'!C45/'Balance Sheet'!C24)",
+      "s": "calc",
+      "fmt": "0.00",
+      "align": "right"
+     },
+     {
+      "c": "C6",
+      "v": "=IF('Balance Sheet'!D24=0,\"\",'Balance Sheet'!D45/'Balance Sheet'!D24)",
+      "s": "calc",
+      "fmt": "0.00",
+      "align": "right"
+     },
+     {
+      "c": "D6",
+      "v": "Current assets divided by current liabilities. Below 1 means short-term dues are more than short-term assets.",
+      "s": "plain",
+      "wrap": true
+     },
+     {
+      "height": [
+       7,
+       34
+      ]
+     },
+     {
+      "c": "A7",
+      "v": "Quick ratio",
+      "s": "label"
+     },
+     {
+      "c": "B7",
+      "v": "=IF('Balance Sheet'!C24=0,\"\",('Balance Sheet'!C45-'Balance Sheet'!C39)/'Balance Sheet'!C24)",
+      "s": "calc",
+      "fmt": "0.00",
+      "align": "right"
+     },
+     {
+      "c": "C7",
+      "v": "=IF('Balance Sheet'!D24=0,\"\",('Balance Sheet'!D45-'Balance Sheet'!D39)/'Balance Sheet'!D24)",
+      "s": "calc",
+      "fmt": "0.00",
+      "align": "right"
+     },
+     {
+      "c": "D7",
+      "v": "Like the current ratio, but without stock, which can take time to sell.",
+      "s": "plain",
+      "wrap": true
+     },
+     {
+      "height": [
+       8,
+       34
+      ]
+     },
+     {
+      "c": "A8",
+      "v": "Debt to capital",
+      "s": "label"
+     },
+     {
+      "c": "B8",
+      "v": "=IF('Balance Sheet'!C12=0,\"\",('Balance Sheet'!C16+'Balance Sheet'!C19)/'Balance Sheet'!C12)",
+      "s": "calc",
+      "fmt": "0.00",
+      "align": "right"
+     },
+     {
+      "c": "C8",
+      "v": "=IF('Balance Sheet'!D12=0,\"\",('Balance Sheet'!D16+'Balance Sheet'!D19)/'Balance Sheet'!D12)",
+      "s": "calc",
+      "fmt": "0.00",
+      "align": "right"
+     },
+     {
+      "c": "D8",
+      "v": "Loans (long-term plus overdraft) divided by the owner's closing capital. Higher means more of the business is funded by borrowing.",
+      "s": "plain",
+      "wrap": true
+     },
+     {
+      "height": [
+       9,
+       34
+      ]
+     },
+     {
+      "c": "A9",
+      "v": "Owner's share of assets",
+      "s": "label"
+     },
+     {
+      "c": "B9",
+      "v": "=IF('Balance Sheet'!C46=0,\"\",'Balance Sheet'!C12/'Balance Sheet'!C46)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "C9",
+      "v": "=IF('Balance Sheet'!D46=0,\"\",'Balance Sheet'!D12/'Balance Sheet'!D46)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "D9",
+      "v": "Closing capital divided by total assets. The part of the assets that is funded by the owner.",
+      "s": "plain",
+      "wrap": true
+     },
+     {
+      "height": [
+       10,
+       34
+      ]
+     },
+     {
+      "c": "A10",
+      "v": "Net profit on capital",
+      "s": "label"
+     },
+     {
+      "c": "B10",
+      "v": "=IF(('Balance Sheet'!C8+'Balance Sheet'!C9)=0,\"\",'Balance Sheet'!C10/('Balance Sheet'!C8+'Balance Sheet'!C9))",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "C10",
+      "v": "=IF(('Balance Sheet'!D8+'Balance Sheet'!D9)=0,\"\",'Balance Sheet'!D10/('Balance Sheet'!D8+'Balance Sheet'!D9))",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "D10",
+      "v": "Net profit divided by opening capital plus capital brought in. A simple return on the money you put in.",
+      "s": "plain",
+      "wrap": true
+     },
+     {
+      "height": [
+       12,
+       30
+      ]
+     },
+     {
+      "c": "A12",
+      "m": "A12:D12",
+      "v": "This simple format suits sole traders, partnerships and small shops. Companies in India follow the format set by the Companies Act, so ask your accountant if you run a company.",
+      "s": "note"
+     }
+    ]
+   }
+  ]
+ }
+}

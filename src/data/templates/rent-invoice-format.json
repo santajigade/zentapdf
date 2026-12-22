@@ -1,0 +1,948 @@
+{
+ "slug": "rent-invoice-format",
+ "category": "invoice",
+ "name": "Rent Invoice Format",
+ "h1": "Rent Invoice Format in Excel (with PDF) for Shops and Offices",
+ "metaTitle": "Rent Invoice Format in Excel: Free GST Rent Bill and PDF",
+ "metaDescription": "Free rent invoice format in Excel and PDF for shops and offices. Adds rent, maintenance and GST, shows expected TDS and keeps a monthly rent ledger.",
+ "short": "Monthly rent bill for a shop or office with GST on each line, TDS estimate and a 12 month rent ledger.",
+ "accent": "#1E5B8C",
+ "maxPages": 2,
+ "useCases": [
+  "Billing",
+  "GST"
+ ],
+ "industries": [
+  "Small business",
+  "Retail",
+  "Services"
+ ],
+ "date": "2026-12-22",
+ "intro": "A rent invoice is the monthly bill a landlord sends for a shop, office or other property let for business. This Excel file adds up rent, maintenance and parking, works out GST on the lines that need it, and shows the TDS your tenant may deduct and what you should actually receive. A second tab keeps a running rent ledger of what is still due.",
+ "howTo": [
+  "Open the file in Excel, Google Sheets or LibreOffice Calc. The drop-downs and formulas work in all three.",
+  "Put your name, address, GSTIN and PAN at the top in place of the sample.",
+  "Type the invoice number, the invoice date and the month the rent is for. The period and due date fill in from your payment terms.",
+  "Add the tenant's name, address and GSTIN, and the premises details.",
+  "List each charge with its SAC code, pick Yes or No under GST applies?, and type the amount.",
+  "Choose the GST type and rate, set the TDS rate your tenant deducts and type any earlier balance.",
+  "Write the total in words, check your bank details, then sign and save the invoice as PDF.",
+  "When the tenant pays, note the amount, TDS and date on the Rent Ledger tab."
+ ],
+ "guide": [
+  {
+   "h": "What is in the file",
+   "p": [
+    "The **Rent Invoice** tab has landlord and tenant details, the property, six charge lines, CGST and SGST or IGST, the invoice total, earlier balance, total payable, bank and UPI details and a signature line. The sample is a December bill for a 620 sq ft shop in Nagpur.",
+    "The **Rent Ledger** tab lists 12 months from the month you choose. You type the invoice total, the amount received and the TDS deducted, and the balance due runs on by itself. Months with money still due turn red."
+   ]
+  },
+  {
+   "h": "GST on rent in India",
+   "p": [
+    "Renting out a shop, office or other commercial space is a taxable service under GST, usually at 18 percent. A landlord generally has to register only once total turnover crosses the limit, which is Rs 20 lakh for services in most states and lower in some. Renting a home to someone who lives in it is exempt.",
+    "Under reverse charge the tenant pays the GST instead. This covers a home rented to a GST-registered business, and commercial property rented by an unregistered landlord to a registered tenant. Pick **Reverse charge** or **No GST** for these. The rules change often, so check the GST portal or ask a tax adviser."
+   ]
+  },
+  {
+   "h": "TDS on rent",
+   "p": [
+    "Many business tenants deduct TDS from rent and pay it to the government in your name. Under current rules it generally applies once rent crosses Rs 50,000 a month, usually at 10 percent for land, buildings and furniture, 2 percent for plant and machinery, and 2 percent for some individual tenants. It is normally worked out on the rent without GST. The sheet gives an estimate only, so confirm the rate with your tenant or on the income tax website."
+   ]
+  }
+ ],
+ "tips": [
+  "Start a new number series each financial year, such as RI/2026-27/01, so nothing is billed twice.",
+  "Keep the due date in line with your rent agreement.",
+  "Check the ledger against your bank statement each month to catch short payments early."
+ ],
+ "faqs": [
+  {
+   "q": "How is a rent invoice different from a rent receipt?",
+   "a": "An invoice asks for the rent. A receipt confirms it was paid. Businesses usually need an invoice for their accounts, while house tenants often need receipts for HRA. ZentaPDF has a free rent receipt format for that."
+  },
+  {
+   "q": "Do I have to charge GST on rent?",
+   "a": "Only if you are registered for GST and the rent is taxable, as it usually is for commercial property. Otherwise pick No GST. Check the current rules first."
+  },
+  {
+   "q": "Can I use it outside India?",
+   "a": "Yes. Pick No GST, set the TDS rate to 0 percent and leave the SAC code column empty. Add any local sales tax as its own line."
+  },
+  {
+   "q": "Can I add electricity or water charges?",
+   "a": "Yes, as extra lines. Whether GST applies depends on how they are charged, so ask your tax adviser and set GST applies? to match."
+  }
+ ],
+ "related": [
+  "rent-receipt-template",
+  "gst-invoice-format",
+  "service-invoice-template",
+  "simple-invoice-template"
+ ],
+ "tools": [
+  "excel-to-pdf",
+  "sign-pdf",
+  "merge-pdf",
+  "compress-pdf"
+ ],
+ "sheet": {
+  "font": "Century Gothic",
+  "sheets": [
+   {
+    "name": "Rent Invoice",
+    "cols": [
+     6,
+     32,
+     17,
+     14,
+     14,
+     17
+    ],
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:F41",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       38
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:D1",
+      "v": "[Shree Ganesh Properties]",
+      "s": "title"
+     },
+     {
+      "c": "E1",
+      "m": "E1:F1",
+      "v": "RENT INVOICE",
+      "s": "big"
+     },
+     {
+      "c": "A2",
+      "m": "A2:D2",
+      "v": "[Plot 14, Ramdaspeth, Nagpur 440010]  |  [94220 00000]",
+      "s": "sub"
+     },
+     {
+      "c": "A3",
+      "m": "A3:D3",
+      "v": "GSTIN: [27ABCDE1234F1Z5]    PAN: [ABCDE1234F]",
+      "s": "plain"
+     },
+     {
+      "c": "E2",
+      "v": "Invoice no.",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F2",
+      "v": "RI/2026-27/09",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "E3",
+      "v": "Invoice date",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F3",
+      "v": "2026-12-01",
+      "s": "input",
+      "fmt": "date",
+      "align": "center"
+     },
+     {
+      "c": "E4",
+      "v": "Rent for",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F4",
+      "v": "2026-12-01",
+      "s": "input",
+      "fmt": "mmmm yyyy",
+      "align": "center"
+     },
+     {
+      "c": "E5",
+      "v": "Due date",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F5",
+      "v": "=IF(F3=\"\",\"\",F3+N(C11))",
+      "s": "calc",
+      "fmt": "date",
+      "align": "center"
+     },
+     {
+      "height": [
+       7,
+       22
+      ]
+     },
+     {
+      "c": "A7",
+      "m": "A7:C7",
+      "v": "  BILLED TO (TENANT)",
+      "s": "band"
+     },
+     {
+      "c": "D7",
+      "m": "D7:F7",
+      "v": "  RENTED PROPERTY",
+      "s": "band"
+     },
+     {
+      "c": "A8",
+      "m": "A8:C8",
+      "v": "Vidarbha Agro Traders",
+      "s": "input",
+      "bold": true
+     },
+     {
+      "c": "A9",
+      "m": "A9:C9",
+      "v": "[Tenant address]",
+      "s": "input"
+     },
+     {
+      "c": "A10",
+      "m": "A10:C10",
+      "v": "GSTIN: [27PQRSX5678K1Z2]",
+      "s": "input"
+     },
+     {
+      "c": "A11",
+      "m": "A11:B11",
+      "v": "Payment terms (days)",
+      "s": "label"
+     },
+     {
+      "c": "C11",
+      "v": 7,
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "c": "D8",
+      "v": "Premises",
+      "s": "label"
+     },
+     {
+      "c": "E8",
+      "m": "E8:F8",
+      "v": "Shop 3, Ganesh Complex",
+      "s": "input"
+     },
+     {
+      "c": "D9",
+      "v": "Area",
+      "s": "label"
+     },
+     {
+      "c": "E9",
+      "m": "E9:F9",
+      "v": "620 sq ft",
+      "s": "input"
+     },
+     {
+      "c": "D10",
+      "v": "Agreement",
+      "s": "label"
+     },
+     {
+      "c": "E10",
+      "m": "E10:F10",
+      "v": "2026-04-01",
+      "s": "input",
+      "fmt": "date",
+      "align": "left"
+     },
+     {
+      "c": "D11",
+      "v": "Period",
+      "s": "label"
+     },
+     {
+      "c": "E11",
+      "m": "E11:F11",
+      "v": "=IF(F4=\"\",\"\",TEXT(DATE(YEAR(F4),MONTH(F4),1),\"dd mmm\")&\" to \"&TEXT(EOMONTH(F4,0),\"dd mmm yyyy\"))",
+      "s": "calc"
+     },
+     {
+      "height": [
+       13,
+       30
+      ]
+     },
+     {
+      "row": 13,
+      "v": [
+       "#",
+       "Description",
+       "SAC code",
+       "GST applies?",
+       "Amount",
+       "GST on line"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       14,
+       19
+      ],
+      "cols": {
+       "A": {
+        "v": "=IF(B{r}=\"\",\"\",ROW()-13)",
+        "s": "calc",
+        "align": "center"
+       },
+       "B": {
+        "s": "input"
+       },
+       "C": {
+        "s": "input",
+        "align": "center"
+       },
+       "D": {
+        "s": "input",
+        "align": "center"
+       },
+       "E": {
+        "s": "input",
+        "fmt": "money"
+       },
+       "F": {
+        "v": "=IF(OR(D{r}<>\"Yes\",N(E{r})=0),\"\",IF(OR($C$22=\"CGST + SGST\",$C$22=\"IGST\"),ROUND(E{r}*$C$21,2),0))",
+        "s": "calc",
+        "fmt": "money"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "Monthly rent for the shop",
+        "997212",
+        "Yes",
+        65000
+       ],
+       [
+        "Maintenance (common areas)",
+        "997212",
+        "Yes",
+        6500
+       ],
+       [
+        "Reserved parking, 1 car",
+        "997212",
+        "Yes",
+        2000
+       ]
+      ],
+      "at": "B14"
+     },
+     {
+      "list": "D14:D19",
+      "items": [
+       "Yes",
+       "No"
+      ]
+     },
+     {
+      "c": "A21",
+      "m": "A21:B21",
+      "v": "GST rate",
+      "s": "label"
+     },
+     {
+      "c": "C21",
+      "v": 0.18,
+      "s": "input",
+      "fmt": "pct",
+      "align": "center"
+     },
+     {
+      "c": "A22",
+      "m": "A22:B22",
+      "v": "GST type",
+      "s": "label"
+     },
+     {
+      "c": "C22",
+      "v": "CGST + SGST",
+      "s": "input",
+      "align": "center"
+     },
+     {
+      "list": "C22",
+      "items": [
+       "CGST + SGST",
+       "IGST",
+       "Reverse charge (tenant pays)",
+       "No GST"
+      ]
+     },
+     {
+      "height": [
+       23,
+       32
+      ]
+     },
+     {
+      "c": "A23",
+      "m": "A23:C23",
+      "v": "=IF($C$22=\"Reverse charge (tenant pays)\",\"Reverse charge: no GST is added here. The tenant pays the GST on this rent directly. Check that reverse charge applies to you.\",IF($C$22=\"No GST\",\"No GST is added. Use this if you are not registered for GST or the rent is exempt, such as a home let for living in.\",\"GST is worked out on the lines marked Yes. Use IGST when the property and the tenant are in different states.\"))",
+      "s": "note"
+     },
+     {
+      "c": "A24",
+      "m": "A24:B24",
+      "v": "TDS rate the tenant may deduct",
+      "s": "label"
+     },
+     {
+      "c": "C24",
+      "v": 0.1,
+      "s": "input",
+      "fmt": "pct",
+      "align": "center"
+     },
+     {
+      "c": "A25",
+      "m": "A25:B25",
+      "v": "TDS on this bill (before GST)",
+      "s": "label"
+     },
+     {
+      "c": "C25",
+      "v": "=ROUND(SUM(E14:E19)*N(C24),0)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "A26",
+      "m": "A26:B26",
+      "v": "You should receive",
+      "s": "label"
+     },
+     {
+      "c": "C26",
+      "v": "=F28-C25",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       27,
+       30
+      ]
+     },
+     {
+      "c": "A27",
+      "m": "A27:C28",
+      "v": "TDS is worked out on the rent without GST. Set the rate to 0% if your tenant does not deduct TDS. Rules and limits change, so check them each year.",
+      "s": "note"
+     },
+     {
+      "c": "D21",
+      "m": "D21:E21",
+      "v": "Taxable value",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F21",
+      "v": "=SUMIFS(E14:E19,D14:D19,\"Yes\")",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D22",
+      "m": "D22:E22",
+      "v": "Charges without GST",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F22",
+      "v": "=SUM(E14:E19)-F21",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D23",
+      "m": "D23:E23",
+      "v": "=IF($C$22=\"IGST\",\"IGST\",\"CGST\")",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F23",
+      "v": "=IF($C$22=\"CGST + SGST\",ROUND(F21*$C$21/2,2),IF($C$22=\"IGST\",ROUND(F21*$C$21,2),0))",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D24",
+      "m": "D24:E24",
+      "v": "SGST",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F24",
+      "v": "=IF($C$22=\"CGST + SGST\",ROUND(F21*$C$21/2,2),0)",
+      "s": "calc",
+      "fmt": "money"
+     },
+     {
+      "c": "D25",
+      "m": "D25:E25",
+      "v": "Invoice total",
+      "s": "total",
+      "align": "right"
+     },
+     {
+      "c": "F25",
+      "v": "=SUM(E14:E19)+F23+F24",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "D26",
+      "m": "D26:E26",
+      "v": "Earlier balance due",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F26",
+      "v": 29380,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "c": "D27",
+      "m": "D27:E27",
+      "v": "Less: advance adjusted",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "F27",
+      "v": 0,
+      "s": "input",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       28,
+       26
+      ]
+     },
+     {
+      "c": "D28",
+      "m": "D28:E28",
+      "v": "Total payable",
+      "s": "total",
+      "align": "right"
+     },
+     {
+      "c": "F28",
+      "v": "=F25+N(F26)-N(F27)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "A30",
+      "m": "A30:F30",
+      "v": "Amount in words (invoice total): Eighty-six thousand seven hundred thirty rupees only",
+      "s": "input"
+     },
+     {
+      "height": [
+       30,
+       22
+      ]
+     },
+     {
+      "c": "A32",
+      "m": "A32:C32",
+      "v": "  PAY TO",
+      "s": "band"
+     },
+     {
+      "c": "D32",
+      "m": "D32:F32",
+      "v": "  NOTES",
+      "s": "band"
+     },
+     {
+      "c": "A33",
+      "m": "A33:C33",
+      "v": "Account name:  [Shree Ganesh Properties]",
+      "s": "input"
+     },
+     {
+      "c": "A34",
+      "m": "A34:C34",
+      "v": "Bank and branch:  [Bank name, branch]",
+      "s": "input"
+     },
+     {
+      "c": "A35",
+      "m": "A35:C35",
+      "v": "Account no.:  [0000 0000 0000]",
+      "s": "input"
+     },
+     {
+      "c": "A36",
+      "m": "A36:C36",
+      "v": "IFSC:  [ABCD0001234]",
+      "s": "input"
+     },
+     {
+      "c": "A37",
+      "m": "A37:C37",
+      "v": "UPI ID:  [name@bank]",
+      "s": "input"
+     },
+     {
+      "c": "D33",
+      "m": "D33:F37",
+      "v": "Please pay by the due date shown. Late payment terms are as per the rent agreement dated above. Quote the invoice number when you pay. [Add any other terms here.]",
+      "s": "note"
+     },
+     {
+      "c": "D40",
+      "m": "D40:F40",
+      "v": "______________________________",
+      "s": "plain",
+      "align": "center"
+     },
+     {
+      "c": "D41",
+      "m": "D41:F41",
+      "v": "Landlord or authorised signatory",
+      "s": "label",
+      "align": "center"
+     },
+     {
+      "c": "A40",
+      "m": "A40:C41",
+      "v": "This is a format to fill in. Check the GST and TDS treatment of your rent with a tax adviser or the official GST and income tax portals.",
+      "s": "note"
+     },
+     {
+      "height": [
+       33,
+       19
+      ]
+     },
+     {
+      "height": [
+       34,
+       19
+      ]
+     },
+     {
+      "height": [
+       35,
+       19
+      ]
+     },
+     {
+      "height": [
+       36,
+       19
+      ]
+     },
+     {
+      "height": [
+       37,
+       19
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Rent Ledger",
+    "cols": [
+     5,
+     12,
+     15,
+     14,
+     14,
+     14,
+     13,
+     15
+    ],
+    "tab": "#5C7FA6",
+    "freeze": 6,
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:H21",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       34
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:F1",
+      "v": "Rent Ledger",
+      "s": "title"
+     },
+     {
+      "c": "G1",
+      "m": "G1:H1",
+      "v": "One row per month",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "c": "A3",
+      "m": "A3:B3",
+      "v": "Ledger starts",
+      "s": "label"
+     },
+     {
+      "c": "C3",
+      "v": "2026-04-01",
+      "s": "input",
+      "fmt": "mmm yyyy",
+      "align": "center"
+     },
+     {
+      "c": "D3",
+      "m": "D3:H3",
+      "v": "Type the first month of the lease year. Months fill in by themselves.",
+      "s": "note"
+     },
+     {
+      "c": "A4",
+      "m": "A4:B4",
+      "v": "Tenant",
+      "s": "label"
+     },
+     {
+      "c": "C4",
+      "m": "C4:E4",
+      "v": "='Rent Invoice'!A8",
+      "s": "calc"
+     },
+     {
+      "height": [
+       6,
+       30
+      ]
+     },
+     {
+      "row": 6,
+      "v": [
+       "#",
+       "Month",
+       "Invoice no.",
+       "Invoice total",
+       "Received",
+       "TDS deducted",
+       "Received on",
+       "Balance due"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       7,
+       18
+      ],
+      "cols": {
+       "A": {
+        "v": "=ROW()-6",
+        "s": "calc",
+        "align": "center"
+       },
+       "B": {
+        "v": "=EDATE($C$3,ROW()-7)",
+        "s": "calc",
+        "fmt": "mmm yyyy",
+        "align": "center"
+       },
+       "C": {
+        "s": "input",
+        "align": "center"
+       },
+       "D": {
+        "s": "input",
+        "fmt": "money"
+       },
+       "E": {
+        "s": "input",
+        "fmt": "money"
+       },
+       "F": {
+        "s": "input",
+        "fmt": "money"
+       },
+       "G": {
+        "s": "input",
+        "fmt": "dd mmm yy",
+        "align": "center"
+       },
+       "H": {
+        "v": "=IF(AND(D{r}=\"\",E{r}=\"\",F{r}=\"\"),\"\",N(H{p})+N(D{r})-N(E{r})-N(F{r}))",
+        "s": "calc",
+        "fmt": "money"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "RI/2026-27/01",
+        86730,
+        79380,
+        7350,
+        "2026-04-03"
+       ],
+       [
+        "RI/2026-27/02",
+        86730,
+        79380,
+        7350,
+        "2026-05-04"
+       ],
+       [
+        "RI/2026-27/03",
+        86730,
+        79380,
+        7350,
+        "2026-06-05"
+       ],
+       [
+        "RI/2026-27/04",
+        86730,
+        79380,
+        7350,
+        "2026-07-06"
+       ],
+       [
+        "RI/2026-27/05",
+        86730,
+        79380,
+        7350,
+        "2026-08-07"
+       ],
+       [
+        "RI/2026-27/06",
+        86730,
+        79380,
+        7350,
+        "2026-09-03"
+       ],
+       [
+        "RI/2026-27/07",
+        86730,
+        79380,
+        7350,
+        "2026-10-04"
+       ],
+       [
+        "RI/2026-27/08",
+        86730,
+        50000,
+        7350,
+        "2026-11-09"
+       ],
+       [
+        "RI/2026-27/09",
+        86730,
+        null,
+        null,
+        null
+       ]
+      ],
+      "at": "C7"
+     },
+     {
+      "c": "A19",
+      "m": "A19:C19",
+      "v": "Totals",
+      "s": "total"
+     },
+     {
+      "c": "D19",
+      "v": "=SUM(D7:D18)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "E19",
+      "v": "=SUM(E7:E18)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "F19",
+      "v": "=SUM(F7:F18)",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "c": "G19",
+      "v": "Now due",
+      "s": "total",
+      "align": "right"
+     },
+     {
+      "c": "H19",
+      "v": "=D19-E19-F19",
+      "s": "total",
+      "fmt": "money"
+     },
+     {
+      "height": [
+       20,
+       30
+      ]
+     },
+     {
+      "height": [
+       21,
+       14
+      ]
+     },
+     {
+      "c": "A20",
+      "m": "A20:H21",
+      "v": "Balance due = earlier balance + invoice total - amount received - TDS deducted. Ask your tenant for the TDS certificate and check that the TDS shows in your tax credit statement on the income tax portal.",
+      "s": "note"
+     },
+     {
+      "cf": "H7:H19",
+      "rule": "over",
+      "ref": "AND(ISNUMBER(H7),H7>0)"
+     }
+    ]
+   }
+  ]
+ }
+}

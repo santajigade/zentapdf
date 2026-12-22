@@ -952,8 +952,8 @@
    "slug": "rent-invoice-format",
    "category": "invoice",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-22",
    "note": "Monthly rent invoice for shops or offices with rent, maintenance and tax lines; check GST rules. IN 720/mo, US 590/mo."
   },
   {
@@ -961,8 +961,8 @@
    "slug": "balance-sheet-format-excel",
    "category": "excel",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-22",
    "note": "Simple balance sheet in Excel with assets, liabilities and capital that must balance; not a statutory Schedule III format. IN 1.3k/mo."
   },
   {
