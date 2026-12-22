@@ -121,8 +121,8 @@ Open:
 - [x] Compress PDF without losing quality (compress-pdf), added 2026-12-16, about 3,600/month (Semrush India); check overlap with how-to-compress-pdf-for-email first, done 2026-12-20 (how-to-compress-pdf-without-losing-quality; angle: quality test of each level with real numbers, size limits stay in how-to-compress-pdf-for-email)
 - [x] Word to JPG (word-to-pdf, pdf-to-jpg), added 2026-12-21, about 110,000/month (Semrush India), done 2026-12-21 (how-to-convert-word-to-jpg)
 - [x] UPI QR code (qr-code-generator, Text tab), added 2026-12-21, about 74,000/month for "upi qr code generator" (Semrush India), done 2026-12-21 (how-to-make-upi-qr-code)
-- [ ] JFIF to JPG (convert-image), added 2026-12-21, about 33,100/month, plus 22,200 for "jfif to pdf" (Semrush India); check first that the tool opens .jfif files, and overlap with how-to-convert-jpeg-to-jpg
-- [ ] Excel to JPG (excel-to-pdf, pdf-to-jpg), added 2026-12-21, about 18,100/month (Semrush India); keep apart from how-to-convert-word-to-jpg
+- [x] JFIF to JPG (convert-image), added 2026-12-21, about 33,100/month, plus 22,200 for "jfif to pdf" (Semrush India); check first that the tool opens .jfif files, and overlap with how-to-convert-jpeg-to-jpg, done 2026-12-22 (how-to-convert-jfif-to-jpg; angle: JFIF to JPG and PDF, renaming, stopping Windows saving .jfif; tool opens .jfif, tested)
+- [x] Excel to JPG (excel-to-pdf, pdf-to-jpg), added 2026-12-21, about 18,100/month (Semrush India); keep apart from how-to-convert-word-to-jpg, done 2026-12-22 (how-to-convert-excel-to-jpg)
 - [ ] PAN card PDF password (unlock-pdf), added 2026-12-21, about 8,100/month (Semrush India); verify the e-PAN password format on official sites
 - [ ] Google review QR code (qr-code-generator), added 2026-12-21, about 6,600/month (Semrush India)
 - [ ] WhatsApp DP size (crop-image, resize-image), added 2026-12-21, about 6,600/month (Semrush India)
