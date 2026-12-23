@@ -123,8 +123,8 @@ Open:
 - [x] UPI QR code (qr-code-generator, Text tab), added 2026-12-21, about 74,000/month for "upi qr code generator" (Semrush India), done 2026-12-21 (how-to-make-upi-qr-code)
 - [x] JFIF to JPG (convert-image), added 2026-12-21, about 33,100/month, plus 22,200 for "jfif to pdf" (Semrush India); check first that the tool opens .jfif files, and overlap with how-to-convert-jpeg-to-jpg, done 2026-12-22 (how-to-convert-jfif-to-jpg; angle: JFIF to JPG and PDF, renaming, stopping Windows saving .jfif; tool opens .jfif, tested)
 - [x] Excel to JPG (excel-to-pdf, pdf-to-jpg), added 2026-12-21, about 18,100/month (Semrush India); keep apart from how-to-convert-word-to-jpg, done 2026-12-22 (how-to-convert-excel-to-jpg)
-- [ ] PAN card PDF password (unlock-pdf), added 2026-12-21, about 8,100/month (Semrush India); verify the e-PAN password format on official sites
-- [ ] Google review QR code (qr-code-generator), added 2026-12-21, about 6,600/month (Semrush India)
+- [x] PAN card PDF password (unlock-pdf), added 2026-12-21, about 8,100/month (Semrush India); verify the e-PAN password format on official sites, done 2026-12-23 (pan-card-pdf-password; DDMMYYYY confirmed on Protean, company rule from Paytm, ClearTax, Adobe)
+- [x] Google review QR code (qr-code-generator), added 2026-12-21, about 6,600/month (Semrush India), done 2026-12-23 (how-to-make-google-review-qr-code)
 - [ ] WhatsApp DP size (crop-image, resize-image), added 2026-12-21, about 6,600/month (Semrush India)
 - [ ] Bank statement PDF to Excel (pdf-to-excel), added 2026-12-21, about 5,400/month (Semrush India); check overlap with how-to-convert-pdf-to-excel first
 - [ ] PDF to CSV (pdf-to-excel), added 2026-12-21, about 4,400/month (Semrush India); check overlap with how-to-convert-pdf-to-excel first
