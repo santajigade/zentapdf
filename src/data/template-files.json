@@ -1,4 +1,13 @@
 {
+ "admission-form-format": {
+  "files": {
+   "docx": 13504,
+   "pdf": 82324
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-23"
+ },
  "apology-letter-format": {
   "files": {
    "docx": 12153,
@@ -617,6 +626,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-20"
+ },
+ "profit-and-loss-statement-excel": {
+  "files": {
+   "xlsx": 14185,
+   "pdf": 42924
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-23"
  },
  "proforma-invoice-template": {
   "files": {

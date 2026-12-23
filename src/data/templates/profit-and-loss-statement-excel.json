@@ -1,0 +1,3590 @@
+{
+ "slug": "profit-and-loss-statement-excel",
+ "category": "excel",
+ "name": "Profit and Loss Statement in Excel",
+ "h1": "Profit and Loss Account Format in Excel (XLSX and PDF), Month by Month",
+ "metaTitle": "Profit and Loss Account Format in Excel: Free P&L Sheet",
+ "metaDescription": "Free profit and loss account format in Excel. Twelve months of sales, cost of goods sold, expenses, gross and net profit, with quarter totals and margins.",
+ "short": "Twelve month P&L for a small business: gross profit, net profit, margins and a quarter by quarter summary.",
+ "accent": "#22577A",
+ "maxPages": 2,
+ "useCases": [
+  "Tracking",
+  "Planning"
+ ],
+ "industries": [
+  "Small business",
+  "Retail",
+  "Students"
+ ],
+ "date": "2026-12-23",
+ "intro": "A profit and loss account, also called an income statement or P&L, shows whether your business made money over a period. Sales less the cost of goods sold gives gross profit, and taking away running expenses, depreciation and interest leaves net profit. This Excel sheet does that for every month of your financial year, with a summary tab for quarters and margins.",
+ "howTo": [
+  "Open the file in Excel, Google Sheets or LibreOffice Calc. There are no macros, and the formulas work in all three.",
+  "Type your business name and the first day of your financial year, such as 1 April 2025. The month headings change to match.",
+  "Enter each month's sales and any sales returns or discounts. Net sales works itself out.",
+  "Type the opening stock for the first month only. After that, each month's opening stock is last month's closing stock.",
+  "Fill in purchases, direct expenses and the closing stock you counted at the end of each month.",
+  "Enter operating expenses, depreciation, other income and loan interest. Type every expense as a plus figure.",
+  "Check gross profit, net profit and the two margin rows. A loss shows in red.",
+  "Open the Summary tab for quarter totals and quick facts, then print or save both tabs as PDF."
+ ],
+ "guide": [
+  {
+   "h": "What is in the file",
+   "p": [
+    "The **Monthly P&L** tab has twelve month columns, a year total and a % of sales column. It covers income, cost of goods sold, eight operating expense lines and other items, and works out gross profit, operating profit before depreciation, profit before tax, net profit and both margins for every month. The sample is a kitchenware shop in Indore that gets busier around Diwali.",
+    "The **Summary** tab totals the months into four quarters and the year. It also shows the best and weakest months for net profit, average monthly profit, the number of loss months and operating expenses as a share of sales."
+   ]
+  },
+  {
+   "h": "How the figures connect",
+   "p": [
+    "Cost of goods sold is opening stock plus purchases plus direct expenses, less closing stock. Gross profit is net sales less cost of goods sold. Net profit is gross profit less operating expenses, depreciation, interest and tax, plus any other income. Gross margin and net margin are those profits divided by net sales.",
+    "Closing stock matters a lot here. If you guess it, the monthly profit will be off, so count it or take it from your stock register."
+   ]
+  },
+  {
+   "h": "Who should use this format",
+   "p": [
+    "It suits shops, traders, small manufacturers, freelancers and students learning final accounts. Sole traders and partnerships have no fixed format, but companies registered in India must prepare official accounts in the Schedule III format of the Companies Act, 2013. Tax depends on how your business is set up, so check with your accountant or official sources before you fill in the tax row."
+   ]
+  }
+ ],
+ "tips": [
+  "Fill in the month as soon as you close your books for it, while the bills are still easy to find.",
+  "Put the owner's personal spending in drawings, not in expenses, or your profit will look lower than it is.",
+  "Compare the % of sales column each quarter to spot an expense that is growing faster than sales."
+ ],
+ "faqs": [
+  {
+   "q": "Is a profit and loss account the same as an income statement?",
+   "a": "Yes. Both names mean the same report: income less expenses for a period, ending in a profit or a loss."
+  },
+  {
+   "q": "What is the difference between gross profit and net profit?",
+   "a": "Gross profit is net sales less the cost of the goods you sold. Net profit is what is left after you also take away running expenses, depreciation, interest and tax and add other income."
+  },
+  {
+   "q": "Can I use it for a service business with no stock?",
+   "a": "Yes. Leave opening stock, purchases and closing stock at zero and put direct costs, such as subcontractor fees, in the direct expenses row."
+  },
+  {
+   "q": "Why is my profit different from the money in my bank?",
+   "a": "A P&L counts sales and expenses when they happen, not when cash moves. Unpaid customer bills, stock purchases and loan repayments all change your bank balance without matching your profit."
+  }
+ ],
+ "related": [
+  "balance-sheet-format-excel",
+  "cash-book-excel",
+  "sales-report-excel",
+  "expense-tracker-excel"
+ ],
+ "tools": [
+  "excel-to-pdf",
+  "pdf-to-excel",
+  "merge-pdf",
+  "compress-pdf"
+ ],
+ "sheet": {
+  "font": "Gill Sans MT",
+  "sheets": [
+   {
+    "name": "Monthly P&L",
+    "cols": [
+     40,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     10.5,
+     12,
+     9
+    ],
+    "freeze": 5,
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:O38",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       34
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Profit and Loss Statement",
+      "s": "title",
+      "m": "A1:F1"
+     },
+     {
+      "c": "G1",
+      "v": "Month by month, with year total and % of sales",
+      "s": "sub",
+      "m": "G1:O1",
+      "align": "right"
+     },
+     {
+      "height": [
+       2,
+       22
+      ]
+     },
+     {
+      "c": "A2",
+      "v": "[Sharma Kitchenware, Indore]",
+      "s": "input",
+      "m": "A2:F2",
+      "bold": true
+     },
+     {
+      "c": "K2",
+      "v": "Year starts on",
+      "s": "label",
+      "m": "K2:L2",
+      "align": "right"
+     },
+     {
+      "c": "M2",
+      "v": "2025-04-01",
+      "s": "input",
+      "m": "M2:N2",
+      "fmt": "date",
+      "align": "center"
+     },
+     {
+      "c": "O2",
+      "v": "=IF(M2=\"\",\"\",\"FY \"&TEXT(M2,\"yyyy\")&\"-\"&RIGHT(TEXT(EDATE(M2,12),\"yyyy\"),2))",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "height": [
+       3,
+       26
+      ]
+     },
+     {
+      "c": "A3",
+      "v": "Type figures in the white cells. Shaded cells work out by themselves. Enter returns, closing stock and every expense as plus figures. Opening stock for each month is taken from last month's closing stock.",
+      "s": "note",
+      "m": "A3:O3"
+     },
+     {
+      "height": [
+       5,
+       30
+      ]
+     },
+     {
+      "c": "A5",
+      "v": "Particulars",
+      "s": "header"
+     },
+     {
+      "c": "B5",
+      "v": "=IF($M$2=\"\",\"Month 1\",TEXT(EDATE($M$2,0),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "C5",
+      "v": "=IF($M$2=\"\",\"Month 2\",TEXT(EDATE($M$2,1),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "D5",
+      "v": "=IF($M$2=\"\",\"Month 3\",TEXT(EDATE($M$2,2),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "E5",
+      "v": "=IF($M$2=\"\",\"Month 4\",TEXT(EDATE($M$2,3),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "F5",
+      "v": "=IF($M$2=\"\",\"Month 5\",TEXT(EDATE($M$2,4),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "G5",
+      "v": "=IF($M$2=\"\",\"Month 6\",TEXT(EDATE($M$2,5),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "H5",
+      "v": "=IF($M$2=\"\",\"Month 7\",TEXT(EDATE($M$2,6),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "I5",
+      "v": "=IF($M$2=\"\",\"Month 8\",TEXT(EDATE($M$2,7),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "J5",
+      "v": "=IF($M$2=\"\",\"Month 9\",TEXT(EDATE($M$2,8),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "K5",
+      "v": "=IF($M$2=\"\",\"Month 10\",TEXT(EDATE($M$2,9),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "L5",
+      "v": "=IF($M$2=\"\",\"Month 11\",TEXT(EDATE($M$2,10),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "M5",
+      "v": "=IF($M$2=\"\",\"Month 12\",TEXT(EDATE($M$2,11),\"mmm yy\"))",
+      "s": "header"
+     },
+     {
+      "c": "N5",
+      "v": "Year total",
+      "s": "header"
+     },
+     {
+      "c": "O5",
+      "v": "% of sales",
+      "s": "header"
+     },
+     {
+      "height": [
+       6,
+       20
+      ]
+     },
+     {
+      "c": "A6",
+      "v": "A.  INCOME",
+      "s": "band",
+      "m": "A6:O6"
+     },
+     {
+      "c": "A7",
+      "v": "Sales",
+      "s": "plain"
+     },
+     {
+      "c": "B7",
+      "v": 385000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C7",
+      "v": 362000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D7",
+      "v": 348000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E7",
+      "v": 371000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F7",
+      "v": 402000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G7",
+      "v": 456000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H7",
+      "v": 618000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I7",
+      "v": 574000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J7",
+      "v": 428000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K7",
+      "v": 395000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L7",
+      "v": 372000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M7",
+      "v": 441000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N7",
+      "v": "=SUM(B7:M7)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O7",
+      "v": "",
+      "s": "calc",
+      "align": "right"
+     },
+     {
+      "c": "A8",
+      "v": "Less: sales returns and discounts",
+      "s": "plain"
+     },
+     {
+      "c": "B8",
+      "v": 6200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C8",
+      "v": 5400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D8",
+      "v": 5100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E8",
+      "v": 6000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F8",
+      "v": 6800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G8",
+      "v": 7900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H8",
+      "v": 11800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I8",
+      "v": 10200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J8",
+      "v": 7100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K8",
+      "v": 6400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L8",
+      "v": 5900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M8",
+      "v": 7300,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N8",
+      "v": "=SUM(B8:M8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O8",
+      "v": "=IF(N$9=0,\"\",N8/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A9",
+      "v": "Net sales",
+      "s": "plain"
+     },
+     {
+      "c": "B9",
+      "v": "=N(B7)-N(B8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C9",
+      "v": "=N(C7)-N(C8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D9",
+      "v": "=N(D7)-N(D8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E9",
+      "v": "=N(E7)-N(E8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F9",
+      "v": "=N(F7)-N(F8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G9",
+      "v": "=N(G7)-N(G8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "H9",
+      "v": "=N(H7)-N(H8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "I9",
+      "v": "=N(I7)-N(I8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "J9",
+      "v": "=N(J7)-N(J8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "K9",
+      "v": "=N(K7)-N(K8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "L9",
+      "v": "=N(L7)-N(L8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "M9",
+      "v": "=N(M7)-N(M8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "N9",
+      "v": "=SUM(B9:M9)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O9",
+      "v": "=IF(N$9=0,\"\",N9/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       10,
+       20
+      ]
+     },
+     {
+      "c": "A10",
+      "v": "B.  COST OF GOODS SOLD",
+      "s": "band",
+      "m": "A10:O10"
+     },
+     {
+      "c": "A11",
+      "v": "Opening stock",
+      "s": "plain"
+     },
+     {
+      "c": "B11",
+      "v": 410000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C11",
+      "v": "=B14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D11",
+      "v": "=C14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E11",
+      "v": "=D14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F11",
+      "v": "=E14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G11",
+      "v": "=F14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "H11",
+      "v": "=G14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "I11",
+      "v": "=H14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "J11",
+      "v": "=I14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "K11",
+      "v": "=J14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "L11",
+      "v": "=K14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "M11",
+      "v": "=L14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "N11",
+      "v": "=B11",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O11",
+      "v": "",
+      "s": "calc"
+     },
+     {
+      "c": "A12",
+      "v": "Add: purchases",
+      "s": "plain"
+     },
+     {
+      "c": "B12",
+      "v": 255000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C12",
+      "v": 231000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D12",
+      "v": 228000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E12",
+      "v": 249000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F12",
+      "v": 291000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G12",
+      "v": 340000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H12",
+      "v": 351000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I12",
+      "v": 343000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J12",
+      "v": 272000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K12",
+      "v": 257000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L12",
+      "v": 237000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M12",
+      "v": 292000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N12",
+      "v": "=SUM(B12:M12)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O12",
+      "v": "=IF(N$9=0,\"\",N12/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A13",
+      "v": "Add: direct expenses (freight, labour, power)",
+      "s": "plain"
+     },
+     {
+      "c": "B13",
+      "v": 9500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C13",
+      "v": 9000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D13",
+      "v": 8600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E13",
+      "v": 9200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F13",
+      "v": 9800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G13",
+      "v": 11500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H13",
+      "v": 14200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I13",
+      "v": 12800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J13",
+      "v": 10100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K13",
+      "v": 9400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L13",
+      "v": 9100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M13",
+      "v": 10600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N13",
+      "v": "=SUM(B13:M13)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O13",
+      "v": "=IF(N$9=0,\"\",N13/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A14",
+      "v": "Less: closing stock",
+      "s": "plain"
+     },
+     {
+      "c": "B14",
+      "v": 415000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C14",
+      "v": 411000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D14",
+      "v": 413000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E14",
+      "v": 421000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F14",
+      "v": 451000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G14",
+      "v": 496000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H14",
+      "v": 446000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I14",
+      "v": 416000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J14",
+      "v": 410000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K14",
+      "v": 410000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L14",
+      "v": 405000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M14",
+      "v": 410000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N14",
+      "v": "=M14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O14",
+      "v": "",
+      "s": "calc"
+     },
+     {
+      "c": "A15",
+      "v": "Cost of goods sold",
+      "s": "plain"
+     },
+     {
+      "c": "B15",
+      "v": "=N(B11)+N(B12)+N(B13)-N(B14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C15",
+      "v": "=N(C11)+N(C12)+N(C13)-N(C14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D15",
+      "v": "=N(D11)+N(D12)+N(D13)-N(D14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E15",
+      "v": "=N(E11)+N(E12)+N(E13)-N(E14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F15",
+      "v": "=N(F11)+N(F12)+N(F13)-N(F14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G15",
+      "v": "=N(G11)+N(G12)+N(G13)-N(G14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "H15",
+      "v": "=N(H11)+N(H12)+N(H13)-N(H14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "I15",
+      "v": "=N(I11)+N(I12)+N(I13)-N(I14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "J15",
+      "v": "=N(J11)+N(J12)+N(J13)-N(J14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "K15",
+      "v": "=N(K11)+N(K12)+N(K13)-N(K14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "L15",
+      "v": "=N(L11)+N(L12)+N(L13)-N(L14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "M15",
+      "v": "=N(M11)+N(M12)+N(M13)-N(M14)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "N15",
+      "v": "=N11+N12+N13-N14",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O15",
+      "v": "=IF(N$9=0,\"\",N15/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       16,
+       22
+      ]
+     },
+     {
+      "c": "A16",
+      "v": "GROSS PROFIT",
+      "s": "total"
+     },
+     {
+      "c": "B16",
+      "v": "=B9-B15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C16",
+      "v": "=C9-C15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D16",
+      "v": "=D9-D15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E16",
+      "v": "=E9-E15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F16",
+      "v": "=F9-F15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G16",
+      "v": "=G9-G15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "H16",
+      "v": "=H9-H15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "I16",
+      "v": "=I9-I15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "J16",
+      "v": "=J9-J15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "K16",
+      "v": "=K9-K15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "L16",
+      "v": "=L9-L15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "M16",
+      "v": "=M9-M15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "N16",
+      "v": "=N9-N15",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "O16",
+      "v": "=IF(N$9=0,\"\",N16/N$9)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A17",
+      "v": "Gross margin",
+      "s": "plain"
+     },
+     {
+      "c": "B17",
+      "v": "=IF(B9=0,\"\",B16/B9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "C17",
+      "v": "=IF(C9=0,\"\",C16/C9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "D17",
+      "v": "=IF(D9=0,\"\",D16/D9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "E17",
+      "v": "=IF(E9=0,\"\",E16/E9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "F17",
+      "v": "=IF(F9=0,\"\",F16/F9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "G17",
+      "v": "=IF(G9=0,\"\",G16/G9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "H17",
+      "v": "=IF(H9=0,\"\",H16/H9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "I17",
+      "v": "=IF(I9=0,\"\",I16/I9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "J17",
+      "v": "=IF(J9=0,\"\",J16/J9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "K17",
+      "v": "=IF(K9=0,\"\",K16/K9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "L17",
+      "v": "=IF(L9=0,\"\",L16/L9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "M17",
+      "v": "=IF(M9=0,\"\",M16/M9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "N17",
+      "v": "=IF(N9=0,\"\",N16/N9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "O17",
+      "v": "",
+      "s": "calc"
+     },
+     {
+      "height": [
+       18,
+       20
+      ]
+     },
+     {
+      "c": "A18",
+      "v": "C.  OPERATING EXPENSES",
+      "s": "band",
+      "m": "A18:O18"
+     },
+     {
+      "c": "A19",
+      "v": "Salaries and staff wages",
+      "s": "plain"
+     },
+     {
+      "c": "B19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H19",
+      "v": 54000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I19",
+      "v": 54000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M19",
+      "v": 48000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N19",
+      "v": "=SUM(B19:M19)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O19",
+      "v": "=IF(N$9=0,\"\",N19/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A20",
+      "v": "Shop rent",
+      "s": "plain"
+     },
+     {
+      "c": "B20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M20",
+      "v": 35000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N20",
+      "v": "=SUM(B20:M20)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O20",
+      "v": "=IF(N$9=0,\"\",N20/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A21",
+      "v": "Electricity, phone and internet",
+      "s": "plain"
+     },
+     {
+      "c": "B21",
+      "v": 6800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C21",
+      "v": 8200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D21",
+      "v": 8900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E21",
+      "v": 7600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F21",
+      "v": 7100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G21",
+      "v": 6900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H21",
+      "v": 7400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I21",
+      "v": 6600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J21",
+      "v": 5900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K21",
+      "v": 5800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L21",
+      "v": 6200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M21",
+      "v": 7300,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N21",
+      "v": "=SUM(B21:M21)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O21",
+      "v": "=IF(N$9=0,\"\",N21/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A22",
+      "v": "Advertising and promotion",
+      "s": "plain"
+     },
+     {
+      "c": "B22",
+      "v": 4000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C22",
+      "v": 3000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D22",
+      "v": 3000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E22",
+      "v": 3500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F22",
+      "v": 5000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G22",
+      "v": 9000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H22",
+      "v": 18000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I22",
+      "v": 12000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J22",
+      "v": 5000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K22",
+      "v": 4000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L22",
+      "v": 3500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M22",
+      "v": 6000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N22",
+      "v": "=SUM(B22:M22)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O22",
+      "v": "=IF(N$9=0,\"\",N22/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A23",
+      "v": "Transport and delivery",
+      "s": "plain"
+     },
+     {
+      "c": "B23",
+      "v": 5200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C23",
+      "v": 4800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D23",
+      "v": 4700,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E23",
+      "v": 5000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F23",
+      "v": 5600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G23",
+      "v": 6300,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H23",
+      "v": 8900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I23",
+      "v": 8100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J23",
+      "v": 5800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K23",
+      "v": 5300,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L23",
+      "v": 5000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M23",
+      "v": 5900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N23",
+      "v": "=SUM(B23:M23)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O23",
+      "v": "=IF(N$9=0,\"\",N23/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A24",
+      "v": "Repairs and maintenance",
+      "s": "plain"
+     },
+     {
+      "c": "B24",
+      "v": 1500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C24",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D24",
+      "v": 2800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E24",
+      "v": 1200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F24",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G24",
+      "v": 3500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H24",
+      "v": 1800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I24",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J24",
+      "v": 1200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K24",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L24",
+      "v": 2400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M24",
+      "v": 900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N24",
+      "v": "=SUM(B24:M24)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O24",
+      "v": "=IF(N$9=0,\"\",N24/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A25",
+      "v": "Office, packing and admin expenses",
+      "s": "plain"
+     },
+     {
+      "c": "B25",
+      "v": 3800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C25",
+      "v": 3500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D25",
+      "v": 3400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E25",
+      "v": 3600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F25",
+      "v": 3900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G25",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H25",
+      "v": 6200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I25",
+      "v": 5700,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J25",
+      "v": 4100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K25",
+      "v": 3800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L25",
+      "v": 3600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M25",
+      "v": 4300,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N25",
+      "v": "=SUM(B25:M25)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O25",
+      "v": "=IF(N$9=0,\"\",N25/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A26",
+      "v": "Bank charges, fees and other expenses",
+      "s": "plain"
+     },
+     {
+      "c": "B26",
+      "v": 1700,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C26",
+      "v": 1500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D26",
+      "v": 1600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E26",
+      "v": 1600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F26",
+      "v": 1800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G26",
+      "v": 2100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H26",
+      "v": 2900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I26",
+      "v": 2600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J26",
+      "v": 1900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K26",
+      "v": 1700,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L26",
+      "v": 1600,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M26",
+      "v": 2400,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N26",
+      "v": "=SUM(B26:M26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O26",
+      "v": "=IF(N$9=0,\"\",N26/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A27",
+      "v": "Total operating expenses",
+      "s": "plain"
+     },
+     {
+      "c": "B27",
+      "v": "=SUM(B19:B26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C27",
+      "v": "=SUM(C19:C26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D27",
+      "v": "=SUM(D19:D26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E27",
+      "v": "=SUM(E19:E26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F27",
+      "v": "=SUM(F19:F26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G27",
+      "v": "=SUM(G19:G26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "H27",
+      "v": "=SUM(H19:H26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "I27",
+      "v": "=SUM(I19:I26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "J27",
+      "v": "=SUM(J19:J26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "K27",
+      "v": "=SUM(K19:K26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "L27",
+      "v": "=SUM(L19:L26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "M27",
+      "v": "=SUM(M19:M26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "N27",
+      "v": "=SUM(N19:N26)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O27",
+      "v": "=IF(N$9=0,\"\",N27/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       28,
+       22
+      ]
+     },
+     {
+      "c": "A28",
+      "v": "OPERATING PROFIT (before depreciation)",
+      "s": "total"
+     },
+     {
+      "c": "B28",
+      "v": "=B16-B27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C28",
+      "v": "=C16-C27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D28",
+      "v": "=D16-D27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E28",
+      "v": "=E16-E27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F28",
+      "v": "=F16-F27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G28",
+      "v": "=G16-G27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "H28",
+      "v": "=H16-H27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "I28",
+      "v": "=I16-I27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "J28",
+      "v": "=J16-J27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "K28",
+      "v": "=K16-K27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "L28",
+      "v": "=L16-L27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "M28",
+      "v": "=M16-M27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "N28",
+      "v": "=N16-N27",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "O28",
+      "v": "=IF(N$9=0,\"\",N28/N$9)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       29,
+       20
+      ]
+     },
+     {
+      "c": "A29",
+      "v": "D.  OTHER ITEMS",
+      "s": "band",
+      "m": "A29:O29"
+     },
+     {
+      "c": "A30",
+      "v": "Less: depreciation",
+      "s": "plain"
+     },
+     {
+      "c": "B30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M30",
+      "v": 4500,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N30",
+      "v": "=SUM(B30:M30)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O30",
+      "v": "=IF(N$9=0,\"\",N30/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A31",
+      "v": "Add: other income (interest, commission)",
+      "s": "plain"
+     },
+     {
+      "c": "B31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D31",
+      "v": 1850,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G31",
+      "v": 1900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J31",
+      "v": 1950,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L31",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M31",
+      "v": 2000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N31",
+      "v": "=SUM(B31:M31)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O31",
+      "v": "=IF(N$9=0,\"\",N31/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A32",
+      "v": "Less: interest on loans",
+      "s": "plain"
+     },
+     {
+      "c": "B32",
+      "v": 3200,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C32",
+      "v": 3150,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D32",
+      "v": 3100,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E32",
+      "v": 3050,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F32",
+      "v": 3000,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G32",
+      "v": 2950,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H32",
+      "v": 2900,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I32",
+      "v": 2850,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J32",
+      "v": 2800,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K32",
+      "v": 2750,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L32",
+      "v": 2700,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M32",
+      "v": 2650,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N32",
+      "v": "=SUM(B32:M32)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O32",
+      "v": "=IF(N$9=0,\"\",N32/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       33,
+       22
+      ]
+     },
+     {
+      "c": "A33",
+      "v": "PROFIT BEFORE TAX",
+      "s": "total"
+     },
+     {
+      "c": "B33",
+      "v": "=B28-N(B30)+N(B31)-N(B32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C33",
+      "v": "=C28-N(C30)+N(C31)-N(C32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D33",
+      "v": "=D28-N(D30)+N(D31)-N(D32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E33",
+      "v": "=E28-N(E30)+N(E31)-N(E32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F33",
+      "v": "=F28-N(F30)+N(F31)-N(F32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G33",
+      "v": "=G28-N(G30)+N(G31)-N(G32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "H33",
+      "v": "=H28-N(H30)+N(H31)-N(H32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "I33",
+      "v": "=I28-N(I30)+N(I31)-N(I32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "J33",
+      "v": "=J28-N(J30)+N(J31)-N(J32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "K33",
+      "v": "=K28-N(K30)+N(K31)-N(K32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "L33",
+      "v": "=L28-N(L30)+N(L31)-N(L32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "M33",
+      "v": "=M28-N(M30)+N(M31)-N(M32)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "N33",
+      "v": "=N28-N30+N31-N32",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "O33",
+      "v": "=IF(N$9=0,\"\",N33/N$9)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A34",
+      "v": "Less: income tax (if you set it aside monthly)",
+      "s": "plain"
+     },
+     {
+      "c": "B34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "C34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "D34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "E34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "F34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "G34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "H34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "I34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "J34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "K34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "L34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "M34",
+      "v": 0,
+      "s": "input",
+      "fmt": "int"
+     },
+     {
+      "c": "N34",
+      "v": "=SUM(B34:M34)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "O34",
+      "v": "=IF(N$9=0,\"\",N34/N$9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       35,
+       24
+      ]
+     },
+     {
+      "c": "A35",
+      "v": "NET PROFIT",
+      "s": "total"
+     },
+     {
+      "c": "B35",
+      "v": "=B33-N(B34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C35",
+      "v": "=C33-N(C34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D35",
+      "v": "=D33-N(D34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E35",
+      "v": "=E33-N(E34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F35",
+      "v": "=F33-N(F34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G35",
+      "v": "=G33-N(G34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "H35",
+      "v": "=H33-N(H34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "I35",
+      "v": "=I33-N(I34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "J35",
+      "v": "=J33-N(J34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "K35",
+      "v": "=K33-N(K34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "L35",
+      "v": "=L33-N(L34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "M35",
+      "v": "=M33-N(M34)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "N35",
+      "v": "=N33-N34",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "O35",
+      "v": "=IF(N$9=0,\"\",N35/N$9)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A36",
+      "v": "Net margin",
+      "s": "plain"
+     },
+     {
+      "c": "B36",
+      "v": "=IF(B9=0,\"\",B35/B9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "C36",
+      "v": "=IF(C9=0,\"\",C35/C9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "D36",
+      "v": "=IF(D9=0,\"\",D35/D9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "E36",
+      "v": "=IF(E9=0,\"\",E35/E9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "F36",
+      "v": "=IF(F9=0,\"\",F35/F9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "G36",
+      "v": "=IF(G9=0,\"\",G35/G9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "H36",
+      "v": "=IF(H9=0,\"\",H35/H9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "I36",
+      "v": "=IF(I9=0,\"\",I35/I9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "J36",
+      "v": "=IF(J9=0,\"\",J35/J9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "K36",
+      "v": "=IF(K9=0,\"\",K35/K9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "L36",
+      "v": "=IF(L9=0,\"\",L35/L9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "M36",
+      "v": "=IF(M9=0,\"\",M35/M9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "N36",
+      "v": "=IF(N9=0,\"\",N35/N9)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "O36",
+      "v": "",
+      "s": "calc"
+     },
+     {
+      "cf": "B16:N16",
+      "rule": "neg"
+     },
+     {
+      "cf": "B28:N28",
+      "rule": "neg"
+     },
+     {
+      "cf": "B33:N35",
+      "rule": "neg"
+     },
+     {
+      "height": [
+       38,
+       30
+      ]
+     },
+     {
+      "c": "A38",
+      "v": "Tax on business income depends on how your business is set up and on current rates, so check with your accountant or the Income Tax Department before you fill row 34. Companies in India prepare official accounts in the Schedule III format.",
+      "s": "note",
+      "m": "A38:J38"
+     },
+     {
+      "c": "K38",
+      "v": "Prepared by: [Name]     Date: [dd mmm yyyy]",
+      "s": "note",
+      "m": "K38:O38"
+     }
+    ]
+   },
+   {
+    "name": "Summary",
+    "cols": [
+     30,
+     17,
+     17,
+     17,
+     17,
+     15,
+     11
+    ],
+    "tab": "#7FA6C2",
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:G25",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       34
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Quarter and Year Summary",
+      "s": "title",
+      "m": "A1:D1"
+     },
+     {
+      "c": "E1",
+      "v": "='Monthly P&L'!A2",
+      "s": "sub",
+      "m": "E1:G1",
+      "align": "right"
+     },
+     {
+      "c": "A2",
+      "v": "Everything here is worked out from the Monthly P&L tab. Quarters follow the year start you typed there.",
+      "s": "note",
+      "m": "A2:G2"
+     },
+     {
+      "height": [
+       2,
+       22
+      ]
+     },
+     {
+      "height": [
+       4,
+       30
+      ]
+     },
+     {
+      "c": "A4",
+      "v": "Particulars",
+      "s": "header"
+     },
+     {
+      "c": "B4",
+      "v": "='Monthly P&L'!B5&\" to \"&'Monthly P&L'!D5",
+      "s": "header"
+     },
+     {
+      "c": "C4",
+      "v": "='Monthly P&L'!E5&\" to \"&'Monthly P&L'!G5",
+      "s": "header"
+     },
+     {
+      "c": "D4",
+      "v": "='Monthly P&L'!H5&\" to \"&'Monthly P&L'!J5",
+      "s": "header"
+     },
+     {
+      "c": "E4",
+      "v": "='Monthly P&L'!K5&\" to \"&'Monthly P&L'!M5",
+      "s": "header"
+     },
+     {
+      "c": "F4",
+      "v": "Year",
+      "s": "header"
+     },
+     {
+      "c": "G4",
+      "v": "% of sales",
+      "s": "header"
+     },
+     {
+      "height": [
+       5,
+       22
+      ]
+     },
+     {
+      "c": "A5",
+      "v": "Net sales",
+      "s": "label"
+     },
+     {
+      "c": "B5",
+      "v": "=SUM('Monthly P&L'!B9:D9)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C5",
+      "v": "=SUM('Monthly P&L'!E9:G9)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D5",
+      "v": "=SUM('Monthly P&L'!H9:J9)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E5",
+      "v": "=SUM('Monthly P&L'!K9:M9)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F5",
+      "v": "=SUM(B5:E5)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G5",
+      "v": "=IF($F$5=0,\"\",F5/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       6,
+       22
+      ]
+     },
+     {
+      "c": "A6",
+      "v": "Cost of goods sold",
+      "s": "label"
+     },
+     {
+      "c": "B6",
+      "v": "=SUM('Monthly P&L'!B9:D9)-SUM('Monthly P&L'!B16:D16)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C6",
+      "v": "=SUM('Monthly P&L'!E9:G9)-SUM('Monthly P&L'!E16:G16)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D6",
+      "v": "=SUM('Monthly P&L'!H9:J9)-SUM('Monthly P&L'!H16:J16)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E6",
+      "v": "=SUM('Monthly P&L'!K9:M9)-SUM('Monthly P&L'!K16:M16)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F6",
+      "v": "=SUM(B6:E6)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G6",
+      "v": "=IF($F$5=0,\"\",F6/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       7,
+       22
+      ]
+     },
+     {
+      "c": "A7",
+      "v": "Gross profit",
+      "s": "total"
+     },
+     {
+      "c": "B7",
+      "v": "=SUM('Monthly P&L'!B16:D16)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C7",
+      "v": "=SUM('Monthly P&L'!E16:G16)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D7",
+      "v": "=SUM('Monthly P&L'!H16:J16)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E7",
+      "v": "=SUM('Monthly P&L'!K16:M16)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F7",
+      "v": "=SUM(B7:E7)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G7",
+      "v": "=IF($F$5=0,\"\",F7/$F$5)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       8,
+       22
+      ]
+     },
+     {
+      "c": "A8",
+      "v": "Operating expenses",
+      "s": "label"
+     },
+     {
+      "c": "B8",
+      "v": "=SUM('Monthly P&L'!B27:D27)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C8",
+      "v": "=SUM('Monthly P&L'!E27:G27)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D8",
+      "v": "=SUM('Monthly P&L'!H27:J27)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E8",
+      "v": "=SUM('Monthly P&L'!K27:M27)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F8",
+      "v": "=SUM(B8:E8)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G8",
+      "v": "=IF($F$5=0,\"\",F8/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       9,
+       22
+      ]
+     },
+     {
+      "c": "A9",
+      "v": "Depreciation",
+      "s": "label"
+     },
+     {
+      "c": "B9",
+      "v": "=SUM('Monthly P&L'!B30:D30)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C9",
+      "v": "=SUM('Monthly P&L'!E30:G30)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D9",
+      "v": "=SUM('Monthly P&L'!H30:J30)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E9",
+      "v": "=SUM('Monthly P&L'!K30:M30)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F9",
+      "v": "=SUM(B9:E9)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G9",
+      "v": "=IF($F$5=0,\"\",F9/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       10,
+       22
+      ]
+     },
+     {
+      "c": "A10",
+      "v": "Other income",
+      "s": "label"
+     },
+     {
+      "c": "B10",
+      "v": "=SUM('Monthly P&L'!B31:D31)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C10",
+      "v": "=SUM('Monthly P&L'!E31:G31)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D10",
+      "v": "=SUM('Monthly P&L'!H31:J31)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E10",
+      "v": "=SUM('Monthly P&L'!K31:M31)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F10",
+      "v": "=SUM(B10:E10)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G10",
+      "v": "=IF($F$5=0,\"\",F10/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       11,
+       22
+      ]
+     },
+     {
+      "c": "A11",
+      "v": "Interest on loans",
+      "s": "label"
+     },
+     {
+      "c": "B11",
+      "v": "=SUM('Monthly P&L'!B32:D32)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C11",
+      "v": "=SUM('Monthly P&L'!E32:G32)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D11",
+      "v": "=SUM('Monthly P&L'!H32:J32)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E11",
+      "v": "=SUM('Monthly P&L'!K32:M32)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F11",
+      "v": "=SUM(B11:E11)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G11",
+      "v": "=IF($F$5=0,\"\",F11/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       12,
+       22
+      ]
+     },
+     {
+      "c": "A12",
+      "v": "Profit before tax",
+      "s": "total"
+     },
+     {
+      "c": "B12",
+      "v": "=SUM('Monthly P&L'!B33:D33)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C12",
+      "v": "=SUM('Monthly P&L'!E33:G33)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D12",
+      "v": "=SUM('Monthly P&L'!H33:J33)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E12",
+      "v": "=SUM('Monthly P&L'!K33:M33)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F12",
+      "v": "=SUM(B12:E12)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G12",
+      "v": "=IF($F$5=0,\"\",F12/$F$5)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       13,
+       22
+      ]
+     },
+     {
+      "c": "A13",
+      "v": "Income tax",
+      "s": "label"
+     },
+     {
+      "c": "B13",
+      "v": "=SUM('Monthly P&L'!B34:D34)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "C13",
+      "v": "=SUM('Monthly P&L'!E34:G34)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "D13",
+      "v": "=SUM('Monthly P&L'!H34:J34)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "E13",
+      "v": "=SUM('Monthly P&L'!K34:M34)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "F13",
+      "v": "=SUM(B13:E13)",
+      "s": "calc",
+      "fmt": "int"
+     },
+     {
+      "c": "G13",
+      "v": "=IF($F$5=0,\"\",F13/$F$5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "height": [
+       14,
+       22
+      ]
+     },
+     {
+      "c": "A14",
+      "v": "Net profit",
+      "s": "total"
+     },
+     {
+      "c": "B14",
+      "v": "=SUM('Monthly P&L'!B35:D35)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "C14",
+      "v": "=SUM('Monthly P&L'!E35:G35)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "D14",
+      "v": "=SUM('Monthly P&L'!H35:J35)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "E14",
+      "v": "=SUM('Monthly P&L'!K35:M35)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "F14",
+      "v": "=SUM(B14:E14)",
+      "s": "total",
+      "fmt": "int"
+     },
+     {
+      "c": "G14",
+      "v": "=IF($F$5=0,\"\",F14/$F$5)",
+      "s": "total",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A15",
+      "v": "Gross margin",
+      "s": "label"
+     },
+     {
+      "c": "B15",
+      "v": "=IF(B5=0,\"\",B7/B5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "C15",
+      "v": "=IF(C5=0,\"\",C7/C5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "D15",
+      "v": "=IF(D5=0,\"\",D7/D5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "E15",
+      "v": "=IF(E5=0,\"\",E7/E5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "F15",
+      "v": "=IF(F5=0,\"\",F7/F5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "A16",
+      "v": "Net margin",
+      "s": "label"
+     },
+     {
+      "c": "B16",
+      "v": "=IF(B5=0,\"\",B14/B5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "C16",
+      "v": "=IF(C5=0,\"\",C14/C5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "D16",
+      "v": "=IF(D5=0,\"\",D14/D5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "E16",
+      "v": "=IF(E5=0,\"\",E14/E5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "c": "F16",
+      "v": "=IF(F5=0,\"\",F14/F5)",
+      "s": "calc",
+      "fmt": "pct1",
+      "align": "right"
+     },
+     {
+      "cf": "B5:F14",
+      "rule": "neg"
+     },
+     {
+      "height": [
+       18,
+       24
+      ]
+     },
+     {
+      "c": "A18",
+      "v": "Quick facts",
+      "s": "band",
+      "m": "A18:G18"
+     },
+     {
+      "height": [
+       19,
+       22
+      ]
+     },
+     {
+      "c": "A19",
+      "v": "Best month for net profit",
+      "s": "plain",
+      "m": "A19:C19"
+     },
+     {
+      "c": "D19",
+      "v": "=IF(COUNT('Monthly P&L'!B35:M35)=0,\"\",INDEX('Monthly P&L'!B5:M5,MATCH(MAX('Monthly P&L'!B35:M35),'Monthly P&L'!B35:M35,0)))",
+      "s": "check",
+      "m": "D19:E19"
+     },
+     {
+      "height": [
+       20,
+       22
+      ]
+     },
+     {
+      "c": "A20",
+      "v": "Weakest month for net profit",
+      "s": "plain",
+      "m": "A20:C20"
+     },
+     {
+      "c": "D20",
+      "v": "=IF(COUNT('Monthly P&L'!B35:M35)=0,\"\",INDEX('Monthly P&L'!B5:M5,MATCH(MIN('Monthly P&L'!B35:M35),'Monthly P&L'!B35:M35,0)))",
+      "s": "check",
+      "m": "D20:E20"
+     },
+     {
+      "height": [
+       21,
+       22
+      ]
+     },
+     {
+      "c": "A21",
+      "v": "Average net profit per month",
+      "s": "plain",
+      "m": "A21:C21"
+     },
+     {
+      "c": "D21",
+      "v": "=IF(COUNT('Monthly P&L'!B35:M35)=0,\"\",AVERAGE('Monthly P&L'!B35:M35))",
+      "s": "check",
+      "m": "D21:E21",
+      "fmt": "int"
+     },
+     {
+      "height": [
+       22,
+       22
+      ]
+     },
+     {
+      "c": "A22",
+      "v": "Months with a loss",
+      "s": "plain",
+      "m": "A22:C22"
+     },
+     {
+      "c": "D22",
+      "v": "=COUNTIF('Monthly P&L'!B35:M35,\"<0\")",
+      "s": "check",
+      "m": "D22:E22",
+      "fmt": "int"
+     },
+     {
+      "height": [
+       23,
+       22
+      ]
+     },
+     {
+      "c": "A23",
+      "v": "Operating expenses as % of net sales",
+      "s": "plain",
+      "m": "A23:C23"
+     },
+     {
+      "c": "D23",
+      "v": "=IF(F5=0,\"\",F8/F5)",
+      "s": "check",
+      "m": "D23:E23",
+      "fmt": "pct1"
+     },
+     {
+      "height": [
+       25,
+       40
+      ]
+     },
+     {
+      "c": "A25",
+      "v": "Use these figures to plan: which months need extra stock, when to cut spending and how much profit to expect. A P&L shows profit, not cash in the bank, so keep a cash book as well.",
+      "s": "note",
+      "m": "A25:G25"
+     }
+    ]
+   }
+  ]
+ }
+}

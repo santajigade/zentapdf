@@ -1,0 +1,531 @@
+{
+ "slug": "admission-form-format",
+ "category": "forms",
+ "name": "School Admission Form Format",
+ "h1": "Admission Form Format for School (Word and PDF)",
+ "metaTitle": "Admission Form Format: Free School Form in Word & PDF",
+ "metaDescription": "Free school admission form format in Word and PDF. Student, parent, address, previous school, health, documents checklist, declaration and office use boxes.",
+ "short": "Two page school admission form with student, parent and previous school details, a documents checklist and declaration.",
+ "accent": "#A0522D",
+ "useCases": [
+  "Study"
+ ],
+ "industries": [
+  "Schools",
+  "Education"
+ ],
+ "date": "2026-12-23",
+ "intro": "An admission form collects what a school needs before it admits a child: student and parent details, address, previous school, health needs and the documents attached. This format fits on two A4 pages, with a photo box, a sibling table, a parent declaration and office use sections. Print it blank, or edit the headings for a coaching class.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "Replace the school name, address, phone, email, board and affiliation number at the top, and set the academic year.",
+  "Edit the documents list and the category options to match your school's rules, and delete any field you do not use.",
+  "Print copies, or save it as a PDF that parents can fill in and print.",
+  "Ask parents to fill sections A to H, paste a photo, attach the documents and sign the declaration.",
+  "When you receive the form, fill in the office use box on page 1 and the school use box on page 2.",
+  "Scan the signed form and keep it in the student's file."
+ ],
+ "guide": [
+  {
+   "h": "What is in the form",
+   "p": [
+    "Page one has the school header, a coloured title band with the academic year, an office use box next to a photo space, and three sections: student details, a parent and guardian table with columns for father, mother and guardian, and the address with a school transport choice.",
+    "Page two starts with previous school details, including the transfer certificate number. Then come health needs and an emergency contact, brothers or sisters already in the school, a documents checklist, the parent declaration with three signature lines, and a box where the school records the test result, fee receipt and principal's signature."
+   ]
+  },
+  {
+   "h": "Documents schools usually ask for",
+   "p": [
+    "There is no single national list in India. Schools commonly ask for a birth certificate, photos, address proof, the last report card and, from Class 2 upwards, a transfer certificate. Caste, income or EWS certificates are needed only for seats under a quota. Each board, state and school sets its own rules, so the form tells parents to check with the school office.",
+    "In Delhi, the Directorate of Education has said schools should not deny admission only because a child has no Aadhaar card, so this form does not ask for it. Rules may differ in other states, so check before you add any ID number."
+   ]
+  },
+  {
+   "h": "Keep the data safe",
+   "p": [
+    "The form holds a child's personal and health details and parents' phone numbers. Store filled forms in a locked cupboard or a folder only the office can open, and collect only what you use. India's Digital Personal Data Protection Act, 2023 has rules on children's data, so check what applies to your school."
+   ]
+  }
+ ],
+ "tips": [
+  "Give parents a checklist of documents along with the form so they come with everything in one visit.",
+  "Ask for the date of birth exactly as it appears on the birth certificate, since later school records follow it.",
+  "Number each form before handing it out so you can track how many came back."
+ ],
+ "faqs": [
+  {
+   "q": "Can I use this admission form for a coaching class or college?",
+   "a": "Yes. Change the heading and class names, and delete fields like the transfer certificate or school transport if you do not need them."
+  },
+  {
+   "q": "Is the transfer certificate needed for every admission?",
+   "a": "Usually not for nursery or Class 1, as the child has no previous school. For higher classes most schools ask for it. Check your board and state rules."
+  },
+  {
+   "q": "Why does the form ask for annual income?",
+   "a": "Only for families applying for a fee concession or an EWS seat. Others can leave it blank, and you can delete the row if your school does not need it."
+  },
+  {
+   "q": "Can parents fill it on a computer?",
+   "a": "Yes. They can type on the lines in Word or Google Docs, then print, paste a photo and sign."
+  },
+  {
+   "q": "Does this form replace the online admission process?",
+   "a": "No. Where a state or board runs online admission, such as for quota seats, parents must apply there too. This form is for the school's own records."
+  }
+ ],
+ "related": [
+  "self-declaration-form",
+  "employee-information-form",
+  "job-application-form-template",
+  "marksheet-format-excel"
+ ],
+ "tools": [
+  "word-to-pdf",
+  "edit-pdf",
+  "sign-pdf",
+  "jpg-to-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 15
+  },
+  "size": 9.5,
+  "font": "Trebuchet MS",
+  "headFont": "Bookman Old Style",
+  "titleSize": 20,
+  "blocks": [
+   {
+    "type": "title",
+    "text": "[Name of School]",
+    "align": "center",
+    "size": 20,
+    "sub": "[Address, City, PIN code]  |  [Phone]  |  [Email]  |  Affiliated to [Board], Affiliation no. [ ]"
+   },
+   {
+    "type": "title",
+    "text": "APPLICATION FOR ADMISSION",
+    "band": true,
+    "align": "center",
+    "size": 15,
+    "sub": "Academic year [2027-28]   |   Please write in capital letters"
+   },
+   {
+    "type": "columns",
+    "after": 4,
+    "cols": [
+     {
+      "w": 3,
+      "title": "For office use",
+      "lines": [
+       "Form no. ..............................     Date received ..............................",
+       "Admission no. .........................     Class and section allotted ................",
+       "Received by ..........................................................................................",
+       "~ Parents: please fill sections A to H and sign on page 2."
+      ]
+     },
+     {
+      "w": 1,
+      "fill": true,
+      "align": "center",
+      "lines": [
+       "",
+       "~ Paste a recent",
+       "~ colour photo",
+       "~ of the student",
+       "~ (35 x 45 mm)"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "A. Student details",
+    "caps": false,
+    "size": 11.5,
+    "before": 4
+   },
+   {
+    "type": "fields",
+    "cols": 1,
+    "labelWidth": 0.22,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Full name",
+      "[First name]   [Middle name]   [Surname]"
+     ]
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.44,
+    "rowHeight": 7,
+    "items": [
+     [
+      "Class applied for",
+      ""
+     ],
+     [
+      "Stream (Class XI only)",
+      ""
+     ],
+     [
+      "Date of birth",
+      ""
+     ],
+     [
+      "Place of birth",
+      ""
+     ],
+     [
+      "Gender",
+      ""
+     ],
+     [
+      "Nationality",
+      ""
+     ],
+     [
+      "Mother tongue",
+      ""
+     ],
+     [
+      "Blood group",
+      ""
+     ],
+     [
+      "Category, if claiming a quota",
+      "[General / SC / ST / OBC / EWS]"
+     ],
+     [
+      "APAAR or student ID, if any",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "B. Parent and guardian details",
+    "caps": false,
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "rowHeight": 6.5,
+    "after": 4,
+    "columns": [
+     {
+      "h": "Details",
+      "w": 1.7
+     },
+     {
+      "h": "Father",
+      "w": 1.4
+     },
+     {
+      "h": "Mother",
+      "w": 1.4
+     },
+     {
+      "h": "Guardian (if any)",
+      "w": 1.4
+     }
+    ],
+    "rows": [
+     [
+      "Full name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Qualification",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Occupation and employer",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Mobile number",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Email",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Annual income (for EWS or fee concession)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "C. Address",
+    "caps": false,
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "fields",
+    "cols": 1,
+    "labelWidth": 0.22,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Residential address",
+      ""
+     ],
+     [
+      " ",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 3,
+    "labelWidth": 0.42,
+    "rowHeight": 7,
+    "items": [
+     [
+      "City",
+      ""
+     ],
+     [
+      "PIN code",
+      ""
+     ],
+     [
+      "School transport",
+      "[Yes / No]"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "type": "heading",
+    "text": "D. Previous school",
+    "caps": false,
+    "size": 11.5,
+    "before": 0,
+    "pagebreak": true
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.4,
+    "rowHeight": 7,
+    "items": [
+     [
+      "School name",
+      ""
+     ],
+     [
+      "Board",
+      ""
+     ],
+     [
+      "Class last passed",
+      ""
+     ],
+     [
+      "Year of passing",
+      ""
+     ],
+     [
+      "Result (% or grade)",
+      ""
+     ],
+     [
+      "Medium of instruction",
+      ""
+     ],
+     [
+      "Transfer certificate no.",
+      ""
+     ],
+     [
+      "Reason for leaving",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "E. Health and emergency contact",
+    "caps": false,
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "fields",
+    "cols": 1,
+    "labelWidth": 0.26,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Allergies or health needs",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 3,
+    "labelWidth": 0.4,
+    "rowHeight": 7,
+    "items": [
+     [
+      "Contact name",
+      ""
+     ],
+     [
+      "Relation",
+      ""
+     ],
+     [
+      "Phone",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "F. Brothers or sisters in this school",
+    "caps": false,
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "rowHeight": 7,
+    "after": 4,
+    "columns": [
+     {
+      "h": "Name",
+      "w": 2.4
+     },
+     {
+      "h": "Class and section",
+      "w": 1.3
+     },
+     {
+      "h": "Admission no.",
+      "w": 1.3
+     }
+    ],
+    "blank": 2
+   },
+   {
+    "type": "heading",
+    "text": "G. Documents attached",
+    "caps": false,
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "p",
+    "muted": true,
+    "size": 9,
+    "after": 3,
+    "text": "Tick what you attach. Every school, board and state has its own list, so ask the school office which documents it needs. Attach self-attested photocopies and bring the originals to check."
+   },
+   {
+    "type": "columns",
+    "after": 4,
+    "cols": [
+     {
+      "lines": [
+       "☐  Birth certificate",
+       "☐  Passport size photos of the student",
+       "☐  Photos of parents (if asked)",
+       "☐  Address proof"
+      ]
+     },
+     {
+      "lines": [
+       "☐  Transfer certificate (Class 2 and above)",
+       "☐  Last report card or mark sheet",
+       "☐  Caste, income or EWS certificate (for quota)",
+       "☐  Medical or vaccination record (if asked)"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "H. Declaration by parent or guardian",
+    "caps": false,
+    "size": 11.5,
+    "before": 2
+   },
+   {
+    "type": "p",
+    "line": 1.3,
+    "after": 4,
+    "text": "I declare that the details given in this form are true and correct. I understand that admission may be cancelled if any detail is found to be false. I agree to follow the rules of the school and to pay the fees on time."
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.3,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Place",
+      ""
+     ],
+     [
+      "Date",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "signature",
+    "space": 22,
+    "items": [
+     "Signature of father",
+     "Signature of mother",
+     "Signature of guardian"
+    ]
+   },
+   {
+    "type": "box",
+    "title": "For school use only",
+    "after": 0,
+    "lines": [
+     "Interaction or entrance test on ......................................     Result ......................................",
+     "Documents checked by ......................................     Fee receipt no. ......................................",
+     "Admitted to class ............ section ............ on ......................................",
+     "",
+     "Signature of admission in-charge ................................     Signature of principal ................................"
+    ]
+   }
+  ]
+ }
+}
