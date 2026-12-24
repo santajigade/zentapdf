@@ -988,8 +988,8 @@
    "slug": "goods-received-note-format",
    "category": "forms",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-24",
    "note": "GRN to record goods received against a purchase order: quantity ordered, received, accepted, rejected. IN 390/mo."
   },
   {
@@ -997,8 +997,8 @@
    "slug": "certificate-of-achievement-template",
    "category": "certificates",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-24",
    "note": "Certificate of achievement for school, sports or work milestones. IN 590/mo, US 880/mo."
   },
   {

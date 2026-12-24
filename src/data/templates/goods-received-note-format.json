@@ -1,0 +1,973 @@
+{
+  "slug": "goods-received-note-format",
+  "category": "forms",
+  "name": "Goods Received Note Format",
+  "h1": "Goods Received Note Format (Excel, Word and PDF)",
+  "metaTitle": "Goods Received Note Format: Free Excel, Word & PDF",
+  "metaDescription": "Free goods received note (GRN) format in Excel, Word and PDF. Record ordered, received, rejected and accepted quantity against a PO, with sign-offs.",
+  "short": "GRN to record ordered, received, rejected and accepted quantity against a purchase order, with inspection notes.",
+  "accent": "#4D7C0F",
+  "useCases": [
+    "Purchase",
+    "Tracking"
+  ],
+  "industries": [
+    "Small business",
+    "Manufacturing",
+    "Retail",
+    "Logistics"
+  ],
+  "date": "2026-12-24",
+  "intro": "A goods received note (GRN) is the record your store or warehouse makes when a delivery arrives. This format links the delivery to its purchase order and shows, line by line, how much was ordered, received, rejected and accepted, with space for inspection notes and four signatures. The Excel version works out the accepted quantity, the balance still due and the value of accepted goods for you.",
+  "howTo": [
+    "Download the Excel or Word file. Use Excel if you want the quantities and values calculated for you.",
+    "Enter the GRN number, date and time, the PO number and date, the supplier and their challan or invoice number.",
+    "List each item from the purchase order with its code, description, unit and ordered quantity.",
+    "Count what arrived and enter the received quantity. Enter any rejected quantity and its reason (Excel gives you a drop-down list of reasons).",
+    "In Excel, the accepted quantity, the balance on the PO and the accepted value fill in by themselves. In Word, write them in.",
+    "Note the packing condition, what you checked against and the action for rejected goods in the inspection boxes.",
+    "Get the receiver, inspector, approver and supplier's representative to sign, then send copies to purchase and accounts."
+  ],
+  "guide": [
+    {
+      "h": "What a goods received note must show",
+      "p": [
+        "A useful GRN answers three questions: what was ordered, what physically arrived, and what you are keeping. So it needs a unique GRN number, the date, the PO it belongs to, the supplier and their delivery document number, and for each item the ordered, received, rejected and accepted quantity.",
+        "Rejected goods need a reason, such as damaged, short supplied or wrong item. That reason is what you will use when you ask the supplier for a replacement, a return or a debit note."
+      ]
+    },
+    {
+      "h": "How the quantities work",
+      "p": [
+        "In this format, Accepted is Received minus Rejected, and Balance on PO is Ordered minus Accepted. A balance above zero means the PO is still open: part of the order has not arrived or some goods were rejected and need replacing. A negative balance means more was accepted than ordered, and Excel shows it in red so you can check it.",
+        "The sample shows a part delivery: 20 bubble wrap rolls ordered, 12 received, so 8 are still due. It also shows 50 crushed boxes rejected out of 2,000."
+      ]
+    },
+    {
+      "h": "Using the GRN to check supplier bills",
+      "p": [
+        "Many businesses pay a supplier only after matching three papers: the purchase order, the GRN and the supplier's invoice. The PO says what you agreed to buy, the GRN says what you accepted, and the invoice says what you are being charged. If the invoice bills for more than the accepted quantity, hold the payment and ask the supplier.",
+        "The Excel sheet has a rate column and an accepted value total to make this check quicker. Tax treatment and the documents you must keep depend on your country and your accountant, so check those separately."
+      ]
+    }
+  ],
+  "tips": [
+    "Count goods before the delivery vehicle leaves, so the driver can see any shortage.",
+    "Take photos of damaged packing and keep them with the GRN.",
+    "Never sign the supplier's challan as received in full if anything is short or damaged.",
+    "Number GRNs in one series per year, for example GRN-2026-0412.",
+    "Make a new GRN for each delivery, even when several deliveries are against one PO."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a GRN and a delivery challan?",
+      "a": "The supplier sends a delivery challan with the goods to say what they dispatched. You make the GRN after receiving and checking the goods to say what you actually got and accepted."
+    },
+    {
+      "q": "Who prepares the goods received note?",
+      "a": "Usually the store or warehouse person who receives the goods. Quality staff sign for the inspection, and a manager approves any rejection or shortage."
+    },
+    {
+      "q": "What if only part of the order arrives?",
+      "a": "Record what arrived on this GRN. The balance column shows what is still due. When the rest comes, make a new GRN against the same PO number."
+    },
+    {
+      "q": "Does the Word version calculate anything?",
+      "a": "No. The Word version is for writing by hand or typing. Use the Excel version for automatic accepted quantity, balance and value totals."
+    },
+    {
+      "q": "Can I use this GRN for GST records?",
+      "a": "You can keep it with your purchase papers, but a GRN is an internal record, not a tax document. Check with your accountant which documents your GST or VAT rules need."
+    }
+  ],
+  "related": [
+    "purchase-order-template",
+    "delivery-challan-format",
+    "stock-register-excel"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 13
+    },
+    "size": 9,
+    "font": "Franklin Gothic Book",
+    "headFont": "Constantia",
+    "titleSize": 20,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "text": "GOODS RECEIVED NOTE",
+        "sub": "[Your Company Name]  |  [Warehouse or store address, City, PIN]  |  GSTIN / Tax ID: [your number]",
+        "align": "left",
+        "size": 20
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.42,
+        "rowHeight": 6.5,
+        "after": 6,
+        "items": [
+          [
+            "GRN no.",
+            "GRN-2026-0412"
+          ],
+          [
+            "GRN date",
+            "18 Dec 2026"
+          ],
+          [
+            "Time",
+            "11:40 am"
+          ],
+          [
+            "PO no.",
+            "PO-2026-0087"
+          ],
+          [
+            "PO date",
+            "12 Nov 2026"
+          ],
+          [
+            "Received at",
+            "Warehouse 2"
+          ],
+          [
+            "Supplier",
+            "Shree Ganesh Packaging"
+          ],
+          [
+            "Challan / inv.",
+            "DC-5531"
+          ],
+          [
+            "Vehicle no.",
+            "[MH 14 AB 1234]"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "small": true,
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.28,
+            "align": "center"
+          },
+          {
+            "h": "Item code",
+            "w": 0.7
+          },
+          {
+            "h": "Description",
+            "w": 1.75
+          },
+          {
+            "h": "Unit",
+            "w": 0.45,
+            "align": "center"
+          },
+          {
+            "h": "Ordered",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Received",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Rejected",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Accepted",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Balance on PO",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Reason / remarks",
+            "w": 1.1
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "CB-312",
+            "Corrugated box, 3 ply",
+            "Nos",
+            "2,000",
+            "2,000",
+            "50",
+            "1,950",
+            "50",
+            "Crushed in transit"
+          ],
+          [
+            "2",
+            "TP-4865",
+            "BOPP tape, 48 mm x 65 m",
+            "Roll",
+            "300",
+            "300",
+            "0",
+            "300",
+            "0",
+            ""
+          ],
+          [
+            "3",
+            "BW-1100",
+            "Bubble wrap, 1 m x 100 m",
+            "Roll",
+            "20",
+            "12",
+            "0",
+            "12",
+            "8",
+            "Part delivery"
+          ],
+          [
+            "4",
+            "SF-2350",
+            "Stretch film, 23 micron",
+            "Roll",
+            "40",
+            "40",
+            "0",
+            "40",
+            "0",
+            ""
+          ],
+          [
+            "5",
+            "KP-120",
+            "Kraft paper, 120 GSM",
+            "Kg",
+            "150",
+            "150",
+            "5",
+            "145",
+            "5",
+            "Wet edges"
+          ]
+        ],
+        "blank": 5,
+        "after": 6
+      },
+      {
+        "type": "columns",
+        "after": 4,
+        "cols": [
+          {
+            "title": "Inspection",
+            "fill": true,
+            "lines": [
+              "Packing condition: [Good / Damaged]",
+              "Checked against: [PO / sample / spec sheet]",
+              "Quantity counted by: [name]",
+              "Photos taken: [Yes / No]"
+            ]
+          },
+          {
+            "title": "Rejected goods",
+            "fill": true,
+            "lines": [
+              "Total rejected: [55 units on 2 lines]",
+              "Action: [Return / replace / debit note]",
+              "Supplier informed on: [date]",
+              "Kept at: [rejection area, Bay 4]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Note:** Accepted = Received minus Rejected. Balance on PO = Ordered minus Accepted. Match this GRN with the purchase order and the supplier's invoice before payment.",
+        "size": 8.5,
+        "muted": true,
+        "after": 2
+      },
+      {
+        "type": "signature",
+        "space": 26,
+        "items": [
+          "Received by (stores)",
+          "Inspected by (quality)",
+          "Approved by",
+          "Supplier's representative"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Copies: 1. Stores   2. Purchase   3. Accounts",
+        "align": "center",
+        "muted": true,
+        "size": 8
+      }
+    ]
+  },
+  "sheet": {
+    "font": "Calibri",
+    "sheets": [
+      {
+        "name": "GRN",
+        "cols": [
+          5,
+          10,
+          30,
+          7,
+          9,
+          9,
+          9,
+          9,
+          9,
+          10,
+          13,
+          20
+        ],
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:L40",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "GOODS RECEIVED NOTE",
+            "s": "title"
+          },
+          {
+            "c": "G1",
+            "m": "G1:L1",
+            "v": "[Your Company Name]",
+            "s": "big"
+          },
+          {
+            "c": "A2",
+            "m": "A2:F2",
+            "v": "[Warehouse or store address, City, PIN]  |  GSTIN / Tax ID: [your number]",
+            "s": "sub"
+          },
+          {
+            "c": "A4",
+            "m": "A4:B4",
+            "v": "GRN no.",
+            "s": "label"
+          },
+          {
+            "c": "C4",
+            "v": "GRN-2026-0412",
+            "s": "input"
+          },
+          {
+            "c": "A5",
+            "m": "A5:B5",
+            "v": "GRN date",
+            "s": "label"
+          },
+          {
+            "c": "C5",
+            "v": "2026-12-18",
+            "s": "input",
+            "fmt": "date",
+            "align": "left"
+          },
+          {
+            "c": "A6",
+            "m": "A6:B6",
+            "v": "Time received",
+            "s": "label"
+          },
+          {
+            "c": "C6",
+            "v": "11:40 am",
+            "s": "input"
+          },
+          {
+            "c": "D4",
+            "m": "D4:E4",
+            "v": "PO no.",
+            "s": "label"
+          },
+          {
+            "c": "F4",
+            "m": "F4:H4",
+            "v": "PO-2026-0087",
+            "s": "input"
+          },
+          {
+            "c": "D5",
+            "m": "D5:E5",
+            "v": "PO date",
+            "s": "label"
+          },
+          {
+            "c": "F5",
+            "m": "F5:H5",
+            "v": "2026-11-12",
+            "s": "input",
+            "fmt": "date",
+            "align": "left"
+          },
+          {
+            "c": "D6",
+            "m": "D6:E6",
+            "v": "Received at",
+            "s": "label"
+          },
+          {
+            "c": "F6",
+            "m": "F6:H6",
+            "v": "Warehouse 2, Chakan",
+            "s": "input"
+          },
+          {
+            "c": "I4",
+            "m": "I4:J4",
+            "v": "Supplier",
+            "s": "label"
+          },
+          {
+            "c": "K4",
+            "m": "K4:L4",
+            "v": "Shree Ganesh Packaging Pvt Ltd",
+            "s": "input"
+          },
+          {
+            "c": "I5",
+            "m": "I5:J5",
+            "v": "Challan / invoice no.",
+            "s": "label"
+          },
+          {
+            "c": "K5",
+            "m": "K5:L5",
+            "v": "DC-5531",
+            "s": "input"
+          },
+          {
+            "c": "I6",
+            "m": "I6:J6",
+            "v": "Vehicle no.",
+            "s": "label"
+          },
+          {
+            "c": "K6",
+            "m": "K6:L6",
+            "v": "[MH 14 AB 1234]",
+            "s": "input"
+          },
+          {
+            "height": [
+              8,
+              30
+            ]
+          },
+          {
+            "row": 8,
+            "from": "A",
+            "v": [
+              "#",
+              "Item code",
+              "Description",
+              "Unit",
+              "Ordered",
+              "Received",
+              "Rejected",
+              "Accepted",
+              "Balance on PO",
+              "Rate",
+              "Accepted value",
+              "Reason"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              9,
+              22
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(C{r}=\"\",\"\",ROW()-8)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input"
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "#,##0.##",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "fmt": "#,##0.##",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "#,##0.##",
+                "align": "center"
+              },
+              "H": {
+                "v": "=IF(C{r}=\"\",\"\",F{r}-G{r})",
+                "s": "calc",
+                "fmt": "#,##0.##",
+                "align": "center"
+              },
+              "I": {
+                "v": "=IF(C{r}=\"\",\"\",E{r}-F{r}+G{r})",
+                "s": "calc",
+                "fmt": "#,##0.##;[Red]-#,##0.##",
+                "align": "center"
+              },
+              "J": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "K": {
+                "v": "=IF(C{r}=\"\",\"\",H{r}*J{r})",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "L": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "CB-312",
+                "Corrugated box, 3 ply",
+                "Nos",
+                2000,
+                2000,
+                50,
+                null,
+                null,
+                18.5,
+                null,
+                "Damaged"
+              ],
+              [
+                "TP-4865",
+                "BOPP tape, 48 mm x 65 m",
+                "Roll",
+                300,
+                300,
+                0,
+                null,
+                null,
+                42
+              ],
+              [
+                "BW-1100",
+                "Bubble wrap, 1 m x 100 m",
+                "Roll",
+                20,
+                12,
+                0,
+                null,
+                null,
+                950,
+                null,
+                "Part delivery"
+              ],
+              [
+                "SF-2350",
+                "Stretch film, 23 micron",
+                "Roll",
+                40,
+                40,
+                0,
+                null,
+                null,
+                520
+              ],
+              [
+                "KP-120",
+                "Kraft paper, 120 GSM",
+                "Kg",
+                150,
+                150,
+                5,
+                null,
+                null,
+                68,
+                null,
+                "Damaged"
+              ]
+            ],
+            "at": "B9"
+          },
+          {
+            "list": "D9:D22",
+            "items": [
+              "Nos",
+              "Box",
+              "Roll",
+              "Kg",
+              "Litre",
+              "Metre",
+              "Set",
+              "Pack",
+              "Bag",
+              "Pair"
+            ]
+          },
+          {
+            "list": "L9:L22",
+            "items": [
+              "Damaged",
+              "Short supplied",
+              "Wrong item",
+              "Quality fail",
+              "Expired",
+              "Excess supply",
+              "Part delivery"
+            ]
+          },
+          {
+            "cf": "I9:I22",
+            "rule": "neg"
+          },
+          {
+            "note": "I8",
+            "text": "Ordered minus Accepted. Above zero: goods still due or to be replaced. Below zero (red): more accepted than ordered, please check."
+          },
+          {
+            "note": "J8",
+            "text": "Optional. Rate from the purchase order, used to work out the value of accepted goods for matching with the supplier's invoice."
+          },
+          {
+            "c": "C24",
+            "v": "Totals",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "E24",
+            "v": "=SUM(E9:E22)",
+            "s": "total",
+            "fmt": "#,##0.##",
+            "align": "center"
+          },
+          {
+            "c": "F24",
+            "v": "=SUM(F9:F22)",
+            "s": "total",
+            "fmt": "#,##0.##",
+            "align": "center"
+          },
+          {
+            "c": "G24",
+            "v": "=SUM(G9:G22)",
+            "s": "total",
+            "fmt": "#,##0.##",
+            "align": "center"
+          },
+          {
+            "c": "H24",
+            "v": "=SUM(H9:H22)",
+            "s": "total",
+            "fmt": "#,##0.##",
+            "align": "center"
+          },
+          {
+            "c": "I24",
+            "v": "=SUM(I9:I22)",
+            "s": "total",
+            "fmt": "#,##0.##",
+            "align": "center"
+          },
+          {
+            "c": "J24",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "K24",
+            "v": "=SUM(K9:K22)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "L24",
+            "v": "=IF(COUNT(E9:E22)=0,\"\",IF(I24>0,\"PO open\",\"PO fully received\"))",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "A26",
+            "m": "A26:F26",
+            "v": "INSPECTION",
+            "s": "band"
+          },
+          {
+            "c": "G26",
+            "m": "G26:L26",
+            "v": "REJECTED GOODS",
+            "s": "band"
+          },
+          {
+            "c": "A27",
+            "m": "A27:C27",
+            "v": "Packing condition",
+            "s": "label"
+          },
+          {
+            "c": "D27",
+            "m": "D27:F27",
+            "v": "Good",
+            "s": "input"
+          },
+          {
+            "c": "A28",
+            "m": "A28:C28",
+            "v": "Checked against",
+            "s": "label"
+          },
+          {
+            "c": "D28",
+            "m": "D28:F28",
+            "v": "PO",
+            "s": "input"
+          },
+          {
+            "c": "A29",
+            "m": "A29:C29",
+            "v": "Quantity counted by",
+            "s": "label"
+          },
+          {
+            "c": "D29",
+            "m": "D29:F29",
+            "v": "[name]",
+            "s": "input"
+          },
+          {
+            "c": "A30",
+            "m": "A30:C30",
+            "v": "Photos taken",
+            "s": "label"
+          },
+          {
+            "c": "D30",
+            "m": "D30:F30",
+            "v": "Yes",
+            "s": "input"
+          },
+          {
+            "list": "D27",
+            "items": [
+              "Good",
+              "Damaged",
+              "Partly damaged"
+            ]
+          },
+          {
+            "list": "D28",
+            "items": [
+              "PO",
+              "Sample",
+              "Spec sheet",
+              "Not checked"
+            ]
+          },
+          {
+            "list": "D30",
+            "items": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "c": "G27",
+            "m": "G27:I27",
+            "v": "Total rejected (units)",
+            "s": "label"
+          },
+          {
+            "c": "J27",
+            "m": "J27:L27",
+            "v": "=G24",
+            "s": "calc",
+            "fmt": "#,##0.##",
+            "align": "left"
+          },
+          {
+            "c": "G28",
+            "m": "G28:I28",
+            "v": "Action",
+            "s": "label"
+          },
+          {
+            "c": "J28",
+            "m": "J28:L28",
+            "v": "Replacement",
+            "s": "input"
+          },
+          {
+            "c": "G29",
+            "m": "G29:I29",
+            "v": "Supplier informed on",
+            "s": "label"
+          },
+          {
+            "c": "J29",
+            "m": "J29:L29",
+            "v": "2026-12-18",
+            "s": "input",
+            "fmt": "date",
+            "align": "left"
+          },
+          {
+            "c": "G30",
+            "m": "G30:I30",
+            "v": "Rejected goods kept at",
+            "s": "label"
+          },
+          {
+            "c": "J30",
+            "m": "J30:L30",
+            "v": "[Rejection area, Bay 4]",
+            "s": "input"
+          },
+          {
+            "list": "J28",
+            "items": [
+              "Return to supplier",
+              "Replacement",
+              "Debit note",
+              "Accepted at lower rate",
+              "Destroyed"
+            ]
+          },
+          {
+            "c": "A32",
+            "m": "A32:L32",
+            "v": "Accepted = Received minus Rejected. Balance on PO = Ordered minus Accepted. Match this GRN with the purchase order and the supplier's invoice before payment.",
+            "s": "note"
+          },
+          {
+            "c": "A34",
+            "m": "A34:C34",
+            "v": "RECEIVED BY (STORES)",
+            "s": "band"
+          },
+          {
+            "c": "D34",
+            "m": "D34:F34",
+            "v": "INSPECTED BY (QUALITY)",
+            "s": "band"
+          },
+          {
+            "c": "G34",
+            "m": "G34:I34",
+            "v": "APPROVED BY",
+            "s": "band"
+          },
+          {
+            "c": "J34",
+            "m": "J34:L34",
+            "v": "SUPPLIER'S REPRESENTATIVE",
+            "s": "band"
+          },
+          {
+            "height": [
+              35,
+              34
+            ]
+          },
+          {
+            "c": "A35",
+            "m": "A35:C35",
+            "s": "input"
+          },
+          {
+            "c": "D35",
+            "m": "D35:F35",
+            "s": "input"
+          },
+          {
+            "c": "G35",
+            "m": "G35:I35",
+            "s": "input"
+          },
+          {
+            "c": "J35",
+            "m": "J35:L35",
+            "s": "input"
+          },
+          {
+            "c": "A36",
+            "m": "A36:C36",
+            "v": "Name, signature and date",
+            "s": "sub"
+          },
+          {
+            "c": "D36",
+            "m": "D36:F36",
+            "v": "Name, signature and date",
+            "s": "sub"
+          },
+          {
+            "c": "G36",
+            "m": "G36:I36",
+            "v": "Name, signature and date",
+            "s": "sub"
+          },
+          {
+            "c": "J36",
+            "m": "J36:L36",
+            "v": "Name and signature",
+            "s": "sub"
+          },
+          {
+            "c": "A38",
+            "m": "A38:L38",
+            "v": "Copies: 1. Stores   2. Purchase   3. Accounts",
+            "s": "sub",
+            "align": "center"
+          }
+        ]
+      }
+    ]
+  }
+}

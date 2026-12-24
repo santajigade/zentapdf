@@ -1,0 +1,201 @@
+{
+  "slug": "certificate-of-achievement-template",
+  "category": "certificates",
+  "name": "Certificate of Achievement Template",
+  "h1": "Certificate of Achievement Template (Word and PDF)",
+  "metaTitle": "Certificate of Achievement Template: Free Word & PDF",
+  "metaDescription": "Free certificate of achievement template in Word and PDF. A4 landscape with certificate number, achievement, rank and year boxes for school or work.",
+  "short": "A4 landscape achievement certificate with a certificate number and boxes for the achievement, rank and year.",
+  "accent": "#065F46",
+  "useCases": [
+    "Recognition",
+    "Study"
+  ],
+  "industries": [
+    "Schools",
+    "Education",
+    "Corporate",
+    "Students"
+  ],
+  "date": "2026-12-24",
+  "intro": "This certificate of achievement template is for a result someone actually reached, such as a top rank, a sales target met or a competition won. It prints on one A4 landscape page with a certificate number, the person's name, one line saying what they achieved, three small boxes for the achievement, the rank and the year, and space for two signatures and a seal.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Type your school, college or company name and city at the top left, then the certificate number and date at the top right.",
+    "Replace [Recipient Full Name] with the name exactly as it appears in your records.",
+    "Edit the line under the name so it states the result, for example \"for securing first rank in Class 10\".",
+    "Fill the three boxes: the type of achievement, the rank or level, and the year or period.",
+    "Change the names and titles under the signature lines and leave the middle space for your seal.",
+    "Print on 200 to 300 gsm card in landscape at 100% scale, or save as PDF to share by email."
+  ],
+  "guide": [
+    {
+      "h": "Achievement, appreciation or participation?",
+      "p": [
+        "A certificate of achievement is about a result. It says the person reached a clear goal: first rank in an exam, a sales target, a coding contest win, a 100% attendance year. A certificate of appreciation thanks someone for effort or help, and a certificate of participation only says the person took part.",
+        "This template has room for those facts. The three boxes under the main line hold the category, the rank or level and the year, so anyone reading it later can see exactly what was achieved and when."
+      ]
+    },
+    {
+      "h": "What to write in the achievement line",
+      "p": [
+        "Name the result and where it happened. Good examples: \"for securing first rank in Class 10 with 96.4% in the 2025 to 26 board examinations\", \"for achieving 140% of the quarterly sales target in the West region\" or \"for winning first place in the inter-college robotics challenge\".",
+        "Only state results you can check. If the certificate mentions marks, a rank or a target, confirm the figures against your mark sheet or report before printing."
+      ]
+    },
+    {
+      "h": "Why the certificate number helps",
+      "p": [
+        "The number at the top right, for example ACH-2026-014, lets you keep a simple register of every certificate issued. If a student or employee later shows the certificate for an admission or a job, you can check it against your list in seconds. Use one series per year and never reuse a number."
+      ]
+    }
+  ],
+  "tips": [
+    "Check the spelling of every name and the figures in the achievement line before printing.",
+    "Keep a register of certificate numbers with the name, result and date of issue.",
+    "Print one test copy first to check the border and margins on your printer.",
+    "For many recipients, use Mail Merge in Word with an Excel list of names and results.",
+    "Sign in ink and press the seal in the middle space so it does not cover any text."
+  ],
+  "faqs": [
+    {
+      "q": "What should a certificate of achievement include?",
+      "a": "The organisation name, the title, the recipient's full name, a clear line on what they achieved, the date, a certificate number and the signatures of the people who issue it. This template has space for all of these plus a seal."
+    },
+    {
+      "q": "Can I use it for employees as well as students?",
+      "a": "Yes. Change the boxes to fit, for example Sales target, 140% of target and Q3 2026. The layout works the same for schools, colleges, coaching classes and companies."
+    },
+    {
+      "q": "What size does it print on?",
+      "a": "It is set up for A4 landscape (297 x 210 mm). On US Letter, choose Fit to page in the print dialog."
+    },
+    {
+      "q": "Can I add a logo?",
+      "a": "Yes. In Word, use Insert > Pictures, set the wrap to In Front of Text and place the logo at the top left beside the organisation name."
+    },
+    {
+      "q": "How do I send it by email?",
+      "a": "Save it as PDF from Word, add signatures with the Sign PDF tool and email the PDF. The fonts and border stay exactly as designed."
+    }
+  ],
+  "related": [
+    "certificate-of-appreciation-template",
+    "certificate-of-participation-template",
+    "employee-of-the-month-certificate"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "pdf-to-jpg"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "orientation": "landscape",
+      "margin": 20,
+      "border": {
+        "double": false,
+        "size": 24,
+        "space": 14,
+        "color": "#B08D2B"
+      },
+      "vcenter": true
+    },
+    "font": "Gill Sans MT",
+    "headFont": "Rockwell",
+    "size": 12,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.5,
+          1
+        ],
+        "after": 18,
+        "left": [
+          "## [NAME OF SCHOOL, COLLEGE OR COMPANY]",
+          "~ [City, State]"
+        ],
+        "right": [
+          "~ Certificate no. **[ACH-2026-014]**",
+          "~ Date of issue **[DD Month YYYY]**"
+        ]
+      },
+      {
+        "type": "title",
+        "text": "Certificate of Achievement",
+        "align": "center",
+        "size": 38,
+        "caps": true
+      },
+      {
+        "type": "p",
+        "text": "is awarded to",
+        "align": "center",
+        "italic": true,
+        "color": "#4B5563",
+        "size": 14,
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "[Recipient Full Name]",
+        "align": "center",
+        "size": 32,
+        "bold": true,
+        "font": "Rockwell",
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "for [securing first rank in Class 10 with 96.4% in the 2025-26 board examinations].\nWe are proud of your hard work and your result.",
+        "align": "center",
+        "size": 13,
+        "line": 1.2,
+        "after": 14
+      },
+      {
+        "type": "columns",
+        "after": 4,
+        "cols": [
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ ACHIEVEMENT",
+              "## [Academic excellence]"
+            ]
+          },
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ RANK OR LEVEL",
+              "## [First rank, school level]"
+            ]
+          },
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ YEAR OR PERIOD",
+              "## [2025-26]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 44,
+        "align": "center",
+        "items": [
+          "[Name]\n[Class teacher or Manager]",
+          "Seal of the institution",
+          "[Name]\n[Principal or Director]"
+        ]
+      }
+    ]
+  }
+}
