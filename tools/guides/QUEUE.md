@@ -128,4 +128,14 @@ Open:
 - [x] WhatsApp DP size (crop-image, resize-image), added 2026-12-21, about 6,600/month (Semrush India), done 2026-12-24 (whatsapp-dp-size)
 - [x] Bank statement PDF to Excel (pdf-to-excel), added 2026-12-21, about 5,400/month (Semrush India); check overlap with how-to-convert-pdf-to-excel first, skipped 2026-12-24: already covered by how-to-convert-pdf-to-excel (title, bank statement section and FAQ)
 - [x] PDF to CSV (pdf-to-excel), added 2026-12-21, about 4,400/month (Semrush India); check overlap with how-to-convert-pdf-to-excel first, done 2026-12-24 (how-to-convert-pdf-to-csv; angle: PDF to Excel then save as CSV, leading zeros, one sheet)
-- [ ] ISBN barcode for a book (barcode-generator), added 2026-12-21, about 2,900/month (Semrush India); check first which barcode types the tool supports
+- [x] ISBN barcode for a book (barcode-generator), added 2026-12-21, about 2,900/month (Semrush India); check first which barcode types the tool supports, done 2026-12-25 (isbn-barcode-generator; EAN-13 option, tested; no EAN-5 add-on or ISBN line above)
+- [x] HDFC bank statement password (unlock-pdf), added 2026-12-25, about 49,500/month (Semrush India); verify on official HDFC pages, credit card format is not on an official page, done 2026-12-25 (hdfc-bank-statement-password; Customer ID confirmed on HDFC NetBanking help page, credit card format left out)
+- [ ] SBI bank statement password (unlock-pdf), added 2026-12-25, about 18,100/month (Semrush India); verify on official SBI pages
+- [ ] Form 16 PDF password (unlock-pdf), added 2026-12-25, about 9,900/month for "form 16 password" (Semrush India); password is set by the employer or TRACES, verify first
+- [ ] Axis Bank statement password (unlock-pdf), added 2026-12-25, about 6,600/month (Semrush India); verify on official Axis pages
+- [ ] ICICI Bank statement password (unlock-pdf), added 2026-12-25, about 4,400/month (Semrush India); verify on official ICICI pages
+- [ ] ITR PDF password (unlock-pdf), added 2026-12-25, about 2,900/month for "itr pdf password" (Semrush India); verify on the Income Tax e-filing portal
+- [ ] Kotak bank statement password (unlock-pdf), added 2026-12-25, about 2,400/month (Semrush India); verify on official Kotak pages
+- [ ] vCard QR code for a visiting card (qr-code-generator), added 2026-12-25, about 1,600/month for "vcard qr code" (Semrush India); check first whether the tool has a contact or vCard option
+- [ ] CIBIL report PDF password (unlock-pdf), added 2026-12-25, about 590/month (Semrush India); verify on the official CIBIL site
+- [ ] AIS PDF password (unlock-pdf), added 2026-12-25, about 260/month, plus 50 for "26as pdf password" (Semrush India); verify on the Income Tax e-filing portal
