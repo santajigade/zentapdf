@@ -1,0 +1,1409 @@
+{
+  "slug": "content-calendar-template",
+  "category": "planners",
+  "name": "Content Calendar Template",
+  "h1": "Content Calendar Template (Excel, Word and PDF)",
+  "metaTitle": "Content Calendar Template: Free Excel, Word & PDF",
+  "metaDescription": "Free content calendar template in Excel, Word and PDF. Plan social media, blog and email posts by date, channel, format, owner and status for the month.",
+  "short": "Monthly plan for social, blog and email posts by channel, format, owner and status, with a summary and idea bank.",
+  "maxPages": 1,
+  "useCases": [
+    "Planning",
+    "Tracking",
+    "Sales"
+  ],
+  "industries": [
+    "Small business",
+    "Startups",
+    "Freelancers",
+    "Services"
+  ],
+  "date": "2026-12-25",
+  "intro": "This content calendar template helps you plan a month of social media posts, blog articles and emails in one place. Each row is one piece of content with its date, channel, format, theme, owner and status. The Excel file also counts what is planned and published, flags late posts and keeps a bank of ideas for later.",
+  "howTo": [
+    "Download the Excel file to plan on screen, or the Word or PDF file to print and fill in by hand.",
+    "In Excel, open the Lists sheet first and type your own channels, formats and content pillars. The drop-downs on the Calendar sheet use these lists.",
+    "On the Calendar sheet, type any date in the month in C3 and your brand name in C4.",
+    "Add one row per post: the publish date, channel, format, pillar, topic, notes and owner. The day and week fill in by themselves.",
+    "Move the status along as the work goes: Idea, Drafting, In review, Scheduled, Published. Paste the live link once it is out.",
+    "Check the Summary sheet to see posts per channel, the share of each pillar and how many are still to go.",
+    "Park any idea without a date on the Ideas sheet, then copy it to the calendar when you give it a slot."
+  ],
+  "guide": [
+    {
+      "h": "What a content calendar should track",
+      "p": [
+        "At the least, every post needs a publish date, a channel, a title or topic and one person who owns it. Add the format (reel, carousel, article, email) and the status and you can see at a glance what is ready and what is stuck. A column for the caption or hook saves you from rewriting it on the day, and with the link column filled in, the calendar doubles as a record of what you have posted, which helps you avoid repeats.",
+        "The Pillar column is the theme or purpose of the post, for example Educate, Product or Offers. Pillars keep the mix balanced, so your feed is not all sales posts."
+      ]
+    },
+    {
+      "h": "How the Excel version works",
+      "p": [
+        "Four counters at the top show how many posts are planned and published, how many are overdue and how many rows have a date outside the month you set. A row turns red when its date has passed and it is not marked Published, and grey once it is published. There is room for 50 posts a month.",
+        "The Summary sheet counts posts by channel and by status and shows each pillar's share of the plan with a small bar. All the formulas are plain COUNTIF, COUNTIFS and SUMPRODUCT, so they work in Excel, Google Sheets and LibreOffice."
+      ]
+    },
+    {
+      "h": "How far ahead to plan",
+      "p": [
+        "It depends on how much you publish and how many people help. This file is set up for one month at a time, so leave a few empty slots for news, trends and last-minute posts. Start a fresh copy each month and keep the old ones as an archive."
+      ]
+    }
+  ],
+  "tips": [
+    "Mark festivals, sales and launches first, then fill the gaps around them.",
+    "Spread formats across the week instead of posting the same kind of content several days in a row.",
+    "Give every row one owner, even if several people work on it.",
+    "Leave time for a review step before a post goes to Scheduled.",
+    "Turn one big piece, such as a blog article, into several smaller posts for other channels."
+  ],
+  "faqs": [
+    {
+      "q": "What is a content calendar?",
+      "a": "It is a schedule of the content you plan to publish, showing what goes out, where, when and who is responsible. It can cover social media, a blog, a newsletter or all of them together."
+    },
+    {
+      "q": "Can I use it in Google Sheets?",
+      "a": "Yes. Upload the Excel file to Google Drive and open it with Google Sheets. The drop-downs, counters and colour rules keep working."
+    },
+    {
+      "q": "How do I add a new channel such as Threads or Pinterest?",
+      "a": "Type it into an empty cell in the Channels column on the Lists sheet. It then appears in the Channel drop-down and in the Summary sheet."
+    },
+    {
+      "q": "What is in the printable version?",
+      "a": "The Word and PDF version is one A4 landscape page with 15 rows for date, day, channel, format, pillar, topic, owner and status, plus boxes for the status key, a content mix check and key dates."
+    },
+    {
+      "q": "Is the template free for business use?",
+      "a": "Yes. You can use and edit it for your own brand or for clients without sign-up or payment."
+    }
+  ],
+  "related": [
+    "monthly-planner-template",
+    "weekly-planner-template",
+    "event-planning-checklist"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "word-to-pdf",
+    "edit-pdf",
+    "pdf-to-excel"
+  ],
+  "accent": "#1E6091",
+  "doc": {
+    "page": {
+      "size": "A4",
+      "orientation": "landscape",
+      "margin": 11
+    },
+    "font": "Lucida Sans",
+    "headFont": "Century Gothic",
+    "size": 9,
+    "titleSize": 24,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.3,
+          1
+        ],
+        "after": 4,
+        "left": [
+          "# Content Calendar",
+          "~ Plan every post for the month in one place."
+        ],
+        "right": [
+          "~ Month **[January 2027]**",
+          "~ Brand or account **[Your brand]**",
+          "~ Goal this month **[Grow LinkedIn followers by 300]**"
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 4,
+        "cols": [
+          {
+            "fill": true,
+            "title": "Status key",
+            "lines": [
+              "Idea > Drafting > In review > Scheduled > Published",
+              "~ Move each row one step at a time. Write the current step under Status."
+            ]
+          },
+          {
+            "fill": true,
+            "title": "Content mix check",
+            "lines": [
+              "Educate [  ]   Inspire [  ]   Product [  ]   Offers [  ]",
+              "~ Count the posts per pillar so one theme does not take over."
+            ]
+          },
+          {
+            "fill": true,
+            "title": "Notes and key dates",
+            "lines": [
+              "[Festivals, launches, sales or events this month]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": true,
+        "rowHeight": 6.2,
+        "small": true,
+        "after": 0,
+        "columns": [
+          {
+            "h": "Date",
+            "w": 0.7,
+            "align": "center"
+          },
+          {
+            "h": "Day",
+            "w": 0.5,
+            "align": "center"
+          },
+          {
+            "h": "Channel",
+            "w": 1.05
+          },
+          {
+            "h": "Format",
+            "w": 0.95
+          },
+          {
+            "h": "Pillar",
+            "w": 1.15
+          },
+          {
+            "h": "Topic or title",
+            "w": 3.1
+          },
+          {
+            "h": "Owner",
+            "w": 0.8
+          },
+          {
+            "h": "Status",
+            "w": 0.85
+          }
+        ],
+        "rows": [
+          [
+            "[04 Jan]",
+            "Mon",
+            "[Instagram]",
+            "[Carousel]",
+            "[Educate]",
+            "[5 New Year money habits for small shops]",
+            "[Riya]",
+            "[Published]"
+          ],
+          [
+            "[05 Jan]",
+            "Tue",
+            "[Blog]",
+            "[Article]",
+            "[Educate]",
+            "[How to plan your content for a full month]",
+            "[Kabir]",
+            "[Published]"
+          ],
+          [
+            "[06 Jan]",
+            "Wed",
+            "[LinkedIn]",
+            "[Text post]",
+            "[Behind the scenes]",
+            "[What our team learned in 2026]",
+            "[Anjali]",
+            "[Scheduled]"
+          ],
+          [
+            "[08 Jan]",
+            "Fri",
+            "[YouTube]",
+            "[Long video]",
+            "[Product]",
+            "[Full walkthrough of the new dashboard]",
+            "[Kabir]",
+            "[In review]"
+          ],
+          [
+            "[11 Jan]",
+            "Mon",
+            "[Instagram]",
+            "[Reel]",
+            "[Inspire]",
+            "[30-second customer success story]",
+            "[Riya]",
+            "[Drafting]"
+          ],
+          [
+            "[12 Jan]",
+            "Tue",
+            "[Newsletter]",
+            "[Email]",
+            "[Educate]",
+            "[January tips and blog roundup]",
+            "[Anjali]",
+            "[Drafting]"
+          ],
+          [
+            "[14 Jan]",
+            "Thu",
+            "[Facebook]",
+            "[Image post]",
+            "[Offers]",
+            "[Makar Sankranti offer announcement]",
+            "[Riya]",
+            "[Scheduled]"
+          ],
+          [
+            "[15 Jan]",
+            "Fri",
+            "[WhatsApp]",
+            "[Text post]",
+            "[Offers]",
+            "[Offer reminder to broadcast list]",
+            "[Riya]",
+            "[Idea]"
+          ],
+          [
+            "[18 Jan]",
+            "Mon",
+            "[LinkedIn]",
+            "[Carousel]",
+            "[Customer stories]",
+            "[Case study: 40% faster billing]",
+            "[Anjali]",
+            "[Idea]"
+          ]
+        ],
+        "blank": 6
+      }
+    ]
+  },
+  "sheet": {
+    "font": "Lucida Sans",
+    "sheets": [
+      {
+        "name": "Calendar",
+        "cols": [
+          11,
+          7,
+          7,
+          14,
+          13,
+          16,
+          34,
+          34,
+          12,
+          12,
+          18
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:K56",
+          "titles": "6:6",
+          "fitHeight": 0,
+          "pageNumbers": true
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Content Calendar",
+            "s": "title"
+          },
+          {
+            "c": "G1",
+            "m": "G1:K1",
+            "v": "White cells are yours to fill. Tinted cells work themselves out.",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A3",
+            "m": "A3:B3",
+            "v": "Month",
+            "s": "label"
+          },
+          {
+            "c": "C3",
+            "m": "C3:D3",
+            "v": "2027-01-01",
+            "s": "input",
+            "fmt": "mmmm yyyy",
+            "align": "center"
+          },
+          {
+            "c": "A4",
+            "m": "A4:B4",
+            "v": "Brand or account",
+            "s": "label"
+          },
+          {
+            "c": "C4",
+            "m": "C4:D4",
+            "v": "[Your brand]",
+            "s": "input"
+          },
+          {
+            "c": "E3",
+            "v": "Planned",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F3",
+            "v": "=COUNTA(G7:G56)",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "E4",
+            "v": "Published",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "F4",
+            "v": "=COUNTIF(J7:J56,\"Published\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "G3",
+            "v": "Overdue",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "H3",
+            "v": "=COUNTIFS(A7:A56,\"<\"&TODAY(),J7:J56,\"<>Published\",G7:G56,\"<>\")",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "G4",
+            "v": "Not in this month",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "H4",
+            "v": "=SUMPRODUCT((A7:A56<>\"\")*(TEXT(A7:A56,\"yyyymm\")<>TEXT(C3,\"yyyymm\")))",
+            "s": "big",
+            "fmt": "0"
+          },
+          {
+            "c": "I3",
+            "m": "I3:K4",
+            "v": "Overdue = date has passed but status is not Published (shown in red). Not in this month = dates outside the month in C3. Published rows turn grey.",
+            "s": "note"
+          },
+          {
+            "height": [
+              3,
+              24
+            ]
+          },
+          {
+            "height": [
+              4,
+              24
+            ]
+          },
+          {
+            "height": [
+              6,
+              26
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "Date",
+              "Day",
+              "Week",
+              "Channel",
+              "Format",
+              "Pillar",
+              "Topic or title",
+              "Caption, hook or notes",
+              "Owner",
+              "Status",
+              "Link when live"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              7,
+              56
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "fmt": "dd mmm",
+                "align": "center"
+              },
+              "B": {
+                "v": "=IF(A{r}=\"\",\"\",TEXT(A{r},\"ddd\"))",
+                "s": "calc",
+                "align": "center"
+              },
+              "C": {
+                "v": "=IF(A{r}=\"\",\"\",\"Wk \"&(INT((DAY(A{r})-1)/7)+1))",
+                "s": "calc",
+                "align": "center"
+              },
+              "D": {
+                "s": "input"
+              },
+              "E": {
+                "s": "input"
+              },
+              "F": {
+                "s": "input"
+              },
+              "G": {
+                "s": "input",
+                "wrap": true
+              },
+              "H": {
+                "s": "input",
+                "wrap": true
+              },
+              "I": {
+                "s": "input"
+              },
+              "J": {
+                "s": "check"
+              },
+              "K": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "2027-01-04",
+                null,
+                null,
+                "Instagram",
+                "Carousel",
+                "Educate",
+                "5 New Year money habits for small shops",
+                "",
+                "Riya",
+                "Published",
+                "https://"
+              ],
+              [
+                "2027-01-05",
+                null,
+                null,
+                "Blog",
+                "Article",
+                "Educate",
+                "How to plan your content for a full month",
+                "",
+                "Kabir",
+                "Published",
+                ""
+              ],
+              [
+                "2027-01-06",
+                null,
+                null,
+                "LinkedIn",
+                "Text post",
+                "Behind the scenes",
+                "What our team learned in 2026",
+                "",
+                "Anjali",
+                "Scheduled",
+                ""
+              ],
+              [
+                "2027-01-08",
+                null,
+                null,
+                "YouTube",
+                "Long video",
+                "Product",
+                "Full walkthrough of the new dashboard",
+                "",
+                "Kabir",
+                "In review",
+                ""
+              ],
+              [
+                "2027-01-11",
+                null,
+                null,
+                "Instagram",
+                "Reel",
+                "Inspire",
+                "30-second customer success story",
+                "",
+                "Riya",
+                "Drafting",
+                ""
+              ],
+              [
+                "2027-01-12",
+                null,
+                null,
+                "Newsletter",
+                "Email",
+                "Educate",
+                "January tips and blog roundup",
+                "",
+                "Anjali",
+                "Drafting",
+                ""
+              ],
+              [
+                "2027-01-14",
+                null,
+                null,
+                "Facebook",
+                "Image post",
+                "Offers",
+                "Makar Sankranti offer announcement",
+                "",
+                "Riya",
+                "Scheduled",
+                ""
+              ],
+              [
+                "2027-01-15",
+                null,
+                null,
+                "WhatsApp",
+                "Text post",
+                "Offers",
+                "Offer reminder to broadcast list",
+                "",
+                "Riya",
+                "Idea",
+                ""
+              ],
+              [
+                "2027-01-18",
+                null,
+                null,
+                "LinkedIn",
+                "Carousel",
+                "Customer stories",
+                "Case study: 40% faster billing",
+                "",
+                "Anjali",
+                "Idea",
+                ""
+              ],
+              [
+                "2027-01-20",
+                null,
+                null,
+                "Instagram",
+                "Story",
+                "Behind the scenes",
+                "Packing day in the office",
+                "",
+                "Riya",
+                "Idea",
+                ""
+              ],
+              [
+                "2027-01-22",
+                null,
+                null,
+                "Blog",
+                "Article",
+                "Product",
+                "Feature guide: recurring invoices",
+                "",
+                "Kabir",
+                "Idea",
+                ""
+              ],
+              [
+                "2027-01-26",
+                null,
+                null,
+                "Instagram",
+                "Image post",
+                "Inspire",
+                "Republic Day greeting",
+                "",
+                "Riya",
+                "Idea",
+                ""
+              ],
+              [
+                "2027-01-28",
+                null,
+                null,
+                "YouTube",
+                "Short video",
+                "Educate",
+                "One tip in 60 seconds: backups",
+                "",
+                "Kabir",
+                "Idea",
+                ""
+              ]
+            ],
+            "at": "A7"
+          },
+          {
+            "list": "D7:D56",
+            "ref": "Lists!$A$5:$A$16"
+          },
+          {
+            "list": "E7:E56",
+            "ref": "Lists!$B$5:$B$16"
+          },
+          {
+            "list": "F7:F56",
+            "ref": "Lists!$C$5:$C$16"
+          },
+          {
+            "list": "J7:J56",
+            "items": [
+              "Idea",
+              "Drafting",
+              "In review",
+              "Scheduled",
+              "Published"
+            ]
+          },
+          {
+            "cf": "A7:K56",
+            "rule": "done",
+            "ref": "$J7=\"Published\""
+          },
+          {
+            "cf": "A7:K56",
+            "rule": "over",
+            "ref": "AND($A7<>\"\",$G7<>\"\",$A7<TODAY(),$J7<>\"Published\")"
+          },
+          {
+            "note": "A7",
+            "text": "Type the publish date. Day and week fill in by themselves. Sort by this column to keep the plan in date order."
+          },
+          {
+            "note": "F7",
+            "text": "Pillar = the theme or purpose of the post. Edit the choices on the Lists sheet."
+          }
+        ]
+      },
+      {
+        "name": "Summary",
+        "cols": [
+          24,
+          13,
+          14,
+          13
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:D38",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:D1",
+            "v": "Content Summary",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:D2",
+            "v": "Counts come from the Calendar sheet.",
+            "s": "sub"
+          },
+          {
+            "row": 4,
+            "from": "A",
+            "v": [
+              "Channel",
+              "Planned",
+              "Published",
+              "Still to go"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              5,
+              16
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(Lists!A{r}=\"\",\"\",Lists!A{r})",
+                "s": "calc"
+              },
+              "B": {
+                "v": "=IF(A{r}=\"\",\"\",COUNTIF(Calendar!$D$7:$D$56,A{r}))",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              },
+              "C": {
+                "v": "=IF(A{r}=\"\",\"\",COUNTIFS(Calendar!$D$7:$D$56,A{r},Calendar!$J$7:$J$56,\"Published\"))",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              },
+              "D": {
+                "v": "=IF(A{r}=\"\",\"\",B{r}-C{r})",
+                "s": "calc",
+                "fmt": "0",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "c": "A17",
+            "v": "Total",
+            "s": "total"
+          },
+          {
+            "c": "B17",
+            "v": "=SUM(B5:B16)",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C17",
+            "v": "=SUM(C5:C16)",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "D17",
+            "v": "=SUM(D5:D16)",
+            "s": "total",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "row": 19,
+            "from": "A",
+            "v": [
+              "Pillar",
+              "Planned",
+              "Share of plan"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A20",
+            "v": "=IF(Lists!C5=\"\",\"\",Lists!C5)",
+            "s": "calc"
+          },
+          {
+            "c": "B20",
+            "v": "=IF(A20=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A20))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C20",
+            "v": "=IF(OR(A20=\"\",$B$17=0),\"\",B20/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A21",
+            "v": "=IF(Lists!C6=\"\",\"\",Lists!C6)",
+            "s": "calc"
+          },
+          {
+            "c": "B21",
+            "v": "=IF(A21=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A21))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C21",
+            "v": "=IF(OR(A21=\"\",$B$17=0),\"\",B21/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A22",
+            "v": "=IF(Lists!C7=\"\",\"\",Lists!C7)",
+            "s": "calc"
+          },
+          {
+            "c": "B22",
+            "v": "=IF(A22=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A22))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C22",
+            "v": "=IF(OR(A22=\"\",$B$17=0),\"\",B22/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A23",
+            "v": "=IF(Lists!C8=\"\",\"\",Lists!C8)",
+            "s": "calc"
+          },
+          {
+            "c": "B23",
+            "v": "=IF(A23=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A23))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C23",
+            "v": "=IF(OR(A23=\"\",$B$17=0),\"\",B23/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A24",
+            "v": "=IF(Lists!C9=\"\",\"\",Lists!C9)",
+            "s": "calc"
+          },
+          {
+            "c": "B24",
+            "v": "=IF(A24=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A24))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C24",
+            "v": "=IF(OR(A24=\"\",$B$17=0),\"\",B24/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A25",
+            "v": "=IF(Lists!C10=\"\",\"\",Lists!C10)",
+            "s": "calc"
+          },
+          {
+            "c": "B25",
+            "v": "=IF(A25=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A25))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C25",
+            "v": "=IF(OR(A25=\"\",$B$17=0),\"\",B25/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A26",
+            "v": "=IF(Lists!C11=\"\",\"\",Lists!C11)",
+            "s": "calc"
+          },
+          {
+            "c": "B26",
+            "v": "=IF(A26=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A26))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C26",
+            "v": "=IF(OR(A26=\"\",$B$17=0),\"\",B26/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A27",
+            "v": "=IF(Lists!C12=\"\",\"\",Lists!C12)",
+            "s": "calc"
+          },
+          {
+            "c": "B27",
+            "v": "=IF(A27=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A27))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C27",
+            "v": "=IF(OR(A27=\"\",$B$17=0),\"\",B27/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A28",
+            "v": "=IF(Lists!C13=\"\",\"\",Lists!C13)",
+            "s": "calc"
+          },
+          {
+            "c": "B28",
+            "v": "=IF(A28=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A28))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C28",
+            "v": "=IF(OR(A28=\"\",$B$17=0),\"\",B28/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A29",
+            "v": "=IF(Lists!C14=\"\",\"\",Lists!C14)",
+            "s": "calc"
+          },
+          {
+            "c": "B29",
+            "v": "=IF(A29=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A29))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C29",
+            "v": "=IF(OR(A29=\"\",$B$17=0),\"\",B29/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A30",
+            "v": "=IF(Lists!C15=\"\",\"\",Lists!C15)",
+            "s": "calc"
+          },
+          {
+            "c": "B30",
+            "v": "=IF(A30=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A30))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C30",
+            "v": "=IF(OR(A30=\"\",$B$17=0),\"\",B30/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A31",
+            "v": "=IF(Lists!C16=\"\",\"\",Lists!C16)",
+            "s": "calc"
+          },
+          {
+            "c": "B31",
+            "v": "=IF(A31=\"\",\"\",COUNTIF(Calendar!$F$7:$F$56,A31))",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "C31",
+            "v": "=IF(OR(A31=\"\",$B$17=0),\"\",B31/$B$17)",
+            "s": "calc",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "row": 33,
+            "from": "A",
+            "v": [
+              "Status",
+              "Count"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A34",
+            "v": "Idea",
+            "s": "label"
+          },
+          {
+            "c": "B34",
+            "v": "=COUNTIF(Calendar!$J$7:$J$56,A34)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "A35",
+            "v": "Drafting",
+            "s": "label"
+          },
+          {
+            "c": "B35",
+            "v": "=COUNTIF(Calendar!$J$7:$J$56,A35)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "A36",
+            "v": "In review",
+            "s": "label"
+          },
+          {
+            "c": "B36",
+            "v": "=COUNTIF(Calendar!$J$7:$J$56,A36)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "A37",
+            "v": "Scheduled",
+            "s": "label"
+          },
+          {
+            "c": "B37",
+            "v": "=COUNTIF(Calendar!$J$7:$J$56,A37)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "A38",
+            "v": "Published",
+            "s": "label"
+          },
+          {
+            "c": "B38",
+            "v": "=COUNTIF(Calendar!$J$7:$J$56,A38)",
+            "s": "calc",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "cf": "C20:C31",
+            "rule": "bar"
+          }
+        ]
+      },
+      {
+        "name": "Ideas",
+        "cols": [
+          14,
+          42,
+          14,
+          18,
+          11,
+          20,
+          8
+        ],
+        "freeze": 4,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:G30",
+          "titles": "4:4",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Idea Bank",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:G2",
+            "v": "Park ideas here as they come. When one gets a date, copy it to the Calendar sheet and set Used to Yes.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              4,
+              24
+            ]
+          },
+          {
+            "row": 4,
+            "from": "A",
+            "v": [
+              "Added on",
+              "Idea",
+              "Channel",
+              "Pillar",
+              "Priority",
+              "Source",
+              "Used"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              5,
+              30
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "fmt": "dd mmm yyyy",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input"
+              },
+              "D": {
+                "s": "input"
+              },
+              "E": {
+                "s": "check"
+              },
+              "F": {
+                "s": "input"
+              },
+              "G": {
+                "s": "check"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "2026-12-20",
+                "Before and after of a customer's office setup",
+                "Instagram",
+                "Customer stories",
+                "High",
+                "Sales team",
+                "No"
+              ],
+              [
+                "2026-12-22",
+                "Myths about GST invoices, one per slide",
+                "LinkedIn",
+                "Educate",
+                "Medium",
+                "Comments on last post",
+                "No"
+              ],
+              [
+                "2026-12-23",
+                "Team favourite tools of the year",
+                "Blog",
+                "Behind the scenes",
+                "Low",
+                "Team meeting",
+                "No"
+              ]
+            ],
+            "at": "A5"
+          },
+          {
+            "list": "C5:C30",
+            "ref": "Lists!$A$5:$A$16"
+          },
+          {
+            "list": "D5:D30",
+            "ref": "Lists!$C$5:$C$16"
+          },
+          {
+            "list": "E5:E30",
+            "items": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          {
+            "list": "G5:G30",
+            "items": [
+              "No",
+              "Yes"
+            ]
+          },
+          {
+            "cf": "A5:G30",
+            "rule": "done",
+            "ref": "$G5=\"Yes\""
+          }
+        ]
+      },
+      {
+        "name": "Lists",
+        "cols": [
+          20,
+          20,
+          22,
+          4
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:C16",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              32
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:D1",
+            "v": "Lists for the drop-downs",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:D2",
+            "v": "Type your own. Up to 12 in each list.",
+            "s": "sub"
+          },
+          {
+            "row": 4,
+            "from": "A",
+            "v": [
+              "Channels",
+              "Formats",
+              "Pillars"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              5,
+              16
+            ],
+            "cols": {
+              "A": {
+                "s": "input"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Instagram",
+                "Reel",
+                "Educate"
+              ],
+              [
+                "Facebook",
+                "Carousel",
+                "Inspire"
+              ],
+              [
+                "LinkedIn",
+                "Image post",
+                "Product"
+              ],
+              [
+                "YouTube",
+                "Story",
+                "Behind the scenes"
+              ],
+              [
+                "X (Twitter)",
+                "Short video",
+                "Customer stories"
+              ],
+              [
+                "Blog",
+                "Long video",
+                "Offers"
+              ],
+              [
+                "Newsletter",
+                "Article",
+                null
+              ],
+              [
+                "WhatsApp",
+                "Email",
+                null
+              ],
+              [
+                null,
+                "Text post",
+                null
+              ],
+              [
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null
+              ]
+            ],
+            "at": "A5"
+          }
+        ]
+      }
+    ]
+  }
+}

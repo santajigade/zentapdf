@@ -1,0 +1,301 @@
+{
+  "slug": "sports-certificate-format",
+  "category": "certificates",
+  "name": "Sports Certificate Format",
+  "h1": "Sports Certificate Format (Word and PDF)",
+  "metaTitle": "Sports Certificate Format: Free Word & PDF Template",
+  "metaDescription": "Free sports certificate format in Word and PDF for sports day or a tournament. Event, age group, position and result boxes, plus a register to log every one.",
+  "short": "Sports day certificate with event, age group, position and result boxes, plus a register page for the PE teacher.",
+  "accent": "#C2410C",
+  "maxPages": 2,
+  "useCases": [
+    "Recognition",
+    "Events",
+    "Study"
+  ],
+  "industries": [
+    "Schools",
+    "Education",
+    "Students",
+    "Events"
+  ],
+  "date": "2026-12-25",
+  "intro": "This sports certificate format is for a school sports day, an inter-house meet or a club tournament. Page 1 is the certificate on A4 landscape, with four boxes for the event, the age group, the position and the result. Page 2 is a register, so the PE teacher can write down every certificate that goes out.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "At the top, type the name of your school or club, the city, and the meet, for example Annual Sports Day 2026-27.",
+    "Put the next number from page 2 in the certificate number field, such as SPT-2026-031.",
+    "Replace the student's name, class, house, venue and date in the middle of the page.",
+    "Fill the four boxes: event, age group, position and result (a time, distance or score).",
+    "If you are printing blank copies to fill in by hand, delete the sample text in the boxes and tick a position on the line under them instead.",
+    "Print page 1 on 200 to 300 gsm card in landscape at 100% scale, then enter each certificate on the register page."
+  ],
+  "guide": [
+    {
+      "h": "What a sports certificate should say",
+      "p": [
+        "A good sports certificate answers four questions: who won, in which event, in which age group and in which position. Without the age group, \"First in 100 m\" does not tell anyone much, because Under 12 and Under 17 are very different races. The result box is for the actual time, distance or score, such as 13.2 seconds or 4.85 m. With that written down, the certificate still means something years later, when it goes into a portfolio or an application.",
+        "Use the same name spelling as the school register. Write the house only if your school runs a house system."
+      ]
+    },
+    {
+      "h": "Winner, runner-up or participation",
+      "p": [
+        "Under the boxes is a tick line for First, Second, Third and Participation, so one design covers every child on sports day. Winners can get theirs on the day, and participation certificates can go out in class afterwards.",
+        "If you only want to thank children for taking part, use the participation certificate template instead. For a result that has nothing to do with sport, use the certificate of achievement."
+      ]
+    },
+    {
+      "h": "Why keep a register",
+      "p": [
+        "Page 2 has columns for the certificate number, name, class and house, event, age group, position, result, the date it was issued and the student's signature. When a parent asks for a copy, or a college asks the school to confirm a sports certificate, you can find it in seconds. Start a new number series each year and never reuse a number."
+      ]
+    }
+  ],
+  "tips": [
+    "Get the final results sheet from the judges before you print, not while races are still running.",
+    "For many winners, use Mail Merge in Word with an Excel list of names, events and positions.",
+    "Print one test copy to check the border on your printer before using good card.",
+    "Have the sports teacher and the principal sign in ink, with the school seal pressed in the middle."
+  ],
+  "faqs": [
+    {
+      "q": "What should be written on a sports certificate?",
+      "a": "The school or club name, a certificate number, the student's name and class, the name and date of the meet, the event, the age group, the position, the result, and the signatures of the sports teacher and the principal. This format has space for all of them."
+    },
+    {
+      "q": "Can I use it for a tournament outside school?",
+      "a": "Yes. Change the class and house line to the player's team or club, and rename the meet, for example District Chess Championship 2026. The boxes work for any sport."
+    },
+    {
+      "q": "What if a student wins more than one event?",
+      "a": "Give one certificate for each event and each position, each with its own number. That keeps every result clear and easy to check in the register."
+    },
+    {
+      "q": "What size does it print on?",
+      "a": "Both pages are set for A4 landscape. On US Letter, choose Fit to page in the print dialog. Print only page 1 on card and keep page 2 as a plain paper register."
+    },
+    {
+      "q": "Can I send it as a PDF?",
+      "a": "Yes. Save page 1 as PDF from Word, add signatures with the Sign PDF tool and share it by email or WhatsApp."
+    }
+  ],
+  "related": [
+    "certificate-of-achievement-template",
+    "certificate-of-participation-template",
+    "certificate-of-appreciation-template"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "pdf-to-jpg",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "orientation": "landscape",
+      "margin": 18,
+      "border": {
+        "double": true,
+        "size": 18,
+        "space": 12,
+        "color": "#C2410C"
+      },
+      "vcenter": true
+    },
+    "font": "Tahoma",
+    "headFont": "Arial Black",
+    "size": 11.5,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "rule": false,
+        "after": 6,
+        "left": [
+          "## [NAME OF SCHOOL OR CLUB]",
+          "~ [City, State]"
+        ],
+        "right": [
+          "~ Certificate no. **[SPT-2026-031]**",
+          "~ Date of issue **[DD Month YYYY]**"
+        ]
+      },
+      {
+        "type": "title",
+        "band": true,
+        "align": "center",
+        "size": 32,
+        "text": "SPORTS CERTIFICATE",
+        "sub": "[Annual Sports Day 2026-27]"
+      },
+      {
+        "type": "p",
+        "text": "This is to certify that",
+        "align": "center",
+        "italic": true,
+        "color": "#4B5563",
+        "size": 13,
+        "after": 4
+      },
+      {
+        "type": "p",
+        "text": "[Student or Player Full Name]",
+        "align": "center",
+        "size": 30,
+        "bold": true,
+        "font": "Arial Black",
+        "after": 4
+      },
+      {
+        "type": "p",
+        "text": "of Class [8 B], [Blue] House, took part in the [Annual Sports Day] held at [the school ground]\non [DD Month YYYY] and is awarded this certificate for the result below.",
+        "align": "center",
+        "size": 12.5,
+        "line": 1.2,
+        "after": 10
+      },
+      {
+        "type": "columns",
+        "after": 6,
+        "cols": [
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ EVENT",
+              "## [100 m sprint]"
+            ]
+          },
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ AGE GROUP",
+              "## [Under 14 Boys]"
+            ]
+          },
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ POSITION",
+              "## [First]"
+            ]
+          },
+          {
+            "fill": true,
+            "align": "center",
+            "lines": [
+              "~ RESULT",
+              "## [13.2 seconds]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Position (tick one for hand-filled copies):   ☐ First     ☐ Second     ☐ Third     ☐ Participation",
+        "align": "center",
+        "size": 10.5,
+        "color": "#4B5563",
+        "after": 2
+      },
+      {
+        "type": "signature",
+        "space": 58,
+        "align": "center",
+        "items": [
+          "[Name]\nSports Teacher or Coach",
+          "Seal of the school or club",
+          "[Name]\nPrincipal or Club Secretary"
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Sports Certificate Register",
+        "size": 20,
+        "sub": "[Annual Sports Day 2026-27]  |  Write every certificate here before you hand it over."
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "rowHeight": 7,
+        "small": true,
+        "columns": [
+          {
+            "h": "Cert. no.",
+            "w": 1.5
+          },
+          {
+            "h": "Student name",
+            "w": 1.6
+          },
+          {
+            "h": "Class and house",
+            "w": 1.1
+          },
+          {
+            "h": "Event",
+            "w": 1.15
+          },
+          {
+            "h": "Age group",
+            "w": 1.15
+          },
+          {
+            "h": "Position",
+            "w": 0.85,
+            "align": "center"
+          },
+          {
+            "h": "Result",
+            "w": 0.9,
+            "align": "center"
+          },
+          {
+            "h": "Issued on",
+            "w": 1.25,
+            "align": "center"
+          },
+          {
+            "h": "Received (sign)",
+            "w": 0.95
+          }
+        ],
+        "rows": [
+          [
+            "[SPT-2026-031]",
+            "[Aarav Kulkarni]",
+            "[8 B, Blue]",
+            "[100 m sprint]",
+            "[Under 14 Boys]",
+            "[First]",
+            "[13.2 s]",
+            "[DD-MM-YYYY]",
+            ""
+          ],
+          [
+            "[SPT-2026-032]",
+            "[Meera Iyer]",
+            "[9 A, Green]",
+            "[Long jump]",
+            "[Under 16 Girls]",
+            "[Second]",
+            "[4.10 m]",
+            "[DD-MM-YYYY]",
+            ""
+          ]
+        ],
+        "blank": 10
+      }
+    ]
+  }
+}

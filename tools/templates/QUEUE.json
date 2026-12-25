@@ -1006,8 +1006,8 @@
    "slug": "sports-certificate-format",
    "category": "certificates",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-25",
    "note": "Sports day or tournament certificate with event, position and date. IN 720/mo."
   },
   {
@@ -1015,8 +1015,8 @@
    "slug": "content-calendar-template",
    "category": "planners",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-25",
    "note": "Monthly social media and blog content calendar with channel, topic, status and owner. IN 1.3k/mo, US 9.9k/mo."
   },
   {
