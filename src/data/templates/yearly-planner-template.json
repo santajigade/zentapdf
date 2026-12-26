@@ -1,0 +1,4935 @@
+{
+ "slug": "yearly-planner-template",
+ "category": "planners",
+ "name": "Yearly Planner Template",
+ "h1": "Yearly Planner Template (Printable PDF, Word and Excel)",
+ "metaTitle": "Yearly Planner Template: Free PDF, Word & Excel",
+ "metaDescription": "Free yearly planner template: a one-page year at a glance with goals and a year review, plus an Excel planner that builds all 12 calendars for any year.",
+ "short": "Year at a glance on one page with goal and review boxes, plus an Excel planner with 12 auto calendars and key dates.",
+ "accent": "#355070",
+ "useCases": [
+  "Planning",
+  "Personal"
+ ],
+ "industries": [
+  "Personal",
+  "Students",
+  "Professionals"
+ ],
+ "date": "2026-12-26",
+ "intro": "This yearly planner template puts your whole year on one page. The PDF and Word version has twelve month boxes, a goals table and a year review on a single A4 sheet. The Excel version builds all 12 month calendars for whatever year you type in.",
+ "howTo": [
+  "Download the PDF to print, the Word file to type on, or the Excel file if you want calendars that fill themselves in.",
+  "On the printed page, write the year and a focus word at the top. In Excel, type the year in cell E3 on the Year at a Glance sheet and all 12 months update.",
+  "Add the fixed dates first: birthdays, holidays, exams, renewals and bill due dates go in each month box. In Excel, list them on the Key Dates sheet and pick a type from the drop-down.",
+  "In Excel, every date on the Key Dates sheet is shaded on the calendar, and today's date shows in the accent colour.",
+  "Write up to six goals for the year, one for each area of life, with a target date.",
+  "At the end of each quarter, update the Q1 to Q4 columns and the progress percentage. The Status column then shows Done, Overdue or In progress.",
+  "In the last week of the year, fill in the review lines and carry any unfinished goals into next year's planner."
+ ],
+ "guide": [
+  {
+   "h": "What is in the yearly planner",
+   "p": [
+    "The PDF and Word page has twelve month boxes with five writing lines each, a goals table with six life areas, a By when column and a tick box, and two review lines at the bottom. No dates are printed in the month boxes, so the same page works for any year.",
+    "The Excel workbook has three sheets. Year at a Glance shows 12 mini calendars that start on Monday. Key Dates holds up to 50 dates with the day, month, type and how many days are left. Goals tracks up to 12 goals with a status drop-down for each quarter, a progress bar and a Status column that works itself out."
+   ]
+  },
+  {
+   "h": "How people use a year at a glance page",
+   "p": [
+    "The most common use is a future log: birthdays, anniversaries, holidays and big events you need to remember months ahead. Many people also mark renewal dates for insurance, subscriptions and memberships, bill due dates, school terms, trips and project milestones.",
+    "With the whole year in front of you, it is easier to spread big tasks out, spot busy months early and avoid booking two big things in the same week."
+   ]
+  },
+  {
+   "h": "Yearly planner vs monthly planner",
+   "p": [
+    "A yearly planner is for the big picture: goals, dates and deadlines across twelve months. A monthly planner is for day-to-day plans. Many people use both, the yearly page to decide what matters this year and a monthly page to plan the work."
+   ]
+  }
+ ],
+ "tips": [
+  "Keep the yearly page short. Put only dates and goals that matter months ahead, not daily tasks.",
+  "Set a phone reminder for the last day of each quarter so you remember to review your goals.",
+  "Use the Notes column on the Key Dates sheet for things to do before the date, such as booking tickets.",
+  "Print the year page and keep it on your fridge, your desk or inside the cover of your diary."
+ ],
+ "faqs": [
+  {
+   "q": "Can I use this planner for 2027 or any other year?",
+   "a": "Yes. The printable page has no dates on it, so it works for any year. In Excel, type the year in cell E3 and all 12 calendars change to that year."
+  },
+  {
+   "q": "Does the week start on Monday or Sunday?",
+   "a": "The Excel calendars start on Monday, which is common in India, the UK and Europe. The printable month boxes are just writing lines, so the week start does not matter there."
+  },
+  {
+   "q": "How do key dates show on the Excel calendar?",
+   "a": "Any date you type on the Key Dates sheet is shaded on the Year at a Glance sheet, as long as it falls in the year in cell E3. Today's date gets the darker accent colour."
+  },
+  {
+   "q": "Does it work in Google Sheets?",
+   "a": "Yes. Upload the Excel file to Google Drive and open it with Google Sheets. The formulas, drop-downs and highlights also work in LibreOffice."
+  },
+  {
+   "q": "Can I print the Excel version?",
+   "a": "Yes. Each sheet is set up to print. The Year at a Glance sheet fits on one A4 page in portrait, and the Goals sheet prints on one page in landscape."
+  }
+ ],
+ "related": [
+  "monthly-planner-template",
+  "goal-setting-template",
+  "weekly-planner-template"
+ ],
+ "tools": [
+  "edit-pdf",
+  "word-to-pdf",
+  "excel-to-pdf",
+  "pdf-to-jpg"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 10
+  },
+  "font": "Tahoma",
+  "headFont": "Constantia",
+  "size": 9,
+  "titleSize": 26,
+  "blocks": [
+   {
+    "type": "header",
+    "rule": true,
+    "after": 4,
+    "split": [
+     1.5,
+     1
+    ],
+    "left": [
+     "# Yearly Planner",
+     "~ The whole year on one page: key dates, goals and a review."
+    ],
+    "right": [
+     "**Year:** _______________",
+     "**Focus word:** _______________"
+    ]
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "top": true,
+    "rowHeight": 5.6,
+    "after": 3,
+    "headFill": "#E3E9F1",
+    "headText": "#355070",
+    "columns": [
+     {
+      "h": "JANUARY"
+     },
+     {
+      "h": "FEBRUARY"
+     },
+     {
+      "h": "MARCH"
+     },
+     {
+      "h": "APRIL"
+     }
+    ],
+    "blank": 5
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "top": true,
+    "rowHeight": 5.6,
+    "after": 3,
+    "headFill": "#E3E9F1",
+    "headText": "#355070",
+    "columns": [
+     {
+      "h": "MAY"
+     },
+     {
+      "h": "JUNE"
+     },
+     {
+      "h": "JULY"
+     },
+     {
+      "h": "AUGUST"
+     }
+    ],
+    "blank": 5
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "top": true,
+    "rowHeight": 5.6,
+    "after": 3,
+    "headFill": "#E3E9F1",
+    "headText": "#355070",
+    "columns": [
+     {
+      "h": "SEPTEMBER"
+     },
+     {
+      "h": "OCTOBER"
+     },
+     {
+      "h": "NOVEMBER"
+     },
+     {
+      "h": "DECEMBER"
+     }
+    ],
+    "blank": 5
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "rowHeight": 6.4,
+    "after": 3,
+    "columns": [
+     {
+      "h": "Area",
+      "w": 0.8
+     },
+     {
+      "h": "Goal for the year",
+      "w": 2.6
+     },
+     {
+      "h": "By when",
+      "w": 0.8
+     },
+     {
+      "h": "Done",
+      "w": 0.45,
+      "align": "center"
+     }
+    ],
+    "rows": [
+     [
+      "Health",
+      "",
+      "",
+      "\u2610"
+     ],
+     [
+      "Money",
+      "",
+      "",
+      "\u2610"
+     ],
+     [
+      "Work or study",
+      "",
+      "",
+      "\u2610"
+     ],
+     [
+      "Learning",
+      "",
+      "",
+      "\u2610"
+     ],
+     [
+      "Family",
+      "",
+      "",
+      "\u2610"
+     ],
+     [
+      "Personal",
+      "",
+      "",
+      "\u2610"
+     ]
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 1,
+    "labelWidth": 0.3,
+    "rowHeight": 7,
+    "after": 0,
+    "items": [
+     [
+      "Best moment of the year",
+      ""
+     ],
+     [
+      "What I will change next year",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ "sheet": {
+  "font": "Tahoma",
+  "sheets": [
+   {
+    "name": "Year at a Glance",
+    "cols": [
+     2,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     2,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     2,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     4.3,
+     2
+    ],
+    "tab": "#355070",
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:Y40",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       32
+      ]
+     },
+     {
+      "c": "B1",
+      "v": "Yearly Planner",
+      "s": "title",
+      "m": "B1:P1"
+     },
+     {
+      "c": "R1",
+      "v": "Year at a glance",
+      "s": "sub",
+      "m": "R1:X1",
+      "align": "right"
+     },
+     {
+      "c": "B3",
+      "v": "Year",
+      "s": "label",
+      "m": "B3:D3"
+     },
+     {
+      "c": "E3",
+      "v": 2027,
+      "s": "input",
+      "m": "E3:G3",
+      "fmt": "0",
+      "align": "center",
+      "bold": true
+     },
+     {
+      "c": "J3",
+      "v": "Type any year in E3. Weeks start on Monday. Today and dates from the Key Dates sheet are highlighted.",
+      "s": "note",
+      "m": "J3:X3"
+     },
+     {
+      "height": [
+       3,
+       26
+      ]
+     },
+     {
+      "height": [
+       5,
+       20
+      ]
+     },
+     {
+      "height": [
+       6,
+       15
+      ]
+     },
+     {
+      "c": "B5",
+      "v": "=DATE($E$3,1,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "B5:H5",
+      "align": "center"
+     },
+     {
+      "row": 6,
+      "from": "B",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "B7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+0)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+1)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+2)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+3)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+4)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+5)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H7",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+6)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+7)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+8)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+9)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+10)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+11)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+12)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H8",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+13)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+14)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+15)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+16)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+17)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+18)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+19)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H9",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+20)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+21)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+22)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+23)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+24)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+25)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+26)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H10",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+27)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+28)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+29)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+30)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+31)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+32)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+33)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H11",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+34)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+35)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+36)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+37)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+38)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+39)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+40)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H12",
+      "v": "=IF(MONTH(DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+41)=1,DATE($E$3,1,1)-WEEKDAY(DATE($E$3,1,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J5",
+      "v": "=DATE($E$3,2,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "J5:P5",
+      "align": "center"
+     },
+     {
+      "row": 6,
+      "from": "J",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "J7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+0)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+1)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+2)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+3)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+4)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+5)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P7",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+6)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+7)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+8)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+9)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+10)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+11)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+12)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P8",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+13)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+14)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+15)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+16)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+17)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+18)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+19)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P9",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+20)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+21)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+22)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+23)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+24)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+25)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+26)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P10",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+27)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+28)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+29)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+30)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+31)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+32)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+33)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P11",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+34)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+35)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+36)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+37)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+38)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+39)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+40)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P12",
+      "v": "=IF(MONTH(DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+41)=2,DATE($E$3,2,1)-WEEKDAY(DATE($E$3,2,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R5",
+      "v": "=DATE($E$3,3,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "R5:X5",
+      "align": "center"
+     },
+     {
+      "row": 6,
+      "from": "R",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "R7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+0)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+1)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+2)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+3)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+4)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+5)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X7",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+6)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+7)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+8)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+9)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+10)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+11)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+12)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X8",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+13)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+14)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+15)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+16)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+17)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+18)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+19)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X9",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+20)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+21)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+22)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+23)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+24)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+25)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+26)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X10",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+27)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+28)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+29)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+30)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+31)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+32)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+33)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X11",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+34)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+35)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+36)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+37)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+38)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+39)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+40)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X12",
+      "v": "=IF(MONTH(DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+41)=3,DATE($E$3,3,1)-WEEKDAY(DATE($E$3,3,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "cf": "B7:X12",
+      "rule": "fill",
+      "ref": "B7=TODAY()"
+     },
+     {
+      "cf": "B7:X12",
+      "rule": "fill",
+      "ref": "AND(B7<>\"\",COUNTIF('Key Dates'!$A$5:$A$54,B7)>0)",
+      "color": "#F4D58D",
+      "text": "#1F2937"
+     },
+     {
+      "height": [
+       7,
+       16
+      ]
+     },
+     {
+      "height": [
+       8,
+       16
+      ]
+     },
+     {
+      "height": [
+       9,
+       16
+      ]
+     },
+     {
+      "height": [
+       10,
+       16
+      ]
+     },
+     {
+      "height": [
+       11,
+       16
+      ]
+     },
+     {
+      "height": [
+       12,
+       16
+      ]
+     },
+     {
+      "height": [
+       14,
+       20
+      ]
+     },
+     {
+      "height": [
+       15,
+       15
+      ]
+     },
+     {
+      "c": "B14",
+      "v": "=DATE($E$3,4,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "B14:H14",
+      "align": "center"
+     },
+     {
+      "row": 15,
+      "from": "B",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "B16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+0)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+1)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+2)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+3)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+4)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+5)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H16",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+6)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+7)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+8)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+9)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+10)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+11)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+12)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H17",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+13)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+14)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+15)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+16)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+17)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+18)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+19)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H18",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+20)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+21)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+22)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+23)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+24)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+25)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+26)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H19",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+27)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+28)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+29)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+30)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+31)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+32)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+33)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H20",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+34)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+35)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+36)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+37)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+38)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+39)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+40)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H21",
+      "v": "=IF(MONTH(DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+41)=4,DATE($E$3,4,1)-WEEKDAY(DATE($E$3,4,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J14",
+      "v": "=DATE($E$3,5,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "J14:P14",
+      "align": "center"
+     },
+     {
+      "row": 15,
+      "from": "J",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "J16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+0)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+1)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+2)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+3)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+4)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+5)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P16",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+6)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+7)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+8)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+9)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+10)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+11)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+12)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P17",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+13)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+14)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+15)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+16)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+17)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+18)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+19)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P18",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+20)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+21)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+22)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+23)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+24)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+25)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+26)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P19",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+27)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+28)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+29)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+30)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+31)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+32)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+33)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P20",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+34)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+35)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+36)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+37)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+38)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+39)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+40)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P21",
+      "v": "=IF(MONTH(DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+41)=5,DATE($E$3,5,1)-WEEKDAY(DATE($E$3,5,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R14",
+      "v": "=DATE($E$3,6,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "R14:X14",
+      "align": "center"
+     },
+     {
+      "row": 15,
+      "from": "R",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "R16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+0)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+1)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+2)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+3)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+4)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+5)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X16",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+6)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+7)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+8)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+9)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+10)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+11)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+12)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X17",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+13)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+14)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+15)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+16)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+17)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+18)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+19)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X18",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+20)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+21)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+22)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+23)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+24)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+25)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+26)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X19",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+27)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+28)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+29)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+30)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+31)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+32)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+33)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X20",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+34)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+35)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+36)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+37)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+38)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+39)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+40)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X21",
+      "v": "=IF(MONTH(DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+41)=6,DATE($E$3,6,1)-WEEKDAY(DATE($E$3,6,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "cf": "B16:X21",
+      "rule": "fill",
+      "ref": "B16=TODAY()"
+     },
+     {
+      "cf": "B16:X21",
+      "rule": "fill",
+      "ref": "AND(B16<>\"\",COUNTIF('Key Dates'!$A$5:$A$54,B16)>0)",
+      "color": "#F4D58D",
+      "text": "#1F2937"
+     },
+     {
+      "height": [
+       16,
+       16
+      ]
+     },
+     {
+      "height": [
+       17,
+       16
+      ]
+     },
+     {
+      "height": [
+       18,
+       16
+      ]
+     },
+     {
+      "height": [
+       19,
+       16
+      ]
+     },
+     {
+      "height": [
+       20,
+       16
+      ]
+     },
+     {
+      "height": [
+       21,
+       16
+      ]
+     },
+     {
+      "height": [
+       23,
+       20
+      ]
+     },
+     {
+      "height": [
+       24,
+       15
+      ]
+     },
+     {
+      "c": "B23",
+      "v": "=DATE($E$3,7,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "B23:H23",
+      "align": "center"
+     },
+     {
+      "row": 24,
+      "from": "B",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "B25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+0)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+1)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+2)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+3)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+4)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+5)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H25",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+6)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+7)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+8)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+9)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+10)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+11)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+12)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H26",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+13)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+14)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+15)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+16)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+17)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+18)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+19)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H27",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+20)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+21)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+22)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+23)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+24)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+25)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+26)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H28",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+27)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+28)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+29)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+30)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+31)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+32)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+33)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H29",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+34)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+35)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+36)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+37)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+38)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+39)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+40)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H30",
+      "v": "=IF(MONTH(DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+41)=7,DATE($E$3,7,1)-WEEKDAY(DATE($E$3,7,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J23",
+      "v": "=DATE($E$3,8,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "J23:P23",
+      "align": "center"
+     },
+     {
+      "row": 24,
+      "from": "J",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "J25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+0)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+1)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+2)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+3)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+4)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+5)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P25",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+6)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+7)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+8)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+9)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+10)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+11)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+12)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P26",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+13)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+14)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+15)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+16)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+17)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+18)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+19)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P27",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+20)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+21)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+22)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+23)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+24)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+25)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+26)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P28",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+27)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+28)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+29)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+30)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+31)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+32)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+33)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P29",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+34)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+35)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+36)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+37)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+38)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+39)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+40)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P30",
+      "v": "=IF(MONTH(DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+41)=8,DATE($E$3,8,1)-WEEKDAY(DATE($E$3,8,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R23",
+      "v": "=DATE($E$3,9,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "R23:X23",
+      "align": "center"
+     },
+     {
+      "row": 24,
+      "from": "R",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "R25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+0)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+1)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+2)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+3)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+4)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+5)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X25",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+6)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+7)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+8)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+9)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+10)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+11)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+12)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X26",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+13)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+14)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+15)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+16)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+17)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+18)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+19)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X27",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+20)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+21)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+22)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+23)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+24)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+25)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+26)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X28",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+27)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+28)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+29)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+30)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+31)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+32)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+33)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X29",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+34)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+35)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+36)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+37)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+38)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+39)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+40)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X30",
+      "v": "=IF(MONTH(DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+41)=9,DATE($E$3,9,1)-WEEKDAY(DATE($E$3,9,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "cf": "B25:X30",
+      "rule": "fill",
+      "ref": "B25=TODAY()"
+     },
+     {
+      "cf": "B25:X30",
+      "rule": "fill",
+      "ref": "AND(B25<>\"\",COUNTIF('Key Dates'!$A$5:$A$54,B25)>0)",
+      "color": "#F4D58D",
+      "text": "#1F2937"
+     },
+     {
+      "height": [
+       25,
+       16
+      ]
+     },
+     {
+      "height": [
+       26,
+       16
+      ]
+     },
+     {
+      "height": [
+       27,
+       16
+      ]
+     },
+     {
+      "height": [
+       28,
+       16
+      ]
+     },
+     {
+      "height": [
+       29,
+       16
+      ]
+     },
+     {
+      "height": [
+       30,
+       16
+      ]
+     },
+     {
+      "height": [
+       32,
+       20
+      ]
+     },
+     {
+      "height": [
+       33,
+       15
+      ]
+     },
+     {
+      "c": "B32",
+      "v": "=DATE($E$3,10,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "B32:H32",
+      "align": "center"
+     },
+     {
+      "row": 33,
+      "from": "B",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "B34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+0)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+1)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+2)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+3)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+4)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+5)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H34",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+6)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+7)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+8)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+9)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+10)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+11)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+12)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H35",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+13)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+14)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+15)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+16)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+17)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+18)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+19)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H36",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+20)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+21)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+22)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+23)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+24)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+25)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+26)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H37",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+27)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+28)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+29)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+30)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+31)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+32)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+33)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H38",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+34)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "B39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+35)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "C39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+36)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "D39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+37)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "E39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+38)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "F39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+39)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "G39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+40)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "H39",
+      "v": "=IF(MONTH(DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+41)=10,DATE($E$3,10,1)-WEEKDAY(DATE($E$3,10,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J32",
+      "v": "=DATE($E$3,11,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "J32:P32",
+      "align": "center"
+     },
+     {
+      "row": 33,
+      "from": "J",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "J34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+0)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+1)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+2)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+3)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+4)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+5)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P34",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+6)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+7)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+8)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+9)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+10)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+11)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+12)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P35",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+13)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+14)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+15)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+16)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+17)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+18)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+19)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P36",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+20)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+21)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+22)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+23)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+24)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+25)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+26)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P37",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+27)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+28)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+29)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+30)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+31)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+32)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+33)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P38",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+34)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "J39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+35)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "K39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+36)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "L39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+37)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "M39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+38)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "N39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+39)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "O39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+40)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "P39",
+      "v": "=IF(MONTH(DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+41)=11,DATE($E$3,11,1)-WEEKDAY(DATE($E$3,11,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R32",
+      "v": "=DATE($E$3,12,1)",
+      "s": "band",
+      "fmt": "mmmm",
+      "m": "R32:X32",
+      "align": "center"
+     },
+     {
+      "row": 33,
+      "from": "R",
+      "v": [
+       "M",
+       "T",
+       "W",
+       "T",
+       "F",
+       "S",
+       "S"
+      ],
+      "s": "header"
+     },
+     {
+      "c": "R34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+0)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+0,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+1)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+1,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+2)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+2,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+3)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+3,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+4)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+4,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+5)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+5,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X34",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+6)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+6,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+7)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+7,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+8)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+8,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+9)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+9,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+10)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+10,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+11)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+11,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+12)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+12,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X35",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+13)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+13,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+14)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+14,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+15)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+15,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+16)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+16,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+17)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+17,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+18)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+18,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+19)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+19,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X36",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+20)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+20,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+21)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+21,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+22)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+22,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+23)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+23,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+24)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+24,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+25)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+25,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+26)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+26,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X37",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+27)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+27,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+28)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+28,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+29)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+29,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+30)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+30,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+31)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+31,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+32)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+32,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+33)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+33,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X38",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+34)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+34,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "R39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+35)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+35,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "S39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+36)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+36,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "T39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+37)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+37,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "U39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+38)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+38,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "V39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+39)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+39,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "W39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+40)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+40,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "c": "X39",
+      "v": "=IF(MONTH(DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+41)=12,DATE($E$3,12,1)-WEEKDAY(DATE($E$3,12,1),2)+1+41,\"\")",
+      "s": "calc",
+      "fmt": "d",
+      "align": "center"
+     },
+     {
+      "cf": "B34:X39",
+      "rule": "fill",
+      "ref": "B34=TODAY()"
+     },
+     {
+      "cf": "B34:X39",
+      "rule": "fill",
+      "ref": "AND(B34<>\"\",COUNTIF('Key Dates'!$A$5:$A$54,B34)>0)",
+      "color": "#F4D58D",
+      "text": "#1F2937"
+     },
+     {
+      "height": [
+       34,
+       16
+      ]
+     },
+     {
+      "height": [
+       35,
+       16
+      ]
+     },
+     {
+      "height": [
+       36,
+       16
+      ]
+     },
+     {
+      "height": [
+       37,
+       16
+      ]
+     },
+     {
+      "height": [
+       38,
+       16
+      ]
+     },
+     {
+      "height": [
+       39,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Key Dates",
+    "cols": [
+     13,
+     7,
+     7,
+     34,
+     13,
+     10,
+     30
+    ],
+    "freeze": 4,
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:G54",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       30
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Key Dates",
+      "s": "title",
+      "m": "A1:D1"
+     },
+     {
+      "c": "E1",
+      "v": "Dates here light up on the Year at a Glance sheet.",
+      "s": "sub",
+      "m": "E1:G1",
+      "align": "right"
+     },
+     {
+      "c": "A2",
+      "v": "Coming up in the next 30 days",
+      "s": "label",
+      "m": "A2:D2"
+     },
+     {
+      "c": "E2",
+      "v": "=COUNTIFS(A5:A54,\">=\"&TODAY(),A5:A54,\"<=\"&(TODAY()+30))",
+      "s": "big",
+      "fmt": "0"
+     },
+     {
+      "height": [
+       2,
+       24
+      ]
+     },
+     {
+      "height": [
+       4,
+       22
+      ]
+     },
+     {
+      "row": 4,
+      "from": "A",
+      "v": [
+       "Date",
+       "Day",
+       "Month",
+       "What is happening",
+       "Type",
+       "Days left",
+       "Notes"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       5,
+       54
+      ],
+      "cols": {
+       "A": {
+        "s": "input",
+        "fmt": "date"
+       },
+       "B": {
+        "v": "=IF(A{r}=\"\",\"\",A{r})",
+        "s": "calc",
+        "fmt": "ddd",
+        "align": "center"
+       },
+       "C": {
+        "v": "=IF(A{r}=\"\",\"\",A{r})",
+        "s": "calc",
+        "fmt": "mmm",
+        "align": "center"
+       },
+       "D": {
+        "s": "input"
+       },
+       "E": {
+        "s": "input"
+       },
+       "F": {
+        "v": "=IF(A{r}=\"\",\"\",A{r}-TODAY())",
+        "s": "calc",
+        "fmt": "0",
+        "align": "center"
+       },
+       "G": {
+        "s": "input"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "2027-01-01",
+        "",
+        "",
+        "New Year's Day",
+        "Holiday",
+        "",
+        ""
+       ],
+       [
+        "2027-02-14",
+        "",
+        "",
+        "Priya's birthday",
+        "Birthday",
+        "",
+        "Order cake a day before"
+       ],
+       [
+        "2027-03-15",
+        "",
+        "",
+        "Car insurance renewal",
+        "Renewal",
+        "",
+        "Compare quotes in early March"
+       ],
+       [
+        "2027-04-10",
+        "",
+        "",
+        "Project report deadline",
+        "Deadline",
+        "",
+        ""
+       ],
+       [
+        "2027-05-20",
+        "",
+        "",
+        "Family trip to Goa",
+        "Trip",
+        "",
+        "Book trains by February"
+       ],
+       [
+        "2027-08-05",
+        "",
+        "",
+        "Wedding anniversary",
+        "Anniversary",
+        "",
+        ""
+       ],
+       [
+        "2027-10-01",
+        "",
+        "",
+        "Gym membership renewal",
+        "Renewal",
+        "",
+        ""
+       ],
+       [
+        "2027-12-25",
+        "",
+        "",
+        "Christmas",
+        "Holiday",
+        "",
+        ""
+       ]
+      ],
+      "at": "A5"
+     },
+     {
+      "list": "E5:E54",
+      "items": [
+       "Birthday",
+       "Anniversary",
+       "Holiday",
+       "Deadline",
+       "Bill due",
+       "Renewal",
+       "Exam",
+       "Trip",
+       "Event",
+       "Other"
+      ]
+     },
+     {
+      "cf": "F5:F54",
+      "rule": "neg"
+     }
+    ]
+   },
+   {
+    "name": "Goals",
+    "cols": [
+     12,
+     34,
+     12,
+     11,
+     11,
+     11,
+     11,
+     10,
+     12
+    ],
+    "freeze": 4,
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:I20",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       30
+      ]
+     },
+     {
+      "c": "A1",
+      "v": "Goals for the Year",
+      "s": "title",
+      "m": "A1:E1"
+     },
+     {
+      "c": "F1",
+      "v": "Update the quarter columns at each review.",
+      "s": "sub",
+      "m": "F1:I1",
+      "align": "right"
+     },
+     {
+      "c": "A2",
+      "v": "Goals done",
+      "s": "label"
+     },
+     {
+      "c": "B2",
+      "v": "=COUNTIF(I5:I16,\"Done\")&\" of \"&COUNTA(B5:B16)",
+      "s": "big"
+     },
+     {
+      "height": [
+       2,
+       24
+      ]
+     },
+     {
+      "height": [
+       4,
+       22
+      ]
+     },
+     {
+      "row": 4,
+      "from": "A",
+      "v": [
+       "Area",
+       "Goal for the year",
+       "Target date",
+       "Q1",
+       "Q2",
+       "Q3",
+       "Q4",
+       "Progress",
+       "Status"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       5,
+       16
+      ],
+      "cols": {
+       "A": {
+        "s": "input"
+       },
+       "B": {
+        "s": "input",
+        "wrap": true
+       },
+       "C": {
+        "s": "input",
+        "fmt": "date"
+       },
+       "D": {
+        "s": "input",
+        "align": "center"
+       },
+       "E": {
+        "s": "input",
+        "align": "center"
+       },
+       "F": {
+        "s": "input",
+        "align": "center"
+       },
+       "G": {
+        "s": "input",
+        "align": "center"
+       },
+       "H": {
+        "s": "input",
+        "fmt": "pct"
+       },
+       "I": {
+        "v": "=IF(B{r}=\"\",\"\",IF(H{r}>=1,\"Done\",IF(AND(C{r}<>\"\",C{r}<TODAY()),\"Overdue\",\"In progress\")))",
+        "s": "calc",
+        "align": "center"
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "Health",
+        "Run a 10 km race",
+        "2027-11-30",
+        "On track",
+        "",
+        "",
+        "",
+        0.25
+       ],
+       [
+        "Money",
+        "Build an emergency fund of [3] months' expenses",
+        "2027-12-31",
+        "On track",
+        "",
+        "",
+        "",
+        0.2
+       ],
+       [
+        "Career",
+        "Finish an online course in [skill]",
+        "2027-06-30",
+        "Behind",
+        "",
+        "",
+        "",
+        0.1
+       ],
+       [
+        "Learning",
+        "Read 12 books (one a month)",
+        "2027-12-31",
+        "On track",
+        "",
+        "",
+        "",
+        0.25
+       ],
+       [
+        "Family",
+        "Plan one day out together every quarter",
+        "2027-12-31",
+        "Done",
+        "",
+        "",
+        "",
+        0.25
+       ],
+       [
+        "Home",
+        "Clear out one room a month",
+        "2027-12-31",
+        "Not started",
+        "",
+        "",
+        "",
+        0
+       ]
+      ],
+      "at": "A5"
+     },
+     {
+      "list": "D5:G16",
+      "items": [
+       "Not started",
+       "On track",
+       "Behind",
+       "Done"
+      ]
+     },
+     {
+      "list": "A5:A16",
+      "items": [
+       "Health",
+       "Money",
+       "Career",
+       "Learning",
+       "Family",
+       "Home",
+       "Personal",
+       "Other"
+      ]
+     },
+     {
+      "cf": "H5:H16",
+      "rule": "bar"
+     },
+     {
+      "c": "A18",
+      "v": "Year-end review",
+      "s": "band",
+      "m": "A18:I18"
+     },
+     {
+      "c": "A19",
+      "v": "Best moment of the year",
+      "s": "label",
+      "m": "A19:B19"
+     },
+     {
+      "c": "C19",
+      "s": "input",
+      "m": "C19:I19"
+     },
+     {
+      "c": "A20",
+      "v": "What I will change next year",
+      "s": "label",
+      "m": "A20:B20"
+     },
+     {
+      "c": "C20",
+      "s": "input",
+      "m": "C20:I20"
+     },
+     {
+      "height": [
+       19,
+       30
+      ]
+     },
+     {
+      "height": [
+       20,
+       30
+      ]
+     },
+     {
+      "height": [
+       5,
+       30
+      ]
+     },
+     {
+      "height": [
+       6,
+       30
+      ]
+     },
+     {
+      "height": [
+       7,
+       30
+      ]
+     },
+     {
+      "height": [
+       8,
+       30
+      ]
+     },
+     {
+      "height": [
+       9,
+       30
+      ]
+     },
+     {
+      "height": [
+       10,
+       30
+      ]
+     },
+     {
+      "height": [
+       11,
+       30
+      ]
+     },
+     {
+      "height": [
+       12,
+       30
+      ]
+     },
+     {
+      "height": [
+       13,
+       30
+      ]
+     },
+     {
+      "height": [
+       14,
+       30
+      ]
+     },
+     {
+      "height": [
+       15,
+       30
+      ]
+     },
+     {
+      "height": [
+       16,
+       30
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

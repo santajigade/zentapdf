@@ -1024,8 +1024,8 @@
    "slug": "yearly-planner-template",
    "category": "planners",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-26",
    "note": "Year at a glance planner with 12 months, goals and key dates on one page. IN 480/mo (yearly planner)."
   },
   {
@@ -1033,8 +1033,8 @@
    "slug": "software-engineer-resume-template",
    "category": "resume",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-26",
    "note": "Resume for software engineers with tech stack, projects and impact bullets. IN 720/mo, US 1k/mo."
   },
   {

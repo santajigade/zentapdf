@@ -1,0 +1,251 @@
+{
+ "slug": "software-engineer-resume-template",
+ "category": "resume",
+ "name": "Software Engineer Resume Template",
+ "h1": "Software Engineer Resume Template (Word and PDF)",
+ "metaTitle": "Software Engineer Resume Template: Free Word & PDF",
+ "metaDescription": "Free software engineer resume template in Word and PDF. ATS-friendly single column with tech stack, impact bullets, GitHub projects and education.",
+ "short": "ATS-friendly one-column developer resume with grouped tech stack, measurable impact bullets and linked GitHub projects.",
+ "accent": "#0E7C66",
+ "useCases": [
+  "Job search",
+  "Job change"
+ ],
+ "industries": [
+  "IT and software",
+  "Professionals"
+ ],
+ "date": "2026-12-26",
+ "intro": "This software engineer resume template fits a developer's profile on one A4 page. It has a grouped tech stack, experience bullets with real numbers, linked projects and education, all in a single column with no tables or text boxes, so applicant tracking systems can read it.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "Replace the name, job title and contact line with your own, including your GitHub and LinkedIn links.",
+  "Write a two to three line summary: your main stack, your years of experience and one result you are proud of.",
+  "Edit the four skill lines so they match the job post. Keep only tools you can talk about in an interview.",
+  "For each job, write three or four bullets saying what you built, the tools you used and a measurable result.",
+  "Add one or two projects with the stack and a link to the code or a live demo.",
+  "Save the file as PDF and check that it still fits on one page before you apply."
+ ],
+ "guide": [
+  {
+   "h": "Sections in this software engineer resume",
+   "p": [
+    "The template follows the order most tech hiring guides recommend: contact details, a short summary, technical skills, experience, projects, education and certifications. Freshers can move Projects above Experience, because early in a career projects are often the strongest proof of skill.",
+    "Everything sits in one column of plain paragraphs and bullet points. Hiring guides warn that tables, multiple columns and text boxes can confuse applicant tracking systems (ATS), so this layout leaves them out."
+   ]
+  },
+  {
+   "h": "How to write impact bullets",
+   "p": [
+    "A strong bullet says what you did, how big it was and what changed. \"Cut p95 API latency from 420 ms to 270 ms by adding Redis caching\" tells a hiring manager far more than \"improved performance\". Numbers in square brackets in the template are samples, so replace them with your own real figures.",
+    "If you do not have exact numbers, give honest scale instead: requests a day, users, team size or data volume. Never invent figures. Interviewers often ask how you measured them."
+   ]
+  },
+  {
+   "h": "One page or two",
+   "p": [
+    "Most guides suggest one page for freshers and engineers with a few years of experience, and allow two pages for senior engineers with a long, relevant history. This template is set up for one page. If you run out of space, shorten older jobs to one or two bullets before cutting projects."
+   ]
+  }
+ ],
+ "tips": [
+  "Use the exact tool names from the job post, for example Kubernetes rather than K8s, so ATS keyword searches find them.",
+  "Make sure every GitHub link works and the repository has a clear README.",
+  "Group skills by type instead of writing one long line, and list only the tools you really use.",
+  "Save and send it as a PDF unless the job portal asks for Word."
+ ],
+ "faqs": [
+  {
+   "q": "Is this software engineer resume ATS friendly?",
+   "a": "Yes. It uses one column, standard section headings and plain text with no tables, images or text boxes, which is the layout most ATS guides recommend. Your contact details are in the main text, not in the page header."
+  },
+  {
+   "q": "Can a fresher use this template?",
+   "a": "Yes. Replace the experience entries with internships, and move the Projects section above Experience. Add relevant coursework or hackathons under Certifications and achievements."
+  },
+  {
+   "q": "Should I include a GitHub link?",
+   "a": "Yes, if your profile has projects you are happy for an employer to see. Link each project straight to its repository or live demo, as the template does."
+  },
+  {
+   "q": "How many skills should I list?",
+   "a": "List the tools that match the job and that you can discuss in an interview. Some guides suggest keeping the main list to about 8 to 12 tools grouped by type."
+  },
+  {
+   "q": "Do I need a photo on a software engineer resume?",
+   "a": "Most tech companies in India, the US and the UK do not ask for one, and the template has no photo. Follow the job post if it asks for something different."
+  }
+ ],
+ "related": [
+  "one-page-resume-template",
+  "experienced-resume-template",
+  "fresher-resume-template"
+ ],
+ "tools": [
+  "word-to-pdf",
+  "pdf-to-word",
+  "compress-pdf",
+  "edit-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 14
+  },
+  "font": "Aptos",
+  "headFont": "Century Gothic",
+  "size": 10,
+  "titleSize": 24,
+  "blocks": [
+   {
+    "type": "title",
+    "text": "[Your Full Name]",
+    "sub": "Software Engineer  |  Backend and Cloud",
+    "align": "left",
+    "size": 24
+   },
+   {
+    "type": "p",
+    "text": "[Bengaluru, India]  |  [+91 98XXX XXXXX]  |  [name@email.com]  |  [github.com/your-username]  |  [linkedin.com/in/your-profile]",
+    "size": 8.5,
+    "after": 2
+   },
+   {
+    "type": "rule"
+   },
+   {
+    "type": "heading",
+    "text": "Summary",
+    "size": 10.5,
+    "before": 10
+   },
+   {
+    "type": "p",
+    "text": "Backend engineer with [4] years building REST APIs and data pipelines in Java and Python on AWS. Owns services that handle [2 million] requests a day, cut API latency by [35%] and mentors two junior developers.",
+    "line": 1.1,
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Technical skills",
+    "size": 10.5,
+    "before": 10
+   },
+   {
+    "type": "p",
+    "text": "**Languages:** Java (17), Python, SQL, TypeScript",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "**Frameworks:** Spring Boot, FastAPI, React",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "**Cloud and DevOps:** AWS (EC2, Lambda, S3, RDS), Docker, Kubernetes, GitHub Actions, Terraform",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "**Data and tools:** PostgreSQL, Redis, Kafka, Git, Jira, Grafana",
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Experience",
+    "size": 10.5,
+    "before": 10
+   },
+   {
+    "type": "p",
+    "text": "**Software Engineer II**  |  [Company name], [Bengaluru]  |  _Apr 2023 to Present_",
+    "after": 2,
+    "line": 1.05
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Built and run the order service (Spring Boot, PostgreSQL, Kafka) that handles [2 million] requests a day at [99.95%] uptime.",
+     "Cut p95 API latency from [420 ms] to [270 ms] by adding Redis caching and fixing slow SQL queries.",
+     "Moved [6] services from EC2 to Kubernetes with Terraform, which reduced monthly cloud cost by [18%].",
+     "Review code for a team of [5] and mentor two junior developers through their first year."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "**Software Engineer**  |  [Company name], [Pune]  |  _Jul 2021 to Mar 2023_",
+    "after": 2,
+    "line": 1.05
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Wrote Python ETL jobs that load [40 GB] of sales data a day into the reporting database.",
+     "Added automated tests and a GitHub Actions pipeline, raising test coverage from [45%] to [80%].",
+     "Fixed production issues as part of a weekly on-call rota and wrote the runbooks the team still uses."
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Projects",
+    "size": 10.5,
+    "before": 10
+   },
+   {
+    "type": "p",
+    "text": "**[Expense Splitter App]**  |  React, FastAPI, PostgreSQL  |  [github.com/your-username/expense-splitter]",
+    "after": 2,
+    "line": 1.05
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Web app that splits shared bills between friends; [300+] users and [1,200] bills added in the first three months."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "**[Rate Limiter Library]**  |  Java, Redis  |  [github.com/your-username/rate-limiter]",
+    "after": 2,
+    "line": 1.05
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Open-source token bucket rate limiter with [95%] test coverage and [150] GitHub stars."
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Education",
+    "size": 10.5,
+    "before": 10
+   },
+   {
+    "type": "p",
+    "text": "**B.Tech, Computer Science and Engineering**  |  [College name], [University]  |  2017 to 2021  |  CGPA [8.4]/10",
+    "after": 2,
+    "line": 1.05
+   },
+   {
+    "type": "heading",
+    "text": "Certifications and achievements",
+    "size": 10.5,
+    "before": 10
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "AWS Certified Developer, Associate ([2024])",
+     "[Top 5%] in [company] internal hackathon, [2023]"
+    ]
+   }
+  ]
+ }
+}
