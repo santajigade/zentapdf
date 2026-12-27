@@ -1042,8 +1042,8 @@
    "slug": "accountant-resume-format",
    "category": "resume",
    "priority": 6,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-27",
    "note": "Resume for accountants with Tally, GST, reconciliation and audit skills. IN 590/mo."
   },
   {
@@ -1051,8 +1051,8 @@
    "slug": "no-dues-certificate-format",
    "category": "certificates",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-27",
    "note": "Certificate that an employee, student or tenant has cleared all dues, with department sign-off rows. IN 3.6k/mo."
   },
   {
@@ -1180,6 +1180,141 @@
    "status": "queued",
    "date": "",
    "note": "Formal thank you letter for an interview, a client, a guest or a donor with sample paragraphs. IN 480/mo, US 1k/mo (thank you letter template)."
+  },
+  {
+   "keyword": "civil engineer resume format",
+   "slug": "civil-engineer-resume-format",
+   "category": "resume",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for civil engineers with site, AutoCAD, estimation and project details; fresher and experienced. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "hr resume format",
+   "slug": "hr-resume-format",
+   "category": "resume",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for HR executives and managers with recruitment, payroll, onboarding and HR tools. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "mba resume format",
+   "slug": "mba-resume-format",
+   "category": "resume",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Resume for MBA students and graduates with internships, live projects, specialisation and achievements. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "transfer certificate format",
+   "slug": "transfer-certificate-format",
+   "category": "certificates",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "School leaving or transfer certificate with student details, class, conduct and dues; say rules vary by board and state. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "membership certificate format",
+   "slug": "membership-certificate-format",
+   "category": "certificates",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Membership certificate for a club, association or society with member number, validity and signatures. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "society maintenance bill format",
+   "slug": "society-maintenance-bill-format",
+   "category": "invoice",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Housing society maintenance bill with flat number, charge heads, arrears, interest and due date; Excel with formulas. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "advance payment receipt format",
+   "slug": "advance-payment-receipt-format",
+   "category": "invoice",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Receipt for an advance or token payment with balance due, mode of payment and signature. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "fixed asset register format excel",
+   "slug": "fixed-asset-register-excel",
+   "category": "excel",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Fixed asset register with cost, date, location and straight-line depreciation formulas; tell readers to check tax rules. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "general ledger template excel",
+   "slug": "general-ledger-excel",
+   "category": "excel",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Simple general ledger with account-wise debit, credit and running balance formulas. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "accounts payable template excel",
+   "slug": "accounts-payable-tracker-excel",
+   "category": "excel",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Vendor bills tracker with due dates, paid amount, balance and overdue days. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "material requisition form",
+   "slug": "material-requisition-form",
+   "category": "forms",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Material requisition slip for stores or site with item list, quantity, purpose and approval signatures. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "vendor registration form",
+   "slug": "vendor-registration-form",
+   "category": "forms",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Supplier registration form with company, tax, bank and contact details and declaration. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "letter of intent format",
+   "slug": "letter-of-intent-format",
+   "category": "letters",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Business letter of intent with parties, proposed terms and a clear non-binding clause; tell readers to take legal advice. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "class timetable template",
+   "slug": "class-timetable-template",
+   "category": "planners",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Weekly school or college class timetable with periods, subjects, teachers and breaks; Excel and PDF. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "project plan template",
+   "slug": "project-plan-template",
+   "category": "planners",
+   "priority": 8,
+   "status": "queued",
+   "date": "",
+   "note": "Project plan with goals, milestones, tasks, owners and dates in one sheet. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
   }
  ]
 }

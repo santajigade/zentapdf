@@ -1,0 +1,273 @@
+{
+ "slug": "no-dues-certificate-format",
+ "category": "certificates",
+ "name": "No Dues Certificate Format",
+ "h1": "No Dues Certificate Format (Word and PDF)",
+ "metaTitle": "No Dues Certificate Format: Free Word & PDF Template",
+ "metaDescription": "Free no dues certificate format in Word and PDF. Clearance table for IT, admin, finance and HR sign-off, employee declaration and final HR certificate.",
+ "short": "Exit clearance certificate with a department sign-off table, employee declaration and HR certification on one A4 page.",
+ "accent": "#3B4C9B",
+ "useCases": [
+  "HR",
+  "Job change"
+ ],
+ "industries": [
+  "Corporate",
+  "Small business",
+  "All industries"
+ ],
+ "date": "2026-12-27",
+ "intro": "This no dues certificate format helps HR confirm that a leaving employee has returned company property and owes nothing to any department. It has an employee details section, a clearance table where each department marks Cleared or Pending and signs, an employee declaration, and a final certificate for HR and finance to sign. Fill it in Word and print it, or save it as a PDF.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "Replace the company name, address and contact line at the top, and add a reference number and date.",
+  "Fill in the employee details: name, ID, designation, department, joining date, last working day, manager and location.",
+  "Edit the clearance table so the rows match the departments in your company. Delete rows you do not need or change the items to check.",
+  "Pass the form to each department. Each one strikes out Cleared or Pending, adds remarks such as an amount to recover, and signs with the date.",
+  "Ask the employee to sign the declaration once every row says Cleared.",
+  "Have HR and the finance head sign the certificate at the bottom, add the company seal, and give the employee a copy."
+ ],
+ "guide": [
+  {
+   "h": "What a no dues certificate is",
+   "p": [
+    "A no dues certificate, also called a clearance certificate, confirms that an employee who is leaving has settled what they owe the company and returned its property: laptop, ID card, keys, advances and so on. HR usually issues it after the resignation, once every department has signed off.",
+    "Some companies call it a no objection certificate (NOC), but the two are often confused. An NOC usually gives permission for something, while a no dues certificate only confirms that nothing is pending."
+   ]
+  },
+  {
+   "h": "Where it fits in the exit process",
+   "p": [
+    "It usually comes near the end of the notice period, before or together with the full and final settlement and the relieving letter. The exact order depends on your company. There is no single format required by law, so each company uses its own. Check your HR policy, and take legal advice if a dispute is likely."
+   ]
+  },
+  {
+   "h": "Which departments to include",
+   "p": [
+    "The six rows in the template cover the checks most companies make: the employee's own team, IT, admin and facilities, finance and accounts, stores or library, and HR. Colleges and housing societies use similar forms for students and tenants, with rows such as library, hostel, lab and fees, so change the rows to suit."
+   ]
+  }
+ ],
+ "tips": [
+  "Start the clearance a few days before the last working day so nobody waits for a signature.",
+  "When a row is Pending, write the amount or item and the reason in Remarks so finance knows what to adjust.",
+  "Keep the signed original in the employee file and give the employee a scanned PDF.",
+  "Use the same name and ID as in your payroll records."
+ ],
+ "faqs": [
+  {
+   "q": "Who issues a no dues certificate?",
+   "a": "HR issues it after each department has signed the clearance table. In a small company the owner or the accounts head may sign instead."
+  },
+  {
+   "q": "Is a no dues certificate the same as a relieving letter?",
+   "a": "No. The no dues certificate confirms that nothing is pending. The relieving letter confirms that the employee has been relieved of duties. Many companies issue the relieving letter only after no dues clearance."
+  },
+  {
+   "q": "Is a no dues certificate mandatory?",
+   "a": "No law sets one standard form. It is company practice, so follow your HR policy and your employment contract."
+  },
+  {
+   "q": "Can students or tenants use this format?",
+   "a": "Yes. Change the rows to library, lab, hostel and fees for a college, or rent, maintenance and keys for a tenant. Replace the employee fields with roll number and course, or flat number and tenancy dates."
+  },
+  {
+   "q": "What happens if a department marks Pending?",
+   "a": "The employee returns the item or pays the amount, and the department then marks the row Cleared and signs again. Some companies adjust small amounts in the full and final settlement, as their policy allows."
+  }
+ ],
+ "related": [
+  "experience-certificate-format",
+  "resignation-letter-template",
+  "salary-certificate-format"
+ ],
+ "tools": [
+  "word-to-pdf",
+  "sign-pdf",
+  "edit-pdf",
+  "compress-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 14
+  },
+  "font": "Franklin Gothic Book",
+  "headFont": "Bahnschrift",
+  "size": 10,
+  "titleSize": 20,
+  "blocks": [
+   {
+    "type": "header",
+    "split": [
+     1.6,
+     1
+    ],
+    "after": 6,
+    "left": [
+     "# [Company Name Pvt. Ltd.]",
+     "~ [Office address, City, State, PIN code]",
+     "~ [hr@company.com]  |  [+91 22 XXXX XXXX]"
+    ],
+    "right": [
+     "## No Dues Certificate",
+     "Ref. no.: [ND/2026/058]",
+     "Date: [DD Month YYYY]"
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.4,
+    "rowHeight": 7,
+    "items": [
+     [
+      "Employee name",
+      "[Full name]"
+     ],
+     [
+      "Employee ID",
+      "[EMP-1042]"
+     ],
+     [
+      "Designation",
+      "[Sales Executive]"
+     ],
+     [
+      "Department",
+      "[Sales]"
+     ],
+     [
+      "Date of joining",
+      "[DD/MM/YYYY]"
+     ],
+     [
+      "Last working day",
+      "[DD/MM/YYYY]"
+     ],
+     [
+      "Reporting manager",
+      "[Manager name]"
+     ],
+     [
+      "Location",
+      "[Mumbai]"
+     ]
+    ],
+    "after": 6
+   },
+   {
+    "type": "heading",
+    "text": "Department clearance",
+    "size": 11,
+    "before": 2
+   },
+   {
+    "type": "table",
+    "columns": [
+     {
+      "h": "Department",
+      "w": 1.05
+     },
+     {
+      "h": "Items to check",
+      "w": 2.2
+     },
+     {
+      "h": "Status",
+      "w": 0.8,
+      "align": "center"
+     },
+     {
+      "h": "Remarks",
+      "w": 1.05
+     },
+     {
+      "h": "Name, sign and date",
+      "w": 1.4
+     }
+    ],
+    "rows": [
+     [
+      "**Own department**",
+      "Files, handover notes, client contacts, keys",
+      "Cleared / Pending",
+      "",
+      ""
+     ],
+     [
+      "**IT**",
+      "Laptop, charger, data card, email and system access closed",
+      "Cleared / Pending",
+      "",
+      ""
+     ],
+     [
+      "**Admin and facilities**",
+      "ID card, access card, locker key, parking pass",
+      "Cleared / Pending",
+      "",
+      ""
+     ],
+     [
+      "**Finance and accounts**",
+      "Salary advance, loan, travel advance, expense claims, company card",
+      "Cleared / Pending",
+      "",
+      ""
+     ],
+     [
+      "**Stores or library**",
+      "Tools, samples, books or other company property",
+      "Cleared / Pending",
+      "",
+      ""
+     ],
+     [
+      "**HR**",
+      "Exit interview, notice period, leave balance, documents",
+      "Cleared / Pending",
+      "",
+      ""
+     ]
+    ],
+    "grid": true,
+    "small": true,
+    "rowHeight": 9,
+    "headFill": "#3B4C9B",
+    "after": 4
+   },
+   {
+    "type": "box",
+    "title": "Employee declaration",
+    "lines": [
+     "I confirm that I have returned all company property in my possession and that I have no other dues payable to the company that I know of.",
+     "Employee signature: ____________________     Date: [DD/MM/YYYY]"
+    ],
+    "after": 4
+   },
+   {
+    "type": "heading",
+    "text": "Certificate",
+    "size": 11,
+    "before": 2
+   },
+   {
+    "type": "p",
+    "text": "This is to certify that **[Full name]**, Employee ID **[EMP-1042]**, has cleared all dues with the departments listed above and has no pending dues towards **[Company Name Pvt. Ltd.]** as on **[DD Month YYYY]**. Any amount payable to the employee will be paid as part of the full and final settlement.",
+    "line": 1.3,
+    "after": 4
+   },
+   {
+    "type": "signature",
+    "space": 24,
+    "items": [
+     "**[HR Manager name]**\nHR Manager",
+     "Company seal",
+     "**[Authorised signatory]**\nFinance Head"
+    ],
+    "after": 0
+   }
+  ]
+ }
+}

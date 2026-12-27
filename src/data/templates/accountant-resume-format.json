@@ -1,0 +1,243 @@
+{
+ "slug": "accountant-resume-format",
+ "category": "resume",
+ "name": "Accountant Resume Format",
+ "h1": "Accountant Resume Format (Word and PDF)",
+ "metaTitle": "Accountant Resume Format: Free Word & PDF Template",
+ "metaDescription": "Free accountant resume format in Word and PDF. One-page, ATS-friendly layout with Tally, GST and TDS skills, reconciliation results and certifications.",
+ "short": "One-page accountant resume with Tally, GST and TDS skills, month-end results and certifications.",
+ "accent": "#6B4E16",
+ "useCases": [
+  "Job search",
+  "Job change"
+ ],
+ "industries": [
+  "Professionals",
+  "Small business",
+  "Corporate"
+ ],
+ "date": "2026-12-27",
+ "intro": "This accountant resume format fits an accountant's work on one A4 page: Tally, GST and TDS skills, month-end and audit results, education and certifications. It uses one column with plain headings and no tables or text boxes, so applicant tracking systems can read it. Edit it in Word or Google Docs and save it as a PDF.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "Replace the name, title line, city, phone, email and LinkedIn link with your own.",
+  "Rewrite the profile in two or three lines: your years of experience, the kind of company you work for and the work you handle every month.",
+  "Edit the five skill lines. Keep only the GST returns, TDS forms and software you really work on, and name the version, such as Tally Prime or Tally ERP 9.",
+  "For each job, write three to five bullets that say what you did and end with a number: vouchers a month, days to close the books, credit recovered or audit queries closed.",
+  "Add your degrees, then any Tally, GST or Excel courses under Certifications. If you are a CA or CMA, put that qualification in the title line and the profile.",
+  "Save the file as a PDF and check that it still fits on one page."
+ ],
+ "guide": [
+  {
+   "h": "Sections in this accountant resume",
+   "p": [
+    "The order is profile, accounting skills, work experience, education, certifications and languages, which is close to what Indian hiring guides for accountants suggest. Skills sit near the top because many accounts job posts list software and compliance work, such as Tally, GST returns and TDS, among their requirements.",
+    "Everything is plain paragraphs and bullet points in one column. Your name and contact details are in the main text, not in a page header, so ATS software does not miss them."
+   ]
+  },
+  {
+   "h": "Write bullets with numbers",
+   "p": [
+    "Accounting work is easy to measure, so show it. \"Handled accounts\" tells a recruiter very little. \"Recorded 400+ vouchers a month in Tally Prime across 3 branches\" shows the volume, the software and the scope in one line.",
+    "The figures in square brackets are samples. Replace them with your own, and write only numbers you can explain in an interview."
+   ]
+  },
+  {
+   "h": "GST, TDS and local rules",
+   "p": [
+    "The template names common GST returns (GSTR-1, GSTR-3B) and TDS returns (24Q, 26Q) because many Indian accounts jobs ask for this work. Return names, due dates and rules change from time to time, so check the GST portal and the Income Tax Department website for the current forms, and describe only the work you actually did. If you work outside India, replace these lines with your own country's tax work, such as VAT or payroll tax."
+   ]
+  },
+  {
+   "h": "One page or two",
+   "p": [
+    "Most guides suggest one page for freshers and accountants with a few years of experience, and up to two pages for senior roles. This template is set up for one page. If you run out of space, cut older jobs down to two bullets each."
+   ]
+  }
+ ],
+ "tips": [
+  "Use the exact terms from the job post where they match your work, such as \"bank reconciliation\" or \"GSTR-2B\", so ATS keyword searches find them.",
+  "Show the size of the books you handle: branches, vouchers a month or number of clients.",
+  "CA and CMA candidates can add their ICAI or ICMAI membership number next to the qualification.",
+  "Send the resume as a PDF unless the job portal asks for Word."
+ ],
+ "faqs": [
+  {
+   "q": "Is this accountant resume ATS friendly?",
+   "a": "Yes. It has one column, standard section headings and plain text, with no tables, images or text boxes. That is the layout most ATS guides recommend."
+  },
+  {
+   "q": "Can a B.Com fresher use this format?",
+   "a": "Yes. Replace the jobs with internships or articleship and move Education above Work experience. List any Tally, GST or Excel courses under Certifications."
+  },
+  {
+   "q": "Which accounting software should I list?",
+   "a": "Only what you use. The template has Tally Prime, a slot for SAP FI or Zoho Books, and the Excel functions you know. Write the version too, because some companies still run Tally ERP 9."
+  },
+  {
+   "q": "Can I use it for an accounts executive or senior accountant role?",
+   "a": "Yes. Change the title line and the profile. For senior roles, add bullets on the team you lead, the audits you handle or the reports you prepare for management."
+  },
+  {
+   "q": "Is the sample data real?",
+   "a": "No. The company names, figures and dates in square brackets are samples. Replace all of them with your own details before you apply."
+  }
+ ],
+ "related": [
+  "experienced-resume-template",
+  "one-page-resume-template",
+  "fresher-resume-template"
+ ],
+ "tools": [
+  "word-to-pdf",
+  "pdf-to-word",
+  "compress-pdf",
+  "edit-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 15
+  },
+  "font": "Corbel",
+  "headFont": "Rockwell",
+  "size": 10,
+  "titleSize": 22,
+  "blocks": [
+   {
+    "type": "title",
+    "text": "[YOUR FULL NAME]",
+    "sub": "Accountant  |  GST, TDS and Tally Prime  |  [5] years",
+    "align": "center",
+    "size": 22,
+    "caps": true,
+    "subSize": 10.5
+   },
+   {
+    "type": "p",
+    "text": "[Ahmedabad, Gujarat]  |  [+91 98XXX XXXXX]  |  [name@email.com]  |  [linkedin.com/in/your-profile]",
+    "align": "center",
+    "size": 9,
+    "after": 2
+   },
+   {
+    "type": "rule",
+    "accent": true,
+    "weight": 14,
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Profile",
+    "size": 10.5,
+    "before": 6,
+    "rule": false
+   },
+   {
+    "type": "p",
+    "text": "Accountant with [5] years of experience in day-to-day bookkeeping, GST and TDS compliance and month-end closing for a [manufacturing] company with [3] branches. Handles [400+] vouchers a month in Tally Prime, prepares bank and GST reconciliations and supports the statutory audit every year.",
+    "line": 1.1,
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Accounting skills",
+    "size": 10.5,
+    "before": 8,
+    "rule": false
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "**Books and closing:** journal entries, ledger scrutiny, accruals, month-end and year-end closing, trial balance",
+     "**GST:** GSTR-1 and GSTR-3B filing support, input tax credit matching with GSTR-2B, e-invoice and e-way bill",
+     "**TDS:** deduction and deposit, quarterly returns (24Q, 26Q), Form 16A for vendors",
+     "**Reconciliation:** bank, vendor and customer ledgers, inter-branch accounts",
+     "**Software:** Tally Prime, [SAP FI or Zoho Books], MS Excel (VLOOKUP, pivot tables, SUMIFS)"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Work experience",
+    "size": 10.5,
+    "before": 8,
+    "rule": false
+   },
+   {
+    "type": "p",
+    "text": "**Accountant**  |  [Company name], [Ahmedabad]  |  _[Jun 2022] to Present_",
+    "after": 2
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Record [400+] purchase, sales and expense vouchers a month in Tally Prime across [3] branches.",
+     "Prepare data for monthly GSTR-1 and GSTR-3B and match input tax credit with GSTR-2B, recovering [Rs 2.1 lakh] of missed credit in [2024-25].",
+     "Cut month-end closing from [8] days to [5] days by setting up a closing checklist and weekly bank reconciliation.",
+     "Calculate and deposit TDS on time and prepare quarterly 26Q data for the consultant, with [zero] late fees in [2] years.",
+     "Prepare schedules and supporting papers for the statutory audit and close audit queries within [10] working days."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "**Junior Accountant**  |  [Firm name, Chartered Accountants], [Vadodara]  |  _[Jul 2020] to [May 2022]_",
+    "after": 2
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Kept books for [15] small business clients in Tally and prepared their bank reconciliations every month.",
+     "Helped file GST returns and income tax returns for clients under the guidance of the partner.",
+     "Assisted in [6] tax audits by checking vouchers, ledgers and fixed asset registers."
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Education",
+    "size": 10.5,
+    "before": 8,
+    "rule": false
+   },
+   {
+    "type": "p",
+    "text": "**M.Com (Accounting and Finance)**  |  [University name]  |  [2020]  |  [68%]",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "**B.Com**  |  [College name], [University name]  |  [2018]  |  [72%]",
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Certifications",
+    "size": 10.5,
+    "before": 8,
+    "rule": false
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "[Tally Prime certification, institute name, year]",
+     "[GST course or Advanced Excel course, institute name, year]"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Languages",
+    "size": 10.5,
+    "before": 8,
+    "rule": false
+   },
+   {
+    "type": "p",
+    "text": "[English, Hindi, Gujarati]",
+    "after": 0
+   }
+  ]
+ }
+}

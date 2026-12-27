@@ -1,4 +1,13 @@
 {
+ "accountant-resume-format": {
+  "files": {
+   "docx": 11682,
+   "pdf": 64991
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-27"
+ },
  "admission-form-format": {
   "files": {
    "docx": 13504,
@@ -573,6 +582,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-14"
+ },
+ "no-dues-certificate-format": {
+  "files": {
+   "docx": 12232,
+   "pdf": 127318
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-27"
  },
  "noc-letter-format": {
   "files": {
