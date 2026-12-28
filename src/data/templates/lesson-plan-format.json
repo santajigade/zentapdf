@@ -1,0 +1,531 @@
+{
+  "slug": "lesson-plan-format",
+  "category": "planners",
+  "name": "Lesson Plan Format",
+  "h1": "Lesson Plan Format with 5E Sample and Blank Form (Word and PDF)",
+  "metaTitle": "Lesson Plan Format: Free Word & PDF Template",
+  "metaDescription": "Free lesson plan format in Word and PDF with a filled 5E sample for a 40 minute class and a blank form with objectives, timing, activities and reflection.",
+  "short": "Two page lesson plan: a filled 5E sample for a 40 minute class and a blank form with stages, timing and reflection.",
+  "accent": "#2F6F3E",
+  "useCases": [
+    "Planning",
+    "Study"
+  ],
+  "industries": [
+    "Education",
+    "Schools"
+  ],
+  "date": "2026-12-28",
+  "related": [
+    "study-timetable-template",
+    "teacher-resume-template",
+    "weekly-planner-template"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "edit-pdf",
+    "merge-pdf",
+    "pdf-to-word"
+  ],
+  "intro": "A lesson plan sets out what students should learn in one class, what you will do, what they will do and how you will check that they learned it. This Word file has two A4 pages. Page 1 is a filled sample for a 40 minute Class 7 science lesson that follows the 5E model, and page 2 is a blank form with the classic five stages that you can print or type in.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer, or print the PDF.",
+    "Fill in the top row: teacher, class, subject, topic, date and how long the period is.",
+    "Write two or three learning objectives that start with an action word, such as name, explain, solve or describe.",
+    "List the materials you need and what students should already know before the class.",
+    "Plan each stage in the procedure table with a time, what you will do, what students will do and how you will check their learning. Make sure the times add up to the period length.",
+    "Add the assessment, homework and any extra help or extension work.",
+    "After the class, write a few lines in the reflection box while it is fresh, and get the plan signed if your school asks for it."
+  ],
+  "guide": [
+    {
+      "h": "What goes into a lesson plan",
+      "p": [
+        "Most lesson plan formats share the same parts: a header with the class, subject, topic, date and duration; learning objectives saying what students will be able to do by the end; materials or teaching aids; a short note on what students already know; a step by step procedure with timings; and an assessment, homework and a short reflection after you teach.",
+        "Boards such as CBSE do not set one fixed format, and B.Ed colleges and schools often have their own. Check what your college or school wants and change the headings in the Word file to match."
+      ]
+    },
+    {
+      "h": "The 5E model used in the sample",
+      "p": [
+        "The sample on page 1 uses the 5E stages: Engage, Explore, Explain, Elaborate and Evaluate. For a 40 minute period it gives 5 minutes to Engage, 10 each to Explore, Explain and Elaborate, and 5 to Evaluate. Students get curious and try things first, then hear the explanation, use it in a new case, and finally show what they learned on a short exit slip."
+      ]
+    },
+    {
+      "h": "Using the blank form",
+      "p": [
+        "Page 2 uses five common stages: introduction, teaching, guided practice, independent practice and wrap-up. You can write over the stage names if you use a different method, such as the Herbartian steps many B.Ed courses teach. The rows are tall enough to write by hand, and in Word they grow as you type."
+      ]
+    }
+  ],
+  "tips": [
+    "Write objectives you can check in class. \"Explain why leaves are green\" is easier to check than \"understand photosynthesis\".",
+    "Keep a few minutes spare. Classes rarely run exactly to time.",
+    "Plan the exit question before you plan the activities, so every stage leads to it.",
+    "Keep the filled plans in one folder or merge the PDFs, so you have a record for the term."
+  ],
+  "faqs": [
+    {
+      "q": "What is the format of a lesson plan?",
+      "a": "A header with class, subject, topic, date and duration, then learning objectives, materials, prior knowledge, a procedure table with stages and timings, assessment, homework and reflection. This template has all of these on each page."
+    },
+    {
+      "q": "Is this lesson plan format good for B.Ed?",
+      "a": "You can use it for B.Ed practice teaching, but many colleges give their own format with headings like general and specific objectives or previous knowledge testing. Follow your college's headings and use this file as a starting point."
+    },
+    {
+      "q": "How long should one lesson plan be?",
+      "a": "One page is enough for most daily lessons. The sample covers a full 40 minute period on a single A4 page."
+    },
+    {
+      "q": "Can I change the timings for a 35 or 45 minute period?",
+      "a": "Yes. Type new times in the Time column. Just check that all the stages add up to the length of your period."
+    },
+    {
+      "q": "Can I fill it in on my phone or computer?",
+      "a": "Yes. Open the Word file in Word or Google Docs and type in it, or type into the PDF with the Edit PDF tool and save a copy for each lesson."
+    }
+  ],
+  "maxPages": 2,
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 12
+    },
+    "font": "Segoe UI",
+    "headFont": "Georgia",
+    "size": 9.5,
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 5,
+        "left": [
+          "# Lesson Plan",
+          "~ [Green Valley School, Nagpur]   |   Sample filled in with the 5E model"
+        ],
+        "right": [
+          "## Lesson no. [12]",
+          "~ Date: [DD Month YYYY]",
+          "~ Period: [3rd]"
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.36,
+        "rowHeight": 6.5,
+        "after": 4,
+        "items": [
+          [
+            "Teacher",
+            "[Ms Anjali Deshmukh]"
+          ],
+          [
+            "Class",
+            "[VII B]"
+          ],
+          [
+            "Subject",
+            "[Science]"
+          ],
+          [
+            "Topic",
+            "[Photosynthesis]"
+          ],
+          [
+            "Duration",
+            "[40 minutes]"
+          ],
+          [
+            "Students",
+            "[36]"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "Learning objectives",
+            "fill": true,
+            "w": 1.35,
+            "lines": [
+              "Students will be able to:",
+              "1. [name what a plant needs to make food]",
+              "2. [explain why most leaves are green]",
+              "3. [describe how a leaf is tested for starch]"
+            ]
+          },
+          {
+            "title": "Materials",
+            "fill": true,
+            "lines": [
+              "[Two potted plants, one kept in the dark for two days]",
+              "[Fresh leaves and hand lenses]",
+              "[Leaf chart, worksheet 4]"
+            ]
+          },
+          {
+            "title": "Prior knowledge",
+            "fill": true,
+            "w": 0.8,
+            "lines": [
+              "[Parts of a plant]",
+              "[Plants need water and sunlight]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lesson procedure",
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "top": true,
+        "small": true,
+        "rowHeight": 13,
+        "after": 5,
+        "columns": [
+          {
+            "h": "Stage",
+            "w": 0.62
+          },
+          {
+            "h": "Time",
+            "w": 0.55,
+            "align": "center"
+          },
+          {
+            "h": "Teacher activity",
+            "w": 1.75
+          },
+          {
+            "h": "Student activity",
+            "w": 1.45
+          },
+          {
+            "h": "Check for learning",
+            "w": 0.95
+          }
+        ],
+        "rows": [
+          [
+            "**Engage**",
+            "[5 min]",
+            "[Shows the plant kept in the dark next to the healthy one and asks what changed and why.]",
+            "[Compare the two plants and share guesses.]",
+            "[Guesses noted on the board]"
+          ],
+          [
+            "**Explore**",
+            "[10 min]",
+            "[Gives each group leaves and a hand lens. Asks them to list what a plant takes in from air, soil and light.]",
+            "[Look at the leaves, make a group list, read it out.]",
+            "[Group lists]"
+          ],
+          [
+            "**Explain**",
+            "[10 min]",
+            "[Uses the leaf chart to explain chlorophyll, sunlight, carbon dioxide and water, and that the food is stored as starch.]",
+            "[Write key words in notebooks and ask doubts.]",
+            "[Oral questions]"
+          ],
+          [
+            "**Elaborate**",
+            "[10 min]",
+            "[Shows picture steps of the starch test with iodine and links it back to the plant kept in the dark.]",
+            "[Predict which leaf will show starch and give a reason.]",
+            "[Predictions with reasons]"
+          ],
+          [
+            "**Evaluate**",
+            "[5 min]",
+            "[Hands out a four question exit slip.]",
+            "[Answer the exit slip on their own.]",
+            "[Exit slip scores]"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "Assessment",
+            "fill": true,
+            "lines": [
+              "[Exit slip: 4 questions, 1 mark each]",
+              "[Target: 3 of 4 for most students]"
+            ]
+          },
+          {
+            "title": "Homework",
+            "fill": true,
+            "lines": [
+              "[Draw and label a leaf. Write three things a plant needs to make food.]"
+            ]
+          },
+          {
+            "title": "Support and extension",
+            "fill": true,
+            "lines": [
+              "[Picture word cards for students who need help]",
+              "[Extra: why do cactus stems look green?]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Reflection after the class",
+        "before": 2
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.24,
+        "rowHeight": 7,
+        "after": 2,
+        "items": [
+          [
+            "What worked well",
+            "[Students enjoyed comparing the two plants]"
+          ],
+          [
+            "What to change next time",
+            "[Give more time for the explore stage]"
+          ],
+          [
+            "Students to follow up",
+            "[Roll no. 7, 15, 22: revise raw materials]"
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 12,
+        "after": 0,
+        "items": [
+          "Teacher's signature",
+          "Checked by (HOD or Principal)",
+          "Date"
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Lesson Plan",
+        "band": true,
+        "align": "left",
+        "size": 20,
+        "sub": "Blank form with the classic five stages. Print it, or type in the Word file.",
+        "subSize": 9
+      },
+      {
+        "type": "fields",
+        "cols": 3,
+        "labelWidth": 0.36,
+        "rowHeight": 7,
+        "after": 4,
+        "items": [
+          [
+            "Teacher",
+            ""
+          ],
+          [
+            "Class",
+            ""
+          ],
+          [
+            "Subject",
+            ""
+          ],
+          [
+            "Topic",
+            ""
+          ],
+          [
+            "Date",
+            ""
+          ],
+          [
+            "Duration",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 5,
+        "cols": [
+          {
+            "title": "Learning objectives",
+            "fill": true,
+            "w": 1.35,
+            "lines": [
+              "1. ________________________________",
+              "2. ________________________________",
+              "3. ________________________________"
+            ]
+          },
+          {
+            "title": "Materials",
+            "fill": true,
+            "lines": [
+              "______________________",
+              "______________________",
+              "______________________"
+            ]
+          },
+          {
+            "title": "Prior knowledge",
+            "fill": true,
+            "w": 0.8,
+            "lines": [
+              "________________",
+              "________________",
+              "________________"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lesson procedure",
+        "before": 2
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "top": true,
+        "small": true,
+        "rowHeight": 22,
+        "after": 5,
+        "zebra": false,
+        "columns": [
+          {
+            "h": "Stage",
+            "w": 0.75
+          },
+          {
+            "h": "Time",
+            "w": 0.55,
+            "align": "center"
+          },
+          {
+            "h": "Teacher activity",
+            "w": 1.7
+          },
+          {
+            "h": "Student activity",
+            "w": 1.4
+          },
+          {
+            "h": "Check for learning",
+            "w": 0.95
+          }
+        ],
+        "rows": [
+          [
+            "**Introduction**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Teaching**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Guided practice**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Independent practice**",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "**Wrap-up**",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.3,
+        "rowHeight": 7,
+        "after": 3,
+        "items": [
+          [
+            "Assessment",
+            ""
+          ],
+          [
+            "Homework",
+            ""
+          ],
+          [
+            "Support",
+            ""
+          ],
+          [
+            "Extension",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 1,
+        "labelWidth": 0.24,
+        "rowHeight": 7,
+        "after": 2,
+        "items": [
+          [
+            "What worked well",
+            ""
+          ],
+          [
+            "Change next time",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 12,
+        "after": 0,
+        "items": [
+          "Teacher's signature",
+          "Checked by (HOD or Principal)",
+          "Date"
+        ]
+      }
+    ]
+  }
+}

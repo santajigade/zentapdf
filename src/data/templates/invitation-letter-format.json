@@ -1,0 +1,281 @@
+{
+  "slug": "invitation-letter-format",
+  "category": "letters",
+  "name": "Invitation Letter Format",
+  "h1": "Invitation Letter Format for Events and Chief Guests (Word and PDF)",
+  "metaTitle": "Invitation Letter Format: Free Word & PDF Template",
+  "metaDescription": "Free formal invitation letter format in Word and PDF with an event details table and RSVP box, plus samples for a speaker, product launch and office function.",
+  "short": "Formal invitation letter with an event details table, an RSVP box and sample paragraphs for other events.",
+  "accent": "#A23B72",
+  "useCases": [
+    "Events",
+    "Personal"
+  ],
+  "industries": [
+    "Schools",
+    "Corporate",
+    "Events",
+    "All industries"
+  ],
+  "date": "2026-12-28",
+  "related": [
+    "permission-letter-format",
+    "request-letter-format",
+    "business-letter-format"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "intro": "A formal invitation letter asks a guest, speaker or business contact to attend an event and gives them the details they need to plan for it. This Word file has a one page letter on a simple letterhead, with an event details table and an RSVP box, written as a sample invitation to a chief guest for a school annual day. Page 2 has sample paragraphs for a seminar speaker, a product launch, an office function and a reply accepting an invitation.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Replace the letterhead with your organisation's name, address, phone and email, or paste in your own logo.",
+    "Add a reference number if your office uses one, and the date you send the letter.",
+    "Write the guest's full name, designation and address, and change the subject line to name the event and date.",
+    "Edit the main paragraph, or paste one from page 2, and fill in the event table: event, date, time, venue, the guest's role and a contact person.",
+    "Set a reply date in the RSVP box, add any travel or parking arrangements, and list the enclosures.",
+    "Delete page 2, sign the letter and send it as a PDF by email, or print it on letterhead and deliver it."
+  ],
+  "guide": [
+    {
+      "h": "Format of a formal invitation letter",
+      "p": [
+        "A formal invitation follows the normal formal letter layout: the sender's address or letterhead, the date, the receiver's name and address, a subject line, a salutation, the body, a closing such as \"Yours sincerely\" and the signature with name and designation.",
+        "The body should say what the event is, when and where it will be held, and why you are inviting this person. If you want the guest to do something, such as speak, present prizes or inaugurate the event, say so clearly with how long it will take."
+      ]
+    },
+    {
+      "h": "Why the event table and RSVP box help",
+      "p": [
+        "A guest reading the letter later usually looks for the same facts: date, time, venue and what they are expected to do. The table keeps them in one place, so they are easy to check and copy into a calendar. The RSVP box gives one reply date and one contact person, which helps you plan seating, food and transport."
+      ]
+    },
+    {
+      "h": "How early to send it",
+      "p": [
+        "Send the invitation well before the event so the guest can plan around it. Chief guests and speakers are often busy, so many organisers call or email first to check availability and then send the formal letter. Follow up by phone a few days before the reply date if you have not heard back."
+      ]
+    }
+  ],
+  "tips": [
+    "Use the guest's correct title and designation, and check the spelling of their name.",
+    "Keep the letter to one page. Put the full programme in an attachment.",
+    "Mention arrangements such as a car, parking or a reserved seat, so the guest knows what to expect.",
+    "Send a short thank you letter after the event, especially to a chief guest or speaker."
+  ],
+  "faqs": [
+    {
+      "q": "What is the format of an invitation letter?",
+      "a": "Letterhead or sender's address, date, receiver's name and address, subject, salutation, a paragraph with the purpose of the invitation, the event details, a reply request, a closing and the signature with name and designation."
+    },
+    {
+      "q": "How do I invite a chief guest by letter?",
+      "a": "Address the guest by name and designation, say why you chose them, and list the event, date, time, venue and their role, such as lighting the lamp or giving away prizes. Add a reply date and a contact person. The sample on page 1 is written for exactly this."
+    },
+    {
+      "q": "Which closing should I use?",
+      "a": "\"Yours sincerely\" when you address the guest by name, and \"Yours faithfully\" when you write \"Dear Sir or Madam\"."
+    },
+    {
+      "q": "Can I send an invitation letter by email?",
+      "a": "Yes. Put the subject line in the email subject, write two or three lines in the email, and attach the signed letter as a PDF along with the programme."
+    },
+    {
+      "q": "What is the difference between a formal and informal invitation?",
+      "a": "A formal invitation goes to officials, guests, speakers or business contacts and follows the formal letter format with a subject line. An informal invitation goes to friends and family and can be written in a relaxed, personal tone."
+    }
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 18
+    },
+    "font": "Palatino Linotype",
+    "headFont": "Gill Sans MT",
+    "size": 10.5,
+    "titleSize": 20,
+    "blocks": [
+      {
+        "type": "title",
+        "band": true,
+        "text": "[Sunrise Public School]",
+        "align": "center",
+        "size": 19,
+        "sub": "[Sector 12, Dwarka, New Delhi 110075]   |   [+91 11 2345 6789]   |   [office@sunriseschool.example]"
+      },
+      {
+        "type": "header",
+        "split": [
+          1,
+          1
+        ],
+        "rule": false,
+        "after": 4,
+        "left": [
+          "Ref: [SPS/EVT/2027/014]"
+        ],
+        "right": [
+          "Date: [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[Dr Kavita Mehta]**\n[Director, City Science Centre]\n[Pragati Maidan, New Delhi 110001]",
+        "after": 8,
+        "line": 1.15
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Invitation to be the Chief Guest at our Annual Day on [6 February 2027]**",
+        "color": "#A23B72",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Dear [Dr Mehta],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "On behalf of the staff and students of [Sunrise Public School], it is my pleasure to invite you to be the Chief Guest at our [25th Annual Day celebration]. Your work in bringing science to young people has inspired many of our students, and we would be honoured if you could join us and address them.",
+        "line": 1.3,
+        "after": 8
+      },
+      {
+        "type": "table",
+        "grid": false,
+        "zebra": true,
+        "rowHeight": 6.5,
+        "after": 8,
+        "headFill": "#F7E6EF",
+        "headText": "#A23B72",
+        "columns": [
+          {
+            "h": "Event details",
+            "w": 0.3
+          },
+          {
+            "h": "",
+            "w": 0.7
+          }
+        ],
+        "rows": [
+          [
+            "**Event**",
+            "[25th Annual Day: cultural programme and prize distribution]"
+          ],
+          [
+            "**Date**",
+            "[Saturday, 6 February 2027]"
+          ],
+          [
+            "**Time**",
+            "[5:00 pm to 8:00 pm] (please arrive by [4:45 pm])"
+          ],
+          [
+            "**Venue**",
+            "[School auditorium, Sector 12, Dwarka]"
+          ],
+          [
+            "**Your role**",
+            "[Lamp lighting, a 10 minute address and giving away prizes]"
+          ],
+          [
+            "**Contact on the day**",
+            "[Mr Rohit Sharma, Event Coordinator, +91 98110 22334]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "[We will arrange a car to pick you up from your office at 4:00 pm.] The programme schedule and a venue map are attached. Please let us know if you need anything else for the evening.",
+        "line": 1.3,
+        "after": 8
+      },
+      {
+        "type": "box",
+        "title": "Kindly reply (RSVP)",
+        "after": 6,
+        "lines": [
+          "Please confirm by **[25 January 2027]** to [Mr Rohit Sharma] at [+91 98110 22334] or [events@sunriseschool.example], so that we can make the arrangements."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We look forward to welcoming you.",
+        "after": 2
+      },
+      {
+        "type": "p",
+        "text": "Yours sincerely,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 18,
+        "after": 4,
+        "items": [
+          "**[Mrs Sunita Rao]**\n[Principal, Sunrise Public School]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Encl.: [Programme schedule, venue map]",
+        "muted": true,
+        "size": 9,
+        "after": 0
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "title",
+        "text": "Sample paragraphs for other invitations",
+        "size": 16,
+        "sub": "Pick the one that fits, paste it in place of the main paragraph on page 1, change the event table, then delete this page."
+      },
+      {
+        "type": "box",
+        "title": "Speaker at a seminar or conference",
+        "after": 6,
+        "lines": [
+          "We are holding a [one-day seminar on digital payments for small businesses] on [DD Month YYYY] at [venue]. Given your experience in [fintech], we would like to invite you to speak for [30 minutes] on [topic], followed by [10 minutes] of questions from the audience of about [150 traders and students]."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Business event or product launch",
+        "after": 6,
+        "lines": [
+          "[Company name] is pleased to invite you to the launch of [our new product or office] on [DD Month YYYY] at [venue]. The evening includes [a short presentation, a product demo and dinner]. We value our association with [your company] and would be glad to have you with us."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Office function: farewell, anniversary or award night",
+        "after": 6,
+        "lines": [
+          "You are warmly invited to [the farewell of Mr A. K. Singh, who retires after 30 years of service], on [DD Month YYYY] at [time] in [the conference hall, 3rd floor]. [Dinner will follow.] Please let [name] know by [date] if you will attend."
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Reply accepting an invitation",
+        "after": 6,
+        "lines": [
+          "Thank you for your letter of [DD Month YYYY] inviting me to [event] on [date]. I am happy to accept and will reach [venue] by [time]. Please send me the final programme and let me know if you would like me to speak on any particular topic."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If an invitation goes to a government office or official, check whether it should go through a particular officer or office and how far in advance they need it.",
+        "muted": true,
+        "size": 9,
+        "after": 0
+      }
+    ]
+  }
+}
