@@ -134,8 +134,8 @@ Open:
 - [x] Form 16 PDF password (unlock-pdf), added 2026-12-25, about 9,900/month for "form 16 password" (Semrush India); password is set by the employer or TRACES, verify first, done 2026-12-26 (form-16-pdf-password; PAN first 5 + DDMMYYYY from ClearTax, Adobe, Bajaj, TaxGuru; no official page, employer sets it; case sensitivity tested)
 - [x] Axis Bank statement password (unlock-pdf), added 2026-12-25, about 6,600/month (Semrush India); verify on official Axis pages, done 2026-12-27 (axis-bank-statement-password; name in capitals + DDMM or + Customer ID confirmed on Axis support page, credit card format left open)
 - [x] ICICI Bank statement password (unlock-pdf), added 2026-12-25, about 4,400/month (Semrush India); verify on official ICICI pages, done 2026-12-27 (icici-bank-statement-password; card = last 4 digits on ICICI official page, savings format from ClearTax, Easemoney, Lemonn, lowercase vs capitals disputed, help.icicibank.com FAQ not reachable)
-- [ ] ITR PDF password (unlock-pdf), added 2026-12-25, about 2,900/month for "itr pdf password" (Semrush India); verify on the Income Tax e-filing portal
-- [ ] Kotak bank statement password (unlock-pdf), added 2026-12-25, about 2,400/month (Semrush India); verify on official Kotak pages
+- [x] ITR PDF password (unlock-pdf), added 2026-12-25, about 2,900/month for "itr pdf password" (Semrush India); verify on the Income Tax e-filing portal; done 2026-12-28 (itr-pdf-password)
+- [x] Kotak bank statement password (unlock-pdf), added 2026-12-25, about 2,400/month (Semrush India); verify on official Kotak pages; done 2026-12-28 (kotak-bank-statement-password)
 - [ ] vCard QR code for a visiting card (qr-code-generator), added 2026-12-25, about 1,600/month for "vcard qr code" (Semrush India); check first whether the tool has a contact or vCard option
 - [ ] CIBIL report PDF password (unlock-pdf), added 2026-12-25, about 590/month (Semrush India); verify on the official CIBIL site
 - [ ] AIS PDF password (unlock-pdf), added 2026-12-25, about 260/month, plus 50 for "26as pdf password" (Semrush India); verify on the Income Tax e-filing portal
