@@ -13,6 +13,7 @@ type Obj = {
   color: string; fill?: boolean; opacity?: number; width?: number;
   points?: [number, number][]; src?: string; kind?: 'png' | 'jpg'; link?: string; tkey?: string;
   orig?: string; origStyle?: string; fitW?: number; fitText?: string; ffam?: string;
+  absorbedKeys?: string[]; // other original lines of the same paragraph folded into this one on reflow
 };
 type TItem = { key: string; str: string; x: number; y: number; w: number; h: number; base: number; size: number; font: string; bold: boolean; italic?: boolean; real?: string; fam?: string };
 type PageInfo = { w: number; h: number; rot: number };
@@ -94,6 +95,25 @@ function mergeLine(items: TItem[]): TItem[] {
     } else out.push({ ...it });
   }
   return out;
+}
+
+/** Group consecutive merged lines into paragraphs of flowing body text: same style, normal single-line
+ * spacing, lined up on the left, and wide enough to be real sentences rather than a label or heading.
+ * A group of one is just an ordinary standalone line. */
+function groupParagraphs(lines: TItem[]): TItem[][] {
+  const groups: TItem[][] = [];
+  let cur: TItem[] = [];
+  for (const ln of lines) {
+    const prev = cur[cur.length - 1];
+    const join = prev
+      && prev.font === ln.font && prev.bold === ln.bold && !!prev.italic === !!ln.italic && Math.abs(prev.size - ln.size) < Math.max(0.3, prev.size * 0.08)
+      && (ln.y - (prev.y + prev.h)) > -prev.size * 0.3 && (ln.y - (prev.y + prev.h)) < prev.size * 0.9
+      && Math.abs(ln.x - prev.x) < prev.size * 2.2
+      && prev.w > prev.size * 8;
+    if (join) cur.push(ln); else { if (cur.length) groups.push(cur); cur = [ln]; }
+  }
+  if (cur.length) groups.push(cur);
+  return groups;
 }
 
 export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 'annotate' }) {
@@ -480,7 +500,7 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
     }
     commit([...objs, white, text]); setSel(tid); setEditing(tid);
   };
-  const edited = new Set(objs.filter((o) => o.tkey).map((o) => o.tkey));
+  const edited = new Set(objs.flatMap((o) => [o.tkey, ...(o.absorbedKeys || [])]).filter(Boolean) as string[]);
 
   /** Same pipeline as editItem (sample colours, detect bold, patch the background, keep the original font when unchanged)
    * but for a text already decided in full, with no interactive caret/selection. Used by find & replace. */
@@ -509,6 +529,50 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
     const nat = ctx.measureText(newStr).width, r = nat ? it.w / nat : 1;
     if (Math.abs(r - 1) > 0.03 && r > 0.6 && r < 1.25) text.hs = Math.round(r * 1000) / 1000;
     return { white, text };
+  };
+
+  /** When an edit to one line of a multi-line paragraph no longer fits (even with squeeze), re-wrap it
+   * and the rest of the paragraph below it as one flowing block, so added text pushes later words down
+   * (and removed text lets them move back up) instead of being squashed onto a single line.
+   * Returns true if it handled the edit; the caller keeps its normal single-line behaviour otherwise. */
+  const tryParagraphReflow = async (o: Obj, newText: string): Promise<boolean> => {
+    if (!o.tkey) return false;
+    const lines = titems[o.page] || [];
+    const idx = lines.findIndex((l) => l.key === o.tkey);
+    if (idx < 0) return false;
+    const groups = groupParagraphs(lines);
+    const group = groups.find((g) => g.some((l) => l.key === o.tkey));
+    if (!group || group.length < 2) return false;
+    const gi = group.findIndex((l) => l.key === o.tkey);
+    const it = group[gi];
+    const ctx = (measureCv.current ??= document.createElement('canvas')).getContext('2d')!;
+    ctx.font = `${it.italic ? 'italic ' : ''}${it.bold ? 700 : 400} ${it.size}px ${css(it.font)}`;
+    try { await document.fonts.load(ctx.font, newText); } catch { /* measure with fallback */ }
+    const nat = ctx.measureText(newText).width, r = nat ? it.w / nat : 1;
+    if (!nat || r >= 0.85) return false; // ordinary squeeze handles this fine
+
+    const laterOriginal: string[] = [];
+    for (let k = gi + 1; k < group.length; k++) { if (edited.has(group[k].key)) break; laterOriginal.push(group[k].str); }
+    const wrapWidth = Math.max(...group.map((l) => l.w));
+    const words = [newText, ...laterOriginal].join(' ').split(/\s+/).filter(Boolean);
+    const wrapped: string[] = []; let cur = '';
+    for (const w of words) {
+      const t2 = cur ? cur + ' ' + w : w;
+      if (cur && ctx.measureText(t2).width > wrapWidth) { wrapped.push(cur); cur = w; } else cur = t2;
+    }
+    if (cur) wrapped.push(cur);
+
+    const last = group[gi + laterOriginal.length] ?? it;
+    const { bg, fg } = sample(o.page, it);
+    let white: Obj = { id: uid(), page: o.page, type: 'rect', x: it.x - 1, y: it.y - it.size * 0.05, w: wrapWidth + 2, h: last.y + last.h - it.y + it.size * 0.1, fill: true, opacity: 1, color: bg, tkey: it.key };
+    const patch2 = await cleanPatch(o.page, white);
+    if (patch2) white = { ...white, type: 'image', src: patch2, kind: 'png', fill: undefined };
+    const text: Obj = { id: uid(), page: o.page, type: 'text', x: it.x, y: it.base - 0.92 * it.size, w: 0, h: 0, text: wrapped.join('\n'),
+      size: Math.round(it.size * 10) / 10, font: it.font, bold: it.bold, italic: it.italic, color: fg, link: white.id, tkey: it.key,
+      orig: it.real || undefined, origStyle: `${it.font}|${it.bold}|${!!it.italic}|${Math.round(it.size * 10) / 10}`, fitW: wrapWidth, ffam: it.fam || undefined,
+      absorbedKeys: group.slice(gi + 1, gi + 1 + laterOriginal.length).map((l) => l.key) };
+    commit([...objs.filter((x) => x.id !== o.id), white, text]);
+    return true;
   };
 
   // ---------- find & replace ----------
@@ -797,7 +861,7 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
                           const s2 = getSelection(); s2?.removeAllRanges(); s2?.addRange(r);
                         } }}
                         onInput={(e) => (textRef.current[o.id] = (e.target as HTMLElement).innerText)}
-                        onBlur={(e) => { const t = (e.target as HTMLElement).innerText.replace(/\n$/, ''); textRef.current[o.id] = t; if (!t.trim()) { setObjs((cur) => cur.filter((x) => x.id !== o.id)); } else patch(o.id, { text: t }); setEditing(null); }}
+                        onBlur={(e) => { const t = (e.target as HTMLElement).innerText.replace(/\n$/, ''); textRef.current[o.id] = t; setEditing(null); if (!t.trim()) { setObjs((cur) => cur.filter((x) => x.id !== o.id)); return; } tryParagraphReflow(o, t).then((handled) => { if (!handled) patch(o.id, { text: t }); }); }}
                         style={{ font: `${o.italic ? 'italic ' : ''}${o.bold ? 700 : 400} ${o.size! * s}px/1.2 ${css(o.font)}`, letterSpacing: o.cs ? o.cs * s + 'px' : undefined, transform: o.hs ? `scaleX(${o.hs})` : undefined, transformOrigin: 'left top', color: o.color, opacity: o.opacity ?? 1, whiteSpace: 'pre', userSelect: isEdit ? 'text' : 'none', WebkitUserSelect: isEdit ? 'text' : 'none', cursor: isEdit ? 'text' : undefined, minWidth: '1ch', minHeight: o.size! * 1.2 * s + 'px', outline: 'none', background: isEdit ? 'rgb(79 70 229 / .06)' : 'transparent' }}
                         dangerouslySetInnerHTML={{ __html: (o.text ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;') }} />
                     )}
