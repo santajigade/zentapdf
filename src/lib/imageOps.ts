@@ -8,6 +8,25 @@ export const IMAGE_ACCEPT = 'image/*,.heic,.heif';
 /** Output type for "keep original": JPG/PNG/WebP stay, anything else becomes PNG. */
 export const sameType = (f: File) => (EXT[f.type] && f.type !== 'image/avif' ? f.type : 'image/png');
 
+/** SVGs with only a viewBox (no explicit width/height — common from Figma/Illustrator exports and
+ *  icon libraries) decode through <img> with naturalWidth/Height of 0, so createImageBitmap(img)
+ *  throws "no natural dimensions". Derive a raster size from the viewBox's own aspect ratio. */
+async function svgFallbackSize(file: Blob): Promise<{ w: number; h: number }> {
+  const DEFAULT = 1024;
+  try {
+    const text = await file.text();
+    const vb = text.match(/viewBox\s*=\s*["']\s*[\d.+-]+[\s,]+[\d.+-]+[\s,]+([\d.]+)[\s,]+([\d.]+)\s*["']/i);
+    if (vb) {
+      const vw = parseFloat(vb[1]), vh = parseFloat(vb[2]);
+      if (vw > 0 && vh > 0) {
+        const scale = DEFAULT / Math.max(vw, vh);
+        return { w: Math.max(1, Math.round(vw * scale)), h: Math.max(1, Math.round(vh * scale)) };
+      }
+    }
+  } catch { /* fall through to default */ }
+  return { w: DEFAULT, h: DEFAULT };
+}
+
 export async function loadBitmap(file: Blob): Promise<ImageBitmap> {
   try { return await createImageBitmap(file); }
   catch (e) {
@@ -22,7 +41,15 @@ export async function loadBitmap(file: Blob): Promise<ImageBitmap> {
       const img = new Image();
       img.src = url;
       await img.decode();
-      return await createImageBitmap(img);
+      try {
+        return await createImageBitmap(img);
+      } catch {
+        // SVGs with only a viewBox (no explicit width/height) report a CSS replaced-element
+        // default size (e.g. 300x150) on naturalWidth/Height, but have no real intrinsic size,
+        // so createImageBitmap(img) still rejects them. Derive real dimensions from the viewBox.
+        const { w, h } = await svgFallbackSize(file);
+        return await createImageBitmap(img, { resizeWidth: w, resizeHeight: h });
+      }
     } finally { URL.revokeObjectURL(url); }
   }
 }
