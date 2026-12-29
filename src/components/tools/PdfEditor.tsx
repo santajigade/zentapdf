@@ -74,6 +74,7 @@ const ICONS: Record<string, string> = {
   select: '<path d="m4 4 7 16 2-7 7-2z"/>',
   undo: '<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
   trash: '<path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/>',
+  find: '<circle cx="10" cy="10" r="6.5"/><path d="m20 20-5-5"/>',
 };
 const Icon = ({ name }: { name: string }) => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" dangerouslySetInnerHTML={{ __html: ICONS[name] }} />
@@ -184,7 +185,7 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
 
   const renderPage = async (i: number) => {
     const el = pageEls.current[i]; const doc = docRef.current;
-    if (!el || !doc) return;
+    if (!el || !doc) return [] as TItem[];
     try {
       const pg = await doc.getPage(i + 1);
       const dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -236,8 +237,10 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
         let loaded = ''; try { loaded = pg.commonObjs.get(it.fontName)?.loadedName || ''; } catch {}
         items.push({ real: real.replace(/^\/?/, ''), fam: loaded, key: `${i}-${k}`, str: it.str.normalize('NFKC'), x: t[4], base: t[5], y: t[5] - size * 0.95, w, h: size * 1.25, size, font, italic, bold: /bold|black|heavy|semibold|demi|,bd|-bd\b|extrabold|cmbx|sfbx/i.test(real) });
       });
-      setTitems((cur) => { const n = cur.slice(); n[i] = mergeLine(items); return n; });
-    } catch { rendered.current.delete(i); }
+      const merged = mergeLine(items);
+      setTitems((cur) => { const n = cur.slice(); n[i] = merged; return n; });
+      return merged;
+    } catch { rendered.current.delete(i); return []; }
   };
 
   // ---------- keyboard (handler is refreshed on every render so it never sees old state) ----------
@@ -479,6 +482,74 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
   };
   const edited = new Set(objs.filter((o) => o.tkey).map((o) => o.tkey));
 
+  /** Same pipeline as editItem (sample colours, detect bold, patch the background, keep the original font when unchanged)
+   * but for a text already decided in full, with no interactive caret/selection. Used by find & replace. */
+  const buildEditedText = async (page: number, srcIt: TItem, newStr: string): Promise<{ white: Obj; text: Obj }> => {
+    let it = srcIt;
+    const { bg, fg } = sample(page, it);
+    const hidden = await isInvisible(page, it);
+    if (!it.bold && !hidden) { const r = await stemRatio(page, it, bg); if (r > 0.125) it = { ...it, bold: true }; }
+    const wid = uid(), tid = uid();
+    let white: Obj = { id: wid, page, type: 'rect', x: it.x - 1, y: it.y - it.size * 0.05, w: it.w + 2, h: it.h, fill: true, opacity: 1, color: bg, tkey: it.key };
+    if (hidden) {
+      const padY = it.size * 0.18, padX = it.size * 0.2;
+      const [l, r] = inkSpan(page, it, bg);
+      white = { ...white, x: l - padX, y: it.y - padY, w: r - l + padX * 2, h: it.h + padY * 1.2 };
+      it = { ...it, real: undefined };
+    } else {
+      const patch = await cleanPatch(page, white);
+      if (patch) white = { ...white, type: 'image', src: patch, kind: 'png', fill: undefined };
+    }
+    const text: Obj = { id: tid, page, type: 'text', x: it.x, y: it.base - 0.92 * it.size, w: 0, h: 0, text: newStr, size: Math.round(it.size * 10) / 10, font: it.font, bold: it.bold, italic: it.italic, color: fg, link: wid, tkey: it.key,
+      orig: it.real || undefined, origStyle: `${it.font}|${it.bold}|${!!it.italic}|${Math.round(it.size * 10) / 10}`, fitW: it.w, ffam: it.fam || undefined };
+    const ctx = (measureCv.current ??= document.createElement('canvas')).getContext('2d')!;
+    ctx.font = `${it.italic ? 'italic ' : ''}${it.bold ? 700 : 400} ${it.size}px ${css(it.font)}`;
+    try { await document.fonts.load(ctx.font, newStr); } catch { /* measure with fallback */ }
+    text.fitText = newStr;
+    const nat = ctx.measureText(newStr).width, r = nat ? it.w / nat : 1;
+    if (Math.abs(r - 1) > 0.03 && r > 0.6 && r < 1.25) text.hs = Math.round(r * 1000) / 1000;
+    return { white, text };
+  };
+
+  // ---------- find & replace ----------
+  const [frOpen, setFrOpen] = useState(false);
+  const [frFind, setFrFind] = useState('');
+  const [frReplace, setFrReplace] = useState('');
+  const [frMatchCase, setFrMatchCase] = useState(false);
+  const [frBusy, setFrBusy] = useState(false);
+  const [frMsg, setFrMsg] = useState('');
+  const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const doReplaceAll = async () => {
+    if (!frFind) return;
+    setFrBusy(true); setFrMsg('');
+    try {
+      const re = new RegExp(escapeRe(frFind), frMatchCase ? 'g' : 'gi');
+      const skip = edited; // lines already edited by hand are left alone
+      const newObjs: Obj[] = [];
+      let lines = 0;
+      for (let i = 0; i < pages.length; i++) {
+        let pageItems = titems[i];
+        if (!rendered.current.has(i)) { rendered.current.add(i); pageItems = await renderPage(i); }
+        setFrMsg(`Checking page ${i + 1} of ${pages.length}…`);
+        for (const it of pageItems || []) {
+          if (skip.has(it.key)) continue;
+          re.lastIndex = 0;
+          if (!re.test(it.str)) continue;
+          re.lastIndex = 0;
+          const newStr = it.str.replace(re, frReplace);
+          if (newStr === it.str) continue;
+          const built = await buildEditedText(i, it, newStr);
+          newObjs.push(built.white, built.text);
+          lines++;
+        }
+      }
+      if (lines) commit([...objs, ...newObjs]);
+      setFrMsg(lines ? `Replaced on ${lines} line${lines === 1 ? '' : 's'}.` : 'No matches found.');
+    } catch {
+      setFrMsg('Something went wrong, please try again.');
+    } finally { setFrBusy(false); }
+  };
+
   // ---------- images & signatures ----------
   const visiblePage = () => {
     const sr = scroller.current?.getBoundingClientRect();
@@ -615,6 +686,7 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
           <button type="button" class="ed-btn tint" style={tint('#9333ea')} title="Add initials" onClick={() => setSigOpen('initials')}><span style={{ fontFamily: '"ZDancing", cursive', fontWeight: 700, fontSize: '1.05rem', lineHeight: 1 }}>SG</span><span class="ed-label">Initials</span></button>
           <button type="button" class="ed-btn tint" style={tint('#ea580c')} title="Add image" onClick={() => imgInput.current?.click()}><Icon name="image" /><span class="ed-label">Image</span></button>
           <input ref={imgInput} type="file" accept="image/*" hidden onChange={(e) => { addImageFile((e.target as HTMLInputElement).files?.[0]); (e.target as HTMLInputElement).value = ''; }} />
+          {mode === 'edit' && <button type="button" class="ed-btn tint" style={tint('#0369a1')} title="Find and replace text" onClick={() => { setFrOpen(true); setFrMsg(''); }}><Icon name="find" /><span class="ed-label">Find</span></button>}
           <span class="ed-stamps" role="group" aria-label="Quick marks">
             {[['✓', 'Tick'], ['✗', 'Cross'], ['●', 'Dot'], ['date', 'Today\u2019s date']].map(([t, l]) => (
               <button type="button" class="ed-btn ed-sq tint" style={tint(t === '✓' ? '#16a34a' : t === '✗' ? '#dc2626' : t === 'date' ? '#0284c7' : '#334155')} title={`Add ${l}`} aria-label={`Add ${l}`} onClick={() => addStamp(t === 'date' ? new Date().toLocaleDateString('en-GB') : t)}>{t === 'date' ? <span style={{ fontSize: '.72rem', fontWeight: 800 }}>DATE</span> : <span style={{ fontSize: '1.05rem' }}>{t}</span>}</button>
@@ -747,6 +819,37 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
       </div>
       <div class="actions"><button type="button" class="btn btn-primary btn-lg" disabled={!!busy} onClick={save}>Save PDF</button></div>
       {sigOpen && <SignaturePad kind={sigOpen} onClose={() => setSigOpen(false)} onDone={(src, w, h) => { const k = sigOpen; setSigOpen(false); placeImage(src, 'png', w, h, k === 'initials' ? 0.1 : 0.25); }} />}
+      {frOpen && (
+        <div role="dialog" aria-modal="true" aria-label="Find and replace" class="sigpad-bg" onClick={(e) => e.target === e.currentTarget && !frBusy && setFrOpen(false)}>
+          <div class="sigpad" style={{ width: 'min(420px, 100%)' }}>
+            <div class="sp-head">
+              <strong>Find and replace</strong>
+              <button type="button" class="mini" aria-label="Close" disabled={frBusy} onClick={() => setFrOpen(false)}>✕</button>
+            </div>
+            <div style={{ display: 'grid', gap: '10px' }}>
+              <label style={{ display: 'grid', gap: '4px', fontSize: '.85rem', color: 'var(--muted)' }}>Find
+                <input type="text" value={frFind} autofocus disabled={frBusy} placeholder="Text to find"
+                  onInput={(e) => setFrFind((e.target as HTMLInputElement).value)}
+                  style={{ padding: '9px 10px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--card)', color: 'var(--text)' }} />
+              </label>
+              <label style={{ display: 'grid', gap: '4px', fontSize: '.85rem', color: 'var(--muted)' }}>Replace with
+                <input type="text" value={frReplace} disabled={frBusy} placeholder="Replacement text (leave blank to delete)"
+                  onInput={(e) => setFrReplace((e.target as HTMLInputElement).value)}
+                  style={{ padding: '9px 10px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--card)', color: 'var(--text)' }} />
+              </label>
+              <label style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '.85rem' }}>
+                <input type="checkbox" checked={frMatchCase} disabled={frBusy} onChange={(e) => setFrMatchCase((e.target as HTMLInputElement).checked)} /> Match case
+              </label>
+              {frMsg && <p style={{ margin: 0, fontSize: '.85rem', color: 'var(--muted)' }}>{frMsg}</p>}
+              <div style={{ display: 'flex', gap: '8px', justifyContent: 'flex-end' }}>
+                <button type="button" class="btn btn-ghost" disabled={frBusy} onClick={() => setFrOpen(false)}>Close</button>
+                <button type="button" class="btn btn-primary" disabled={frBusy || !frFind} onClick={doReplaceAll}>{frBusy ? 'Replacing…' : 'Replace all'}</button>
+              </div>
+              <p style={{ margin: 0, fontSize: '.78rem', color: 'var(--muted)' }}>Checks every page of the document. Lines you have already edited by hand are left as you typed them.</p>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
