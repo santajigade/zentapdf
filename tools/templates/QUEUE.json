@@ -1315,6 +1315,92 @@
    "status": "queued",
    "date": "",
    "note": "Project plan with goals, milestones, tasks, owners and dates in one sheet. Demand checked 2026-12-27 by web search (many ranking template pages); volume not measured."
+  },
+  {
+   "keyword": "nda format",
+   "slug": "nda-format",
+   "category": "forms",
+   "priority": 0,
+   "status": "generated",
+   "date": "2026-12-29",
+   "note": "Built and checked 2026-12-29 (0 problems). One-way/mutual NDA, India business/legal document category that is currently holding a real ranking gain (see claude/status.md)."
+  },
+  {
+   "keyword": "rent agreement format",
+   "slug": "rent-agreement-format",
+   "category": "forms",
+   "priority": 9,
+   "status": "queued",
+   "date": "",
+   "note": "India residential rent agreement. Check current state stamp duty and registration rules before writing."
+  },
+  {
+   "keyword": "affidavit format",
+   "slug": "affidavit-format",
+   "category": "forms",
+   "priority": 10,
+   "status": "queued",
+   "date": "",
+   "note": "General-purpose affidavit format, India. Make clear it usually needs notarisation/stamp paper, unlike a self declaration."
+  },
+  {
+   "keyword": "undertaking letter format",
+   "slug": "undertaking-letter-format",
+   "category": "letters",
+   "priority": 11,
+   "status": "queued",
+   "date": ""
+  },
+  {
+   "keyword": "indemnity bond format",
+   "slug": "indemnity-bond-format",
+   "category": "forms",
+   "priority": 12,
+   "status": "queued",
+   "date": ""
+  },
+  {
+   "keyword": "consent letter format",
+   "slug": "consent-letter-format",
+   "category": "letters",
+   "priority": 13,
+   "status": "queued",
+   "date": ""
+  },
+  {
+   "keyword": "power of attorney format",
+   "slug": "power-of-attorney-format",
+   "category": "forms",
+   "priority": 14,
+   "status": "queued",
+   "date": "",
+   "note": "Check current registration/stamp rules; keep it general purpose, not property-specific legal advice."
+  },
+  {
+   "keyword": "address proof letter format",
+   "slug": "address-proof-letter-format",
+   "category": "letters",
+   "priority": 15,
+   "status": "queued",
+   "date": ""
+  },
+  {
+   "keyword": "income certificate format",
+   "slug": "income-certificate-format",
+   "category": "certificates",
+   "priority": 16,
+   "status": "queued",
+   "date": "",
+   "note": "Govt-style income certificate, similar to bonafide-certificate-format precedent."
+  },
+  {
+   "keyword": "partnership deed format",
+   "slug": "partnership-deed-format",
+   "category": "forms",
+   "priority": 17,
+   "status": "queued",
+   "date": "",
+   "note": "Keep general purpose; recommend a lawyer for the actual signed deed given the stakes."
   }
  ]
 }

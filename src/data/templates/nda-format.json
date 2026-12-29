@@ -1,0 +1,140 @@
+{
+  "slug": "nda-format",
+  "category": "forms",
+  "name": "NDA Format",
+  "h1": "NDA Format (Word and PDF)",
+  "metaTitle": "NDA Format: Free Non-Disclosure Agreement Word, PDF",
+  "metaDescription": "Free NDA format in Word and PDF. One-way or mutual non-disclosure agreement with confidentiality, exclusions, term and signatures. Sample included.",
+  "short": "One-way or mutual NDA with confidentiality clauses, exclusions, term and signature blocks, plus a filled sample.",
+  "accent": "#1D3557",
+  "useCases": ["Legal", "HR"],
+  "industries": ["Startups", "IT and software", "Freelancers", "Corporate"],
+  "date": "2026-12-29",
+  "intro": "An NDA, or non-disclosure agreement, is a contract that stops one or both sides from sharing confidential information they learn during a business discussion, a job or a freelance project. This Word template has a one page mutual or one-way NDA with confidentiality clauses, exclusions, term, governing law and signature blocks, plus a filled sample.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Fill in the date and the full name or company name and address of the Disclosing Party and the Receiving Party.",
+    "Tick one-way (only one side shares information) or mutual (both sides share information).",
+    "Fill in the purpose line in a few words, such as a business deal, a job interview or a freelance project.",
+    "Read the confidentiality, exclusions and term clauses, and change the number of years and the governing city and state if needed.",
+    "Print two copies, get both parties to sign and date each copy in ink, and add witnesses if your situation calls for it.",
+    "Give one signed copy to each party and keep a scanned copy for your records."
+  ],
+  "guide": [
+    {
+      "h": "One-way or mutual NDA",
+      "p": [
+        "A one-way NDA protects information shared by only one party, such as when a company shares its plans with a vendor, a freelancer or a job candidate. A mutual NDA protects information both parties share, such as when two companies explore a joint venture or a merger and both sides open their books.",
+        "Tick the box that fits your situation. For a one-way NDA, you can delete the obligations that would otherwise apply to the party who is not sharing anything."
+      ]
+    },
+    {
+      "h": "What this NDA covers",
+      "p": [
+        "Confidential information in this template means business, financial, technical or legal information one party shares with the other, in writing, orally or by any other means, such as plans, pricing, client lists, processes or source code.",
+        "The exclusions clause keeps out information that is already public, that the Receiving Party already knew, that they develop on their own without using what was shared, or that they must disclose under law or a court order."
+      ]
+    },
+    {
+      "h": "Is this NDA valid in India?",
+      "p": [
+        "A signed NDA is a contract and is generally enforceable in India once both sides agree to its terms. Some states charge stamp duty on this kind of agreement and the amount varies, so check your state's stamp act before a high-value or long-term deal.",
+        "This is a general format for everyday use, not legal advice. For a large deal, sensitive information or a dispute, have a lawyer look at the clauses before you sign."
+      ]
+    }
+  ],
+  "tips": [
+    "Use the full legal name of each person or company, not a nickname or short form.",
+    "Give the confidentiality obligation a clear end date instead of leaving it open-ended, since an open-ended term is harder to enforce.",
+    "For a one-way NDA, delete the clauses that would otherwise bind the party who is not sharing information.",
+    "Check your state's stamp duty rules before signing a high-value or long-term NDA.",
+    "Keep a signed copy for every party and store it safely, since you may need it as evidence later."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a one-way and a mutual NDA?",
+      "a": "A one-way NDA protects information shared by only one party, such as a company sharing plans with a vendor. A mutual NDA protects information both parties share, such as two companies exploring a joint venture."
+    },
+    {
+      "q": "Does an NDA need to be on stamp paper in India?",
+      "a": "It depends on your state. Some states charge stamp duty on NDAs and some do not, and the amount varies. Check your state's stamp act or ask a lawyer before a high-value agreement."
+    },
+    {
+      "q": "How long should an NDA last?",
+      "a": "Many NDAs run for 2 to 5 years from signing, or for a fixed number of years after the business relationship ends. An open-ended term is harder to enforce and may not hold up if it is ever challenged."
+    },
+    {
+      "q": "What information does an NDA not cover?",
+      "a": "Information that is already public, that the Receiving Party already knew, that they developed on their own, or that they must disclose by law or a court order, is usually excluded by the clauses in this template."
+    },
+    {
+      "q": "Do I need a witness to sign an NDA?",
+      "a": "Witnesses are not legally required for most NDAs in India, but some companies ask for them as extra proof of signing. This template has space for two witnesses if you want to use them."
+    },
+    {
+      "q": "Can I use this for a job interview or a freelance project?",
+      "a": "Yes. Fill in the purpose line with your situation, such as a job interview or a freelance project, and change the party names and roles to fit."
+    }
+  ],
+  "related": ["self-declaration-form", "authorization-letter-format", "request-letter-format"],
+  "tools": ["word-to-pdf", "sign-pdf", "jpg-to-pdf", "merge-pdf"],
+  "doc": {
+    "page": { "size": "A4", "margin": 16 },
+    "font": "Calibri",
+    "headFont": "Cambria",
+    "size": 9.8,
+    "titleSize": 18,
+    "blocks": [
+      { "type": "title", "text": "NON-DISCLOSURE AGREEMENT", "band": true, "align": "center", "size": 17, "sub": "(To be signed by both parties)" },
+      { "type": "p", "after": 4, "text": "This Non-Disclosure Agreement (\"Agreement\") is made on **[Date]** between the parties named below." },
+      {
+        "type": "fields", "cols": 1, "labelWidth": 0.24, "rowHeight": 9, "after": 3,
+        "items": [
+          ["Disclosing Party", "[Full name or company name, address]"],
+          ["Receiving Party", "[Full name or company name, address]"]
+        ]
+      },
+      { "type": "p", "size": 9.3, "after": 2, "text": "**Type of NDA:**   ☐ One-way (only the Disclosing Party shares information)     ☐ Mutual (both parties share information)" },
+      { "type": "p", "size": 9.3, "after": 6, "text": "**Purpose:** The parties wish to discuss **[purpose, e.g. a possible business deal, a job role, a freelance project]**, and the Receiving Party may learn confidential information about the Disclosing Party during this discussion." },
+      { "type": "heading", "text": "1. Confidential information", "size": 10.5 },
+      { "type": "p", "after": 5, "text": "Confidential information means business, financial, technical, legal or other information disclosed by one party to the other, in writing, orally or by any other means, including but not limited to plans, designs, client lists, pricing, processes, source code and trade secrets." },
+      { "type": "heading", "text": "2. Obligations of the Receiving Party", "size": 10.5 },
+      {
+        "type": "bullets", "numbered": true, "after": 5,
+        "items": [
+          "Keep the confidential information secret and not disclose it to any other person without written consent.",
+          "Use the confidential information only for the purpose stated above.",
+          "Protect the confidential information with at least as much care as it uses for its own confidential information.",
+          "Return or destroy all copies of the confidential information when asked, or when this Agreement ends."
+        ]
+      },
+      { "type": "heading", "text": "3. Exclusions", "size": 10.5 },
+      { "type": "p", "after": 5, "text": "This Agreement does not apply to information that: (a) is or becomes public through no fault of the Receiving Party; (b) was already known to the Receiving Party before disclosure; (c) is independently developed without using the confidential information; or (d) must be disclosed under law or a court order, with notice to the Disclosing Party where possible." },
+      { "type": "heading", "text": "4. Term and governing law", "size": 10.5 },
+      { "type": "p", "after": 6, "text": "This Agreement starts on the date above and the confidentiality obligations continue for **[number, e.g. 3]** years from that date, or for **[number]** years after this business relationship ends, whichever is later. This Agreement is governed by the laws of India, and the courts at **[City, State]** will have jurisdiction over any dispute." },
+      {
+        "type": "signature", "space": 20, "after": 4,
+        "items": ["Disclosing Party\n[Full name]", "Receiving Party\n[Full name]"]
+      },
+      { "type": "p", "size": 8.6, "after": 0, "text": "Witness 1 (optional): [Name and signature]          Witness 2 (optional): [Name and signature]" },
+      { "type": "pagebreak" },
+      { "type": "title", "text": "SAMPLE: FREELANCE PROJECT NDA", "band": true, "align": "center", "size": 15, "sub": "A filled example. Replace every detail with your own." },
+      { "type": "p", "after": 4, "text": "This Non-Disclosure Agreement (\"Agreement\") is made on **12 January 2027** between the parties named below." },
+      {
+        "type": "fields", "cols": 1, "labelWidth": 0.24, "rowHeight": 9, "after": 3,
+        "items": [
+          ["Disclosing Party", "Kisan Agrotech Pvt Ltd, Plot 14, MIDC Industrial Area, Nashik 422010"],
+          ["Receiving Party", "Priya Deshmukh, Freelance UI/UX Designer, Nashik 422005"]
+        ]
+      },
+      { "type": "p", "size": 9.3, "after": 2, "text": "**Type of NDA:**   ☑ One-way (only the Disclosing Party shares information)     ☐ Mutual" },
+      { "type": "p", "size": 9.3, "after": 8, "text": "**Purpose:** The parties wish to discuss a freelance project to redesign the Disclosing Party's mobile app, and the Receiving Party may learn confidential information about the Disclosing Party during this discussion." },
+      { "type": "box", "title": "Note", "small": true, "after": 10, "lines": ["Clauses 1 to 4 on page 1 apply here unchanged. Only the party details, purpose and signatures below are filled in for this example."] },
+      {
+        "type": "signature", "space": 20, "after": 4,
+        "items": ["Disclosing Party\nKisan Agrotech Pvt Ltd", "Receiving Party\nPriya Deshmukh"]
+      },
+      { "type": "header", "split": [1, 1], "rule": false, "after": 0, "left": ["**Place:** Nashik", "**Date:** 12 January 2027"], "right": ["", ""] }
+    ]
+  }
+}
