@@ -759,6 +759,12 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
           <span class="ed-sep" />
           <button type="button" class="ed-btn tint" style={tint('#475569')} title="Select & move items" aria-pressed={tool === 'select'} onClick={() => { setTool('select'); setEditing(null); }}><Icon name="select" /><span class="ed-label">Move</span></button>
           <span style={{ flex: 1 }} />
+          <span class="ed-zoom" role="group" aria-label="Zoom">
+            <button type="button" class="ed-btn ed-sq" title="Zoom out" aria-label="Zoom out" disabled={zoom <= 0.5} onClick={() => zoomTo(Math.max(0.5, Math.round((zoom - 0.25) * 100) / 100))}>−</button>
+            <button type="button" class="ed-btn" title="Reset zoom" aria-label="Reset zoom" style={{ minWidth: '54px', justifyContent: 'center' }} onClick={() => zoomTo(1)}>{Math.round(zoom * 100)}%</button>
+            <button type="button" class="ed-btn ed-sq" title="Zoom in" aria-label="Zoom in" disabled={zoom >= 3} onClick={() => zoomTo(Math.min(3, Math.round((zoom + 0.25) * 100) / 100))}>+</button>
+          </span>
+          <span style={{ flex: 1 }} />
           <button type="button" class="btn btn-primary" style={{ padding: '9px 18px' }} disabled={!!busy} onClick={save}>Save PDF</button>
         </div>
         <div class="ed-row ed-format">
@@ -808,8 +814,7 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
 
       <div class="ed-main">
       {pages.length > 1 && <Thumbs doc={docRef.current} pages={pages} cur={curPage} onPick={(i) => pageEls.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />}
-      <div class="ed-view">
-      <div ref={scroller} onScroll={() => setCurPage(visiblePage())} style={{ height: '78vh', overflow: 'auto', background: 'var(--bg-soft)', border: '1px solid var(--border)', borderRadius: '14px', padding: '14px' }}>
+      <div ref={scroller} onScroll={() => setCurPage(visiblePage())} style={{ flex: 1, minWidth: 0, height: '78vh', overflow: 'auto', background: 'var(--bg-soft)', border: '1px solid var(--border)', borderRadius: '14px', padding: '14px' }}>
       <div style={{ display: 'grid', gap: '18px', margin: '0 auto', width: `min(${900 * zoom}px, ${100 * zoom}%)` }}>
         {pages.map((p, i) => {
           const s = scales[i] || 1;
@@ -875,12 +880,6 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
             </div>
           );
         })}
-      </div>
-      </div>
-      <div class="ed-zoom-float">
-        <button type="button" class="ed-btn ed-sq" title="Zoom out" aria-label="Zoom out" disabled={zoom <= 0.5} onClick={() => zoomTo(Math.max(0.5, Math.round((zoom - 0.25) * 100) / 100))}>−</button>
-        <button type="button" class="ed-btn" title="Reset zoom" aria-label="Reset zoom" style={{ minWidth: '58px', justifyContent: 'center' }} onClick={() => zoomTo(1)}>{Math.round(zoom * 100)}%</button>
-        <button type="button" class="ed-btn ed-sq" title="Zoom in" aria-label="Zoom in" disabled={zoom >= 3} onClick={() => zoomTo(Math.min(3, Math.round((zoom + 0.25) * 100) / 100))}>+</button>
       </div>
       </div>
       </div>
