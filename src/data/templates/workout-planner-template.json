@@ -1,0 +1,1155 @@
+{
+ "slug": "workout-planner-template",
+ "category": "planners",
+ "name": "Workout Planner Template",
+ "h1": "Workout Planner Template (Excel, Word and PDF)",
+ "metaTitle": "Workout Planner Template: Free Excel, Word & PDF",
+ "metaDescription": "Free weekly workout planner in Excel, Word and printable PDF. Plan seven days of training, log sets, reps and weight, and track best lifts and body weight.",
+ "short": "Seven-day training plan with a sets and reps log, plus an Excel file that tracks minutes, best lifts and body weight.",
+ "accent": "#BE123C",
+ "useCases": [
+  "Planning",
+  "Personal"
+ ],
+ "industries": [
+  "Personal",
+  "Students",
+  "Professionals"
+ ],
+ "date": "2026-12-29",
+ "intro": "This workout planner has three parts: a seven-day plan, a sets and reps log and a progress sheet. In the Excel file, your minutes and finished workouts add up against a weekly target, each exercise gets a volume figure, and your best weight for each lift comes straight from the log. The Word and PDF version puts the week plan and a strength log on one printable A4 page.",
+ "howTo": [
+  "Download the Excel file and open it in Excel, Google Sheets or LibreOffice Calc.",
+  "On the Week Plan sheet, type the first day of your week in B3 and the seven dates fill in.",
+  "Write your goal and how many workouts you want this week. Then pick a workout type for each day and list the exercises with sets and reps.",
+  "After each session, type the minutes you actually trained and pick Yes under Done. The totals under the plan update as you go.",
+  "On the Workout Log sheet, add one row for each exercise: date, sets, reps, weight in kg and how hard it felt (RPE). Volume is worked out for you.",
+  "On the Progress sheet, type your main exercises exactly as you wrote them in the log to see your best weight, how often you did each one and when you last did it. Add your body weight once a week.",
+  "If you prefer paper, print the PDF and fill it in by hand."
+ ],
+ "guide": [
+  {
+   "h": "What is in the Excel file",
+   "p": [
+    "**Week Plan** has the day, workout type (Strength, Cardio, Mobility, Sport or Rest), exercises, planned and actual minutes, a Done column and notes. Below it, four boxes show planned minutes, actual minutes, workouts done and how much of your target you have reached.",
+    "**Workout Log** has 60 rows, and each row multiplies sets by reps by weight to give volume. **Progress** finds the best weight and last date for each exercise, and shows how your body weight changes from one entry to the next."
+   ]
+  },
+  {
+   "h": "How to log a workout so it is useful later",
+   "p": [
+    "Workout tracking guides suggest writing down the exercise, sets, reps and weight for each session, and how hard it felt. The template uses RPE for that, a 1 to 10 scale where 10 means you could not do another rep and 8 means about two reps were left. If the weight changes between sets, add a second row for the same exercise.",
+    "The sample rows show a beginner's week with three strength days, cardio, mobility and sport. Replace them with your own plan."
+   ]
+  },
+  {
+   "h": "Using it for progressive overload",
+   "p": [
+    "Progressive overload means making training a little harder over time, most often by adding weight, but also by doing more reps or sets. A common approach is to add a small amount of weight once you reach your target reps on every working set. The log and Progress sheet show when that happened.",
+    "This planner is for general fitness only and is not medical advice. If you are new to exercise, pregnant, injured or have a health condition, check with a doctor or a qualified trainer first."
+   ]
+  }
+ ],
+ "tips": [
+  "Use the same exercise names every time, or the Progress sheet will count them as different exercises.",
+  "Note sleep, pain or a skipped meal in the Notes column, as these can explain a bad session.",
+  "Weigh yourself at the same time of day each week, because body weight can change from day to day."
+ ],
+ "faqs": [
+  {
+   "q": "Can I use this workout planner in Google Sheets?",
+   "a": "Yes. Upload the Excel file to Google Drive and open it with Google Sheets. The dates, totals, volume and best-lift formulas work there too."
+  },
+  {
+   "q": "What does RPE mean in the log?",
+   "a": "RPE stands for rate of perceived exertion. You rate each exercise from 1 to 10 by how hard it felt, where 10 means no more reps were possible."
+  },
+  {
+   "q": "Does the planner work for home workouts without weights?",
+   "a": "Yes. Leave the weight blank for bodyweight exercises such as push-ups or planks and log sets and reps. Volume stays blank for those rows."
+  },
+  {
+   "q": "Can I log more than one week?",
+   "a": "Yes. The Workout Log has 60 rows, which is about four weeks if you log five exercises three times a week. For a new week on the Week Plan, change the date in B3 and clear the exercises and minutes."
+  },
+  {
+   "q": "Does it include a ready-made training programme?",
+   "a": "No. The sample week is only an example to show how to fill it in. Choose exercises that suit your level, and ask a qualified trainer if you are not sure."
+  }
+ ],
+ "related": [
+  "weekly-planner-template",
+  "daily-planner-template",
+  "weekly-meal-planner"
+ ],
+ "tools": [
+  "excel-to-pdf",
+  "word-to-pdf",
+  "edit-pdf",
+  "merge-pdf"
+ ],
+ "sheet": {
+  "font": "Trebuchet MS",
+  "sheets": [
+   {
+    "name": "Week Plan",
+    "cols": [
+     15,
+     13,
+     38,
+     10,
+     10,
+     9,
+     22
+    ],
+    "tab": "#BE123C",
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:G15",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       32
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:D1",
+      "v": "Weekly Workout Planner",
+      "s": "title"
+     },
+     {
+      "c": "E1",
+      "m": "E1:G1",
+      "v": "Type the Monday of your week in B3.",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "c": "A3",
+      "v": "Week starting",
+      "s": "label"
+     },
+     {
+      "c": "B3",
+      "v": "2026-12-28",
+      "s": "input",
+      "fmt": "dd mmm yyyy",
+      "align": "center"
+     },
+     {
+      "c": "C3",
+      "v": "Goal",
+      "s": "label",
+      "align": "right"
+     },
+     {
+      "c": "D3",
+      "m": "D3:G3",
+      "v": "Train 4 days, add 2.5 kg to squat this month",
+      "s": "input",
+      "wrap": true
+     },
+     {
+      "c": "A4",
+      "v": "Weekly target",
+      "s": "label"
+     },
+     {
+      "c": "B4",
+      "v": 4,
+      "s": "input",
+      "fmt": "0",
+      "align": "center"
+     },
+     {
+      "note": "B4",
+      "text": "How many workouts you want to finish this week."
+     },
+     {
+      "height": [
+       5,
+       24
+      ]
+     },
+     {
+      "row": 5,
+      "from": "A",
+      "v": [
+       "Day",
+       "Workout type",
+       "Exercises (sets x reps)",
+       "Planned min",
+       "Actual min",
+       "Done?",
+       "Notes"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       6,
+       12
+      ],
+      "cols": {
+       "A": {
+        "v": "=IF($B$3=\"\",\"\",$B$3+{r}-6)",
+        "s": "calc",
+        "fmt": "ddd dd mmm",
+        "align": "center",
+        "bold": true
+       },
+       "B": {
+        "s": "input",
+        "align": "center"
+       },
+       "C": {
+        "s": "input",
+        "wrap": true
+       },
+       "D": {
+        "s": "input",
+        "fmt": "0",
+        "align": "center"
+       },
+       "E": {
+        "s": "input",
+        "fmt": "0",
+        "align": "center"
+       },
+       "F": {
+        "s": "check"
+       },
+       "G": {
+        "s": "input",
+        "wrap": true
+       }
+      }
+     },
+     {
+      "height": [
+       6,
+       34
+      ]
+     },
+     {
+      "height": [
+       7,
+       34
+      ]
+     },
+     {
+      "height": [
+       8,
+       34
+      ]
+     },
+     {
+      "height": [
+       9,
+       34
+      ]
+     },
+     {
+      "height": [
+       10,
+       34
+      ]
+     },
+     {
+      "height": [
+       11,
+       34
+      ]
+     },
+     {
+      "height": [
+       12,
+       34
+      ]
+     },
+     {
+      "data": [
+       [
+        null,
+        "Strength",
+        "Squat 3 x 8, push-ups 3 x 10, plank 3 x 30 sec",
+        45,
+        50,
+        "Yes",
+        "Squat felt easy at 40 kg"
+       ],
+       [
+        null,
+        "Cardio",
+        "Brisk walk or easy jog",
+        30,
+        35,
+        "Yes",
+        ""
+       ],
+       [
+        null,
+        "Strength",
+        "Dumbbell row 3 x 10, shoulder press 3 x 10, lunges 3 x 8 each leg",
+        45,
+        null,
+        "",
+        ""
+       ],
+       [
+        null,
+        "Mobility",
+        "Stretching and yoga",
+        20,
+        null,
+        "",
+        ""
+       ],
+       [
+        null,
+        "Strength",
+        "Romanian deadlift 3 x 8, bench press 3 x 8, plank 3 x 30 sec",
+        45,
+        null,
+        "",
+        ""
+       ],
+       [
+        null,
+        "Sport",
+        "Badminton with friends",
+        60,
+        null,
+        "",
+        ""
+       ],
+       [
+        null,
+        "Rest",
+        "Rest day, light walk",
+        0,
+        null,
+        "",
+        "Plan next week"
+       ]
+      ],
+      "at": "A6"
+     },
+     {
+      "list": "B6:B12",
+      "items": [
+       "Strength",
+       "Cardio",
+       "Mobility",
+       "Sport",
+       "Rest"
+      ]
+     },
+     {
+      "list": "F6:F12",
+      "items": [
+       "Yes",
+       "No"
+      ]
+     },
+     {
+      "cf": "A6:G12",
+      "rule": "done",
+      "ref": "$F6=\"Yes\""
+     },
+     {
+      "height": [
+       14,
+       22
+      ]
+     },
+     {
+      "c": "A14",
+      "m": "A14:B14",
+      "v": "PLANNED MINUTES",
+      "s": "band",
+      "align": "center"
+     },
+     {
+      "c": "C14",
+      "v": "ACTUAL MINUTES",
+      "s": "band",
+      "align": "center"
+     },
+     {
+      "c": "D14",
+      "m": "D14:E14",
+      "v": "WORKOUTS DONE",
+      "s": "band",
+      "align": "center"
+     },
+     {
+      "c": "F14",
+      "m": "F14:G14",
+      "v": "OF TARGET",
+      "s": "band",
+      "align": "center"
+     },
+     {
+      "height": [
+       15,
+       30
+      ]
+     },
+     {
+      "c": "A15",
+      "m": "A15:B15",
+      "v": "=SUM(D6:D12)",
+      "s": "big",
+      "fmt": "0"
+     },
+     {
+      "c": "C15",
+      "v": "=SUM(E6:E12)",
+      "s": "big",
+      "fmt": "0"
+     },
+     {
+      "c": "D15",
+      "m": "D15:E15",
+      "v": "=COUNTIF(F6:F12,\"Yes\")",
+      "s": "big",
+      "fmt": "0"
+     },
+     {
+      "c": "F15",
+      "m": "F15:G15",
+      "v": "=IF(N(B4)>0,D15/B4,\"\")",
+      "s": "big",
+      "fmt": "0%"
+     },
+     {
+      "note": "B3",
+      "text": "Any date works. The seven days in column A follow from this date."
+     },
+     {
+      "note": "F5",
+      "text": "Pick Yes when the workout is done. The row turns grey and counts towards your target."
+     }
+    ]
+   },
+   {
+    "name": "Workout Log",
+    "cols": [
+     13,
+     22,
+     7,
+     7,
+     11,
+     12,
+     10,
+     28
+    ],
+    "freeze": 3,
+    "tab": "#BE123C",
+    "page": {
+     "orientation": "portrait",
+     "area": "A1:H63",
+     "titles": "3:3",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       32
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:E1",
+      "v": "Workout Log",
+      "s": "title"
+     },
+     {
+      "c": "F1",
+      "m": "F1:H1",
+      "v": "One row per exercise. Volume = sets x reps x weight.",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "height": [
+       3,
+       24
+      ]
+     },
+     {
+      "row": 3,
+      "from": "A",
+      "v": [
+       "Date",
+       "Exercise",
+       "Sets",
+       "Reps",
+       "Weight (kg)",
+       "Volume (kg)",
+       "RPE (1-10)",
+       "Notes"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       4,
+       63
+      ],
+      "cols": {
+       "A": {
+        "s": "input",
+        "fmt": "dd mmm yyyy",
+        "align": "center"
+       },
+       "B": {
+        "s": "input"
+       },
+       "C": {
+        "s": "input",
+        "fmt": "0",
+        "align": "center"
+       },
+       "D": {
+        "s": "input",
+        "fmt": "0",
+        "align": "center"
+       },
+       "E": {
+        "s": "input",
+        "fmt": "0.0#",
+        "align": "center"
+       },
+       "F": {
+        "v": "=IF(OR(C{r}=\"\",D{r}=\"\",E{r}=\"\"),\"\",C{r}*D{r}*E{r})",
+        "s": "calc",
+        "fmt": "#,##0",
+        "align": "center"
+       },
+       "G": {
+        "s": "input",
+        "fmt": "0",
+        "align": "center"
+       },
+       "H": {
+        "s": "input",
+        "wrap": true
+       }
+      }
+     },
+     {
+      "data": [
+       [
+        "2026-12-21",
+        "Squat",
+        3,
+        8,
+        37.5,
+        null,
+        7,
+        ""
+       ],
+       [
+        "2026-12-21",
+        "Push-ups",
+        3,
+        10,
+        null,
+        null,
+        8,
+        "Bodyweight, leave weight blank"
+       ],
+       [
+        "2026-12-23",
+        "Dumbbell row",
+        3,
+        10,
+        12,
+        null,
+        7,
+        "Each arm"
+       ],
+       [
+        "2026-12-23",
+        "Shoulder press",
+        3,
+        10,
+        8,
+        null,
+        8,
+        ""
+       ],
+       [
+        "2026-12-25",
+        "Romanian deadlift",
+        3,
+        8,
+        40,
+        null,
+        7,
+        ""
+       ],
+       [
+        "2026-12-25",
+        "Bench press",
+        3,
+        8,
+        30,
+        null,
+        8,
+        ""
+       ],
+       [
+        "2026-12-28",
+        "Squat",
+        3,
+        8,
+        40,
+        null,
+        7,
+        "Hit 8 reps on all sets"
+       ],
+       [
+        "2026-12-28",
+        "Push-ups",
+        3,
+        10,
+        null,
+        null,
+        7,
+        ""
+       ]
+      ],
+      "at": "A4"
+     },
+     {
+      "note": "G3",
+      "text": "Rate of perceived effort. 10 means no more reps were possible; 8 means about two reps were left."
+     },
+     {
+      "note": "E3",
+      "text": "Leave blank for bodyweight exercises. Volume is then left blank too."
+     }
+    ]
+   },
+   {
+    "name": "Progress",
+    "cols": [
+     20,
+     14,
+     11,
+     14,
+     3,
+     13,
+     12,
+     11,
+     22
+    ],
+    "tab": "#BE123C",
+    "page": {
+     "orientation": "landscape",
+     "area": "A1:I16",
+     "fitHeight": 1
+    },
+    "cells": [
+     {
+      "height": [
+       1,
+       32
+      ]
+     },
+     {
+      "c": "A1",
+      "m": "A1:E1",
+      "v": "Progress",
+      "s": "title"
+     },
+     {
+      "c": "F1",
+      "m": "F1:I1",
+      "v": "Type exercise names exactly as in the Workout Log.",
+      "s": "sub",
+      "align": "right"
+     },
+     {
+      "c": "A3",
+      "m": "A3:D3",
+      "v": "BEST LIFTS FROM THE LOG",
+      "s": "band",
+      "align": "center"
+     },
+     {
+      "c": "F3",
+      "m": "F3:I3",
+      "v": "BODY WEIGHT",
+      "s": "band",
+      "align": "center"
+     },
+     {
+      "height": [
+       4,
+       24
+      ]
+     },
+     {
+      "row": 4,
+      "from": "A",
+      "v": [
+       "Exercise",
+       "Best weight (kg)",
+       "Times logged",
+       "Last logged"
+      ],
+      "s": "header"
+     },
+     {
+      "row": 4,
+      "from": "F",
+      "v": [
+       "Date",
+       "Weight (kg)",
+       "Change (kg)",
+       "Notes"
+      ],
+      "s": "header"
+     },
+     {
+      "rows": [
+       5,
+       16
+      ],
+      "cols": {
+       "A": {
+        "s": "input"
+       },
+       "B": {
+        "v": "=IF(A{r}=\"\",\"\",IF(COUNTIF('Workout Log'!$B$4:$B$63,A{r})=0,\"\",SUMPRODUCT(MAX(('Workout Log'!$B$4:$B$63=A{r})*'Workout Log'!$E$4:$E$63))))",
+        "s": "calc",
+        "fmt": "0.0#",
+        "align": "center"
+       },
+       "C": {
+        "v": "=IF(A{r}=\"\",\"\",COUNTIF('Workout Log'!$B$4:$B$63,A{r}))",
+        "s": "calc",
+        "fmt": "0",
+        "align": "center"
+       },
+       "D": {
+        "v": "=IF(A{r}=\"\",\"\",IF(COUNTIF('Workout Log'!$B$4:$B$63,A{r})=0,\"\",SUMPRODUCT(MAX(('Workout Log'!$B$4:$B$63=A{r})*'Workout Log'!$A$4:$A$63))))",
+        "s": "calc",
+        "fmt": "dd mmm yyyy",
+        "align": "center"
+       },
+       "F": {
+        "s": "input",
+        "fmt": "dd mmm yyyy",
+        "align": "center"
+       },
+       "G": {
+        "s": "input",
+        "fmt": "0.0",
+        "align": "center"
+       },
+       "I": {
+        "s": "input",
+        "wrap": true
+       }
+      }
+     },
+     {
+      "c": "H5",
+      "v": "",
+      "s": "calc"
+     },
+     {
+      "c": "H6",
+      "v": "=IF(OR(G6=\"\",G5=\"\"),\"\",G6-G5)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H7",
+      "v": "=IF(OR(G7=\"\",G6=\"\"),\"\",G7-G6)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H8",
+      "v": "=IF(OR(G8=\"\",G7=\"\"),\"\",G8-G7)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H9",
+      "v": "=IF(OR(G9=\"\",G8=\"\"),\"\",G9-G8)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H10",
+      "v": "=IF(OR(G10=\"\",G9=\"\"),\"\",G10-G9)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H11",
+      "v": "=IF(OR(G11=\"\",G10=\"\"),\"\",G11-G10)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H12",
+      "v": "=IF(OR(G12=\"\",G11=\"\"),\"\",G12-G11)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H13",
+      "v": "=IF(OR(G13=\"\",G12=\"\"),\"\",G13-G12)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H14",
+      "v": "=IF(OR(G14=\"\",G13=\"\"),\"\",G14-G13)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H15",
+      "v": "=IF(OR(G15=\"\",G14=\"\"),\"\",G15-G14)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "c": "H16",
+      "v": "=IF(OR(G16=\"\",G15=\"\"),\"\",G16-G15)",
+      "s": "calc",
+      "fmt": "+0.0;-0.0;0.0",
+      "align": "center"
+     },
+     {
+      "data": [
+       [
+        "Squat"
+       ],
+       [
+        "Bench press"
+       ],
+       [
+        "Romanian deadlift"
+       ],
+       [
+        "Dumbbell row"
+       ],
+       [
+        "Shoulder press"
+       ]
+      ],
+      "at": "A5"
+     },
+     {
+      "data": [
+       [
+        "2026-12-07",
+        72.4
+       ],
+       [
+        "2026-12-14",
+        72.0
+       ],
+       [
+        "2026-12-21",
+        71.8
+       ],
+       [
+        "2026-12-28",
+        71.9
+       ]
+      ],
+      "at": "F5"
+     },
+     {
+      "note": "B4",
+      "text": "Highest weight for this exercise in the Workout Log. Blank if it is not logged yet."
+     },
+     {
+      "note": "G4",
+      "text": "Weigh yourself at the same time of day, for example once a week before breakfast."
+     }
+    ]
+   }
+  ]
+ },
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 12
+  },
+  "size": 9.5,
+  "font": "Franklin Gothic Book",
+  "headFont": "Arial Black",
+  "titleSize": 20,
+  "blocks": [
+   {
+    "type": "title",
+    "text": "WEEKLY WORKOUT PLANNER",
+    "sub": "Plan the week, tick off each session, log your sets.",
+    "band": true,
+    "align": "left",
+    "size": 20
+   },
+   {
+    "type": "fields",
+    "cols": 3,
+    "labelWidth": 0.42,
+    "after": 4,
+    "items": [
+     [
+      "Week of",
+      ""
+     ],
+     [
+      "Goal",
+      ""
+     ],
+     [
+      "Target days",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": true,
+    "top": true,
+    "rowHeight": 13,
+    "after": 5,
+    "columns": [
+     {
+      "h": "Day",
+      "w": 0.5
+     },
+     {
+      "h": "Workout",
+      "w": 0.75
+     },
+     {
+      "h": "Exercises (sets x reps)",
+      "w": 2
+     },
+     {
+      "h": "Minutes",
+      "w": 0.5,
+      "align": "center"
+     },
+     {
+      "h": "Done",
+      "w": 0.4,
+      "align": "center"
+     }
+    ],
+    "rows": [
+     [
+      "**Mon**",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "**Tue**",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "**Wed**",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "**Thu**",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "**Fri**",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "**Sat**",
+      "",
+      "",
+      "",
+      "☐"
+     ],
+     [
+      "**Sun**",
+      "",
+      "",
+      "",
+      "☐"
+     ]
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Strength log",
+    "before": 2
+   },
+   {
+    "type": "table",
+    "grid": true,
+    "zebra": false,
+    "rowHeight": 7,
+    "after": 4,
+    "headFill": "#FBE7EC",
+    "headText": "#BE123C",
+    "columns": [
+     {
+      "h": "Exercise",
+      "w": 1.5
+     },
+     {
+      "h": "Set 1 (kg x reps)",
+      "w": 1
+     },
+     {
+      "h": "Set 2",
+      "w": 1
+     },
+     {
+      "h": "Set 3",
+      "w": 1
+     },
+     {
+      "h": "Set 4",
+      "w": 1
+     },
+     {
+      "h": "RPE",
+      "w": 0.45,
+      "align": "center"
+     }
+    ],
+    "rows": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "fields",
+    "cols": 2,
+    "labelWidth": 0.42,
+    "after": 4,
+    "items": [
+     [
+      "Body weight (start)",
+      ""
+     ],
+     [
+      "Body weight (end)",
+      ""
+     ],
+     [
+      "Sleep and energy",
+      ""
+     ],
+     [
+      "Change next week",
+      ""
+     ]
+    ]
+   }
+  ]
+ }
+}

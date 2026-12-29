@@ -1,0 +1,240 @@
+{
+ "slug": "data-analyst-resume-template",
+ "category": "resume",
+ "name": "Data Analyst Resume Template",
+ "h1": "Data Analyst Resume Template (Word and PDF)",
+ "metaTitle": "Data Analyst Resume Template: Free Word & PDF",
+ "metaDescription": "Free data analyst resume template in Word and PDF. One-page ATS-friendly layout with SQL, Excel and Power BI skills, project results and certifications.",
+ "short": "One-page data analyst resume with an analytics toolkit box, results-led experience and three project entries.",
+ "accent": "#86198F",
+ "useCases": [
+  "Job search",
+  "Job change"
+ ],
+ "industries": [
+  "IT and software",
+  "Professionals",
+  "Corporate"
+ ],
+ "date": "2026-12-29",
+ "intro": "This data analyst resume template fits on one A4 page. Your SQL, Excel, BI and Python skills sit in a toolkit box at the top, most job bullets include a number, and each of the three projects is written as question, data and result. It is a single column with standard headings, so applicant tracking systems can read it, and you can edit it in Word or Google Docs.",
+ "howTo": [
+  "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+  "Replace the name, title line and contact line with your own, and add your LinkedIn and GitHub or portfolio links.",
+  "Write a two or three line summary: your years of experience, the kind of data you work with and one result.",
+  "Edit the four toolkit lines. Keep only the tools you can use in a live test, and use the names the job post uses, such as Power BI or Tableau.",
+  "For each job, write three or four bullets that say what you analysed, the tool you used and what changed because of it.",
+  "Fill in two or three projects. For each one, write the business question, the data and tools, and the result, with a link to the code or dashboard.",
+  "Add your degree and any certifications, then save the file as a PDF and check it is still one page."
+ ],
+ "guide": [
+  {
+   "h": "Sections in this data analyst resume",
+   "p": [
+    "The order is summary, analytics toolkit, work experience, projects, education and certifications, which covers the sections that data analyst guides from Coursera and Naukri describe. Both guides also say to list only skills you can show and to match your keywords to each job post.",
+    "The toolkit puts your skills in four groups: querying and databases, spreadsheets, BI and visualisation, and programming and statistics. Use the exact tool names so ATS keyword searches find them."
+   ]
+  },
+  {
+   "h": "Write results, not duties",
+   "p": [
+    "\"Responsible for reports\" says little. \"Built a Power BI sales dashboard that replaced [12] weekly Excel reports and saved [6] hours a week\" shows the tool, the scale and the result in one line. Guides for data analyst resumes advise writing achievements with numbers like this.",
+    "The figures in square brackets are samples. Replace them with your own and use only numbers you can explain in an interview, because analysts are often asked how they measured a result."
+   ]
+  },
+  {
+   "h": "Projects for freshers and career changers",
+   "p": [
+    "If you have little paid analyst work, your projects show what you can do. Move the Projects section above Work experience and add internships or course projects there. Each project in the template has the same three parts: the question, the data and tools, and the result."
+   ]
+  }
+ ],
+ "tips": [
+  "Copy tool names exactly from the job post, for example \"Power BI\" rather than \"BI tools\", so ATS searches match them.",
+  "Check that every dashboard and GitHub link opens without a login.",
+  "Name the size of the data you handled, such as rows, tables or monthly records, where you know it.",
+  "Send the resume as a PDF unless the portal asks for Word."
+ ],
+ "faqs": [
+  {
+   "q": "Is this data analyst resume ATS friendly?",
+   "a": "Yes. It has one column, standard headings and plain text, with no images. The toolkit box is one shaded cell with plain text inside. Your contact details are in the main text, not in the page header."
+  },
+  {
+   "q": "Can a fresher use this template?",
+   "a": "Yes. Move Projects above Work experience, list internships in place of jobs and add relevant coursework or certifications."
+  },
+  {
+   "q": "Which tools should a data analyst list?",
+   "a": "List what the job asks for and what you can use. Job posts often name SQL, Excel, Power BI or Tableau, and Python or R. The template has a line for each group, so delete any tool you have not used."
+  },
+  {
+   "q": "Should I add certifications?",
+   "a": "Add them if they are relevant, such as a Google, Microsoft or IBM data analytics course. Coursera notes that a certificate is one way to show skills if your degree is in another field."
+  },
+  {
+   "q": "Is the sample data real?",
+   "a": "No. Company names, dates and figures in square brackets are samples. Replace all of them with your own details before you apply."
+  }
+ ],
+ "related": [
+  "software-engineer-resume-template",
+  "one-page-resume-template",
+  "fresher-resume-template"
+ ],
+ "tools": [
+  "word-to-pdf",
+  "pdf-to-word",
+  "compress-pdf",
+  "edit-pdf"
+ ],
+ "doc": {
+  "page": {
+   "size": "A4",
+   "margin": 14
+  },
+  "font": "Lucida Sans",
+  "headFont": "Bahnschrift",
+  "size": 9.5,
+  "titleSize": 23,
+  "blocks": [
+   {
+    "type": "title",
+    "text": "[Your Full Name]",
+    "sub": "Data Analyst  |  SQL, Power BI and Python  |  [3] years",
+    "align": "center",
+    "size": 23,
+    "subSize": 10.5
+   },
+   {
+    "type": "p",
+    "text": "[Pune, India]  |  [+91 98XXX XXXXX]  |  [name@email.com]  |  [linkedin.com/in/your-profile]  |  [github.com/your-username]",
+    "align": "center",
+    "size": 8.5,
+    "after": 6
+   },
+   {
+    "type": "box",
+    "title": "Analytics toolkit",
+    "lines": [
+     "**Querying and databases:** SQL (joins, CTEs, window functions), PostgreSQL, MySQL, [BigQuery]",
+     "**Spreadsheets:** Excel (pivot tables, XLOOKUP, Power Query), Google Sheets",
+     "**BI and visualisation:** Power BI (DAX), [Tableau], Looker Studio",
+     "**Programming and statistics:** Python (pandas, matplotlib), A/B testing, regression basics"
+    ],
+    "after": 4
+   },
+   {
+    "type": "heading",
+    "text": "Summary",
+    "size": 10.5,
+    "before": 8
+   },
+   {
+    "type": "p",
+    "text": "Data analyst with [3] years of experience turning sales and customer data into dashboards and reports for business teams at a [retail] company. Writes SQL against tables of [20 million+] rows and builds Power BI reports used by [40] managers each week. Cut monthly reporting time by [60%] by automating Excel reports.",
+    "line": 1.1,
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Work experience",
+    "size": 10.5,
+    "before": 8
+   },
+   {
+    "type": "p",
+    "text": "**Data Analyst**  |  [Company name], [Pune]  |  _[Aug 2023] to Present_",
+    "after": 2
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Built a Power BI sales dashboard that replaced [12] weekly Excel reports and saves the sales team [6] hours a week.",
+     "Wrote SQL queries to find [8%] of orders with missing delivery data, which led to a fix in the order system.",
+     "Analysed a [2-month] A/B test of a new checkout page and reported a [3.4%] rise in conversion to the product team.",
+     "Set up a monthly customer churn report in Python that flags at-risk accounts for the retention team."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "**Junior Data Analyst**  |  [Company name], [Mumbai]  |  _[Jul 2022] to [Jul 2023]_",
+    "after": 2
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "Cleaned and merged sales data from [5] regional Excel files into one Power Query model updated every week.",
+     "Answered [15 to 20] ad hoc data requests a month from marketing and finance teams.",
+     "Documented [30] key metrics in a shared data dictionary so teams use the same definitions."
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Projects",
+    "size": 10.5,
+    "before": 8
+   },
+   {
+    "type": "p",
+    "text": "**[Delivery Delay Analysis]**  |  SQL, Power BI  |  [link to dashboard]",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "_Question:_ Why are deliveries late in some cities?  _Data:_ [50,000] orders from a public dataset.  _Result:_ Found that [2] warehouses caused [70%] of delays; built a city-level dashboard.",
+    "after": 4,
+    "size": 9
+   },
+   {
+    "type": "p",
+    "text": "**[Customer Segmentation]**  |  Python (pandas, scikit-learn)  |  [github.com/your-username/segments]",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "_Question:_ Which customers buy again?  _Data:_ [1 year] of online retail transactions.  _Result:_ Grouped customers into [4] segments by recency, frequency and spend, with a short report.",
+    "after": 4,
+    "size": 9
+   },
+   {
+    "type": "p",
+    "text": "**[Sales Forecast in Excel]**  |  Excel, Power Query  |  [link to file]",
+    "after": 1
+   },
+   {
+    "type": "p",
+    "text": "_Question:_ What will next quarter's sales be?  _Data:_ [3 years] of monthly sales.  _Result:_ Built a forecast sheet with a seasonal trend and a chart for each region.",
+    "after": 2,
+    "size": 9
+   },
+   {
+    "type": "heading",
+    "text": "Education",
+    "size": 10.5,
+    "before": 8
+   },
+   {
+    "type": "p",
+    "text": "**B.Sc. (Statistics)**  |  [College name], [University name]  |  [2022]  |  [CGPA 8.1]",
+    "after": 2
+   },
+   {
+    "type": "heading",
+    "text": "Certifications",
+    "size": 10.5,
+    "before": 8
+   },
+   {
+    "type": "bullets",
+    "gap": 1,
+    "items": [
+     "[Google Data Analytics Professional Certificate, year]",
+     "[Microsoft Power BI Data Analyst (PL-300), year]"
+    ]
+   }
+  ]
+ }
+}

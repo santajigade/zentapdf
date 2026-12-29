@@ -262,6 +262,15 @@
   "previews": 1,
   "built": "2026-11-12"
  },
+ "data-analyst-resume-template": {
+  "files": {
+   "docx": 12360,
+   "pdf": 49473
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-29"
+ },
  "debit-note-format": {
   "files": {
    "xlsx": 10388,
@@ -1069,6 +1078,16 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-12-17"
+ },
+ "workout-planner-template": {
+  "files": {
+   "docx": 11569,
+   "xlsx": 19324,
+   "pdf": 95672
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-29"
  },
  "yearly-planner-template": {
   "files": {
