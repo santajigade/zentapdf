@@ -207,14 +207,30 @@ export default function PdfEditor({ mode = 'edit' }: { mode?: 'edit' | 'sign' | 
         const nm = real.toLowerCase().replace(/^[a-z]{6}\+/, '');
         let flags = '';
         try { const fo = pg.commonObjs.get(it.fontName); flags = fo?.isMonospace ? 'mono' : fo?.isSerifFont ? 'serif' : ''; } catch {}
-        const special: [RegExp, string][] = [[/roboto(?!.*mono)/, 'roboto'], [/open ?sans/, 'opensans'], [/\blato/, 'lato'], [/montserrat/, 'montserrat'], [/poppins/, 'poppins'], [/\binter\b|inter-/, 'inter'], [/noto ?sans/, 'noto'], [/oswald/, 'oswald'],
+        const special: [RegExp, string][] = [
+          // Condensed/narrow faces: squeezing a non-condensed face to match width looks worse than
+          // our one true condensed face. Must come first so e.g. "LiberationSansNarrow" doesn't fall
+          // into the plain 'sans' bucket below via the generic "liberation ?sans" match.
+          [/narrow|condensed|compressed|\bcond\b/, 'oswald'],
+          // Real-world fonts LibreOffice embeds as substitutes (confirmed via pdffonts across our own
+          // template PDFs). Checked before the generic ternary so a font's actual design (sans vs
+          // serif) wins over a possibly-wrong pdf.js flag or an accidental substring match.
+          [/texgyreadventor|texgyreheros/, 'montserrat'], // Avant Garde / Helvetica clones: geometric/humanist sans
+          [/texgyrecursor/, 'mono'],
+          [/texgyrebonum/, 'merriweather'], // Bookman clone: sturdy slab-ish serif
+          [/texgyrepagella|texgyreschola|texgyretermes/, 'cambria'], // Palatino/Schoolbook/Times clones: serif
+          [/gilliusadf/, 'opensans'], // Verdana clone: humanist sans
+          [/archivoblack|archivo/, 'montserrat'], // ultra-bold geometric display face: closest bold geometric sans we have
+          [/\bbitter\b/, 'sourceserif'], // slab serif
+          [/crimsontext|crimson ?text/, 'cambria'], // old-style text serif
+          [/roboto(?!.*mono)/, 'roboto'], [/open ?sans/, 'opensans'], [/\blato/, 'lato'], [/montserrat/, 'montserrat'], [/poppins/, 'poppins'], [/\binter\b|inter-|interdisplay|intertight/, 'inter'], [/noto ?sans/, 'noto'], [/oswald/, 'oswald'],
           [/georgia|gelasio/, 'georgia'], [/merriweather/, 'merriweather'], [/playfair/, 'playfair'], [/source ?serif/, 'sourceserif'], [/dancing/, 'dancing'], [/caveat/, 'caveat']];
         const sp = special.find(([re]) => re.test(nm.replace(/[-_]/g, ' ')) || re.test(nm));
         const font = sp ? sp[1] : /courier|consol|mono|lucida ?console|menlo|cmtt|lmmono|inconsolata/.test(nm) ? 'mono'
           : /calibri|carlito|candara|corbel/.test(nm) ? 'calibri'
           : /cambria|caladea/.test(nm) ? 'cambria'
           : /arial|helvetica|verdana|tahoma|segoe|roboto|opensans|open ?sans|liberation ?sans|dejavu ?sans|gill|futura|gothic|trebuchet|aptos|lato|noto ?sans|source ?sans|franklin|myriad|frutiger|univers|nirmala|mangal|cmss|lmsans|sans|inter\b|montserrat|poppins/.test(nm) ? 'sans'
-          : /times|georgia|garamond|antiqua|palatino|liberation ?serif|minion|bookman|schoolbook|noto ?serif|constantia|baskerville|didot|cmr|cmbx|cmti|cmsl|cmcsc|lmroman|sfrm|sfbx|sfti|nimbus ?rom|charter|utopia|stix|xits|libertine|dejavu ?serif|serif|tex/.test(nm) ? 'serif'
+          : /times|georgia|garamond|antiqua|palatino|liberation ?serif|minion|bookman|schoolbook|noto ?serif|constantia|baskerville|didot|cmr|cmbx|cmti|cmsl|cmcsc|lmroman|sfrm|sfbx|sfti|nimbus ?rom|charter|utopia|stix|xits|libertine|dejavu ?serif|serif/.test(nm) ? 'serif'
           : flags === 'mono' ? 'mono' : flags === 'serif' ? 'serif' : /^serif/.test(fam) ? 'serif' : 'sans';
         const italic = /italic|oblique|cmti|cmsl|sfti|-it\b|,it\b|-ital/.test(nm);
         let loaded = ''; try { loaded = pg.commonObjs.get(it.fontName)?.loadedName || ''; } catch {}
