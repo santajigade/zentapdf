@@ -1096,8 +1096,8 @@
    "slug": "consent-form-format",
    "category": "forms",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-30",
    "note": "General consent form (event, photo, activity participation) with details and signatures; legal or medical consent rules vary, check official rules. IN 1k/mo, US 880/mo."
   },
   {
@@ -1105,8 +1105,8 @@
    "slug": "certificate-of-recognition-template",
    "category": "certificates",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-30",
    "note": "Certificate of recognition for service, contribution or achievement, distinct design from appreciation certificate. IN 1k/mo, US 390/mo."
   },
   {

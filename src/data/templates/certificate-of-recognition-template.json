@@ -1,0 +1,178 @@
+{
+  "slug": "certificate-of-recognition-template",
+  "category": "certificates",
+  "name": "Certificate of Recognition Template",
+  "h1": "Certificate of Recognition Template (Word and PDF)",
+  "metaTitle": "Certificate of Recognition Template: Word & PDF",
+  "metaDescription": "Free certificate of recognition template in Word and PDF for years of service or volunteer work, with service period, citation and two signatures.",
+  "short": "Landscape recognition certificate for years of service or volunteering, with service period, citation and signatures.",
+  "accent": "#0F3D5E",
+  "useCases": [
+    "Recognition",
+    "HR",
+    "Events"
+  ],
+  "industries": [
+    "Corporate",
+    "NGOs",
+    "Schools",
+    "All industries"
+  ],
+  "date": "2026-12-30",
+  "related": [
+    "certificate-of-appreciation-template",
+    "certificate-of-achievement-template",
+    "employee-of-the-month-certificate"
+  ],
+  "intro": "A certificate of recognition thanks someone in public for service they have given over time, such as years with a company, volunteer work or a long run of help to a school or club. This template prints on one A4 landscape page with a dark title band, the recipient's name and role, a line for the number of years and the service period, a short citation, where and when it was presented, and two signatures.",
+  "howTo": [
+    "Download the Word file and type your organisation's name under the title in the band.",
+    "Type the recipient's full name and their role, team or project on the line below it.",
+    "Fill in the number of years and the start and end months of the service period.",
+    "Replace the grey sentence with one or two lines on what the person actually did.",
+    "Add the date and the event or place where the certificate will be presented.",
+    "Put the two signers' names and titles under the signature lines, print on good paper and sign in ink, or save it as a PDF."
+  ],
+  "guide": [
+    {
+      "h": "Recognition, appreciation or achievement?",
+      "p": [
+        "All three say thank you, but they fit different moments. Use a certificate of recognition for service over a period, such as 5 or 10 years at a company or a long stretch of volunteering, which is why this one has a years and service period line. A certificate of appreciation suits a single act of help. A certificate of achievement is for a result, such as a rank or a target met. ZentaPDF has separate templates for appreciation, achievement and employee of the month."
+      ]
+    },
+    {
+      "h": "Writing the citation",
+      "p": [
+        "Keep it to one or two sentences and make it specific. \"For training every new joiner in the accounts team\" means more than \"for your contribution\". Check the spelling of the name and the dates twice, since the certificate may hang on a wall for years."
+      ]
+    },
+    {
+      "h": "Who signs",
+      "p": [
+        "The template has two signature lines. In a company that is usually the person's manager and a director. In a school it might be a coordinator and the principal, and in an NGO the volunteer coordinator and a trustee. Change the titles to suit you."
+      ]
+    }
+  ],
+  "tips": [
+    "Make one copy per person by saving the Word file under each name.",
+    "Hand it over at a meeting or event so the person is recognised in front of others.",
+    "Use the same service period dates as your records.",
+    "Print on thick card paper and use a frame or folder if you want to give it as a gift."
+  ],
+  "faqs": [
+    {
+      "q": "What should a certificate of recognition say?",
+      "a": "The organisation name, the recipient's name and role, what they are recognised for, the years or period of service, the date, and who is giving it. This template has space for all of these."
+    },
+    {
+      "q": "Can I use it for something other than years of service?",
+      "a": "Yes. Delete the years and period line and write the contribution in the citation, such as organising an event or a project."
+    },
+    {
+      "q": "Can I change the colours?",
+      "a": "Yes. In Word, click inside the title band and change its shading under Table Design, then change the page border colour under Design and Page Borders."
+    },
+    {
+      "q": "Can I use it for volunteers?",
+      "a": "Yes. Change \"loyal and committed service\" to \"volunteer service\", give the volunteer's role, such as Volunteer Lead, and have your volunteer coordinator sign."
+    },
+    {
+      "q": "Can I print the certificate on Letter paper?",
+      "a": "Yes. In Word, change the paper size to Letter under Layout and Size and check the preview before printing."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "edit-pdf",
+    "merge-pdf",
+    "pdf-to-jpg"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "orientation": "landscape",
+      "margin": 18,
+      "border": {
+        "double": true,
+        "size": 12,
+        "space": 16,
+        "color": "#B8943A"
+      },
+      "vcenter": true
+    },
+    "font": "Candara",
+    "headFont": "Palatino Linotype",
+    "size": 12,
+    "blocks": [
+      {
+        "type": "spacer",
+        "h": 26
+      },
+      {
+        "type": "title",
+        "text": "CERTIFICATE OF RECOGNITION",
+        "band": true,
+        "align": "center",
+        "size": 30,
+        "sub": "[NAME OF COMPANY, SCHOOL, CLUB OR NGO]"
+      },
+      {
+        "type": "spacer",
+        "h": 22
+      },
+      {
+        "type": "p",
+        "text": "In recognition of dedicated service, this certificate is presented to",
+        "align": "center",
+        "italic": true,
+        "color": "#4B5563",
+        "size": 14,
+        "after": 10
+      },
+      {
+        "type": "p",
+        "text": "[Recipient Full Name]",
+        "align": "center",
+        "size": 34,
+        "bold": true,
+        "font": "Palatino Linotype",
+        "color": "#0F3D5E",
+        "after": 2
+      },
+      {
+        "type": "p",
+        "text": "[Designation or role], [Department, team or project]",
+        "align": "center",
+        "size": 13,
+        "color": "#6B7280",
+        "after": 16
+      },
+      {
+        "type": "p",
+        "text": "for **[10 years]** of loyal and committed service, from **[Month YYYY]** to **[Month YYYY]**.\n[One or two sentences on what the person contributed, e.g. for training every new joiner in the accounts team].",
+        "align": "center",
+        "size": 13,
+        "line": 1.3,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Presented on [DD Month YYYY] at [place or event]",
+        "align": "center",
+        "size": 11,
+        "color": "#B8943A",
+        "bold": true,
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 64,
+        "align": "center",
+        "items": [
+          "[Name]\n[Head of department or Coordinator]",
+          "[Name]\n[Director, Principal or President]"
+        ]
+      }
+    ]
+  }
+}

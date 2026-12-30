@@ -161,6 +161,15 @@
   "previews": 1,
   "built": "2026-11-19"
  },
+ "certificate-of-recognition-template": {
+  "files": {
+   "docx": 10859,
+   "pdf": 35206
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-30"
+ },
  "character-certificate-format": {
   "files": {
    "docx": 11581,
@@ -206,6 +215,15 @@
   "pages": 2,
   "previews": 2,
   "built": "2026-12-07"
+ },
+ "consent-form-format": {
+  "files": {
+   "docx": 14414,
+   "pdf": 99843
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-30"
  },
  "construction-bill-format": {
   "files": {

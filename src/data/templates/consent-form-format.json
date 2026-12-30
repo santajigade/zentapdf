@@ -1,0 +1,500 @@
+{
+  "slug": "consent-form-format",
+  "category": "forms",
+  "name": "Consent Form Format",
+  "h1": "Consent Form Format for Activities and Events (Word and PDF)",
+  "metaTitle": "Consent Form Format: Free Word & PDF Template",
+  "metaDescription": "Free consent form format in Word and PDF for trips, events and activities, with guardian and emergency details, photo choice and signatures.",
+  "short": "Activity consent form with guardian and emergency details, photo choice and signatures, plus a school trip sample.",
+  "accent": "#7A2E5C",
+  "useCases": [
+    "Events",
+    "Study",
+    "Personal"
+  ],
+  "industries": [
+    "Schools",
+    "Education",
+    "Events",
+    "NGOs"
+  ],
+  "date": "2026-12-30",
+  "related": [
+    "permission-letter-format",
+    "self-declaration-form",
+    "admission-form-format"
+  ],
+  "intro": "A consent form records that a person, or a parent or guardian for a child, agrees to take part in an activity and accepts how it will be run. Schools, colleges, clubs and NGOs use one for trips, sports meets, workshops and events. This file has a one page blank form with activity, participant, guardian and emergency details, a health box, five consent statements with a separate yes or no for photos and videos, and three signature lines, plus a filled sample for a school trip.",
+  "howTo": [
+    "Download the Word file and put your organisation's name, address, phone and email in the header. Give each form a number and a return date.",
+    "Fill in section 1 before you hand the form out: the activity, who is organising it, date, time, place, travel and the person in charge with a phone number.",
+    "Read the five consent statements and edit any that do not fit your activity. In the photo line, name exactly where pictures may appear, such as a newsletter or website.",
+    "In the withdrawal note, replace [name or office] with the person or office who should be told if someone changes their mind.",
+    "Print the form or send it as a PDF. The participant fills in sections 2 and 3 and the health box, ticks the boxes they agree to and signs.",
+    "If the participant is under 18, a parent or guardian also signs. When the form comes back, the organiser signs the received line and keeps it safe."
+  ],
+  "guide": [
+    {
+      "h": "What the form covers",
+      "p": [
+        "Page 1 is the blank form. Section 1 holds the activity details, section 2 the participant, and section 3 the parent or guardian and an emergency contact. A shaded box asks for allergies, regular medicines, dietary needs or support needed, and people can write NONE. Section 4 has five tick boxes: taking part, following instructions, first aid in an emergency, photos and videos with its own Yes and No, and confirming the details are correct. Page 2 shows the same form filled in for a school visit to a science centre."
+      ]
+    },
+    {
+      "h": "Photos and videos need a clear choice",
+      "p": [
+        "Many parents are happy for a child to join a trip but do not want their picture online. That is why the photo line has its own Yes and No boxes instead of being part of the main consent. Say exactly where photos may be used, and keep a list of who said No so the person taking photos knows."
+      ]
+    },
+    {
+      "h": "Consent rules differ",
+      "p": [
+        "This is a general form for everyday activities. It is not a medical consent form, a legal waiver or a research consent form. The age at which someone can consent alone, and the rules on keeping personal data and photos, differ between countries, states and institutions. Check your school or organisation's policy and any official rules that apply before you use it, and ask for advice for anything high risk."
+      ]
+    }
+  ],
+  "tips": [
+    "Send the form at least a week before the activity so there is time to chase missing ones.",
+    "Do not let anyone join without a signed form if your policy needs one.",
+    "Take the forms, or copies, on the trip so the person in charge has the emergency numbers.",
+    "Keep health details private and share them only with the staff who need them."
+  ],
+  "faqs": [
+    {
+      "q": "Who should sign a consent form for a child?",
+      "a": "Usually a parent or legal guardian. The form has separate lines for the participant and for the parent or guardian. Check your organisation's policy on the age limit."
+    },
+    {
+      "q": "Can I use this form for adults?",
+      "a": "Yes. Leave section 3's guardian lines blank, fill in only the emergency contact, and have the participant sign alone."
+    },
+    {
+      "q": "Can someone take back their consent?",
+      "a": "The form says they can withdraw it at any time by telling the named person or office in writing. Photos already printed may be hard to take back, so act on a change quickly."
+    },
+    {
+      "q": "Is this form enough for a medical procedure?",
+      "a": "No. Medical treatment, research studies and high risk sports need their own consent forms with rules set by the hospital, ethics board or governing body."
+    },
+    {
+      "q": "Can parents sign the form online?",
+      "a": "Yes, if your organisation accepts it. Send the PDF and ask them to sign it with a PDF signing tool, or to print, sign and send back a scan or photo."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "jpg-to-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 16
+    },
+    "font": "Segoe UI",
+    "headFont": "Palatino Linotype",
+    "size": 9.5,
+    "titleSize": 22,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 8,
+        "left": [
+          "## [NAME OF SCHOOL OR ORGANISATION]",
+          "~ [Address, City, PIN code]  |  [Phone]  |  [Email]"
+        ],
+        "right": [
+          "~ Form no. **[CF-2026-001]**",
+          "~ Return by **[DD Month YYYY]**"
+        ]
+      },
+      {
+        "type": "title",
+        "text": "Consent Form",
+        "size": 22,
+        "sub": "For taking part in an activity, trip or event. Please fill in every section in capital letters.",
+        "subSize": 9
+      },
+      {
+        "type": "heading",
+        "text": "1. Activity details",
+        "size": 10.5,
+        "before": 2
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.0,
+        "after": 2,
+        "items": [
+          [
+            "Activity or event",
+            "[e.g. trip, sports meet]"
+          ],
+          [
+            "Organised by",
+            "[Department or team]"
+          ],
+          [
+            "Date(s)",
+            "[DD Month YYYY]"
+          ],
+          [
+            "Time",
+            "[Start] to [End]"
+          ],
+          [
+            "Venue or place",
+            ""
+          ],
+          [
+            "Travel (if any)",
+            "[Bus / train / own transport]"
+          ],
+          [
+            "Person in charge",
+            ""
+          ],
+          [
+            "Contact number",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Participant",
+        "size": 10.5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.0,
+        "after": 2,
+        "items": [
+          [
+            "Full name",
+            ""
+          ],
+          [
+            "Date of birth",
+            ""
+          ],
+          [
+            "Class, roll no. or ID",
+            ""
+          ],
+          [
+            "Phone",
+            ""
+          ],
+          [
+            "Address",
+            ""
+          ],
+          [
+            "Email",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3. Guardian (if under 18) and emergency contact",
+        "size": 10.5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.0,
+        "after": 2,
+        "items": [
+          [
+            "Parent or guardian",
+            ""
+          ],
+          [
+            "Relationship",
+            ""
+          ],
+          [
+            "Guardian phone",
+            ""
+          ],
+          [
+            "Guardian email",
+            ""
+          ],
+          [
+            "Emergency contact",
+            "[If different from the guardian]"
+          ],
+          [
+            "Emergency phone",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Health or special needs the organisers should know about (optional)",
+        "small": true,
+        "after": 4,
+        "lines": [
+          "[Allergies, regular medicines, dietary needs or any support needed. Write NONE if there is nothing to add.]"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "4. Consent (tick each box you agree to)",
+        "size": 10.5
+      },
+      {
+        "type": "checklist",
+        "gap": 2,
+        "items": [
+          "I agree that the participant named above may take part in the activity described in section 1.",
+          "The participant will follow the rules and instructions given by the organisers and the person in charge.",
+          "In an emergency, the organisers may arrange first aid or medical help and will contact the people named in section 3 as soon as they can.",
+          "**Photos and videos:** I agree that photos or videos showing the participant may be used in [newsletter, notice board, website, social media].  Yes ☐   No ☐",
+          "The details given in this form are correct. I will inform the organisers if anything changes before the activity."
+        ]
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "muted": true,
+        "italic": true,
+        "after": 2,
+        "text": "I understand that I can withdraw this consent at any time by informing [name or office] in writing. Rules on consent, minors and the use of photos differ between countries, states and institutions, so the organisers should follow their own policy and any law that applies."
+      },
+      {
+        "type": "signature",
+        "space": 18,
+        "items": [
+          "Signature of participant\nDate:",
+          "Signature of parent or guardian\nName and date:",
+          "Received by (organiser)\nName and date:"
+        ]
+      },
+      {
+        "type": "pagebreak"
+      },
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 8,
+        "left": [
+          "## Green Valley Public School",
+          "~ 14 Station Road, Nashik 422001  |  0253 2345678  |  office@[schoolname].in"
+        ],
+        "right": [
+          "~ Form no. **CF-2026-018**",
+          "~ Return by **9 January 2027**"
+        ]
+      },
+      {
+        "type": "title",
+        "text": "Consent Form (Sample)",
+        "size": 22,
+        "sub": "A filled example for a school trip. Replace every detail with your own.",
+        "subSize": 9
+      },
+      {
+        "type": "heading",
+        "text": "1. Activity details",
+        "size": 10.5,
+        "before": 2
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.0,
+        "after": 2,
+        "items": [
+          [
+            "Activity or event",
+            "Science centre visit"
+          ],
+          [
+            "Organised by",
+            "Science Department"
+          ],
+          [
+            "Date(s)",
+            "16 January 2027"
+          ],
+          [
+            "Time",
+            "8:00 am to 5:30 pm"
+          ],
+          [
+            "Venue or place",
+            "Regional Science Centre, Pune"
+          ],
+          [
+            "Travel (if any)",
+            "School bus"
+          ],
+          [
+            "Person in charge",
+            "Mrs. Kavita Joshi"
+          ],
+          [
+            "Contact number",
+            "98220 12345"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Participant",
+        "size": 10.5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.0,
+        "after": 2,
+        "items": [
+          [
+            "Full name",
+            "Riya Sameer Kulkarni"
+          ],
+          [
+            "Date of birth",
+            "3 March 2014"
+          ],
+          [
+            "Class, roll no. or ID",
+            "7 B, roll no. 24"
+          ],
+          [
+            "Phone",
+            "Not applicable"
+          ],
+          [
+            "Address",
+            "B-3, Shanti Nagar, Nashik"
+          ],
+          [
+            "Email",
+            "Not applicable"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3. Guardian (if under 18) and emergency contact",
+        "size": 10.5
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.4,
+        "rowHeight": 6.0,
+        "after": 2,
+        "items": [
+          [
+            "Parent or guardian",
+            "Sameer Kulkarni"
+          ],
+          [
+            "Relationship",
+            "Father"
+          ],
+          [
+            "Guardian phone",
+            "98500 67890"
+          ],
+          [
+            "Guardian email",
+            "sameer.k@[email].com"
+          ],
+          [
+            "Emergency contact",
+            "Anjali Kulkarni (mother)"
+          ],
+          [
+            "Emergency phone",
+            "98500 67891"
+          ]
+        ]
+      },
+      {
+        "type": "box",
+        "title": "Health or special needs the organisers should know about (optional)",
+        "small": true,
+        "after": 4,
+        "lines": [
+          "Carries her own inhaler. Vegetarian food only."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "4. Consent (tick each box you agree to)",
+        "size": 10.5
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "✓  I agree that the participant named above may take part in the activity described in section 1."
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "✓  The participant will follow the rules and instructions given by the organisers and the person in charge."
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "✓  In an emergency, the organisers may arrange first aid or medical help and will contact the people named in section 3 as soon as they can."
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 2,
+        "text": "✓  **Photos and videos:** I agree that photos or videos showing the participant may be used in the school newsletter and notice board.  Yes ✓   No ☐"
+      },
+      {
+        "type": "p",
+        "indent": 4,
+        "after": 6,
+        "text": "✓  The details given in this form are correct. I will inform the organisers if anything changes before the activity."
+      },
+      {
+        "type": "p",
+        "size": 8.5,
+        "muted": true,
+        "italic": true,
+        "after": 2,
+        "text": "I understand that I can withdraw this consent at any time by informing the school office in writing. Rules on consent, minors and the use of photos differ between countries, states and institutions, so the organisers should follow their own policy and any law that applies."
+      },
+      {
+        "type": "signature",
+        "space": 18,
+        "items": [
+          "Signature of participant\nDate: 5 January 2027",
+          "Signature of parent or guardian\nSameer Kulkarni, 5 January 2027",
+          "Received by (organiser)\nKavita Joshi, 6 January 2027"
+        ]
+      }
+    ]
+  }
+}
