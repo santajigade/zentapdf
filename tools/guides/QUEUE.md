@@ -139,3 +139,13 @@ Open:
 - [x] vCard QR code for a visiting card (qr-code-generator), added 2026-12-25, about 1,600/month for "vcard qr code" (Semrush India); check first whether the tool has a contact or vCard option; done 2026-12-29 (vcard-qr-code; no vCard tab, uses the Text tab, decoded and tested)
 - [x] CIBIL report PDF password (unlock-pdf), added 2026-12-25, about 590/month (Semrush India); verify on the official CIBIL site; skipped 2026-12-29: no official CIBIL page gives the PDF password, and Paisabazaar, Bajaj Markets, BuddyLoan, Khatabook and Tata Capital give 4 different rules, too weak to publish
 - [x] AIS PDF password (unlock-pdf), added 2026-12-25, about 260/month, plus 50 for "26as pdf password" (Semrush India); verify on the Income Tax e-filing portal; done 2026-12-29 (ais-pdf-password; PAN small letters + DDMMYYYY confirmed on incometaxindia.gov.in, 26AS rule from EZTax and TaxGuru only)
+- [x] CAS statement password (unlock-pdf), added 2026-12-30, search volume not checked (Semrush had no API units); NSDL and CDSL rule on their official CAS FAQs, done 2026-12-30 (cas-statement-password; PAN in capitals tested, CAMS password is user set, from Scripbox and ClearTax)
+- [x] Aadhaar card front and back on one page (pages-per-sheet, crop-image, jpg-to-pdf), added 2026-12-30, volume not checked; done 2026-12-30 (aadhaar-card-front-and-back-on-one-page; 8 per sheet with 17 mm margin measured at 85.4 x 54.1 mm; UIDAI site was not reachable, no UIDAI claims made)
+- [ ] PNB bank statement password (unlock-pdf), added 2026-12-30, volume not checked; ClearTax, Easemoney, Univik and Lemonn give 4 different rules and no official PNB page was found, likely skip unless PNB publishes one
+- [ ] Bank of Baroda statement password (unlock-pdf), added 2026-12-30, volume not checked; verify on official Bank of Baroda pages first
+- [ ] Canara Bank statement password (unlock-pdf), added 2026-12-30, volume not checked; verify on official Canara Bank pages first
+- [ ] Union Bank of India statement password (unlock-pdf), added 2026-12-30, volume not checked; verify on official Union Bank pages first
+- [ ] SBI credit card statement password (unlock-pdf), added 2026-12-30, volume not checked; Airtel and Bajaj say NAME4 + DDMM, BankBazaar says DDMMYYYY + last 4 card digits, the sbicard.com FAQ is silent; verify first
+- [ ] Yes Bank statement password (unlock-pdf), added 2026-12-30, volume not checked; verify on official Yes Bank pages first
+- [ ] Make a booklet from a PDF (pages-per-sheet, Booklet option), added 2026-12-30, volume not checked; test the booklet page order
+- [ ] Overlay two PDFs (pdf-overlay), added 2026-12-30, volume not checked; check overlap with how-to-add-letterhead-to-pdf first
