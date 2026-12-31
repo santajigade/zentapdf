@@ -1114,8 +1114,8 @@
    "slug": "internship-letter-format",
    "category": "letters",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-31",
    "note": "Internship offer or confirmation letter with role, duration, stipend and reporting details. IN 880/mo."
   },
   {
@@ -1123,8 +1123,8 @@
    "slug": "consultancy-invoice-format",
    "category": "invoice",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2026-12-31",
    "note": "Invoice for consultants with professional fees, hours or milestones, expenses and tax lines; check GST rules. IN 590/mo, US 880/mo (consulting invoice template)."
   },
   {

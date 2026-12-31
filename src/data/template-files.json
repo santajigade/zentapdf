@@ -234,6 +234,15 @@
   "previews": 3,
   "built": "2026-12-21"
  },
+ "consultancy-invoice-format": {
+  "files": {
+   "xlsx": 13049,
+   "pdf": 138662
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2026-12-31"
+ },
  "content-calendar-template": {
   "files": {
    "docx": 12386,
@@ -509,6 +518,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-18"
+ },
+ "internship-letter-format": {
+  "files": {
+   "docx": 13398,
+   "pdf": 57791
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2026-12-31"
  },
  "inventory-tracker-excel": {
   "files": {

@@ -1,0 +1,995 @@
+{
+  "slug": "consultancy-invoice-format",
+  "category": "invoice",
+  "name": "Consultancy Invoice Format",
+  "h1": "Consultancy Invoice Format (Excel and PDF)",
+  "metaTitle": "Consultancy Invoice Format: Free Excel & PDF GST Bill",
+  "metaDescription": "Free consultancy invoice format in Excel and PDF. Bill fees by consultant, add reimbursable expenses, get CGST and SGST or IGST and TDS worked out.",
+  "short": "Bill fees by consultant, list expenses apart and let Excel pick CGST and SGST or IGST and the net after TDS.",
+  "accent": "#3730A3",
+  "useCases": [
+    "Billing",
+    "GST"
+  ],
+  "industries": [
+    "Professionals",
+    "Services",
+    "Small business"
+  ],
+  "date": "2026-12-31",
+  "intro": "This consultancy invoice format is an Excel sheet for consultants and advisory firms. You bill fees by consultant and role, list travel and other costs in a separate expenses table, and Excel works out the taxable value, CGST and SGST or IGST, any advance and the amount you should receive after TDS.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Type your firm details, GSTIN, PAN and address at the top.",
+    "Fill in the client's name, contact, address, GSTIN and PAN. Type the place of supply and your own state in the same way, for example Maharashtra (27). The GST type fills in by itself.",
+    "Enter the invoice number, date and days to pay. The due date works out automatically. Then add the engagement name, contract or PO reference, period and SAC code.",
+    "In the professional fees table, add one line per consultant or item with the basis (hours, days, retainer or fixed fee), quantity and rate.",
+    "List expenses with date, description and receipt number, and set each one to Taxable or Pure agent.",
+    "Check the GST rate, enter any advance received and the TDS rate your client deducts, then add your bank details and save as PDF."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The file has one A4 portrait sheet called Invoice. At the top are your firm details and a TAX INVOICE label. Below are a client box, an invoice details box with an automatic due date and GST type, and an engagement box for the project name, contract reference, period and SAC code.",
+        "Section A holds up to six fee lines and section B up to four expense lines. The summary adds the fees and taxable expenses, applies the GST rate as CGST and SGST or IGST, adds pure agent costs without GST, subtracts any advance and shows the expected TDS and the net amount. Payment details and a signature space are at the bottom. The sample is a Mumbai firm billing a Mumbai client for a pricing review."
+      ]
+    },
+    {
+      "h": "CGST and SGST or IGST",
+      "p": [
+        "In India, GST on a service is usually split into CGST and SGST when you and the place of supply are in the same state, and charged as IGST when they are in different states. The template compares the two states and picks the right lines. Rules on place of supply, GST rates and SAC codes can change, so check the GST portal or a tax adviser before you rely on them."
+      ]
+    },
+    {
+      "h": "Reimbursable expenses and TDS",
+      "p": [
+        "Costs you pass on are often taxed like your fee. Rule 33 of the CGST Rules lets a pure agent leave some costs out of the taxable value only when all its conditions are met, including showing them separately on the invoice. Mark a cost as Pure agent only if you are sure it qualifies.",
+        "Business clients may deduct TDS on professional fees. The template works out an expected amount on the fees only, as a guide. Your client decides what to deduct under current income tax rules."
+      ]
+    }
+  ],
+  "tips": [
+    "Use one invoice number series per financial year, such as SA/26-27/084.",
+    "Attach copies of receipts for every expense line.",
+    "Set the TDS rate to 0 percent if your client does not deduct tax.",
+    "Set the GST rate to 0 percent if you are not registered for GST."
+  ],
+  "faqs": [
+    {
+      "q": "How is this different from a service or freelance invoice?",
+      "a": "It is built for consulting work. It bills each consultant or role separately, keeps reimbursable expenses in their own table, works out CGST and SGST or IGST from the two states, and shows the net amount after an advance and TDS."
+    },
+    {
+      "q": "What is the SAC code for consultancy services?",
+      "a": "Consultancy services fall under different SAC codes depending on the type, such as management consulting or IT consulting. The sample uses 998311 as a placeholder. Check the right code for your service on the GST portal or with your tax adviser."
+    },
+    {
+      "q": "Can I bill a monthly retainer?",
+      "a": "Yes. Add a fee line with the basis set to Retainer, a quantity of 1 and the monthly amount as the rate. If the client paid in advance, enter it in the advance line."
+    },
+    {
+      "q": "Can I bill a client outside India?",
+      "a": "Yes, but export of services has its own GST conditions, so check them with a tax adviser first."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Open it from Google Drive with Google Sheets. The formulas and drop-down lists work there too."
+    }
+  ],
+  "related": [
+    "service-invoice-template",
+    "freelance-invoice-template",
+    "gst-invoice-format",
+    "payment-receipt-template"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "compress-pdf",
+    "pdf-to-excel"
+  ],
+  "sheet": {
+    "font": "Georgia",
+    "sheets": [
+      {
+        "name": "Invoice",
+        "cols": [
+          5,
+          22,
+          30,
+          11,
+          8,
+          12,
+          15
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:G54",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "v": "[Sharma Advisory LLP]",
+            "s": "title",
+            "m": "A1:E1"
+          },
+          {
+            "c": "F1",
+            "v": "TAX INVOICE",
+            "s": "big",
+            "m": "F1:G1"
+          },
+          {
+            "c": "A2",
+            "v": "[Management and business consulting]  |  [accounts@sharmaadvisory.example]  |  [+91 22 4000 1234]",
+            "s": "sub",
+            "m": "A2:G2"
+          },
+          {
+            "c": "A3",
+            "v": "GSTIN: [27ABCFS1234K1Z5]   |   PAN: [ABCFS1234K]   |   [Office 502, Nariman Point, Mumbai 400021]",
+            "s": "plain",
+            "m": "A3:G3"
+          },
+          {
+            "height": [
+              4,
+              8
+            ]
+          },
+          {
+            "c": "A5",
+            "v": "CLIENT",
+            "s": "band",
+            "m": "A5:C5"
+          },
+          {
+            "c": "E5",
+            "v": "INVOICE DETAILS",
+            "s": "band",
+            "m": "E5:G5"
+          },
+          {
+            "c": "A6",
+            "v": "Kaveri Foods Pvt Ltd",
+            "s": "input",
+            "m": "A6:C6"
+          },
+          {
+            "c": "A7",
+            "v": "Attn: Meera Nair, CFO",
+            "s": "input",
+            "m": "A7:C7"
+          },
+          {
+            "c": "A8",
+            "v": "Plot 18, MIDC Andheri East, Mumbai 400093",
+            "s": "input",
+            "m": "A8:C8"
+          },
+          {
+            "c": "A9",
+            "v": "GSTIN: [27AAACK5678L1Z2]",
+            "s": "input",
+            "m": "A9:C9"
+          },
+          {
+            "c": "A10",
+            "v": "Place of supply",
+            "s": "label",
+            "m": "A10:B10"
+          },
+          {
+            "c": "C10",
+            "v": "Maharashtra (27)",
+            "s": "input"
+          },
+          {
+            "c": "A11",
+            "v": "Client PAN",
+            "s": "label",
+            "m": "A11:B11"
+          },
+          {
+            "c": "C11",
+            "v": "[AAACK5678L]",
+            "s": "input"
+          },
+          {
+            "c": "E6",
+            "v": "Invoice no.",
+            "s": "label",
+            "m": "E6:F6"
+          },
+          {
+            "c": "G6",
+            "v": "SA/26-27/084",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "c": "E7",
+            "v": "Invoice date",
+            "s": "label",
+            "m": "E7:F7"
+          },
+          {
+            "c": "G7",
+            "v": "2026-12-01",
+            "s": "input",
+            "align": "right",
+            "fmt": "date"
+          },
+          {
+            "c": "E8",
+            "v": "Pay within (days)",
+            "s": "label",
+            "m": "E8:F8"
+          },
+          {
+            "c": "G8",
+            "v": 15,
+            "s": "input",
+            "align": "right",
+            "fmt": "int"
+          },
+          {
+            "c": "E9",
+            "v": "Due date",
+            "s": "label",
+            "m": "E9:F9"
+          },
+          {
+            "c": "G9",
+            "v": "=IF(G7=\"\",\"\",G7+N(G8))",
+            "s": "calc",
+            "align": "right",
+            "fmt": "date"
+          },
+          {
+            "c": "E10",
+            "v": "Your state",
+            "s": "label",
+            "m": "E10:F10"
+          },
+          {
+            "c": "G10",
+            "v": "Maharashtra (27)",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "c": "E11",
+            "v": "GST type",
+            "s": "label",
+            "m": "E11:F11"
+          },
+          {
+            "c": "G11",
+            "v": "=IF(OR(C10=\"\",G10=\"\"),\"\",IF(LOWER(TRIM(C10))=LOWER(TRIM(G10)),\"CGST + SGST\",\"IGST\"))",
+            "s": "calc",
+            "align": "right"
+          },
+          {
+            "note": "G11",
+            "text": "Works out by itself: CGST + SGST when your state and the place of supply match, IGST when they differ. Type both states the same way."
+          },
+          {
+            "height": [
+              12,
+              8
+            ]
+          },
+          {
+            "c": "A13",
+            "v": "ENGAGEMENT",
+            "s": "band",
+            "m": "A13:G13"
+          },
+          {
+            "c": "A14",
+            "v": "Engagement",
+            "s": "label",
+            "m": "A14:B14"
+          },
+          {
+            "c": "C14",
+            "v": "Pricing strategy review for packaged snacks",
+            "s": "input",
+            "m": "C14:D14"
+          },
+          {
+            "c": "E14",
+            "v": "Contract / PO",
+            "s": "label",
+            "m": "E14:F14"
+          },
+          {
+            "c": "G14",
+            "v": "EL/2026/112",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "c": "A15",
+            "v": "Period",
+            "s": "label",
+            "m": "A15:B15"
+          },
+          {
+            "c": "C15",
+            "v": "1 Nov 2026 to 30 Nov 2026",
+            "s": "input",
+            "m": "C15:D15"
+          },
+          {
+            "c": "E15",
+            "v": "SAC code",
+            "s": "label",
+            "m": "E15:F15"
+          },
+          {
+            "c": "G15",
+            "v": "[998311]",
+            "s": "input",
+            "align": "right"
+          },
+          {
+            "height": [
+              16,
+              8
+            ]
+          },
+          {
+            "c": "A17",
+            "v": "A.  PROFESSIONAL FEES",
+            "s": "band",
+            "m": "A17:G17"
+          },
+          {
+            "height": [
+              18,
+              22
+            ]
+          },
+          {
+            "row": 18,
+            "from": "A",
+            "v": [
+              "#",
+              "Consultant and role",
+              "Work done",
+              "Basis",
+              "Qty",
+              "Rate",
+              "Amount"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              19,
+              24
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-18)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input",
+                "wrap": true
+              },
+              "C": {
+                "s": "input",
+                "wrap": true
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "0.##",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "G": {
+                "v": "=IF(OR(E{r}=\"\",F{r}=\"\"),\"\",ROUND(E{r}*F{r},2))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                null,
+                "R. Sharma, Partner",
+                "Strategy workshops and board review",
+                "Hours",
+                12,
+                6000
+              ],
+              [
+                null,
+                "P. Iyer, Senior consultant",
+                "Market sizing and pricing analysis",
+                "Days",
+                8,
+                12000
+              ],
+              [
+                null,
+                "K. Shah, Analyst",
+                "Data collection and model updates",
+                "Hours",
+                40,
+                1500
+              ],
+              [
+                null,
+                "Advisory retainer",
+                "Weekly calls and email support, Nov 2026",
+                "Retainer",
+                1,
+                50000
+              ]
+            ],
+            "at": "A19"
+          },
+          {
+            "list": "D19:D24",
+            "items": [
+              "Hours",
+              "Days",
+              "Retainer",
+              "Fixed fee"
+            ]
+          },
+          {
+            "c": "A25",
+            "v": "Total professional fees",
+            "s": "total",
+            "m": "A25:F25"
+          },
+          {
+            "c": "G25",
+            "v": "=SUM(G19:G24)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              26,
+              8
+            ]
+          },
+          {
+            "c": "A27",
+            "v": "B.  REIMBURSABLE EXPENSES  (at actual cost, copies of receipts attached)",
+            "s": "band",
+            "m": "A27:G27"
+          },
+          {
+            "height": [
+              28,
+              22
+            ]
+          },
+          {
+            "row": 28,
+            "from": "A",
+            "v": [
+              "#",
+              "Date",
+              "Description",
+              "Treatment",
+              "Receipt no.",
+              "",
+              "Amount"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "E28",
+            "v": "Receipt no.",
+            "s": "header",
+            "m": "E28:F28"
+          },
+          {
+            "c": "A29",
+            "v": "=IF(C29=\"\",\"\",ROW()-28)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E29",
+            "v": "",
+            "s": "input",
+            "m": "E29:F29",
+            "align": "center"
+          },
+          {
+            "c": "A30",
+            "v": "=IF(C30=\"\",\"\",ROW()-28)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E30",
+            "v": "",
+            "s": "input",
+            "m": "E30:F30",
+            "align": "center"
+          },
+          {
+            "c": "A31",
+            "v": "=IF(C31=\"\",\"\",ROW()-28)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E31",
+            "v": "",
+            "s": "input",
+            "m": "E31:F31",
+            "align": "center"
+          },
+          {
+            "c": "A32",
+            "v": "=IF(C32=\"\",\"\",ROW()-28)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E32",
+            "v": "",
+            "s": "input",
+            "m": "E32:F32",
+            "align": "center"
+          },
+          {
+            "rows": [
+              29,
+              32
+            ],
+            "cols": {
+              "B": {
+                "s": "input",
+                "fmt": "date",
+                "align": "center"
+              },
+              "C": {
+                "s": "input",
+                "wrap": true
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "c": "B29",
+            "v": "2026-11-12",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "C29",
+            "v": "Flight Mumbai to Bengaluru, client site visit",
+            "s": "input",
+            "wrap": true
+          },
+          {
+            "c": "D29",
+            "v": "Taxable",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E29",
+            "v": "AI-77812",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "G29",
+            "v": 8450,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "B30",
+            "v": "2026-11-13",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "C30",
+            "v": "Hotel in Bengaluru, 1 night",
+            "s": "input",
+            "wrap": true
+          },
+          {
+            "c": "D30",
+            "v": "Taxable",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E30",
+            "v": "HT-2231",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "G30",
+            "v": 6200,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "B31",
+            "v": "2026-11-20",
+            "s": "input",
+            "fmt": "date",
+            "align": "center"
+          },
+          {
+            "c": "C31",
+            "v": "Market report bought in client's name",
+            "s": "input",
+            "wrap": true
+          },
+          {
+            "c": "D31",
+            "v": "Pure agent",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "E31",
+            "v": "MR-5590",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "G31",
+            "v": 18000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "list": "D29:D32",
+            "items": [
+              "Taxable",
+              "Pure agent"
+            ]
+          },
+          {
+            "note": "D29",
+            "text": "Taxable: GST is added on this cost. Pure agent: shown without GST, only when all the Rule 33 pure agent conditions are met. Ask your tax adviser if unsure."
+          },
+          {
+            "c": "A33",
+            "v": "Total expenses",
+            "s": "total",
+            "m": "A33:F33"
+          },
+          {
+            "c": "G33",
+            "v": "=SUM(G29:G32)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              34,
+              8
+            ]
+          },
+          {
+            "c": "D35",
+            "v": "Professional fees (A)",
+            "s": "label",
+            "m": "D35:F35"
+          },
+          {
+            "c": "G35",
+            "v": "=G25",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D36",
+            "v": "Taxable expenses",
+            "s": "label",
+            "m": "D36:F36"
+          },
+          {
+            "c": "G36",
+            "v": "=SUMIF(D29:D32,\"Taxable\",G29:G32)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D37",
+            "v": "Taxable value",
+            "s": "label",
+            "m": "D37:F37"
+          },
+          {
+            "c": "G37",
+            "v": "=G35+G36",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D38",
+            "v": "GST rate",
+            "s": "label",
+            "m": "D38:F38"
+          },
+          {
+            "c": "G38",
+            "v": 0.18,
+            "s": "input",
+            "fmt": "pct",
+            "align": "right"
+          },
+          {
+            "c": "D39",
+            "v": "CGST (half of rate)",
+            "s": "label",
+            "m": "D39:F39"
+          },
+          {
+            "c": "G39",
+            "v": "=IF(G11=\"CGST + SGST\",ROUND(G37*N(G38)/2,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D40",
+            "v": "SGST (half of rate)",
+            "s": "label",
+            "m": "D40:F40"
+          },
+          {
+            "c": "G40",
+            "v": "=IF(G11=\"CGST + SGST\",ROUND(G37*N(G38)/2,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D41",
+            "v": "IGST (full rate)",
+            "s": "label",
+            "m": "D41:F41"
+          },
+          {
+            "c": "G41",
+            "v": "=IF(G11=\"IGST\",ROUND(G37*N(G38),2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D42",
+            "v": "Pure agent expenses (no GST)",
+            "s": "label",
+            "m": "D42:F42"
+          },
+          {
+            "c": "G42",
+            "v": "=SUMIF(D29:D32,\"Pure agent\",G29:G32)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D43",
+            "v": "INVOICE TOTAL",
+            "s": "total",
+            "m": "D43:F43"
+          },
+          {
+            "c": "G43",
+            "v": "=G37+G39+G40+G41+G42",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D44",
+            "v": "Less advance received",
+            "s": "label",
+            "m": "D44:F44"
+          },
+          {
+            "c": "G44",
+            "v": 25000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "D45",
+            "v": "BALANCE PAYABLE",
+            "s": "total",
+            "m": "D45:F45"
+          },
+          {
+            "c": "G45",
+            "v": "=G43-G44",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "D46",
+            "v": "TDS rate, if client deducts",
+            "s": "label",
+            "m": "D46:F46"
+          },
+          {
+            "c": "G46",
+            "v": 0.1,
+            "s": "input",
+            "fmt": "pct",
+            "align": "right"
+          },
+          {
+            "c": "D47",
+            "v": "Expected TDS on fees",
+            "s": "label",
+            "m": "D47:F47"
+          },
+          {
+            "c": "G47",
+            "v": "=ROUND(G35*N(G46),2)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "D48",
+            "v": "NET AMOUNT TO RECEIVE",
+            "s": "total",
+            "m": "D48:F48"
+          },
+          {
+            "c": "G48",
+            "v": "=G45-G47",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "cf": "G48",
+            "rule": "neg"
+          },
+          {
+            "c": "A35",
+            "v": "PAYMENT DETAILS",
+            "s": "band",
+            "m": "A35:C35"
+          },
+          {
+            "c": "A36",
+            "v": "Account name",
+            "s": "label",
+            "m": "A36:B36"
+          },
+          {
+            "c": "C36",
+            "v": "[Sharma Advisory LLP]",
+            "s": "input"
+          },
+          {
+            "c": "A37",
+            "v": "Bank",
+            "s": "label",
+            "m": "A37:B37"
+          },
+          {
+            "c": "C37",
+            "v": "[Bank name and branch]",
+            "s": "input"
+          },
+          {
+            "c": "A38",
+            "v": "Account no.",
+            "s": "label",
+            "m": "A38:B38"
+          },
+          {
+            "c": "C38",
+            "v": "[Account number]",
+            "s": "input"
+          },
+          {
+            "c": "A39",
+            "v": "IFSC",
+            "s": "label",
+            "m": "A39:B39"
+          },
+          {
+            "c": "C39",
+            "v": "[IFSC code]",
+            "s": "input"
+          },
+          {
+            "c": "A40",
+            "v": "UPI",
+            "s": "label",
+            "m": "A40:B40"
+          },
+          {
+            "c": "C40",
+            "v": "[UPI ID]",
+            "s": "input"
+          },
+          {
+            "c": "A42",
+            "v": "Pure agent costs are left out of the taxable value only when every condition in Rule 33 of the CGST Rules is met. TDS is worked out on the fees only, as a guide; your client deducts it as per current income tax rules. Check official sources or a tax adviser.",
+            "s": "note",
+            "m": "A42:C46"
+          },
+          {
+            "c": "A48",
+            "v": "We declare that this invoice shows the actual value of the services described and that the details are true and correct.",
+            "s": "note",
+            "m": "A48:C49"
+          },
+          {
+            "c": "E50",
+            "v": "For [Sharma Advisory LLP]",
+            "s": "label",
+            "m": "E50:G50",
+            "align": "center"
+          },
+          {
+            "height": [
+              51,
+              30
+            ]
+          },
+          {
+            "c": "E52",
+            "v": "Authorised signatory",
+            "s": "sub",
+            "m": "E52:G52",
+            "align": "center"
+          },
+          {
+            "height": [
+              53,
+              8
+            ]
+          },
+          {
+            "c": "A54",
+            "v": "Terms: [Interest may apply on late payments, as per the engagement letter.]   Thank you for your business.",
+            "s": "band",
+            "m": "A54:G54",
+            "align": "center"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "slug": "internship-letter-format",
+  "category": "letters",
+  "name": "Internship Letter Format",
+  "h1": "Internship Letter Format (Word and PDF)",
+  "metaTitle": "Internship Letter Format: Free Offer Letter Word & PDF",
+  "metaDescription": "Free internship offer letter format in Word and PDF with role, dates, stipend, hours, mentor, terms of the internship and an acceptance slip to sign.",
+  "short": "Internship offer letter with dates, stipend and mentor at a glance, clear terms and a signed acceptance slip.",
+  "accent": "#C2410C",
+  "useCases": [
+    "HR",
+    "Hiring"
+  ],
+  "industries": [
+    "Corporate",
+    "Startups",
+    "All industries"
+  ],
+  "date": "2026-12-31",
+  "intro": "Use this internship letter format to offer a student or fresher an internship in writing. Page 1 is the offer letter, with a shaded box that sets out the role, dates, mode, stipend, working hours and mentor at a glance. Page 2 lists eight terms of the internship and ends with an acceptance slip for the intern to sign, plus spaces for college details.",
+  "howTo": [
+    "Download the Word file and open it in Microsoft Word, Google Docs or LibreOffice Writer.",
+    "Put your company name, address and contact details in the header, then add a reference number and the date.",
+    "Fill in the intern's name, college, address, email and phone, and change the job title in the subject line.",
+    "Replace the grey placeholders in the two shaded boxes with the role, team, start and end dates, mode, location, stipend, pay date, hours and mentor. For an unpaid internship, change the stipend line to say so.",
+    "List what the intern should bring on day one and set a reply date for the acceptance.",
+    "Go through the terms on page 2. Change the leave days, notice period and other details so they match your company policy, and delete any term that does not apply.",
+    "Sign the letter, save it as a PDF and email it to the intern. Ask them to send back the signed acceptance slip."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The Word file has two A4 pages. Page 1 has a header with your company details and an INTERNSHIP OFFER label on the right, the intern's address, a subject line, a short welcome paragraph and two shaded boxes: Internship at a glance and Stipend and support. The reply deadline and signature block finish the page.",
+        "Page 2 is titled Terms of the internship. It has eight numbered points: nature of the role, stipend, attendance and leave, conduct, confidentiality, work you create, ending early and the certificate. Then come the acceptance slip and a small table for the college, course, roll number and faculty coordinator. The sample shows a three month data analyst internship in Pune with a monthly stipend."
+      ]
+    },
+    {
+      "h": "What an internship letter should cover",
+      "p": [
+        "A good internship offer says clearly what the intern will do, when it starts and ends, where and how they will work, how many hours they are expected to put in, who their mentor is and whether there is a stipend. It should also say that the internship is for learning and is not a job offer, and how either side can end it early.",
+        "Many colleges ask for this letter, or a no objection letter of their own, before a student can join, so the template has room for college details and a faculty coordinator."
+      ]
+    },
+    {
+      "h": "Stipend, tax and legal rules",
+      "p": [
+        "There is no single fixed format for an internship letter, and rules on stipends, tax and interns differ by country and can change. The terms in this template are a starting point, not legal advice. Check the current rules on official government sources, or ask your HR or legal adviser, before you send it."
+      ]
+    }
+  ],
+  "tips": [
+    "Give each letter a reference number, such as BLA/INT/2027/031, so you can find it later.",
+    "Name a real mentor with an email address so the intern knows who to contact before day one.",
+    "When the internship ends, use the same details for the internship certificate."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between an internship letter and an internship certificate?",
+      "a": "The internship letter is sent before the internship starts and offers the place. The certificate is given at the end to confirm that the intern completed it. ZentaPDF has a separate internship certificate format for that."
+    },
+    {
+      "q": "Can I use this for an unpaid internship?",
+      "a": "Yes. Change the stipend line to say the internship is unpaid and edit term 2 to match. Check whether unpaid internships are allowed for your case under local rules."
+    },
+    {
+      "q": "Can I use this for a remote internship?",
+      "a": "Yes. Set the mode to Remote, change the location line and the day one instructions, and add any rules about laptops or online tools to the terms."
+    },
+    {
+      "q": "Does the intern need to sign it?",
+      "a": "The acceptance slip on page 2 is there for the intern to sign and date. A signed copy shows that they read and accepted the offer and its terms."
+    },
+    {
+      "q": "Does it open in Google Docs?",
+      "a": "Yes. Upload the Word file to Google Drive and open it with Google Docs."
+    }
+  ],
+  "related": [
+    "internship-certificate-template",
+    "offer-letter-format",
+    "offer-acceptance-letter",
+    "appointment-letter-format"
+  ],
+  "tools": [
+    "word-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 18
+    },
+    "font": "Corbel",
+    "headFont": "Century Gothic",
+    "size": 10.5,
+    "titleSize": 19,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.6,
+          1
+        ],
+        "after": 8,
+        "left": [
+          "# [BrightLeaf Analytics Pvt Ltd]",
+          "~ [3rd Floor, Orchid Tower, Baner Road, Pune 411045]",
+          "~ [+91 20 4567 8900]  |  [internships@brightleaf.example]"
+        ],
+        "right": [
+          "## INTERNSHIP OFFER",
+          "Ref: [BLA/INT/2027/031]",
+          "Date: [DD Month YYYY]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To\n**[Ms Riya Deshpande]**\n[Final year B.Com student, Symbiosis College of Arts and Commerce]\n[Senapati Bapat Road, Pune 411004]\n[riya.d@email.example]  |  [+91 98220 11223]",
+        "line": 1.1,
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "**Subject: Offer of internship as [Data Analyst Intern]**",
+        "color": "#C2410C",
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Dear [Riya],",
+        "after": 5
+      },
+      {
+        "type": "p",
+        "text": "Thank you for applying and for your time at the interview. We are happy to offer you an internship as **[Data Analyst Intern]** in our **[Business Insights]** team. During the internship you will [clean and analyse sales data, build weekly dashboards and help prepare client reports]. The main details are below, and the terms of the internship are on page 2.",
+        "line": 1.2,
+        "after": 8
+      },
+      {
+        "type": "columns",
+        "after": 8,
+        "cols": [
+          {
+            "title": "Internship at a glance",
+            "fill": true,
+            "lines": [
+              "**Role:** [Data Analyst Intern]",
+              "**Team:** [Business Insights]",
+              "**Start date:** [5 January 2027]",
+              "**End date:** [3 April 2027]",
+              "**Duration:** [3 months]",
+              "**Mode:** [In office / Hybrid / Remote]",
+              "**Location:** [Baner, Pune]"
+            ]
+          },
+          {
+            "title": "Stipend and support",
+            "fill": true,
+            "lines": [
+              "**Stipend:** Rs [10,000] per month",
+              "**Paid on:** [7th of the next month, by bank transfer]",
+              "**Days and hours:** [Mon to Fri, 10 am to 6 pm]",
+              "**Mentor:** [Mr Arjun Kulkarni, Senior Analyst]",
+              "**Mentor email:** [arjun.k@brightleaf.example]",
+              "**On completion:** internship certificate",
+              "**Report to:** [Reception, 9:45 am on day one]"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "On your first day, please bring [a college ID card, a photo ID, a passport size photo and a no objection letter from your college, if your college asks for one].",
+        "line": 1.2,
+        "after": 6
+      },
+      {
+        "type": "p",
+        "text": "Please sign the acceptance slip on page 2 and send a copy to [internships@brightleaf.example] by **[DD Month YYYY]**. If we do not hear from you by then, this offer will lapse. We look forward to working with you.",
+        "line": 1.2,
+        "after": 8
+      },
+      {
+        "type": "p",
+        "text": "Warm regards,",
+        "after": 0
+      },
+      {
+        "type": "signature",
+        "space": 18,
+        "after": 0,
+        "items": [
+          "**[Ms Neha Joshi]**\n[HR Manager, BrightLeaf Analytics Pvt Ltd]"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Terms of the internship",
+        "pagebreak": true,
+        "size": 12
+      },
+      {
+        "type": "bullets",
+        "numbered": true,
+        "gap": 3,
+        "items": [
+          "**Nature of the role.** This is a training internship for learning and practical experience. It is not an offer of employment, and it does not promise a job at the end. [Any pre-placement offer will depend on your performance and will be made in a separate letter.]",
+          "**Stipend.** You will receive the stipend shown on page 1 for each completed month. Days of unapproved absence may be deducted on a pro rata basis. Tax, if any, will be handled as per the applicable rules.",
+          "**Attendance and leave.** You may take up to [2] days of leave a month with your mentor's approval. Tell your mentor as early as you can if you are unwell or have college exams.",
+          "**Conduct.** You will follow the company's policies on conduct, IT use, safety and anti harassment, which will be shared with you on day one.",
+          "**Confidentiality.** You will keep all client data, business information and passwords confidential, during and after the internship, and will not copy company data to personal devices or accounts.",
+          "**Work you create.** Reports, code, designs and other work you create during the internship belong to the company. [You may describe your role and skills in your resume and college report without sharing confidential details.]",
+          "**Ending early.** Either side may end the internship early by giving [7] days notice in writing. The company may end it at once for serious misconduct or a breach of confidentiality.",
+          "**Certificate.** On successful completion, you will receive an internship certificate with your role, dates and project. [Your mentor can also fill in your college evaluation form.]"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Change, add or remove terms to match your company policy. For stipend tax, labour rules or college credit rules, check official sources or ask your HR or legal adviser.",
+        "size": 9,
+        "muted": true,
+        "after": 12
+      },
+      {
+        "type": "box",
+        "title": "Acceptance by the intern",
+        "after": 8,
+        "lines": [
+          "I, [Riya Deshpande], have read this offer and the terms of the internship. I accept the internship as [Data Analyst Intern] and confirm that I will join on [5 January 2027].",
+          " ",
+          "Signature: ......................................      Date: ........................      Place: ........................"
+        ]
+      },
+      {
+        "type": "fields",
+        "cols": 2,
+        "labelWidth": 0.42,
+        "after": 6,
+        "items": [
+          [
+            "College",
+            "[Symbiosis College of Arts and Commerce]"
+          ],
+          [
+            "Course and year",
+            "[B.Com, final year]"
+          ],
+          [
+            "College ID / roll no.",
+            "[SCAC/BC/2024/118]"
+          ],
+          [
+            "Faculty coordinator",
+            "[Prof. name, phone]"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Encl.: [Company policies, joining checklist]",
+        "muted": true,
+        "size": 9,
+        "after": 0
+      }
+    ]
+  }
+}
