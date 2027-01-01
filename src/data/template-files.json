@@ -116,6 +116,15 @@
   "previews": 2,
   "built": "2026-12-06"
  },
+ "cash-flow-statement-excel": {
+  "files": {
+   "xlsx": 14568,
+   "pdf": 27843
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2027-01-01"
+ },
  "cash-memo-format": {
   "files": {
    "xlsx": 9461,
@@ -572,6 +581,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-12-01"
+ },
+ "labour-bill-format": {
+  "files": {
+   "xlsx": 17524,
+   "pdf": 59929
+  },
+  "pages": 2,
+  "previews": 2,
+  "built": "2027-01-01"
  },
  "leave-application-form": {
   "files": {

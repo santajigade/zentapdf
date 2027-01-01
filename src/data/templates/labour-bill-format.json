@@ -1,0 +1,1020 @@
+{
+  "slug": "labour-bill-format",
+  "category": "invoice",
+  "name": "Labour Bill Format",
+  "h1": "Labour Bill Format in Excel (with PDF and Muster Summary)",
+  "metaTitle": "Labour Bill Format in Excel: Free Contractor Bill and PDF",
+  "metaDescription": "Free labour bill format in Excel and PDF for contractors. List workers and days, and it works out man-days, wages, overtime, GST, advance, TDS and net payable.",
+  "short": "Contractor bill that totals man-days and overtime from a muster, adds GST and takes off advance and TDS.",
+  "accent": "#A0522D",
+  "maxPages": 2,
+  "useCases": [
+    "Billing",
+    "GST"
+  ],
+  "industries": [
+    "Construction",
+    "Small business",
+    "Services"
+  ],
+  "date": "2027-01-01",
+  "intro": "A labour bill is what a labour contractor sends the builder or company for the workers supplied to a site during a period. This Excel file has two sheets: a muster summary where you list each worker's days and overtime, and a one page bill that totals them by category, adds GST and takes off any advance and TDS. The sample is a half month bill for 12 workers on a Pune building site.",
+  "howTo": [
+    "Open the file in Excel, Google Sheets or LibreOffice Calc and type your name, address, GSTIN and PAN at the top of the Labour Bill sheet.",
+    "Fill in the client's details, site, work, bill number and date, period and work order number.",
+    "In the bill table, type each category of work with its rate per day and overtime rate per hour. Leave the Workers, Man-days and OT hours columns alone.",
+    "On the Muster sheet, add one row per worker with the name, the category from the list, days present and overtime hours. Use 0.5 for a half day.",
+    "Enter any advance you paid a worker during the period. Net wages shows what is left to pay them.",
+    "Back on the bill, choose the GST type, check the GST and TDS rates and type the advance the client has already paid you.",
+    "Type the net payable in words, print both sheets or save them as PDF, and get the bill checked and signed by the site engineer."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "The **Labour Bill** sheet has your letterhead, the client and site details, six category rows, tax settings, the totals, bank details, a certificate line and two signature spaces. It prints on one A4 page.",
+        "The **Muster** sheet has 25 worker rows with days present, overtime, the daily rate picked up from the bill, wages earned, advance taken, net wages and a column for a signature or thumb mark. It prints on one landscape page."
+      ]
+    },
+    {
+      "h": "How the amount is worked out",
+      "p": [
+        "For each category, the bill counts the workers and adds up their man-days and overtime hours from the muster. The amount is man-days times the daily rate plus overtime hours times the overtime rate. In the sample, 3 masons worked 38 man-days at 950 a day with 10 overtime hours at 240, which comes to 38,500."
+      ]
+    },
+    {
+      "h": "GST, advance and TDS",
+      "p": [
+        "GST is added on the taxable value. The sample uses 18%, split into CGST and SGST for a client in the same state. Choose IGST for a client in another state, or Not registered if you have no GSTIN. Rates and exemptions depend on the kind of work, so check the GST portal or ask your tax adviser.",
+        "The client may deduct TDS on payments to contractors. It is usually worked out on the amount without GST, and the rate depends on whether the contractor is an individual or a firm. The sample uses 1%. Check the current income tax rules and your work order before you send the bill."
+      ]
+    }
+  ],
+  "tips": [
+    "Keep the daily attendance register behind the muster. Clients often ask for it.",
+    "Check that your daily rates are not below the minimum wages notified for your state and type of work.",
+    "Number your bills in order and send one for each period, so advances and payments are easy to match."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a labour bill and a construction bill?",
+      "a": "A labour bill charges for workers supplied, by man-days and rates. A construction bill charges for measured work, such as cubic metres of concrete, and often includes materials. Our construction bill format covers that."
+    },
+    {
+      "q": "Can I add more categories or workers?",
+      "a": "The bill has six category rows and the muster has 25 worker rows. For more, insert rows inside each table and copy the formulas from the row above, so the totals include them."
+    },
+    {
+      "q": "Why is a rate cell on the Muster sheet red?",
+      "a": "The category on that row does not match any category on the bill. Pick it from the drop-down list or check the spelling on the bill."
+    },
+    {
+      "q": "Do I have to charge GST on a labour bill?",
+      "a": "That depends on your registration and the type of work. Some labour services are exempt, and for some the client pays GST under reverse charge. If you choose Not registered, the sheet adds no GST. Check with your tax adviser."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload it to Google Drive and open it with Google Sheets. The formulas and drop-down lists also work in LibreOffice Calc, with no macros."
+    }
+  ],
+  "related": [
+    "construction-bill-format",
+    "attendance-sheet-excel",
+    "salary-sheet-excel",
+    "work-order-format"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "sign-pdf",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Verdana",
+    "sheets": [
+      {
+        "name": "Labour Bill",
+        "cols": [
+          7,
+          21,
+          10,
+          9,
+          11,
+          13,
+          11,
+          17
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:H39",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              40
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:E1",
+            "v": "[Shivam Contractors]",
+            "s": "title"
+          },
+          {
+            "c": "F1",
+            "m": "F1:H1",
+            "v": "LABOUR BILL",
+            "s": "big"
+          },
+          {
+            "c": "A2",
+            "m": "A2:E2",
+            "v": "[Plot 14, Hadapsar Industrial Estate, Pune 411013]",
+            "s": "sub"
+          },
+          {
+            "c": "A3",
+            "m": "A3:E3",
+            "v": "GSTIN [27ABCDE1234F1Z5]  |  PAN [ABCDE1234F]",
+            "s": "sub"
+          },
+          {
+            "c": "A4",
+            "m": "A4:E4",
+            "v": "Phone [98XXXXXX21]  |  Email [name@example.com]",
+            "s": "sub"
+          },
+          {
+            "c": "F2",
+            "m": "F2:H2",
+            "v": "Original for recipient",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "height": [
+              5,
+              20
+            ]
+          },
+          {
+            "c": "A5",
+            "m": "A5:D5",
+            "v": "BILL TO",
+            "s": "band"
+          },
+          {
+            "c": "A6",
+            "m": "A6:D6",
+            "v": "[Deshmukh Builders Pvt Ltd]",
+            "s": "input",
+            "bold": true
+          },
+          {
+            "c": "A7",
+            "m": "A7:D7",
+            "v": "[Office 3, Karve Road, Pune 411004]",
+            "s": "input"
+          },
+          {
+            "c": "A8",
+            "m": "A8:D8",
+            "v": "GSTIN [27AAACD5678K1Z2]",
+            "s": "input"
+          },
+          {
+            "c": "A9",
+            "v": "Site",
+            "s": "label"
+          },
+          {
+            "c": "B9",
+            "m": "B9:D9",
+            "v": "[Sai Residency, Wing B, Undri]",
+            "s": "input"
+          },
+          {
+            "c": "A10",
+            "v": "Work",
+            "s": "label"
+          },
+          {
+            "c": "B10",
+            "m": "B10:D10",
+            "v": "[RCC and masonry labour, 4th floor]",
+            "s": "input"
+          },
+          {
+            "c": "F5",
+            "m": "F5:H5",
+            "v": "BILL DETAILS",
+            "s": "band"
+          },
+          {
+            "c": "F6",
+            "v": "Bill no.",
+            "s": "label"
+          },
+          {
+            "c": "G6",
+            "m": "G6:H6",
+            "v": "[LB-2026-24]",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "c": "F7",
+            "v": "Bill date",
+            "s": "label"
+          },
+          {
+            "c": "G7",
+            "m": "G7:H7",
+            "v": "2026-12-16",
+            "s": "input",
+            "fmt": "dd mmm yyyy",
+            "align": "center"
+          },
+          {
+            "c": "F8",
+            "v": "Period from",
+            "s": "label"
+          },
+          {
+            "c": "G8",
+            "m": "G8:H8",
+            "v": "2026-12-01",
+            "s": "input",
+            "fmt": "dd mmm yyyy",
+            "align": "center"
+          },
+          {
+            "c": "F9",
+            "v": "Period to",
+            "s": "label"
+          },
+          {
+            "c": "G9",
+            "m": "G9:H9",
+            "v": "2026-12-15",
+            "s": "input",
+            "fmt": "dd mmm yyyy",
+            "align": "center"
+          },
+          {
+            "c": "F10",
+            "v": "Work order",
+            "s": "label"
+          },
+          {
+            "c": "G10",
+            "m": "G10:H10",
+            "v": "[WO/DB/118]",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "height": [
+              12,
+              34
+            ]
+          },
+          {
+            "row": 12,
+            "from": "A",
+            "v": [
+              "S.no",
+              "Category of work",
+              "Workers",
+              "Man-days",
+              "Rate per day",
+              "OT hours",
+              "OT rate per hour",
+              "Amount"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              13,
+              18
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-12)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "v": "=IF(B{r}=\"\",\"\",COUNTIF(Muster!$C$7:$C$31,B{r}))",
+                "s": "calc",
+                "fmt": "int",
+                "align": "center"
+              },
+              "D": {
+                "v": "=IF(B{r}=\"\",\"\",SUMIF(Muster!$C$7:$C$31,B{r},Muster!$D$7:$D$31))",
+                "s": "calc",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "F": {
+                "v": "=IF(B{r}=\"\",\"\",SUMIF(Muster!$C$7:$C$31,B{r},Muster!$E$7:$E$31))",
+                "s": "calc",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "H": {
+                "v": "=IF(B{r}=\"\",\"\",ROUND(N(D{r})*N(E{r})+N(F{r})*N(G{r}),2))",
+                "s": "calc",
+                "fmt": "money"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                null,
+                "Mason",
+                null,
+                null,
+                950,
+                null,
+                240
+              ],
+              [
+                null,
+                "Carpenter",
+                null,
+                null,
+                1000,
+                null,
+                250
+              ],
+              [
+                null,
+                "Bar bender",
+                null,
+                null,
+                900,
+                null,
+                225
+              ],
+              [
+                null,
+                "Helper (unskilled)",
+                null,
+                null,
+                650,
+                null,
+                160
+              ]
+            ],
+            "at": "A13"
+          },
+          {
+            "c": "A19",
+            "m": "A19:B19",
+            "v": "Totals",
+            "s": "total"
+          },
+          {
+            "c": "C19",
+            "v": "=SUM(C13:C18)",
+            "s": "total",
+            "fmt": "int",
+            "align": "center"
+          },
+          {
+            "c": "D19",
+            "v": "=SUM(D13:D18)",
+            "s": "total",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "E19",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "F19",
+            "v": "=SUM(F13:F18)",
+            "s": "total",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "G19",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "H19",
+            "v": "=SUM(H13:H18)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "A21",
+            "m": "A21:D21",
+            "v": "TAX SETTINGS",
+            "s": "band"
+          },
+          {
+            "c": "A22",
+            "m": "A22:B22",
+            "v": "GST type",
+            "s": "label"
+          },
+          {
+            "c": "C22",
+            "m": "C22:D22",
+            "v": "CGST + SGST",
+            "s": "input",
+            "align": "center"
+          },
+          {
+            "list": "C22",
+            "items": [
+              "CGST + SGST",
+              "IGST",
+              "Not registered"
+            ]
+          },
+          {
+            "c": "A23",
+            "m": "A23:B23",
+            "v": "GST rate",
+            "s": "label"
+          },
+          {
+            "c": "C23",
+            "m": "C23:D23",
+            "v": 0.18,
+            "s": "input",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A24",
+            "m": "A24:B24",
+            "v": "TDS rate (by client)",
+            "s": "label"
+          },
+          {
+            "c": "C24",
+            "m": "C24:D24",
+            "v": 0.01,
+            "s": "input",
+            "fmt": "pct",
+            "align": "center"
+          },
+          {
+            "c": "A25",
+            "m": "A25:D27",
+            "v": "The sample uses 18% GST and 1% TDS. Choose Not registered if you have no GSTIN: no GST is added. GST and TDS depend on the work, the contractor and the current rules, so check them before you send the bill.",
+            "s": "note"
+          },
+          {
+            "c": "F21",
+            "m": "F21:G21",
+            "v": "Labour charges",
+            "s": "label"
+          },
+          {
+            "c": "H21",
+            "v": "=H19",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F22",
+            "m": "F22:G22",
+            "v": "Other charges",
+            "s": "label"
+          },
+          {
+            "c": "H22",
+            "v": 0,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "F23",
+            "m": "F23:G23",
+            "v": "Taxable value",
+            "s": "label"
+          },
+          {
+            "c": "H23",
+            "v": "=H21+N(H22)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F24",
+            "v": "=\"CGST \"&TEXT(IF($C$22=\"CGST + SGST\",$C$23/2,0),\"0.0%\")",
+            "s": "label"
+          },
+          {
+            "c": "G24",
+            "v": "",
+            "s": "plain"
+          },
+          {
+            "c": "H24",
+            "v": "=IF($C$22=\"CGST + SGST\",ROUND(H23*$C$23/2,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F25",
+            "v": "=\"SGST \"&TEXT(IF($C$22=\"CGST + SGST\",$C$23/2,0),\"0.0%\")",
+            "s": "label"
+          },
+          {
+            "c": "H25",
+            "v": "=IF($C$22=\"CGST + SGST\",ROUND(H23*$C$23/2,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F26",
+            "v": "=\"IGST \"&TEXT(IF($C$22=\"IGST\",$C$23,0),\"0%\")",
+            "s": "label"
+          },
+          {
+            "c": "H26",
+            "v": "=IF($C$22=\"IGST\",ROUND(H23*$C$23,2),0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "c": "F27",
+            "m": "F27:G27",
+            "v": "Total bill amount",
+            "s": "total"
+          },
+          {
+            "c": "H27",
+            "v": "=ROUND(H23+SUM(H24:H26),0)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "F28",
+            "m": "F28:G28",
+            "v": "Less advance received",
+            "s": "label"
+          },
+          {
+            "c": "H28",
+            "v": 20000,
+            "s": "input",
+            "fmt": "money"
+          },
+          {
+            "c": "F29",
+            "m": "F29:G29",
+            "v": "Less TDS",
+            "s": "label"
+          },
+          {
+            "c": "H29",
+            "v": "=ROUND(H23*$C$24,0)",
+            "s": "calc",
+            "fmt": "money"
+          },
+          {
+            "height": [
+              30,
+              30
+            ]
+          },
+          {
+            "c": "F30",
+            "m": "F30:G30",
+            "v": "Net payable",
+            "s": "total"
+          },
+          {
+            "c": "H30",
+            "v": "=H27-N(H28)-H29",
+            "s": "big",
+            "fmt": "#,##0"
+          },
+          {
+            "cf": "H30",
+            "rule": "neg"
+          },
+          {
+            "c": "A29",
+            "m": "A29:D30",
+            "v": "Bank: [Bank of Maharashtra], A/c [60123456789], IFSC [MAHB0000123]",
+            "s": "input",
+            "wrap": true
+          },
+          {
+            "height": [
+              32,
+              30
+            ]
+          },
+          {
+            "c": "A32",
+            "m": "A32:B32",
+            "v": "Amount in words",
+            "s": "label"
+          },
+          {
+            "c": "C32",
+            "m": "C32:H32",
+            "v": "[Type the net payable in words]",
+            "s": "input",
+            "wrap": true
+          },
+          {
+            "c": "A34",
+            "m": "A34:H35",
+            "v": "Certified that the workers listed in the attached muster were engaged at the above site during the bill period and that the man-days and overtime are correct.",
+            "s": "note"
+          },
+          {
+            "height": [
+              38,
+              34
+            ]
+          },
+          {
+            "c": "A38",
+            "m": "A38:C38",
+            "v": "____________________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "F38",
+            "m": "F38:H38",
+            "v": "____________________________",
+            "s": "plain",
+            "align": "center"
+          },
+          {
+            "c": "A39",
+            "m": "A39:C39",
+            "v": "Checked by (site engineer)",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "c": "F39",
+            "m": "F39:H39",
+            "v": "For [Shivam Contractors]",
+            "s": "label",
+            "align": "center"
+          },
+          {
+            "note": "C22",
+            "text": "Pick CGST + SGST for a client in your state, IGST for another state, or Not registered if you have no GSTIN."
+          },
+          {
+            "note": "H29",
+            "text": "TDS is worked out on the taxable value, without GST. Set the TDS rate to 0% if the client does not deduct it."
+          }
+        ]
+      },
+      {
+        "name": "Muster",
+        "cols": [
+          6,
+          22,
+          19,
+          9,
+          8,
+          11,
+          13,
+          12,
+          14,
+          16
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:J33",
+          "titles": "6:6",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:F1",
+            "v": "Muster Summary",
+            "s": "title"
+          },
+          {
+            "c": "G1",
+            "m": "G1:J1",
+            "v": "=\"Bill \"&'Labour Bill'!G6&\"   \"&TEXT('Labour Bill'!G8,\"dd mmm\")&\" to \"&TEXT('Labour Bill'!G9,\"dd mmm yyyy\")",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A3",
+            "m": "A3:J3",
+            "v": "One row per worker. Pick the category from the list. Rates come from the Labour Bill sheet, and the bill totals this sheet.",
+            "s": "sub"
+          },
+          {
+            "c": "A4",
+            "m": "A4:J4",
+            "v": "Advance taken is what you paid the worker during the period. Net wages is what is left to pay. Use half days as 0.5.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              6,
+              32
+            ]
+          },
+          {
+            "row": 6,
+            "from": "A",
+            "v": [
+              "S.no",
+              "Worker name",
+              "Category",
+              "Days present",
+              "OT hours",
+              "Rate per day",
+              "Wages earned",
+              "Advance taken",
+              "Net wages",
+              "Signature or thumb"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              7,
+              31
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-6)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "F": {
+                "v": "=IF(C{r}=\"\",\"\",IFERROR(INDEX('Labour Bill'!$E$13:$E$18,MATCH(C{r},'Labour Bill'!$B$13:$B$18,0)),\"\"))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "G": {
+                "v": "=IF(OR(B{r}=\"\",F{r}=\"\"),\"\",ROUND(N(D{r})*F{r}+N(E{r})*IFERROR(INDEX('Labour Bill'!$G$13:$G$18,MATCH(C{r},'Labour Bill'!$B$13:$B$18,0)),0),2))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "H": {
+                "s": "input",
+                "fmt": "money"
+              },
+              "I": {
+                "v": "=IF(G{r}=\"\",\"\",G{r}-N(H{r}))",
+                "s": "calc",
+                "fmt": "money"
+              },
+              "J": {
+                "s": "input"
+              }
+            }
+          },
+          {
+            "list": "C7:C31",
+            "ref": "'Labour Bill'!$B$13:$B$18"
+          },
+          {
+            "data": [
+              [
+                null,
+                "Ramesh Pawar",
+                "Mason",
+                13,
+                6,
+                null,
+                null,
+                2000
+              ],
+              [
+                null,
+                "Sunil Jadhav",
+                "Mason",
+                13,
+                4,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Ganesh More",
+                "Mason",
+                12,
+                null,
+                null,
+                null,
+                1500
+              ],
+              [
+                null,
+                "Anil Shinde",
+                "Carpenter",
+                13,
+                5,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Vijay Kale",
+                "Carpenter",
+                11,
+                2,
+                null,
+                null,
+                1000
+              ],
+              [
+                null,
+                "Imran Shaikh",
+                "Bar bender",
+                13,
+                4,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Dinesh Gaikwad",
+                "Bar bender",
+                12,
+                null,
+                null,
+                null,
+                500
+              ],
+              [
+                null,
+                "Santosh Lokhande",
+                "Helper (unskilled)",
+                13,
+                3,
+                null,
+                null,
+                1000
+              ],
+              [
+                null,
+                "Rahul Waghmare",
+                "Helper (unskilled)",
+                13,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Mangesh Sathe",
+                "Helper (unskilled)",
+                12,
+                2,
+                null,
+                null,
+                500
+              ],
+              [
+                null,
+                "Prakash Bhosale",
+                "Helper (unskilled)",
+                10,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                "Sachin Kamble",
+                "Helper (unskilled)",
+                13,
+                3,
+                null,
+                null,
+                1500
+              ]
+            ],
+            "at": "A7"
+          },
+          {
+            "c": "A33",
+            "m": "A33:C33",
+            "v": "Totals",
+            "s": "total"
+          },
+          {
+            "c": "D33",
+            "v": "=SUM(D7:D31)",
+            "s": "total",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "E33",
+            "v": "=SUM(E7:E31)",
+            "s": "total",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "F33",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "G33",
+            "v": "=SUM(G7:G31)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "H33",
+            "v": "=SUM(H7:H31)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "I33",
+            "v": "=SUM(I7:I31)",
+            "s": "total",
+            "fmt": "money"
+          },
+          {
+            "c": "J33",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "cf": "I7:I31",
+            "rule": "neg"
+          },
+          {
+            "cf": "F7:F31",
+            "rule": "over",
+            "ref": "AND($C7<>\"\",$F7=\"\")"
+          },
+          {
+            "note": "F6",
+            "text": "Comes from the Labour Bill sheet. A red cell means the category does not match any category on the bill."
+          }
+        ]
+      }
+    ]
+  }
+}

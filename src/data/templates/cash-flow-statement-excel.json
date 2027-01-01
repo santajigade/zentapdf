@@ -1,0 +1,2482 @@
+{
+  "slug": "cash-flow-statement-excel",
+  "category": "excel",
+  "name": "Cash Flow Statement in Excel",
+  "h1": "Cash Flow Statement Format in Excel (XLSX and PDF), Month by Month",
+  "metaTitle": "Cash Flow Statement Format in Excel: Free Monthly Sheet",
+  "metaDescription": "Free cash flow statement format in Excel. Enter money in and out each month under operating, investing and financing, and see opening and closing cash.",
+  "short": "Twelve month cash flow with operating, investing and financing sections, running balance and a yearly statement.",
+  "accent": "#1F6F8B",
+  "maxPages": 2,
+  "useCases": [
+    "Tracking",
+    "Planning"
+  ],
+  "industries": [
+    "Small business",
+    "Retail",
+    "Services"
+  ],
+  "date": "2027-01-01",
+  "intro": "A cash flow statement shows where your cash came from and where it went over a period, split into operating, investing and financing activities. This Excel sheet tracks all three for each month of your year, carries the closing balance into the next month and builds a one page yearly statement you can print. It is a simple format for owners, not the statutory one your accountant files.",
+  "howTo": [
+    "Open the file in Excel, Google Sheets or LibreOffice Calc. It has no macros.",
+    "On the Monthly Cash Flow sheet, type your business name, the month your year starts and your total cash and bank balance on that day.",
+    "Under each month, enter the money that actually came in or went out that month. Type every figure as a plus number. Each row already adds or takes away.",
+    "Put day to day items such as customer receipts, supplier payments, salaries, rent and taxes under operating activities.",
+    "Put buying or selling equipment and vehicles, and money put into fixed deposits or shares, under investing activities.",
+    "Put capital from the owner, loans, loan repayments, interest paid and drawings under financing activities.",
+    "Check the closing cash row. A month in red means the balance went below zero.",
+    "Open the Statement sheet, type your actual cash and bank total at year end and check that the difference is zero. Then print or save both sheets as PDF."
+  ],
+  "guide": [
+    {
+      "h": "What is in the file",
+      "p": [
+        "**Monthly Cash Flow** has 16 rows of money in and out across 12 months, with a year total. It works out the net cash of each section, the net change, the opening balance carried from the month before and the closing balance. The sample is a year for a small appliance shop in rupees, starting April 2026.",
+        "**Statement** lays the year out in the usual vertical form, with money going out in brackets and a subtotal for each section. Below it, a check compares the closing figure with your actual balance, counts the months with negative operating cash and shows the lowest month-end balance and the month it happened."
+      ]
+    },
+    {
+      "h": "Cash flow is not profit",
+      "p": [
+        "A profit and loss account counts sales when you make them and expenses when you owe them. A cash flow statement counts money only when it moves. So a business can show a profit and still run short of cash if customers pay late, stock piles up or loan repayments are large."
+      ]
+    },
+    {
+      "h": "Direct method and where items go",
+      "p": [
+        "This sheet uses the direct method: it lists actual receipts and payments. Accountants often use the indirect method, which starts from net profit and adjusts for items such as depreciation. Both should give the same net cash from operating activities.",
+        "Interest and dividends received sit under investing and interest paid sits under financing, a common choice for a trading or service business. Companies that must publish a cash flow statement follow the accounting standard that applies to them, such as AS 3 or Ind AS 7 in India, so ask your accountant if you need that version."
+      ]
+    }
+  ],
+  "tips": [
+    "Take figures from your bank statement and cash book, not from invoices, so each amount lands in the month the money moved.",
+    "Leave out transfers between your own cash and bank account. They do not change the total.",
+    "Type expected figures for the coming months too, to spot a cash shortfall early."
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a cash flow statement and a cash book?",
+      "a": "A cash book lists every receipt and payment with its date. A cash flow statement groups the totals into operating, investing and financing, month by month. Our cash book template covers the daily record."
+    },
+    {
+      "q": "Can I use it as a cash flow forecast?",
+      "a": "Yes. Type expected receipts and payments for future months instead of actual ones. The closing cash row then shows the months where cash may run short."
+    },
+    {
+      "q": "Why are some figures in brackets on the Statement?",
+      "a": "Brackets mean cash going out. You still type those amounts as plus figures on the Monthly Cash Flow sheet."
+    },
+    {
+      "q": "What if the difference on the Statement is not zero?",
+      "a": "An amount is missing or entered twice. Compare each month's closing figure with your bank statement and cash count to find the month where they stop matching."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload it to Google Drive and open it with Google Sheets. The formulas also work in LibreOffice Calc, with no macros."
+    }
+  ],
+  "related": [
+    "profit-and-loss-statement-excel",
+    "balance-sheet-format-excel",
+    "cash-book-excel",
+    "bank-reconciliation-statement-excel"
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "pdf-to-excel",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Cambria",
+    "sheets": [
+      {
+        "name": "Monthly Cash Flow",
+        "cols": [
+          34,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          10.5,
+          12
+        ],
+        "freeze": 6,
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:N34",
+          "fitHeight": 1,
+          "pageNumbers": false
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              36
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:H1",
+            "v": "Cash Flow Statement",
+            "s": "title"
+          },
+          {
+            "c": "I1",
+            "m": "I1:N1",
+            "v": "Month by month, direct method",
+            "s": "sub",
+            "align": "right"
+          },
+          {
+            "c": "A3",
+            "v": "Business",
+            "s": "label"
+          },
+          {
+            "c": "B3",
+            "m": "B3:E3",
+            "v": "[Kaveri Home Appliances, Mysuru]",
+            "s": "input"
+          },
+          {
+            "c": "A4",
+            "v": "Year starts",
+            "s": "label"
+          },
+          {
+            "c": "B4",
+            "m": "B4:C4",
+            "v": "2026-04-01",
+            "s": "input",
+            "fmt": "mmmm yyyy",
+            "align": "left"
+          },
+          {
+            "c": "G3",
+            "m": "G3:I3",
+            "v": "Opening cash and bank",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "J3",
+            "m": "J3:K3",
+            "v": 185000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G4",
+            "m": "G4:I4",
+            "v": "Closing cash and bank",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "J4",
+            "m": "J4:K4",
+            "v": "=N34",
+            "s": "big",
+            "fmt": "#,##0"
+          },
+          {
+            "height": [
+              4,
+              26
+            ]
+          },
+          {
+            "c": "A5",
+            "m": "A5:N5",
+            "v": "Type every amount as a plus figure in the month the money actually came in or went out. Each row already knows whether it adds or takes away.",
+            "s": "sub"
+          },
+          {
+            "height": [
+              6,
+              26
+            ]
+          },
+          {
+            "c": "A6",
+            "v": "Particulars",
+            "s": "header"
+          },
+          {
+            "c": "B6",
+            "v": "=B4",
+            "s": "header",
+            "fmt": "mmm yy"
+          },
+          {
+            "rows": [
+              6,
+              6
+            ],
+            "cols": {
+              "C": {
+                "v": "=EDATE(B6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "D": {
+                "v": "=EDATE(C6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "E": {
+                "v": "=EDATE(D6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "F": {
+                "v": "=EDATE(E6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "G": {
+                "v": "=EDATE(F6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "H": {
+                "v": "=EDATE(G6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "I": {
+                "v": "=EDATE(H6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "J": {
+                "v": "=EDATE(I6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "K": {
+                "v": "=EDATE(J6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "L": {
+                "v": "=EDATE(K6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              },
+              "M": {
+                "v": "=EDATE(L6,1)",
+                "s": "header",
+                "fmt": "mmm yy"
+              }
+            }
+          },
+          {
+            "c": "N6",
+            "v": "Year",
+            "s": "header"
+          },
+          {
+            "c": "A7",
+            "m": "A7:N7",
+            "v": "A.  OPERATING ACTIVITIES   (money in: +,  money out: -)",
+            "s": "band"
+          },
+          {
+            "c": "A17",
+            "m": "A17:N17",
+            "v": "B.  INVESTING ACTIVITIES",
+            "s": "band"
+          },
+          {
+            "c": "A24",
+            "m": "A24:N24",
+            "v": "C.  FINANCING ACTIVITIES",
+            "s": "band"
+          },
+          {
+            "c": "A8",
+            "v": "Cash received from customers",
+            "s": "plain"
+          },
+          {
+            "c": "B8",
+            "v": 420000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C8",
+            "v": 395000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D8",
+            "v": 410000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E8",
+            "v": 385000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F8",
+            "v": 450000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G8",
+            "v": 520000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H8",
+            "v": 610000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I8",
+            "v": 580000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J8",
+            "v": 470000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K8",
+            "v": 440000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L8",
+            "v": 430000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M8",
+            "v": 560000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N8",
+            "v": "=SUM(B8:M8)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A9",
+            "v": "Other operating receipts",
+            "s": "plain"
+          },
+          {
+            "c": "B9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C9",
+            "v": 2500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F9",
+            "v": 3000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I9",
+            "v": 4200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L9",
+            "v": 1800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M9",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N9",
+            "v": "=SUM(B9:M9)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A10",
+            "v": "Paid to suppliers",
+            "s": "plain"
+          },
+          {
+            "c": "B10",
+            "v": 236000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C10",
+            "v": 221000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D10",
+            "v": 233000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E10",
+            "v": 223500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F10",
+            "v": 258000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G10",
+            "v": 307000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H10",
+            "v": 354000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I10",
+            "v": 331000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J10",
+            "v": 267000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K10",
+            "v": 250000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L10",
+            "v": 245500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M10",
+            "v": 313000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N10",
+            "v": "=SUM(B10:M10)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A11",
+            "v": "Salaries and wages paid",
+            "s": "plain"
+          },
+          {
+            "c": "B11",
+            "v": 68000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C11",
+            "v": 68000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D11",
+            "v": 68000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E11",
+            "v": 68000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F11",
+            "v": 68000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G11",
+            "v": 68000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H11",
+            "v": 102000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I11",
+            "v": 72000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J11",
+            "v": 72000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K11",
+            "v": 72000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L11",
+            "v": 72000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M11",
+            "v": 72000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N11",
+            "v": "=SUM(B11:M11)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A12",
+            "v": "Rent, electricity and phone",
+            "s": "plain"
+          },
+          {
+            "c": "B12",
+            "v": 32500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C12",
+            "v": 33800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D12",
+            "v": 35200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E12",
+            "v": 34100,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F12",
+            "v": 33000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G12",
+            "v": 32400,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H12",
+            "v": 33900,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I12",
+            "v": 34500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J12",
+            "v": 33600,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K12",
+            "v": 32800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L12",
+            "v": 33100,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M12",
+            "v": 34000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N12",
+            "v": "=SUM(B12:M12)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A13",
+            "v": "Other running expenses",
+            "s": "plain"
+          },
+          {
+            "c": "B13",
+            "v": 14200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C13",
+            "v": 12800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D13",
+            "v": 15600,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E13",
+            "v": 13900,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F13",
+            "v": 16400,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G13",
+            "v": 18900,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H13",
+            "v": 22500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I13",
+            "v": 19800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J13",
+            "v": 15200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K13",
+            "v": 14100,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L13",
+            "v": 13800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M13",
+            "v": 17600,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N13",
+            "v": "=SUM(B13:M13)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A14",
+            "v": "Taxes paid (GST, income tax)",
+            "s": "plain"
+          },
+          {
+            "c": "B14",
+            "v": 9800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C14",
+            "v": 21700,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D14",
+            "v": 9200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E14",
+            "v": 8900,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F14",
+            "v": 10400,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G14",
+            "v": 37300,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H14",
+            "v": 14800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I14",
+            "v": 13900,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J14",
+            "v": 34600,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K14",
+            "v": 10100,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L14",
+            "v": 9900,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M14",
+            "v": 39800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N14",
+            "v": "=SUM(B14:M14)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A18",
+            "v": "Sale of fixed assets",
+            "s": "plain"
+          },
+          {
+            "c": "B18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G18",
+            "v": 45000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M18",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N18",
+            "v": "=SUM(B18:M18)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A19",
+            "v": "Interest and dividends received",
+            "s": "plain"
+          },
+          {
+            "c": "B19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D19",
+            "v": 3200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G19",
+            "v": 3200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J19",
+            "v": 3300,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L19",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M19",
+            "v": 3300,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N19",
+            "v": "=SUM(B19:M19)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A20",
+            "v": "Purchase of fixed assets",
+            "s": "plain"
+          },
+          {
+            "c": "B20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C20",
+            "v": 85000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K20",
+            "v": 120000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M20",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N20",
+            "v": "=SUM(B20:M20)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A21",
+            "v": "Investments made (FD, shares)",
+            "s": "plain"
+          },
+          {
+            "c": "B21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E21",
+            "v": 100000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M21",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N21",
+            "v": "=SUM(B21:M21)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A25",
+            "v": "Capital put in by owner",
+            "s": "plain"
+          },
+          {
+            "c": "B25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K25",
+            "v": 50000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M25",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N25",
+            "v": "=SUM(B25:M25)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A26",
+            "v": "Loans received",
+            "s": "plain"
+          },
+          {
+            "c": "B26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K26",
+            "v": 90000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M26",
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N26",
+            "v": "=SUM(B26:M26)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A27",
+            "v": "Loan repayments (principal)",
+            "s": "plain"
+          },
+          {
+            "c": "B27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K27",
+            "v": 8000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L27",
+            "v": 11500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M27",
+            "v": 11500,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N27",
+            "v": "=SUM(B27:M27)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A28",
+            "v": "Interest paid on loans",
+            "s": "plain"
+          },
+          {
+            "c": "B28",
+            "v": 2400,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C28",
+            "v": 2350,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D28",
+            "v": 2300,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E28",
+            "v": 2250,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F28",
+            "v": 2200,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G28",
+            "v": 2150,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H28",
+            "v": 2100,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I28",
+            "v": 2050,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J28",
+            "v": 2000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K28",
+            "v": 1950,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L28",
+            "v": 2800,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M28",
+            "v": 2750,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N28",
+            "v": "=SUM(B28:M28)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A29",
+            "v": "Drawings or dividends paid",
+            "s": "plain"
+          },
+          {
+            "c": "B29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "C29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "D29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "E29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "F29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "G29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "H29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "I29",
+            "v": 35000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "J29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "K29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "L29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "M29",
+            "v": 20000,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "N29",
+            "v": "=SUM(B29:M29)",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A15",
+            "v": "Net cash from operating activities",
+            "s": "total"
+          },
+          {
+            "c": "B15",
+            "v": "=N(B8)+N(B9)-SUM(B10:B14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "C15",
+            "v": "=N(C8)+N(C9)-SUM(C10:C14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "D15",
+            "v": "=N(D8)+N(D9)-SUM(D10:D14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "E15",
+            "v": "=N(E8)+N(E9)-SUM(E10:E14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "F15",
+            "v": "=N(F8)+N(F9)-SUM(F10:F14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "G15",
+            "v": "=N(G8)+N(G9)-SUM(G10:G14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "H15",
+            "v": "=N(H8)+N(H9)-SUM(H10:H14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "I15",
+            "v": "=N(I8)+N(I9)-SUM(I10:I14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "J15",
+            "v": "=N(J8)+N(J9)-SUM(J10:J14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "K15",
+            "v": "=N(K8)+N(K9)-SUM(K10:K14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "L15",
+            "v": "=N(L8)+N(L9)-SUM(L10:L14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "M15",
+            "v": "=N(M8)+N(M9)-SUM(M10:M14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "N15",
+            "v": "=N(N8)+N(N9)-SUM(N10:N14)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "A22",
+            "v": "Net cash from investing activities",
+            "s": "total"
+          },
+          {
+            "c": "B22",
+            "v": "=N(B18)+N(B19)-SUM(B20:B21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "C22",
+            "v": "=N(C18)+N(C19)-SUM(C20:C21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "D22",
+            "v": "=N(D18)+N(D19)-SUM(D20:D21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "E22",
+            "v": "=N(E18)+N(E19)-SUM(E20:E21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "F22",
+            "v": "=N(F18)+N(F19)-SUM(F20:F21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "G22",
+            "v": "=N(G18)+N(G19)-SUM(G20:G21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "H22",
+            "v": "=N(H18)+N(H19)-SUM(H20:H21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "I22",
+            "v": "=N(I18)+N(I19)-SUM(I20:I21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "J22",
+            "v": "=N(J18)+N(J19)-SUM(J20:J21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "K22",
+            "v": "=N(K18)+N(K19)-SUM(K20:K21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "L22",
+            "v": "=N(L18)+N(L19)-SUM(L20:L21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "M22",
+            "v": "=N(M18)+N(M19)-SUM(M20:M21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "N22",
+            "v": "=N(N18)+N(N19)-SUM(N20:N21)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "A30",
+            "v": "Net cash from financing activities",
+            "s": "total"
+          },
+          {
+            "c": "B30",
+            "v": "=N(B25)+N(B26)-SUM(B27:B29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "C30",
+            "v": "=N(C25)+N(C26)-SUM(C27:C29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "D30",
+            "v": "=N(D25)+N(D26)-SUM(D27:D29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "E30",
+            "v": "=N(E25)+N(E26)-SUM(E27:E29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "F30",
+            "v": "=N(F25)+N(F26)-SUM(F27:F29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "G30",
+            "v": "=N(G25)+N(G26)-SUM(G27:G29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "H30",
+            "v": "=N(H25)+N(H26)-SUM(H27:H29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "I30",
+            "v": "=N(I25)+N(I26)-SUM(I27:I29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "J30",
+            "v": "=N(J25)+N(J26)-SUM(J27:J29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "K30",
+            "v": "=N(K25)+N(K26)-SUM(K27:K29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "L30",
+            "v": "=N(L25)+N(L26)-SUM(L27:L29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "M30",
+            "v": "=N(M25)+N(M26)-SUM(M27:M29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "N30",
+            "v": "=N(N25)+N(N26)-SUM(N27:N29)",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "A32",
+            "v": "Opening cash and bank",
+            "s": "label"
+          },
+          {
+            "c": "B32",
+            "v": "=J3",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "rows": [
+              32,
+              32
+            ],
+            "cols": {
+              "C": {
+                "v": "=B34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "D": {
+                "v": "=C34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "E": {
+                "v": "=D34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "F": {
+                "v": "=E34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "G": {
+                "v": "=F34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "H": {
+                "v": "=G34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "I": {
+                "v": "=H34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "J": {
+                "v": "=I34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "K": {
+                "v": "=J34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "L": {
+                "v": "=K34",
+                "s": "calc",
+                "fmt": "#,##0"
+              },
+              "M": {
+                "v": "=L34",
+                "s": "calc",
+                "fmt": "#,##0"
+              }
+            }
+          },
+          {
+            "c": "N32",
+            "v": "=B32",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A33",
+            "v": "Net change in cash (A + B + C)",
+            "s": "label"
+          },
+          {
+            "c": "B33",
+            "v": "=B15+B22+B30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "C33",
+            "v": "=C15+C22+C30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "D33",
+            "v": "=D15+D22+D30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "E33",
+            "v": "=E15+E22+E30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "F33",
+            "v": "=F15+F22+F30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "G33",
+            "v": "=G15+G22+G30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "H33",
+            "v": "=H15+H22+H30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "I33",
+            "v": "=I15+I22+I30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "J33",
+            "v": "=J15+J22+J30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "K33",
+            "v": "=K15+K22+K30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "L33",
+            "v": "=L15+L22+L30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "M33",
+            "v": "=M15+M22+M30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "N33",
+            "v": "=N15+N22+N30",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "height": [
+              34,
+              24
+            ]
+          },
+          {
+            "c": "A34",
+            "v": "Closing cash and bank",
+            "s": "total"
+          },
+          {
+            "c": "B34",
+            "v": "=B32+B33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "C34",
+            "v": "=C32+C33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "D34",
+            "v": "=D32+D33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "E34",
+            "v": "=E32+E33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "F34",
+            "v": "=F32+F33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "G34",
+            "v": "=G32+G33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "H34",
+            "v": "=H32+H33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "I34",
+            "v": "=I32+I33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "J34",
+            "v": "=J32+J33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "K34",
+            "v": "=K32+K33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "L34",
+            "v": "=L32+L33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "M34",
+            "v": "=M32+M33",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "N34",
+            "v": "=M34",
+            "s": "total",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "note": "A19",
+            "text": "Interest and dividends received are shown under investing, and interest paid under financing, which is common for a trading or service business. Your accountant may place them under operating."
+          },
+          {
+            "note": "A14",
+            "text": "GST paid to the government and income tax paid. If you want GST to sit outside operating cash, leave it out of both sales receipts and this row."
+          },
+          {
+            "cf": "B34:M34",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "name": "Statement",
+        "cols": [
+          50,
+          15,
+          16
+        ],
+        "page": {
+          "orientation": "portrait",
+          "area": "A1:C41",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              36
+            ]
+          },
+          {
+            "c": "A1",
+            "m": "A1:C1",
+            "v": "Cash Flow Statement",
+            "s": "title"
+          },
+          {
+            "c": "A2",
+            "m": "A2:C2",
+            "v": "='Monthly Cash Flow'!B3&\"  |  Year \"&TEXT('Monthly Cash Flow'!B4,\"mmm yyyy\")&\" to \"&TEXT(EDATE('Monthly Cash Flow'!B4,11),\"mmm yyyy\")",
+            "s": "sub"
+          },
+          {
+            "height": [
+              4,
+              26
+            ]
+          },
+          {
+            "row": 4,
+            "from": "A",
+            "v": [
+              "Particulars",
+              "Amount",
+              "Total"
+            ],
+            "s": "header"
+          },
+          {
+            "c": "A5",
+            "m": "A5:C5",
+            "v": "A. Cash flow from operating activities",
+            "s": "band"
+          },
+          {
+            "c": "A6",
+            "v": "    Cash received from customers",
+            "s": "plain"
+          },
+          {
+            "c": "B6",
+            "v": "='Monthly Cash Flow'!N8",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A7",
+            "v": "    Other operating receipts",
+            "s": "plain"
+          },
+          {
+            "c": "B7",
+            "v": "='Monthly Cash Flow'!N9",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A8",
+            "v": "    Paid to suppliers",
+            "s": "plain"
+          },
+          {
+            "c": "B8",
+            "v": "=-'Monthly Cash Flow'!N10",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A9",
+            "v": "    Salaries and wages paid",
+            "s": "plain"
+          },
+          {
+            "c": "B9",
+            "v": "=-'Monthly Cash Flow'!N11",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A10",
+            "v": "    Rent, electricity and phone",
+            "s": "plain"
+          },
+          {
+            "c": "B10",
+            "v": "=-'Monthly Cash Flow'!N12",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A11",
+            "v": "    Other running expenses",
+            "s": "plain"
+          },
+          {
+            "c": "B11",
+            "v": "=-'Monthly Cash Flow'!N13",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A12",
+            "v": "    Taxes paid (GST, income tax)",
+            "s": "plain"
+          },
+          {
+            "c": "B12",
+            "v": "=-'Monthly Cash Flow'!N14",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A13",
+            "v": "Net cash from operating activities (A)",
+            "s": "label"
+          },
+          {
+            "c": "C13",
+            "v": "='Monthly Cash Flow'!N15",
+            "s": "total",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A14",
+            "m": "A14:C14",
+            "v": "B. Cash flow from investing activities",
+            "s": "band"
+          },
+          {
+            "c": "A15",
+            "v": "    Sale of fixed assets",
+            "s": "plain"
+          },
+          {
+            "c": "B15",
+            "v": "='Monthly Cash Flow'!N18",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A16",
+            "v": "    Interest and dividends received",
+            "s": "plain"
+          },
+          {
+            "c": "B16",
+            "v": "='Monthly Cash Flow'!N19",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A17",
+            "v": "    Purchase of fixed assets",
+            "s": "plain"
+          },
+          {
+            "c": "B17",
+            "v": "=-'Monthly Cash Flow'!N20",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A18",
+            "v": "    Investments made (FD, shares)",
+            "s": "plain"
+          },
+          {
+            "c": "B18",
+            "v": "=-'Monthly Cash Flow'!N21",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A19",
+            "v": "Net cash from investing activities (B)",
+            "s": "label"
+          },
+          {
+            "c": "C19",
+            "v": "='Monthly Cash Flow'!N22",
+            "s": "total",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A20",
+            "m": "A20:C20",
+            "v": "C. Cash flow from financing activities",
+            "s": "band"
+          },
+          {
+            "c": "A21",
+            "v": "    Capital put in by owner",
+            "s": "plain"
+          },
+          {
+            "c": "B21",
+            "v": "='Monthly Cash Flow'!N25",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A22",
+            "v": "    Loans received",
+            "s": "plain"
+          },
+          {
+            "c": "B22",
+            "v": "='Monthly Cash Flow'!N26",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A23",
+            "v": "    Loan repayments (principal)",
+            "s": "plain"
+          },
+          {
+            "c": "B23",
+            "v": "=-'Monthly Cash Flow'!N27",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A24",
+            "v": "    Interest paid on loans",
+            "s": "plain"
+          },
+          {
+            "c": "B24",
+            "v": "=-'Monthly Cash Flow'!N28",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A25",
+            "v": "    Drawings or dividends paid",
+            "s": "plain"
+          },
+          {
+            "c": "B25",
+            "v": "=-'Monthly Cash Flow'!N29",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A26",
+            "v": "Net cash from financing activities (C)",
+            "s": "label"
+          },
+          {
+            "c": "C26",
+            "v": "='Monthly Cash Flow'!N30",
+            "s": "total",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A28",
+            "v": "Net increase or decrease in cash (A + B + C)",
+            "s": "label"
+          },
+          {
+            "c": "C28",
+            "v": "=C13+C19+C26",
+            "s": "calc",
+            "fmt": "#,##0;(#,##0)"
+          },
+          {
+            "c": "A29",
+            "v": "Add: opening cash and bank",
+            "s": "label"
+          },
+          {
+            "c": "C29",
+            "v": "='Monthly Cash Flow'!J3",
+            "s": "calc",
+            "fmt": "#,##0"
+          },
+          {
+            "height": [
+              30,
+              24
+            ]
+          },
+          {
+            "c": "A30",
+            "v": "Closing cash and bank",
+            "s": "total"
+          },
+          {
+            "c": "B30",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "C30",
+            "v": "=C28+C29",
+            "s": "big",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A32",
+            "m": "A32:C32",
+            "v": "CHECK AGAINST YOUR BOOKS",
+            "s": "band"
+          },
+          {
+            "c": "A33",
+            "v": "Actual cash in hand and bank balance at year end",
+            "s": "label"
+          },
+          {
+            "c": "C33",
+            "v": 447100,
+            "s": "input",
+            "fmt": "#,##0"
+          },
+          {
+            "c": "A34",
+            "v": "Difference (should be zero)",
+            "s": "label"
+          },
+          {
+            "c": "C34",
+            "v": "=IF(C33=\"\",\"\",C33-C30)",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "cf": "C34",
+            "rule": "over",
+            "ref": "AND(ISNUMBER(C34),C34<>0)"
+          },
+          {
+            "c": "A35",
+            "v": "Months with operating cash below zero",
+            "s": "label"
+          },
+          {
+            "c": "C35",
+            "v": "=COUNTIF('Monthly Cash Flow'!B15:M15,\"<0\")",
+            "s": "calc",
+            "fmt": "0"
+          },
+          {
+            "c": "A36",
+            "v": "Lowest month-end cash and bank",
+            "s": "label"
+          },
+          {
+            "c": "C36",
+            "v": "=MIN('Monthly Cash Flow'!B34:M34)",
+            "s": "calc",
+            "fmt": "#,##0;[Red]-#,##0"
+          },
+          {
+            "c": "A37",
+            "v": "Month of lowest cash",
+            "s": "label"
+          },
+          {
+            "c": "C37",
+            "v": "=INDEX('Monthly Cash Flow'!B6:M6,MATCH(MIN('Monthly Cash Flow'!B34:M34),'Monthly Cash Flow'!B34:M34,0))",
+            "s": "calc",
+            "fmt": "mmm yyyy",
+            "align": "right"
+          },
+          {
+            "c": "A39",
+            "m": "A39:C40",
+            "v": "Figures in brackets are cash going out. This statement uses the direct method and is a management format, not a statutory one.",
+            "s": "note"
+          },
+          {
+            "c": "A41",
+            "m": "A41:C41",
+            "v": "Prepared by ____________________          Date ____________",
+            "s": "plain"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1132,8 +1132,8 @@
    "slug": "cash-flow-statement-excel",
    "category": "excel",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2027-01-01",
    "note": "Simple cash flow statement in Excel with operating, investing and financing sections and opening and closing cash; not a statutory format. IN 480/mo, US 260/mo."
   },
   {
@@ -1141,8 +1141,8 @@
    "slug": "labour-bill-format",
    "category": "invoice",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2027-01-01",
    "note": "Labour contractor bill with workers, days, daily rates and advances; check GST and labour rules. IN 480/mo."
   },
   {
