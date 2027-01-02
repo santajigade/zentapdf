@@ -1,0 +1,1327 @@
+{
+  "slug": "shift-schedule-excel",
+  "category": "excel",
+  "name": "Shift Schedule Template Excel",
+  "h1": "Shift Schedule Template in Excel (Weekly Staff Roster, XLSX and PDF)",
+  "metaTitle": "Shift Schedule Template Excel: Free Weekly Staff Roster",
+  "metaDescription": "Free weekly shift schedule in Excel. Pick shift codes from a drop-down; paid hours, days off, coverage gaps and short rest between shifts show by themselves.",
+  "short": "Weekly staff roster with shift codes, paid hours per person, coverage count per shift and rest checks.",
+  "accent": "#5B3E96",
+  "useCases": [
+    "HR",
+    "Planning",
+    "Tracking"
+  ],
+  "industries": [
+    "Retail",
+    "Hospitality",
+    "Healthcare",
+    "Small business"
+  ],
+  "date": "2027-01-02",
+  "related": [
+    "timesheet-template-excel",
+    "attendance-sheet-excel",
+    "salary-sheet-excel"
+  ],
+  "intro": "This shift schedule template in Excel lets you plan a week of shifts for up to 14 people on one landscape page. You pick a shift code for each person and day from a drop-down, and the sheet works out paid hours, days off, how many people are on each shift and where you are short. It comes with a sample roster for a retail store.",
+  "howTo": [
+    "Download the Excel file and open it in Microsoft Excel, Google Sheets or LibreOffice Calc.",
+    "Type the Monday (or first day) of the week in Week starting. All the day and date headings update by themselves.",
+    "Edit the shift codes table to match your business: names, start and end times and break minutes.",
+    "Set the maximum hours a person should work in a week in cell H5.",
+    "Replace the sample names and roles, then pick a code for each day from the drop-down: a working shift, OFF or L for leave.",
+    "Type how many people you need on each shift in the Coverage table and fix any day that turns red.",
+    "Check the Paid hours and Rest check columns, then print or save as PDF for your team."
+  ],
+  "guide": [
+    {
+      "h": "What is inside the file",
+      "p": [
+        "One sheet with three parts. The shift codes table holds 4 working shifts (Morning, Evening, Night and General) plus Weekly off and Leave. The roster has Employee, Role, 7 day columns, Shifts, Paid hours, Off or leave and Rest check, with a totals row. Each code has its own colour.",
+        "The coverage table counts people on each shift for every day, compares it with the number you need and shows Covered or Add staff. It also shows people on leave and paid hours planned for each day."
+      ]
+    },
+    {
+      "h": "How the formulas work",
+      "p": [
+        "Paid hours for a shift is the end time minus the start time minus the break. The formula uses MOD, so a 22:00 to 06:00 night shift counts as 7.5 paid hours after a 30 minute break. Hours turn red above the limit in H5, as in the sample row for Suresh, who is on nights all 7 days.",
+        "Rest check shows Short rest when someone works an Evening or Night shift and then an early shift the next day, such as Karan's Saturday evening and Sunday morning."
+      ]
+    },
+    {
+      "h": "Share the schedule early",
+      "p": [
+        "Collect availability and leave requests before you build the week, and share the schedule as early as you can. Many scheduling guides suggest at least one week ahead."
+      ]
+    },
+    {
+      "h": "Rules differ by place",
+      "p": [
+        "Limits on daily and weekly hours, breaks, night work, rest between shifts, overtime pay and how far ahead a schedule must be given depend on the country, state, industry and the employment contract. The 48 hour limit in the sample is only an example. Check the labour rules that apply to you or ask your HR team."
+      ]
+    }
+  ],
+  "tips": [
+    "Make a copy of the sheet tab for each week so you keep a record of past rosters.",
+    "Fill the coverage numbers first, then assign people until no day is red.",
+    "Use the Role column to make sure every shift has a supervisor or key holder."
+  ],
+  "faqs": [
+    {
+      "q": "Can I add more shift types?",
+      "a": "Rows 9 to 12 hold 4 working shifts. Change a code, name or times there and the drop-down, colours and totals use the new values. Keep OFF and L in rows 13 and 14."
+    },
+    {
+      "q": "Does it work in Google Sheets?",
+      "a": "Yes. Upload the file to Google Drive and open it with Google Sheets. The drop-downs, colours and formulas all work there."
+    },
+    {
+      "q": "How many employees can I schedule?",
+      "a": "The roster has 14 rows. For a bigger team, insert rows inside the roster and copy the formulas down from the row above."
+    },
+    {
+      "q": "Does it calculate overtime pay?",
+      "a": "No. It shows paid hours per person and flags anyone above your weekly limit. Overtime pay rules vary, so work out pay separately or use our timesheet template."
+    },
+    {
+      "q": "Can I print it for the notice board?",
+      "a": "Yes. It prints on one landscape A4 page with the colour codes, or you can save it as PDF and share it with your team."
+    }
+  ],
+  "tools": [
+    "excel-to-pdf",
+    "pdf-to-excel",
+    "merge-pdf",
+    "compress-pdf"
+  ],
+  "sheet": {
+    "font": "Trebuchet MS",
+    "sheets": [
+      {
+        "name": "Shift Schedule",
+        "cols": [
+          7,
+          19,
+          16,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          8,
+          9,
+          9,
+          11
+        ],
+        "freeze": 17,
+        "tab": "#5B3E96",
+        "page": {
+          "orientation": "landscape",
+          "area": "A1:N46",
+          "fitHeight": 1
+        },
+        "cells": [
+          {
+            "height": [
+              1,
+              34
+            ]
+          },
+          {
+            "c": "A1",
+            "v": "WEEKLY SHIFT SCHEDULE",
+            "s": "title",
+            "m": "A1:H1"
+          },
+          {
+            "c": "I1",
+            "v": "[Business or team name]",
+            "s": "big",
+            "m": "I1:N1"
+          },
+          {
+            "c": "A2",
+            "v": "[Address or branch]   |   Pick shift codes from the drop-down. White cells are for you to fill; tinted cells work out by themselves.",
+            "s": "sub",
+            "m": "A2:N2"
+          },
+          {
+            "c": "A4",
+            "v": "Week starting",
+            "s": "label",
+            "m": "A4:B4"
+          },
+          {
+            "c": "C4",
+            "v": "2027-01-04",
+            "s": "input",
+            "fmt": "dddd, dd mmm yyyy",
+            "align": "left",
+            "m": "C4:E4"
+          },
+          {
+            "c": "A5",
+            "v": "Week ending",
+            "s": "label",
+            "m": "A5:B5"
+          },
+          {
+            "c": "C5",
+            "v": "=C4+6",
+            "s": "calc",
+            "fmt": "dddd, dd mmm yyyy",
+            "align": "left",
+            "m": "C5:E5"
+          },
+          {
+            "c": "F4",
+            "v": "Location or team",
+            "s": "label",
+            "m": "F4:G4"
+          },
+          {
+            "c": "H4",
+            "v": "Store 2, Baner",
+            "s": "input",
+            "m": "H4:J4"
+          },
+          {
+            "c": "F5",
+            "v": "Max hours a person",
+            "s": "label",
+            "m": "F5:G5"
+          },
+          {
+            "c": "H5",
+            "v": 48,
+            "s": "input",
+            "fmt": "0",
+            "align": "center"
+          },
+          {
+            "c": "I5",
+            "v": "hours a week",
+            "s": "sub",
+            "m": "I5:J5"
+          },
+          {
+            "c": "K4",
+            "v": "Prepared by",
+            "s": "label",
+            "m": "K4:L4"
+          },
+          {
+            "c": "M4",
+            "v": "[Name]",
+            "s": "input",
+            "m": "M4:N4"
+          },
+          {
+            "c": "K5",
+            "v": "Shared with staff on",
+            "s": "label",
+            "m": "K5:L5"
+          },
+          {
+            "c": "M5",
+            "v": "2026-12-28",
+            "s": "input",
+            "fmt": "date",
+            "align": "left",
+            "m": "M5:N5"
+          },
+          {
+            "c": "A7",
+            "v": "SHIFT CODES  (change names and times to match your business)",
+            "s": "band",
+            "m": "A7:F7"
+          },
+          {
+            "c": "H7",
+            "v": "HOW TO READ THIS SHEET",
+            "s": "band",
+            "m": "H7:N7"
+          },
+          {
+            "height": [
+              8,
+              28
+            ]
+          },
+          {
+            "row": 8,
+            "from": "A",
+            "v": [
+              "Code",
+              "Shift name",
+              "Start",
+              "End",
+              "Break (min)",
+              "Paid hours"
+            ],
+            "s": "header"
+          },
+          {
+            "rows": [
+              9,
+              14
+            ],
+            "cols": {
+              "A": {
+                "s": "input",
+                "align": "center",
+                "bold": true
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input",
+                "fmt": "hh:mm",
+                "align": "center"
+              },
+              "D": {
+                "s": "input",
+                "fmt": "hh:mm",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "fmt": "0",
+                "align": "center"
+              },
+              "F": {
+                "v": "=IF(OR(C{r}=\"\",D{r}=\"\"),0,ROUND(MOD(D{r}-C{r},1)*24-E{r}/60,2))",
+                "s": "calc",
+                "fmt": "0.0#",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "M",
+                "Morning",
+                0.25,
+                0.5833333333333334,
+                30
+              ],
+              [
+                "E",
+                "Evening",
+                0.5833333333333334,
+                0.9166666666666666,
+                30
+              ],
+              [
+                "N",
+                "Night",
+                0.9166666666666666,
+                0.25,
+                30
+              ],
+              [
+                "G",
+                "General",
+                0.375,
+                0.75,
+                60
+              ],
+              [
+                "OFF",
+                "Weekly off",
+                null,
+                null,
+                null
+              ],
+              [
+                "L",
+                "Leave",
+                null,
+                null,
+                null
+              ]
+            ],
+            "at": "A9"
+          },
+          {
+            "c": "H8",
+            "v": "Paid hours = end time minus start time minus the break. A night shift that ends the next morning is counted correctly. Rows 9 to 12 are working shifts; keep OFF and L in rows 13 and 14 as non-working codes.\n\nRoster: each person's shifts, paid hours and days off add up on the right. Hours turn red above the limit in H5. Rest check warns when a person ends an evening or night shift and starts an early shift the next day.\n\nCoverage: type how many people you need on each shift in column C. A day turns red when fewer people are scheduled.",
+            "s": "note",
+            "m": "H8:N14"
+          },
+          {
+            "c": "A16",
+            "v": "ROSTER",
+            "s": "band",
+            "m": "A16:N16"
+          },
+          {
+            "height": [
+              17,
+              32
+            ]
+          },
+          {
+            "c": "A17",
+            "v": "#",
+            "s": "header"
+          },
+          {
+            "c": "B17",
+            "v": "Employee",
+            "s": "header"
+          },
+          {
+            "c": "C17",
+            "v": "Role",
+            "s": "header"
+          },
+          {
+            "c": "D17",
+            "v": "=$C$4+0",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "E17",
+            "v": "=$C$4+1",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "F17",
+            "v": "=$C$4+2",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "G17",
+            "v": "=$C$4+3",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "H17",
+            "v": "=$C$4+4",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "I17",
+            "v": "=$C$4+5",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "J17",
+            "v": "=$C$4+6",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "K17",
+            "v": "Shifts",
+            "s": "header"
+          },
+          {
+            "c": "L17",
+            "v": "Paid hours",
+            "s": "header"
+          },
+          {
+            "c": "M17",
+            "v": "Off or leave",
+            "s": "header"
+          },
+          {
+            "c": "N17",
+            "v": "Rest check",
+            "s": "header"
+          },
+          {
+            "rows": [
+              18,
+              31
+            ],
+            "cols": {
+              "A": {
+                "v": "=IF(B{r}=\"\",\"\",ROW()-17)",
+                "s": "calc",
+                "align": "center"
+              },
+              "B": {
+                "s": "input"
+              },
+              "C": {
+                "s": "input"
+              },
+              "D": {
+                "s": "input",
+                "align": "center"
+              },
+              "E": {
+                "s": "input",
+                "align": "center"
+              },
+              "F": {
+                "s": "input",
+                "align": "center"
+              },
+              "G": {
+                "s": "input",
+                "align": "center"
+              },
+              "H": {
+                "s": "input",
+                "align": "center"
+              },
+              "I": {
+                "s": "input",
+                "align": "center"
+              },
+              "J": {
+                "s": "input",
+                "align": "center"
+              },
+              "K": {
+                "v": "=IF(COUNTA(D{r}:J{r})=0,\"\",COUNTA(D{r}:J{r})-COUNTIF(D{r}:J{r},$A$13)-COUNTIF(D{r}:J{r},$A$14))",
+                "s": "calc",
+                "align": "center"
+              },
+              "L": {
+                "v": "=IF(COUNTA(D{r}:J{r})=0,\"\",SUMPRODUCT(COUNTIF(D{r}:J{r},$A$9:$A$14)*$F$9:$F$14))",
+                "s": "calc",
+                "fmt": "0.0",
+                "align": "center"
+              },
+              "M": {
+                "v": "=IF(COUNTA(D{r}:J{r})=0,\"\",COUNTIF(D{r}:J{r},$A$13)+COUNTIF(D{r}:J{r},$A$14))",
+                "s": "calc",
+                "align": "center"
+              },
+              "N": {
+                "v": "=IF(SUMPRODUCT((D{r}:I{r}=$A$10)*(E{r}:J{r}=$A$9))+SUMPRODUCT((D{r}:I{r}=$A$11)*(E{r}:J{r}=$A$9))+SUMPRODUCT((D{r}:I{r}=$A$11)*(E{r}:J{r}=$A$12))>0,\"Short rest\",\"\")",
+                "s": "calc",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "data": [
+              [
+                "Fatima Khan",
+                "Store manager",
+                "G",
+                "G",
+                "G",
+                "G",
+                "G",
+                "OFF",
+                "OFF"
+              ],
+              [
+                "Rahul Patil",
+                "Shift supervisor",
+                "M",
+                "M",
+                "M",
+                "M",
+                "M",
+                "OFF",
+                "M"
+              ],
+              [
+                "Sneha Kulkarni",
+                "Shift supervisor",
+                "E",
+                "E",
+                "E",
+                "E",
+                "OFF",
+                "E",
+                "E"
+              ],
+              [
+                "Imran Shaikh",
+                "Cashier",
+                "M",
+                "M",
+                "OFF",
+                "M",
+                "M",
+                "M",
+                "M"
+              ],
+              [
+                "Pooja Iyer",
+                "Cashier",
+                "E",
+                "E",
+                "E",
+                "OFF",
+                "E",
+                "E",
+                "L"
+              ],
+              [
+                "Karan Mehta",
+                "Cashier",
+                "OFF",
+                "E",
+                "E",
+                "E",
+                "E",
+                "E",
+                "M"
+              ],
+              [
+                "Anita Das",
+                "Stock assistant",
+                "M",
+                "OFF",
+                "M",
+                "M",
+                "M",
+                "M",
+                "OFF"
+              ],
+              [
+                "Vikram Singh",
+                "Stock assistant",
+                "OFF",
+                "G",
+                "G",
+                "G",
+                "G",
+                "G",
+                "G"
+              ],
+              [
+                "Suresh Yadav",
+                "Security guard",
+                "N",
+                "N",
+                "N",
+                "N",
+                "N",
+                "N",
+                "N"
+              ],
+              [
+                "Ramesh Gowda",
+                "Security guard",
+                "N",
+                "N",
+                "OFF",
+                "OFF",
+                "N",
+                "N",
+                "N"
+              ],
+              [
+                "Deepak Rao",
+                "Security guard",
+                "OFF",
+                "OFF",
+                "N",
+                "N",
+                "OFF",
+                "OFF",
+                "OFF"
+              ]
+            ],
+            "at": "B18"
+          },
+          {
+            "list": "D18:J31",
+            "ref": "$A$9:$A$14"
+          },
+          {
+            "cf": "D18:J31",
+            "rule": "fill",
+            "ref": "AND(D18<>\"\",D18=$A$9)",
+            "color": "#FEF3C7",
+            "text": "#92400E"
+          },
+          {
+            "cf": "D18:J31",
+            "rule": "fill",
+            "ref": "AND(D18<>\"\",D18=$A$10)",
+            "color": "#FFE4D6",
+            "text": "#9A3412"
+          },
+          {
+            "cf": "D18:J31",
+            "rule": "fill",
+            "ref": "AND(D18<>\"\",D18=$A$11)",
+            "color": "#2E3A6B",
+            "text": "#FFFFFF"
+          },
+          {
+            "cf": "D18:J31",
+            "rule": "fill",
+            "ref": "AND(D18<>\"\",D18=$A$12)",
+            "color": "#DCFCE7",
+            "text": "#166534"
+          },
+          {
+            "cf": "D18:J31",
+            "rule": "fill",
+            "ref": "AND(D18<>\"\",D18=$A$13)",
+            "color": "#F3F4F6",
+            "text": "#6B7280"
+          },
+          {
+            "cf": "D18:J31",
+            "rule": "fill",
+            "ref": "AND(D18<>\"\",D18=$A$14)",
+            "color": "#FCE7F3",
+            "text": "#9D174D"
+          },
+          {
+            "cf": "L18:L31",
+            "rule": "over",
+            "ref": "AND(ISNUMBER(L18),L18>$H$5)"
+          },
+          {
+            "cf": "N18:N31",
+            "rule": "over",
+            "ref": "N18<>\"\""
+          },
+          {
+            "c": "B32",
+            "v": "Totals",
+            "s": "label",
+            "align": "right"
+          },
+          {
+            "c": "C32",
+            "v": "",
+            "s": "total"
+          },
+          {
+            "c": "D32",
+            "v": "=COUNTA(D18:D31)-COUNTIF(D18:D31,$A$13)-COUNTIF(D18:D31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "E32",
+            "v": "=COUNTA(E18:E31)-COUNTIF(E18:E31,$A$13)-COUNTIF(E18:E31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "F32",
+            "v": "=COUNTA(F18:F31)-COUNTIF(F18:F31,$A$13)-COUNTIF(F18:F31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "G32",
+            "v": "=COUNTA(G18:G31)-COUNTIF(G18:G31,$A$13)-COUNTIF(G18:G31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "H32",
+            "v": "=COUNTA(H18:H31)-COUNTIF(H18:H31,$A$13)-COUNTIF(H18:H31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "I32",
+            "v": "=COUNTA(I18:I31)-COUNTIF(I18:I31,$A$13)-COUNTIF(I18:I31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "J32",
+            "v": "=COUNTA(J18:J31)-COUNTIF(J18:J31,$A$13)-COUNTIF(J18:J31,$A$14)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "K32",
+            "v": "=SUM(K18:K31)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "L32",
+            "v": "=SUM(L18:L31)",
+            "s": "total",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "M32",
+            "v": "=SUM(M18:M31)",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "N32",
+            "v": "=COUNTIF(N18:N31,\"Short rest\")&\" to check\"",
+            "s": "total",
+            "align": "center"
+          },
+          {
+            "c": "A33",
+            "v": "Totals row: people working each day, all shifts, paid hours, days off and rest warnings.",
+            "s": "note",
+            "m": "A33:N33"
+          },
+          {
+            "c": "A35",
+            "v": "COVERAGE  (people scheduled on each shift)",
+            "s": "band",
+            "m": "A35:N35"
+          },
+          {
+            "height": [
+              36,
+              28
+            ]
+          },
+          {
+            "c": "A36",
+            "v": "Code",
+            "s": "header"
+          },
+          {
+            "c": "B36",
+            "v": "Shift",
+            "s": "header"
+          },
+          {
+            "c": "C36",
+            "v": "Needed a day",
+            "s": "header"
+          },
+          {
+            "c": "D36",
+            "v": "=$C$4+0",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "E36",
+            "v": "=$C$4+1",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "F36",
+            "v": "=$C$4+2",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "G36",
+            "v": "=$C$4+3",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "H36",
+            "v": "=$C$4+4",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "I36",
+            "v": "=$C$4+5",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "J36",
+            "v": "=$C$4+6",
+            "s": "header",
+            "fmt": "ddd dd mmm",
+            "wrap": true
+          },
+          {
+            "c": "K36",
+            "v": "Days short",
+            "s": "header",
+            "m": "K36:L36"
+          },
+          {
+            "c": "M36",
+            "v": "Status",
+            "s": "header",
+            "m": "M36:N36"
+          },
+          {
+            "c": "A37",
+            "v": "=$A$9",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B37",
+            "v": "=$B$9",
+            "s": "calc"
+          },
+          {
+            "c": "D37",
+            "v": "=COUNTIF(D$18:D$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E37",
+            "v": "=COUNTIF(E$18:E$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "F37",
+            "v": "=COUNTIF(F$18:F$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G37",
+            "v": "=COUNTIF(G$18:G$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "H37",
+            "v": "=COUNTIF(H$18:H$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "I37",
+            "v": "=COUNTIF(I$18:I$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "J37",
+            "v": "=COUNTIF(J$18:J$31,$A37)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "K37",
+            "v": "=IF(C37=\"\",\"\",SUMPRODUCT(--(D37:J37<C37)))",
+            "s": "calc",
+            "align": "center",
+            "m": "K37:L37"
+          },
+          {
+            "c": "M37",
+            "v": "=IF(C37=\"\",\"\",IF(K37=0,\"Covered\",\"Add staff\"))",
+            "s": "calc",
+            "align": "center",
+            "m": "M37:N37"
+          },
+          {
+            "c": "A38",
+            "v": "=$A$10",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B38",
+            "v": "=$B$10",
+            "s": "calc"
+          },
+          {
+            "c": "D38",
+            "v": "=COUNTIF(D$18:D$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E38",
+            "v": "=COUNTIF(E$18:E$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "F38",
+            "v": "=COUNTIF(F$18:F$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G38",
+            "v": "=COUNTIF(G$18:G$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "H38",
+            "v": "=COUNTIF(H$18:H$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "I38",
+            "v": "=COUNTIF(I$18:I$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "J38",
+            "v": "=COUNTIF(J$18:J$31,$A38)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "K38",
+            "v": "=IF(C38=\"\",\"\",SUMPRODUCT(--(D38:J38<C38)))",
+            "s": "calc",
+            "align": "center",
+            "m": "K38:L38"
+          },
+          {
+            "c": "M38",
+            "v": "=IF(C38=\"\",\"\",IF(K38=0,\"Covered\",\"Add staff\"))",
+            "s": "calc",
+            "align": "center",
+            "m": "M38:N38"
+          },
+          {
+            "c": "A39",
+            "v": "=$A$11",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B39",
+            "v": "=$B$11",
+            "s": "calc"
+          },
+          {
+            "c": "D39",
+            "v": "=COUNTIF(D$18:D$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E39",
+            "v": "=COUNTIF(E$18:E$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "F39",
+            "v": "=COUNTIF(F$18:F$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G39",
+            "v": "=COUNTIF(G$18:G$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "H39",
+            "v": "=COUNTIF(H$18:H$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "I39",
+            "v": "=COUNTIF(I$18:I$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "J39",
+            "v": "=COUNTIF(J$18:J$31,$A39)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "K39",
+            "v": "=IF(C39=\"\",\"\",SUMPRODUCT(--(D39:J39<C39)))",
+            "s": "calc",
+            "align": "center",
+            "m": "K39:L39"
+          },
+          {
+            "c": "M39",
+            "v": "=IF(C39=\"\",\"\",IF(K39=0,\"Covered\",\"Add staff\"))",
+            "s": "calc",
+            "align": "center",
+            "m": "M39:N39"
+          },
+          {
+            "c": "A40",
+            "v": "=$A$12",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "B40",
+            "v": "=$B$12",
+            "s": "calc"
+          },
+          {
+            "c": "D40",
+            "v": "=COUNTIF(D$18:D$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E40",
+            "v": "=COUNTIF(E$18:E$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "F40",
+            "v": "=COUNTIF(F$18:F$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G40",
+            "v": "=COUNTIF(G$18:G$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "H40",
+            "v": "=COUNTIF(H$18:H$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "I40",
+            "v": "=COUNTIF(I$18:I$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "J40",
+            "v": "=COUNTIF(J$18:J$31,$A40)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "K40",
+            "v": "=IF(C40=\"\",\"\",SUMPRODUCT(--(D40:J40<C40)))",
+            "s": "calc",
+            "align": "center",
+            "m": "K40:L40"
+          },
+          {
+            "c": "M40",
+            "v": "=IF(C40=\"\",\"\",IF(K40=0,\"Covered\",\"Add staff\"))",
+            "s": "calc",
+            "align": "center",
+            "m": "M40:N40"
+          },
+          {
+            "data": [
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            "at": "C37"
+          },
+          {
+            "rows": [
+              37,
+              40
+            ],
+            "cols": {
+              "C": {
+                "s": "input",
+                "align": "center"
+              }
+            }
+          },
+          {
+            "cf": "D37:J40",
+            "rule": "over",
+            "ref": "AND(ISNUMBER($C37),D37<$C37)"
+          },
+          {
+            "cf": "M37:M40",
+            "rule": "over",
+            "ref": "M37=\"Add staff\""
+          },
+          {
+            "c": "A41",
+            "v": "On leave",
+            "s": "label",
+            "m": "A41:C41"
+          },
+          {
+            "c": "D41",
+            "v": "=COUNTIF(D$18:D$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "E41",
+            "v": "=COUNTIF(E$18:E$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "F41",
+            "v": "=COUNTIF(F$18:F$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "G41",
+            "v": "=COUNTIF(G$18:G$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "H41",
+            "v": "=COUNTIF(H$18:H$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "I41",
+            "v": "=COUNTIF(I$18:I$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "J41",
+            "v": "=COUNTIF(J$18:J$31,$A$14)",
+            "s": "calc",
+            "align": "center"
+          },
+          {
+            "c": "A42",
+            "v": "Paid hours planned",
+            "s": "label",
+            "m": "A42:C42"
+          },
+          {
+            "c": "D42",
+            "v": "=SUMPRODUCT(COUNTIF(D$18:D$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "E42",
+            "v": "=SUMPRODUCT(COUNTIF(E$18:E$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "F42",
+            "v": "=SUMPRODUCT(COUNTIF(F$18:F$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "G42",
+            "v": "=SUMPRODUCT(COUNTIF(G$18:G$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "H42",
+            "v": "=SUMPRODUCT(COUNTIF(H$18:H$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "I42",
+            "v": "=SUMPRODUCT(COUNTIF(I$18:I$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "J42",
+            "v": "=SUMPRODUCT(COUNTIF(J$18:J$31,$A$9:$A$14)*$F$9:$F$14)",
+            "s": "calc",
+            "fmt": "0.0",
+            "align": "center"
+          },
+          {
+            "c": "K42",
+            "v": "=SUM(D42:J42)",
+            "s": "total",
+            "fmt": "0.0",
+            "align": "center",
+            "m": "K42:L42"
+          },
+          {
+            "c": "M42",
+            "v": "hours this week",
+            "s": "sub",
+            "m": "M42:N42"
+          },
+          {
+            "c": "A44",
+            "v": "Hour limits, breaks, rest between shifts, overtime and how early a schedule must be shared differ by country, state and contract. Check the rules that apply to you.",
+            "s": "note",
+            "m": "A44:N44"
+          },
+          {
+            "c": "A46",
+            "v": "Prepared by: ______________________",
+            "s": "plain",
+            "m": "A46:E46"
+          },
+          {
+            "c": "F46",
+            "v": "Approved by: ______________________",
+            "s": "plain",
+            "m": "F46:J46"
+          },
+          {
+            "c": "K46",
+            "v": "Date: ______________",
+            "s": "plain",
+            "m": "K46:N46"
+          }
+        ]
+      }
+    ]
+  }
+}

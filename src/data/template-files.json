@@ -298,6 +298,15 @@
   "previews": 1,
   "built": "2026-11-12"
  },
+ "daily-report-format": {
+  "files": {
+   "docx": 13192,
+   "pdf": 79286
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2027-01-02"
+ },
  "data-analyst-resume-template": {
   "files": {
    "docx": 12360,
@@ -947,6 +956,15 @@
   "pages": 1,
   "previews": 1,
   "built": "2026-11-20"
+ },
+ "shift-schedule-excel": {
+  "files": {
+   "xlsx": 12817,
+   "pdf": 38862
+  },
+  "pages": 1,
+  "previews": 1,
+  "built": "2027-01-02"
  },
  "simple-invoice-template": {
   "files": {

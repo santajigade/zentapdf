@@ -1150,8 +1150,8 @@
    "slug": "daily-report-format",
    "category": "forms",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2027-01-02",
    "note": "Daily work report with tasks done, hours, issues and plan for tomorrow. IN 720/mo, US 590/mo (daily report template)."
   },
   {
@@ -1159,8 +1159,8 @@
    "slug": "shift-schedule-excel",
    "category": "excel",
    "priority": 7,
-   "status": "queued",
-   "date": "",
+   "status": "published",
+   "date": "2027-01-02",
    "note": "Weekly staff shift schedule in Excel with shift codes, hours per person and coverage counts. US 720/mo (shift schedule template)."
   },
   {

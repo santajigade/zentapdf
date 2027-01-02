@@ -1,0 +1,437 @@
+{
+  "slug": "daily-report-format",
+  "category": "forms",
+  "name": "Daily Report Format",
+  "h1": "Daily Report Format for Work (Word and PDF)",
+  "metaTitle": "Daily Report Format: Free Daily Work Report Word & PDF",
+  "metaDescription": "Free daily report format in Word and PDF. Record tasks completed, hours, work in progress, issues and the plan for tomorrow, with a filled sample.",
+  "short": "One-page daily work report: tasks done with hours, work in progress, blockers, plan for tomorrow and sign-off.",
+  "accent": "#2F6690",
+  "useCases": [
+    "Tracking",
+    "Planning",
+    "HR"
+  ],
+  "industries": [
+    "Corporate",
+    "Small business",
+    "Startups",
+    "All industries"
+  ],
+  "date": "2027-01-02",
+  "related": [
+    "meeting-minutes-template",
+    "to-do-list-template",
+    "timesheet-template-excel",
+    "incident-report-format"
+  ],
+  "intro": "A daily work report tells your manager what you did today, what is still going on, what is stopping you and what you will do tomorrow. This one page format has a quick summary strip, a task table with hours and results, sections for work in progress, issues and tomorrow's plan, and space for two signatures. It comes filled in with a sample day for a marketing executive, so you can see how each part is used.",
+  "howTo": [
+    "Download the Word file and replace the name, designation, company, team and manager at the top.",
+    "Change the date and report number each day. A simple number like DR-2027-001 makes old reports easy to find.",
+    "List each task you finished in section 1 with the project, the time spent and the result. Add or delete rows as needed.",
+    "Move unfinished work to section 2 with how much is done and when you expect to finish it.",
+    "Write any problem that is slowing you down in section 3 and name the person or team who can help.",
+    "Pick your top 3 or 4 tasks for tomorrow in section 4 and mark their priority.",
+    "Fill the summary strip at the top last, then save as PDF and send it to your manager before you log off."
+  ],
+  "guide": [
+    {
+      "h": "What a daily report should contain",
+      "p": [
+        "Most daily reports follow the same pattern: the date, a short summary, completed tasks, ongoing work, blockers and the next day's plan. This format keeps that order. The summary strip at the top shows tasks completed, hours on tasks, items in progress and an overall status, so your manager can see the day at a glance and read the detail only when they need it."
+      ]
+    },
+    {
+      "h": "Write down results",
+      "p": [
+        "\"Worked on the newsletter\" says very little. \"Sent the January newsletter to 3,200 subscribers, 31% opened so far\" shows what got done. Put numbers, files sent or decisions made in the Result or output column. Leave out routine items like checking email or attending the daily stand-up unless they took real time or led to something."
+      ]
+    },
+    {
+      "h": "Raise blockers early",
+      "p": [
+        "The issues section is the most useful part for your manager. Say what the problem is, how it affects your work and who can fix it. If you flag a delay on the day it starts, there is still time to solve it. Keep the tone factual and do not blame people."
+      ]
+    },
+    {
+      "h": "Other kinds of daily report",
+      "p": [
+        "Site, shop floor and security teams often need extra fields such as weather, workers present, materials used or safety observations. You can add these as new rows or a new table in the Word file. If your company or client has its own required format, follow that one."
+      ]
+    }
+  ],
+  "tips": [
+    "Fill the report in 10 minutes at the end of the day while details are fresh.",
+    "Keep the same format every day so trends are easy to spot over a week or month.",
+    "Save each report as a PDF named with the date, such as Daily-Report-2027-01-02.pdf.",
+    "If you track hours for billing or payroll, use a timesheet as well, since this report shows only time on tasks."
+  ],
+  "faqs": [
+    {
+      "q": "Who uses a daily work report?",
+      "a": "Office staff, sales and marketing teams, interns, remote workers and field staff who report to a manager or client. Managers use it to see progress without extra meetings."
+    },
+    {
+      "q": "How long should a daily report be?",
+      "a": "Usually one page. A few clear lines per task are enough. If you need more space, add rows, but keep the summary strip short."
+    },
+    {
+      "q": "Can I send it by email instead of printing?",
+      "a": "Yes. Save the Word file as PDF and attach it, or paste the main points into the email body and attach the PDF for records."
+    },
+    {
+      "q": "Is there an Excel version?",
+      "a": "This template is in Word and PDF. You can copy the task table into a spreadsheet if you want to add up hours over a month."
+    },
+    {
+      "q": "Does my manager need to sign it?",
+      "a": "Not always. Many teams just email the report. The signature lines are there for companies that file signed copies or for interns whose reports are reviewed."
+    }
+  ],
+  "tools": [
+    "word-to-pdf",
+    "edit-pdf",
+    "sign-pdf",
+    "merge-pdf"
+  ],
+  "doc": {
+    "page": {
+      "size": "A4",
+      "margin": 10
+    },
+    "font": "Gill Sans MT",
+    "headFont": "Trebuchet MS",
+    "size": 9,
+    "titleSize": 20,
+    "blocks": [
+      {
+        "type": "header",
+        "split": [
+          1.45,
+          1
+        ],
+        "after": 3,
+        "left": [
+          "# Daily Work Report",
+          "## Neha Joshi, Marketing Executive",
+          "~ [Company Name Pvt Ltd]   |   Digital Marketing team"
+        ],
+        "right": [
+          "**Date:** Friday, 02 Jan 2027",
+          "**Report no.:** DR-2027-001",
+          "**Reporting to:** [Manager name]",
+          "**Time in / out:** 09:30 am to 6:15 pm"
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 3,
+        "cols": [
+          {
+            "title": "Tasks completed",
+            "fill": true,
+            "lines": [
+              "## 5",
+              "~ planned for today: 6"
+            ]
+          },
+          {
+            "title": "Hours on tasks",
+            "fill": true,
+            "lines": [
+              "## 6.5 h",
+              "~ out of 8 working hours"
+            ]
+          },
+          {
+            "title": "In progress",
+            "fill": true,
+            "lines": [
+              "## 2",
+              "~ carried to next days"
+            ]
+          },
+          {
+            "title": "Overall status",
+            "fill": true,
+            "lines": [
+              "☒ On track",
+              "☐ At risk   ☐ Delayed"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "1. Work completed today",
+        "size": 10.5,
+        "before": 1,
+        "caps": false
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 5.5,
+        "after": 1,
+        "headFill": "#E3ECF4",
+        "headText": "#2F6690",
+        "columns": [
+          {
+            "h": "#",
+            "w": 0.3,
+            "align": "center"
+          },
+          {
+            "h": "Task",
+            "w": 3.0
+          },
+          {
+            "h": "Project or area",
+            "w": 1.05
+          },
+          {
+            "h": "Hours",
+            "w": 0.55,
+            "align": "center"
+          },
+          {
+            "h": "Result or output",
+            "w": 2.6
+          }
+        ],
+        "rows": [
+          [
+            "1",
+            "Published 2 posts on Instagram and LinkedIn",
+            "Brand pages",
+            "1.5",
+            "Both live, 4.2% engagement by 6 pm"
+          ],
+          [
+            "2",
+            "Sent the January newsletter to 3,200 subscribers",
+            "Email",
+            "1.0",
+            "Sent at 11 am, 31% opened so far"
+          ],
+          [
+            "3",
+            "Prepared the draft ad budget for January to March",
+            "Planning",
+            "2.0",
+            "Shared with manager for review"
+          ],
+          [
+            "4",
+            "Call with print vendor about trade fair banners",
+            "Events",
+            "0.5",
+            "Quote received: Rs 18,500 for 6 banners"
+          ],
+          [
+            "5",
+            "Replied to 14 website enquiries",
+            "Leads",
+            "1.5",
+            "3 hot leads passed to the sales team"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "totals": [
+          [
+            "Total hours on tasks",
+            "**6.5**"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Work in progress",
+        "size": 10.5,
+        "before": 1,
+        "caps": false
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 5.5,
+        "after": 1,
+        "headFill": "#E3ECF4",
+        "headText": "#2F6690",
+        "columns": [
+          {
+            "h": "Task",
+            "w": 2.9
+          },
+          {
+            "h": "% done",
+            "w": 0.65,
+            "align": "center"
+          },
+          {
+            "h": "Expected finish",
+            "w": 1.05
+          },
+          {
+            "h": "Next step or note",
+            "w": 3.0
+          }
+        ],
+        "rows": [
+          [
+            "Landing page copy for the new online course",
+            "60%",
+            "05 Jan 2027",
+            "Waiting for final course price from product team"
+          ],
+          [
+            "Stall plan and material list for trade fair",
+            "30%",
+            "08 Jan 2027",
+            "Need stall size confirmation from organiser"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3. Issues and blockers",
+        "size": 10.5,
+        "before": 1,
+        "caps": false
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 5.5,
+        "after": 1,
+        "headFill": "#E3ECF4",
+        "headText": "#2F6690",
+        "columns": [
+          {
+            "h": "Issue",
+            "w": 2.5
+          },
+          {
+            "h": "Effect on work",
+            "w": 2.2
+          },
+          {
+            "h": "Help needed from",
+            "w": 1.3
+          },
+          {
+            "h": "Status",
+            "w": 0.7,
+            "align": "center"
+          }
+        ],
+        "rows": [
+          [
+            "Payment for the Google Ads account failed",
+            "Ads paused since 2 pm, fewer leads",
+            "Accounts team",
+            "Open"
+          ],
+          [
+            "Stall size not confirmed by trade fair organiser",
+            "Cannot finish stall plan",
+            "Events team",
+            "Waiting"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "4. Plan for tomorrow",
+        "size": 10.5,
+        "before": 1,
+        "caps": false
+      },
+      {
+        "type": "table",
+        "grid": true,
+        "zebra": false,
+        "rowHeight": 5.5,
+        "after": 1,
+        "headFill": "#E3ECF4",
+        "headText": "#2F6690",
+        "columns": [
+          {
+            "h": "Priority",
+            "w": 0.8,
+            "align": "center"
+          },
+          {
+            "h": "Task",
+            "w": 3.9
+          },
+          {
+            "h": "Target",
+            "w": 1.3
+          }
+        ],
+        "rows": [
+          [
+            "**High**",
+            "Restart Google Ads once the payment is fixed, then check spend",
+            "By 11 am"
+          ],
+          [
+            "**High**",
+            "Finish the landing page copy and send it for review",
+            "By 4 pm"
+          ],
+          [
+            "Medium",
+            "Compare 2 more banner vendors on price and delivery time",
+            "End of day"
+          ],
+          [
+            "Low",
+            "Update the January content calendar",
+            "If time allows"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "after": 3,
+        "cols": [
+          {
+            "title": "Meetings attended",
+            "lines": [
+              "10:00 am  Team stand-up (15 min)",
+              "3:00 pm  Call with print vendor (30 min)"
+            ]
+          },
+          {
+            "title": "Notes for manager",
+            "lines": [
+              "Please approve the ad budget draft by Monday so",
+              "January campaigns can start on time."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "signature",
+        "space": 8,
+        "after": 0,
+        "items": [
+          "Submitted by\nName, signature and date",
+          "Reviewed by\nName, signature and date"
+        ]
+      }
+    ]
+  }
+}
